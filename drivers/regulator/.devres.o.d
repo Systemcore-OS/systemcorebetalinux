@@ -195,11 +195,11 @@ devres.o: drivers/regulator/devres.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h arch/arm64/include/asm/tlbflush.h \
  include/linux/mmu_notifier.h include/linux/mmap_lock.h \
  include/linux/tracepoint-defs.h include/linux/srcu.h \
- include/linux/rcu_segcblist.h include/linux/srcutree.h \
- include/linux/rcu_node_tree.h include/linux/interval_tree.h \
- arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
- arch/arm64/include/asm/por.h include/linux/page_table_check.h \
- include/asm-generic/pgtable_uffd.h \
+ include/linux/rculist.h include/linux/rcu_segcblist.h \
+ include/linux/srcutree.h include/linux/rcu_node_tree.h \
+ include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
+ include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
+ include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
@@ -211,9 +211,8 @@ devres.o: drivers/regulator/devres.c include/linux/compiler-version.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
  arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
  include/linux/memcontrol.h include/linux/cgroup.h \
- include/linux/rculist.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \

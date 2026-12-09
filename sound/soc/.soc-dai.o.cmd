@@ -1,4 +1,4 @@
-savedcmd_sound/soc/soc-dai.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-dai.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"soc_dai"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-dai.o sound/soc/soc-dai.c  
+savedcmd_sound/soc/soc-dai.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-dai.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"soc_dai"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-dai.o sound/soc/soc-dai.c  
 
 source_sound/soc/soc-dai.o := sound/soc/soc-dai.c
 
@@ -318,6 +318,7 @@ deps_sound/soc/soc-dai.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -436,7 +437,6 @@ deps_sound/soc/soc-dai.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -566,6 +566,7 @@ deps_sound/soc/soc-dai.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_sound/soc/soc-dai.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -901,8 +904,6 @@ deps_sound/soc/soc-dai.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -965,6 +966,7 @@ deps_sound/soc/soc-dai.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1123,6 +1125,15 @@ deps_sound/soc/soc-dai.o := \
     $(wildcard include/config/SND_DEBUG) \
     $(wildcard include/config/X86) \
     $(wildcard include/config/PPC) \
+  include/sound/core.h \
+    $(wildcard include/config/SND_MAX_CARDS) \
+    $(wildcard include/config/SND_MAJOR) \
+    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
+    $(wildcard include/config/SND_MIXER_OSS) \
+    $(wildcard include/config/SND_OSSEMUL) \
+    $(wildcard include/config/ISA_DMA_API) \
+    $(wildcard include/config/GAMEPORT) \
+    $(wildcard include/config/SND_DEBUG_VERBOSE) \
   include/sound/asound.h \
   include/uapi/sound/asound.h \
   include/sound/memalloc.h \
@@ -1131,7 +1142,6 @@ deps_sound/soc/soc-dai.o := \
     $(wildcard include/config/HAS_DMA) \
   include/linux/dma-direction.h \
   include/sound/minors.h \
-    $(wildcard include/config/SND_OSSEMUL) \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
   arch/arm64/include/generated/uapi/asm/poll.h \
@@ -1178,7 +1188,6 @@ deps_sound/soc/soc-dai.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1204,14 +1213,6 @@ deps_sound/soc/soc-dai.o := \
   include/linux/string_helpers.h \
   include/linux/ctype.h \
   include/linux/string_choices.h \
-  include/sound/core.h \
-    $(wildcard include/config/SND_MAX_CARDS) \
-    $(wildcard include/config/SND_MAJOR) \
-    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
-    $(wildcard include/config/SND_MIXER_OSS) \
-    $(wildcard include/config/ISA_DMA_API) \
-    $(wildcard include/config/GAMEPORT) \
-    $(wildcard include/config/SND_DEBUG_VERBOSE) \
   include/sound/compress_driver.h \
   include/uapi/sound/compress_offload.h \
   include/uapi/sound/compress_params.h \
@@ -1239,24 +1240,24 @@ deps_sound/soc/soc-dai.o := \
 sound/soc/soc-dai.o: $(deps_sound/soc/soc-dai.o)
 
 $(deps_sound/soc/soc-dai.o):
-#SYMVER snd_soc_dai_set_sysclk 0x931f7507
-#SYMVER snd_soc_dai_set_clkdiv 0xf8edf1e0
-#SYMVER snd_soc_dai_set_pll 0x5f492ca9
-#SYMVER snd_soc_dai_set_bclk_ratio 0x52a5ca01
-#SYMVER snd_soc_dai_set_fmt 0x7a1d639d
-#SYMVER snd_soc_dai_set_tdm_slot 0x2beb981d
-#SYMVER snd_soc_dai_set_channel_map 0x702f899e
-#SYMVER snd_soc_dai_get_channel_map 0xb224f33b
-#SYMVER snd_soc_dai_set_tristate 0x6e129ed5
-#SYMVER snd_soc_dai_digital_mute 0x998076f3
-#SYMVER snd_soc_dai_action 0xf4b3dd0c
-#SYMVER snd_soc_dai_active 0x6fb43bdc
-#SYMVER snd_soc_dai_compr_startup 0x0f62ec12
-#SYMVER snd_soc_dai_compr_shutdown 0xafaa747f
-#SYMVER snd_soc_dai_compr_trigger 0x54fd4be1
-#SYMVER snd_soc_dai_compr_set_params 0x07e421bd
-#SYMVER snd_soc_dai_compr_get_params 0x70bd6fb1
-#SYMVER snd_soc_dai_compr_ack 0xf49c37de
-#SYMVER snd_soc_dai_compr_pointer 0x1abbb520
-#SYMVER snd_soc_dai_compr_set_metadata 0xd18cd465
-#SYMVER snd_soc_dai_compr_get_metadata 0xa55e6a84
+#SYMVER snd_soc_dai_set_sysclk 0x0cf9dbff
+#SYMVER snd_soc_dai_set_clkdiv 0xff86067e
+#SYMVER snd_soc_dai_set_pll 0x8a2d01c7
+#SYMVER snd_soc_dai_set_bclk_ratio 0x240c7ea8
+#SYMVER snd_soc_dai_set_fmt 0x02694088
+#SYMVER snd_soc_dai_set_tdm_slot 0xb0d9ada0
+#SYMVER snd_soc_dai_set_channel_map 0x0e8adb65
+#SYMVER snd_soc_dai_get_channel_map 0x97e5ac0c
+#SYMVER snd_soc_dai_set_tristate 0x7a1d26b0
+#SYMVER snd_soc_dai_digital_mute 0xb475bd09
+#SYMVER snd_soc_dai_action 0x8898f39c
+#SYMVER snd_soc_dai_active 0x8405d321
+#SYMVER snd_soc_dai_compr_startup 0xb6bc581e
+#SYMVER snd_soc_dai_compr_shutdown 0x89f66d39
+#SYMVER snd_soc_dai_compr_trigger 0x184f1292
+#SYMVER snd_soc_dai_compr_set_params 0xd1d6551a
+#SYMVER snd_soc_dai_compr_get_params 0xfa00048e
+#SYMVER snd_soc_dai_compr_ack 0x4566aad8
+#SYMVER snd_soc_dai_compr_pointer 0xab527ece
+#SYMVER snd_soc_dai_compr_set_metadata 0xd4ec8feb
+#SYMVER snd_soc_dai_compr_get_metadata 0x48ff0d2f

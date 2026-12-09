@@ -345,35 +345,36 @@ cpufeature.o: arch/arm64/kernel/cpufeature.c \
  arch/arm64/include/asm/perf_event.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/seq_file.h include/linux/string_helpers.h \
- include/linux/ctype.h include/linux/string_choices.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
- include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
- include/linux/kthread.h include/linux/cgroup_subsys.h \
- include/linux/cgroup_refcnt.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/file.h \
- include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/bpfptr.h include/linux/btf.h include/linux/btf_ids.h \
- include/uapi/linux/btf.h include/linux/rcupdate_trace.h \
- include/linux/static_call.h include/linux/memcontrol.h \
- include/linux/page_counter.h include/linux/vmpressure.h \
- include/linux/eventfd.h include/uapi/linux/eventfd.h \
- include/linux/writeback.h include/linux/flex_proportions.h \
- include/linux/backing-dev-defs.h include/linux/blk_types.h \
- include/linux/bvec.h include/linux/highmem.h include/linux/cacheflush.h \
- include/linux/kmsan.h include/linux/dma-direction.h \
- include/linux/highmem-internal.h include/linux/pagevec.h \
- include/linux/bio.h include/linux/mempool.h include/linux/cfi.h \
- arch/arm64/include/generated/asm/cfi.h include/asm-generic/cfi.h \
- include/linux/bpf_types.h include/uapi/linux/lsm.h \
- include/linux/perf/arm_pmuv3.h arch/arm64/include/asm/arm_pmuv3.h \
- arch/arm64/include/asm/mmu_context.h include/linux/sched/hotplug.h \
- include/linux/pkeys.h arch/arm64/include/asm/pkeys.h \
- include/asm-generic/mmu_context.h arch/arm64/include/asm/traps.h \
- arch/arm64/include/asm/vectors.h include/linux/irqchip/arm-gic-v3.h
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/seq_file.h \
+ include/linux/string_helpers.h include/linux/ctype.h \
+ include/linux/string_choices.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
+ include/linux/psi_types.h include/linux/kthread.h \
+ include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
+ include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/rcupdate_trace.h include/linux/static_call.h \
+ include/linux/memcontrol.h include/linux/page_counter.h \
+ include/linux/vmpressure.h include/linux/eventfd.h \
+ include/uapi/linux/eventfd.h include/linux/writeback.h \
+ include/linux/flex_proportions.h include/linux/backing-dev-defs.h \
+ include/linux/blk_types.h include/linux/bvec.h include/linux/highmem.h \
+ include/linux/cacheflush.h include/linux/kmsan.h \
+ include/linux/dma-direction.h include/linux/highmem-internal.h \
+ include/linux/pagevec.h include/linux/bio.h include/linux/mempool.h \
+ include/linux/cfi.h arch/arm64/include/generated/asm/cfi.h \
+ include/asm-generic/cfi.h include/linux/bpf_types.h \
+ include/uapi/linux/lsm.h include/linux/perf/arm_pmuv3.h \
+ arch/arm64/include/asm/arm_pmuv3.h arch/arm64/include/asm/mmu_context.h \
+ include/linux/sched/hotplug.h include/linux/pkeys.h \
+ arch/arm64/include/asm/pkeys.h include/asm-generic/mmu_context.h \
+ arch/arm64/include/asm/traps.h arch/arm64/include/asm/vectors.h \
+ include/linux/irqchip/arm-gic-v3.h

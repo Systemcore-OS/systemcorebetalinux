@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/gadget/udc/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/udc/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/usb/gadget/udc/udc-core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"udc_core"' -D__KBUILD_MODNAME=kmod_udc_core -c -o drivers/usb/gadget/udc/core.o drivers/usb/gadget/udc/core.c  
+savedcmd_drivers/usb/gadget/udc/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/udc/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/usb/gadget/udc/udc-core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"udc_core"' -D__KBUILD_MODNAME=kmod_udc_core -c -o drivers/usb/gadget/udc/core.o drivers/usb/gadget/udc/core.c  
 
 source_drivers/usb/gadget/udc/core.o := drivers/usb/gadget/udc/core.c
 
@@ -265,6 +265,7 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -318,7 +319,6 @@ deps_drivers/usb/gadget/udc/core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1091,7 +1093,6 @@ deps_drivers/usb/gadget/udc/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1208,35 +1209,35 @@ $(deps_drivers/usb/gadget/udc/core.o):
 #SYMVER usb_ep_set_wedge 0x050e6a74
 #SYMVER usb_ep_fifo_status 0x6d25d67e
 #SYMVER usb_ep_fifo_flush 0x438096a0
-#SYMVER usb_gadget_frame_number 0xebcc7500
-#SYMVER usb_gadget_wakeup 0xc4d101b7
-#SYMVER usb_gadget_set_remote_wakeup 0x75b2f026
-#SYMVER usb_gadget_set_selfpowered 0x188637f5
-#SYMVER usb_gadget_clear_selfpowered 0xc62c0104
-#SYMVER usb_gadget_vbus_connect 0xb2072690
-#SYMVER usb_gadget_vbus_draw 0x3b897e4c
-#SYMVER usb_gadget_vbus_disconnect 0xf9f4efdb
-#SYMVER usb_gadget_connect 0x9d97942c
-#SYMVER usb_gadget_disconnect 0x134cb7fe
-#SYMVER usb_gadget_deactivate 0x4b17ae26
-#SYMVER usb_gadget_activate 0x29adc355
-#SYMVER usb_gadget_map_request_by_dev 0x0f8741c7
-#SYMVER usb_gadget_map_request 0x1ceacef2
-#SYMVER usb_gadget_unmap_request_by_dev 0x8af1930f
-#SYMVER usb_gadget_unmap_request 0x56bd28ca
+#SYMVER usb_gadget_frame_number 0x3bcd5b7d
+#SYMVER usb_gadget_wakeup 0x49b004c4
+#SYMVER usb_gadget_set_remote_wakeup 0x6e4b1f2c
+#SYMVER usb_gadget_set_selfpowered 0x5b099739
+#SYMVER usb_gadget_clear_selfpowered 0x1fb54f13
+#SYMVER usb_gadget_vbus_connect 0xe6db4158
+#SYMVER usb_gadget_vbus_draw 0x44c13c11
+#SYMVER usb_gadget_vbus_disconnect 0x048a9f66
+#SYMVER usb_gadget_connect 0x2a3d5caa
+#SYMVER usb_gadget_disconnect 0x04cf1345
+#SYMVER usb_gadget_deactivate 0xfc4a96d4
+#SYMVER usb_gadget_activate 0xf6baf4ab
+#SYMVER usb_gadget_map_request_by_dev 0x4b188729
+#SYMVER usb_gadget_map_request 0x33597111
+#SYMVER usb_gadget_unmap_request_by_dev 0x1f1bd989
+#SYMVER usb_gadget_unmap_request 0xb8940c09
 #SYMVER usb_gadget_giveback_request 0xb9232cdc
-#SYMVER gadget_find_ep_by_name 0xc5827e4e
-#SYMVER usb_gadget_ep_match_desc 0x6bdaadff
-#SYMVER usb_gadget_check_config 0xf6ddeb31
-#SYMVER usb_gadget_set_state 0x8ec99092
-#SYMVER usb_udc_vbus_handler 0xc9d53638
-#SYMVER usb_gadget_udc_reset 0x1be6f802
-#SYMVER usb_initialize_gadget 0xffbe5feb
-#SYMVER usb_add_gadget 0xa28f9fcc
-#SYMVER usb_add_gadget_udc_release 0xef4e6096
+#SYMVER gadget_find_ep_by_name 0x9e71fceb
+#SYMVER usb_gadget_ep_match_desc 0xbcfacbf2
+#SYMVER usb_gadget_check_config 0xd63370db
+#SYMVER usb_gadget_set_state 0xab619b8f
+#SYMVER usb_udc_vbus_handler 0xcf3dae5a
+#SYMVER usb_gadget_udc_reset 0x04d1ebe5
+#SYMVER usb_initialize_gadget 0x56b0d8ba
+#SYMVER usb_add_gadget 0xa9e581df
+#SYMVER usb_add_gadget_udc_release 0xb9ea235b
 #SYMVER usb_get_gadget_udc_name 0x50b88f41
-#SYMVER usb_add_gadget_udc 0xdfade210
-#SYMVER usb_del_gadget 0x44d34d67
-#SYMVER usb_del_gadget_udc 0xa05fbcdc
-#SYMVER usb_gadget_register_driver_owner 0x002773f7
-#SYMVER usb_gadget_unregister_driver 0x67ef2145
+#SYMVER usb_add_gadget_udc 0xee86fdfe
+#SYMVER usb_del_gadget 0xc5da29d2
+#SYMVER usb_del_gadget_udc 0x50f84c59
+#SYMVER usb_gadget_register_driver_owner 0xe3ac6d04
+#SYMVER usb_gadget_unregister_driver 0x822ad117

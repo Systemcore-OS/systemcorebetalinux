@@ -59,10 +59,10 @@ panic.o: kernel/panic.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/sched/debug.h \
  include/linux/interrupt.h include/linux/kernel.h include/linux/stdarg.h \
@@ -80,8 +80,7 @@ panic.o: kernel/panic.c include/linux/compiler-version.h \
  include/asm-generic/qrwlock_types.h include/linux/lockdep_types.h \
  include/linux/once_lite.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cleanup.h \
- include/linux/irqreturn.h include/linux/irqnr.h \
+ include/linux/wordpart.h include/linux/irqreturn.h include/linux/irqnr.h \
  include/uapi/linux/irqnr.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/percpu.h \
  include/linux/alloc_tag.h include/linux/bug.h \
@@ -199,7 +198,7 @@ panic.o: kernel/panic.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -245,10 +244,9 @@ panic.o: kernel/panic.c include/linux/compiler-version.h \
  include/linux/memremap.h include/linux/ioport.h include/linux/huge_mm.h \
  include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
- include/linux/pid.h include/linux/capability.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/pid.h include/linux/capability.h \
  include/uapi/linux/capability.h include/linux/semaphore.h \
  include/linux/fcntl.h include/uapi/linux/fcntl.h \
  arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
@@ -340,10 +338,11 @@ panic.o: kernel/panic.c include/linux/compiler-version.h \
  include/linux/crash_reserve.h include/uapi/linux/kexec.h \
  include/linux/verification.h include/linux/panic_notifier.h \
  include/linux/sysrq.h include/linux/nmi.h include/linux/console.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/uapi/linux/vesa.h include/linux/debugfs.h \
- include/linux/context_tracking.h include/linux/seq_buf.h \
- include/trace/events/error_report.h include/linux/tracepoint.h \
- include/linux/static_call.h include/linux/cpu.h include/linux/node.h \
- include/linux/cpuhotplug.h include/linux/cpuhplock.h \
- include/linux/cpu_smt.h include/trace/define_trace.h
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/uapi/linux/vesa.h \
+ include/linux/debugfs.h include/linux/context_tracking.h \
+ include/linux/seq_buf.h include/trace/events/error_report.h \
+ include/linux/tracepoint.h include/linux/static_call.h \
+ include/linux/cpu.h include/linux/node.h include/linux/cpuhotplug.h \
+ include/linux/cpuhplock.h include/linux/cpu_smt.h \
+ include/trace/define_trace.h

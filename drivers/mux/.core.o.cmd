@@ -1,4 +1,4 @@
-savedcmd_drivers/mux/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mux/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"mux_core"' -D__KBUILD_MODNAME=kmod_mux_core -c -o drivers/mux/core.o drivers/mux/core.c  
+savedcmd_drivers/mux/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mux/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"mux_core"' -D__KBUILD_MODNAME=kmod_mux_core -c -o drivers/mux/core.o drivers/mux/core.c  
 
 source_drivers/mux/core.o := drivers/mux/core.c
 
@@ -273,6 +273,7 @@ deps_drivers/mux/core.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -409,7 +410,6 @@ deps_drivers/mux/core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -539,6 +539,7 @@ deps_drivers/mux/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_drivers/mux/core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -897,8 +900,6 @@ deps_drivers/mux/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -961,6 +962,7 @@ deps_drivers/mux/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1030,20 +1032,20 @@ deps_drivers/mux/core.o := \
 drivers/mux/core.o: $(deps_drivers/mux/core.o)
 
 $(deps_drivers/mux/core.o):
-#SYMVER mux_chip_alloc 0x1cd020e3
-#SYMVER mux_chip_register 0x7dc7f386
-#SYMVER mux_chip_unregister 0xe813184b
-#SYMVER mux_chip_free 0xc9260acd
-#SYMVER devm_mux_chip_alloc 0x6e54e662
-#SYMVER devm_mux_chip_register 0x318e237e
-#SYMVER mux_control_states 0x87596048
-#SYMVER mux_control_select_delay 0x677878f4
+#SYMVER mux_chip_alloc 0xd3bbcf50
+#SYMVER mux_chip_register 0xaa9025ae
+#SYMVER mux_chip_unregister 0xc575c607
+#SYMVER mux_chip_free 0xac375789
+#SYMVER devm_mux_chip_alloc 0xbfcf2a88
+#SYMVER devm_mux_chip_register 0xa11994e5
+#SYMVER mux_control_states 0x2c6746f2
+#SYMVER mux_control_select_delay 0x4008b41e
 #SYMVER mux_state_select_delay 0xfa76e911
-#SYMVER mux_control_try_select_delay 0x24b7fb77
+#SYMVER mux_control_try_select_delay 0xc4e19aad
 #SYMVER mux_state_try_select_delay 0x0a65c89f
-#SYMVER mux_control_deselect 0xb4f124be
+#SYMVER mux_control_deselect 0x2bdb0f9b
 #SYMVER mux_state_deselect 0x7cf08396
-#SYMVER mux_control_get 0xae2c46e2
-#SYMVER mux_control_put 0x3b918d86
-#SYMVER devm_mux_control_get 0x0dbc0297
-#SYMVER devm_mux_state_get 0xb5b5f9db
+#SYMVER mux_control_get 0x628b9392
+#SYMVER mux_control_put 0x80a5aa3c
+#SYMVER devm_mux_control_get 0x5e9c7854
+#SYMVER devm_mux_state_get 0x5da187be

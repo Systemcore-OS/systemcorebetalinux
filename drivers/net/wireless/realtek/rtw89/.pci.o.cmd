@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/realtek/rtw89/pci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw89/.pci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"pci"' -DKBUILD_MODNAME='"rtw89_pci"' -D__KBUILD_MODNAME=kmod_rtw89_pci -c -o drivers/net/wireless/realtek/rtw89/pci.o drivers/net/wireless/realtek/rtw89/pci.c  
+savedcmd_drivers/net/wireless/realtek/rtw89/pci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw89/.pci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"pci"' -DKBUILD_MODNAME='"rtw89_pci"' -D__KBUILD_MODNAME=kmod_rtw89_pci -c -o drivers/net/wireless/realtek/rtw89/pci.o drivers/net/wireless/realtek/rtw89/pci.c  
 
 source_drivers/net/wireless/realtek/rtw89/pci.o := drivers/net/wireless/realtek/rtw89/pci.c
 
@@ -598,6 +598,7 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -782,6 +783,8 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -923,8 +926,6 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -987,6 +988,7 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1176,7 +1178,6 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1224,7 +1225,6 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1401,7 +1401,6 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1633,29 +1632,29 @@ deps_drivers/net/wireless/realtek/rtw89/pci.o := \
 drivers/net/wireless/realtek/rtw89/pci.o: $(deps_drivers/net/wireless/realtek/rtw89/pci.o)
 
 $(deps_drivers/net/wireless/realtek/rtw89/pci.o):
-#SYMVER rtw89_pci_recognize_intrs 0x02753712
-#SYMVER rtw89_pci_recognize_intrs_v1 0xabc86fc4
-#SYMVER rtw89_pci_recognize_intrs_v2 0x567e1623
-#SYMVER rtw89_pci_enable_intr 0x02907974
-#SYMVER rtw89_pci_disable_intr 0x1b360569
-#SYMVER rtw89_pci_enable_intr_v1 0xb39c1f91
-#SYMVER rtw89_pci_disable_intr_v1 0x1b5d1f8c
-#SYMVER rtw89_pci_enable_intr_v2 0xcc361213
-#SYMVER rtw89_pci_disable_intr_v2 0x64f7120e
+#SYMVER rtw89_pci_recognize_intrs 0xa4d7050d
+#SYMVER rtw89_pci_recognize_intrs_v1 0xa80d4325
+#SYMVER rtw89_pci_recognize_intrs_v2 0xecb7d095
+#SYMVER rtw89_pci_enable_intr 0x7e22c9cb
+#SYMVER rtw89_pci_disable_intr 0xd7b14080
+#SYMVER rtw89_pci_enable_intr_v1 0xb573b812
+#SYMVER rtw89_pci_disable_intr_v1 0x4afb3b66
+#SYMVER rtw89_pci_enable_intr_v2 0xd6f214f6
+#SYMVER rtw89_pci_disable_intr_v2 0x297a9782
 #SYMVER rtw89_pci_ch_dma_addr_set 0x9ce0961b
 #SYMVER rtw89_pci_ch_dma_addr_set_v1 0xf630d9a9
 #SYMVER rtw89_pci_ch_dma_addr_set_be 0x33c84a55
-#SYMVER rtw89_pci_fill_txaddr_info 0x720ba8bf
-#SYMVER rtw89_pci_fill_txaddr_info_v1 0x40671861
+#SYMVER rtw89_pci_fill_txaddr_info 0xbc15db92
+#SYMVER rtw89_pci_fill_txaddr_info_v1 0x0699e6ba
 #SYMVER rtw89_bd_ram_table_dual 0x6efd9f2c
 #SYMVER rtw89_bd_ram_table_single 0x71162055
-#SYMVER rtw89_pci_ltr_set 0x8a791904
-#SYMVER rtw89_pci_ltr_set_v1 0xfae3d6f6
-#SYMVER rtw89_pci_config_intr_mask 0x12200347
-#SYMVER rtw89_pci_config_intr_mask_v1 0x66a907c5
-#SYMVER rtw89_pci_config_intr_mask_v2 0x6ed162ff
-#SYMVER rtw89_pm_ops 0xba6b46f3
-#SYMVER rtw89_pci_gen_ax 0xb60ed4e8
-#SYMVER rtw89_pci_probe 0x0056bac7
-#SYMVER rtw89_pci_remove 0x618dc8bd
-#SYMVER rtw89_pci_shutdown 0xa6810621
+#SYMVER rtw89_pci_ltr_set 0xb4237915
+#SYMVER rtw89_pci_ltr_set_v1 0xaefdcf6c
+#SYMVER rtw89_pci_config_intr_mask 0x90a96036
+#SYMVER rtw89_pci_config_intr_mask_v1 0x8cef4a36
+#SYMVER rtw89_pci_config_intr_mask_v2 0x482aeae1
+#SYMVER rtw89_pm_ops 0x42fabd1f
+#SYMVER rtw89_pci_gen_ax 0x74312e5c
+#SYMVER rtw89_pci_probe 0x6dee1702
+#SYMVER rtw89_pci_remove 0x150d8703
+#SYMVER rtw89_pci_shutdown 0x186b27c2

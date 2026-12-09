@@ -1,4 +1,4 @@
-savedcmd_drivers/ata/libahci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libahci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"libahci"' -DKBUILD_MODNAME='"libahci"' -D__KBUILD_MODNAME=kmod_libahci -c -o drivers/ata/libahci.o drivers/ata/libahci.c  
+savedcmd_drivers/ata/libahci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libahci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"libahci"' -DKBUILD_MODNAME='"libahci"' -D__KBUILD_MODNAME=kmod_libahci -c -o drivers/ata/libahci.o drivers/ata/libahci.c  
 
 source_drivers/ata/libahci.o := drivers/ata/libahci.c
 
@@ -507,6 +507,7 @@ deps_drivers/ata/libahci.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -635,7 +636,6 @@ deps_drivers/ata/libahci.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -689,6 +689,7 @@ deps_drivers/ata/libahci.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -741,6 +742,8 @@ deps_drivers/ata/libahci.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/ata/libahci.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/ata/libahci.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1141,7 +1143,6 @@ deps_drivers/ata/libahci.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1283,6 +1284,9 @@ deps_drivers/ata/libahci.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/scsi/scsi_cmnd.h \
     $(wildcard include/config/SCSI_DMA) \
@@ -1473,27 +1477,27 @@ drivers/ata/libahci.o: $(deps_drivers/ata/libahci.o)
 
 $(deps_drivers/ata/libahci.o):
 #SYMVER ahci_ignore_sss 0xea50dad3
-#SYMVER ahci_shost_groups 0x6aa731c4
-#SYMVER ahci_sdev_groups 0xe34fd3b9
-#SYMVER ahci_ops 0x072875b5
-#SYMVER ahci_pmp_retry_srst_ops 0x1b95f264
-#SYMVER ahci_save_initial_config 0x7ffa5d1d
-#SYMVER ahci_start_engine 0xfe5ee137
-#SYMVER ahci_stop_engine 0x8dc9a399
-#SYMVER ahci_start_fis_rx 0x074b99b4
-#SYMVER ahci_reset_controller 0x4b26331a
-#SYMVER ahci_reset_em 0x3cad9949
-#SYMVER ahci_init_controller 0x0f963f51
-#SYMVER ahci_dev_classify 0x86f98f35
-#SYMVER ahci_fill_cmd_slot 0xd32012ea
-#SYMVER ahci_kick_engine 0xb889fb54
-#SYMVER ahci_check_ready 0x4392d1df
-#SYMVER ahci_do_softreset 0x331aeccd
-#SYMVER ahci_do_hardreset 0x4380fdab
-#SYMVER ahci_handle_port_intr 0x4f92a1e8
-#SYMVER ahci_qc_issue 0x66b7723d
-#SYMVER ahci_error_handler 0xdf632cda
-#SYMVER ahci_port_resume 0xc1a9b55b
-#SYMVER ahci_print_info 0x9c05f68b
-#SYMVER ahci_set_em_messages 0x5e170f8d
-#SYMVER ahci_host_activate 0x60fbc201
+#SYMVER ahci_shost_groups 0x9a158899
+#SYMVER ahci_sdev_groups 0x5e65ca29
+#SYMVER ahci_ops 0x35642dfe
+#SYMVER ahci_pmp_retry_srst_ops 0xc4ed7a87
+#SYMVER ahci_save_initial_config 0x9addd4dc
+#SYMVER ahci_start_engine 0x6482de3b
+#SYMVER ahci_stop_engine 0xb357211e
+#SYMVER ahci_start_fis_rx 0x7baf1dae
+#SYMVER ahci_reset_controller 0x72c3cc32
+#SYMVER ahci_reset_em 0x05a28b8a
+#SYMVER ahci_init_controller 0x084c0520
+#SYMVER ahci_dev_classify 0xe26e1a37
+#SYMVER ahci_fill_cmd_slot 0x27015e91
+#SYMVER ahci_kick_engine 0x7a5e1ea1
+#SYMVER ahci_check_ready 0xefe9e0bf
+#SYMVER ahci_do_softreset 0xda882f8d
+#SYMVER ahci_do_hardreset 0xc7d43b10
+#SYMVER ahci_handle_port_intr 0x0b55e1b5
+#SYMVER ahci_qc_issue 0x6da67dbe
+#SYMVER ahci_error_handler 0xb8b2f3d1
+#SYMVER ahci_port_resume 0x85a3489d
+#SYMVER ahci_print_info 0xd4a4e792
+#SYMVER ahci_set_em_messages 0x984bb8c0
+#SYMVER ahci_host_activate 0x77c63478

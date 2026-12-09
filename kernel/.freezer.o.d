@@ -199,7 +199,7 @@ freezer.o: kernel/freezer.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -235,9 +235,8 @@ freezer.o: kernel/freezer.c include/linux/compiler-version.h \
  include/linux/hrtimer.h include/linux/hrtimer_defs.h \
  include/linux/timerqueue.h include/linux/suspend.h include/linux/swap.h \
  include/linux/memcontrol.h include/linux/cgroup.h \
- include/linux/rculist.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \
@@ -348,13 +347,14 @@ freezer.o: kernel/freezer.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/security.h include/linux/kernel_read_file.h \
- include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
- include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
- include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
- include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/security.h \
+ include/linux/kernel_read_file.h include/linux/file.h \
+ include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
+ include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
+ include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
+ include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/cfi.h \
  arch/arm64/include/generated/asm/cfi.h include/asm-generic/cfi.h \
  include/linux/bpf_types.h include/uapi/linux/lsm.h

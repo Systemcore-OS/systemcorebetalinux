@@ -199,7 +199,7 @@ memory.o: mm/memory.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -240,10 +240,10 @@ memory.o: mm/memory.c include/linux/compiler-version.h \
  include/linux/page_ref.h include/linux/memremap.h include/linux/ioport.h \
  include/linux/huge_mm.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/pid.h include/linux/capability.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
+ include/linux/pid.h include/linux/capability.h \
  include/uapi/linux/capability.h include/linux/semaphore.h \
  include/linux/fcntl.h include/uapi/linux/fcntl.h \
  arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
@@ -363,15 +363,16 @@ memory.o: mm/memory.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/vmalloc.h arch/arm64/include/asm/vmalloc.h \
- include/linux/sched/sysctl.h include/trace/events/kmem.h \
- include/linux/tracepoint.h include/trace/events/mmflags.h \
- include/linux/compaction.h include/trace/define_trace.h \
- arch/arm64/include/asm/mmu_context.h include/linux/sched/hotplug.h \
- include/linux/pkeys.h arch/arm64/include/asm/pkeys.h \
- arch/arm64/include/asm/daifflags.h arch/arm64/include/asm/arch_gicv3.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/vmalloc.h \
+ arch/arm64/include/asm/vmalloc.h include/linux/sched/sysctl.h \
+ include/trace/events/kmem.h include/linux/tracepoint.h \
+ include/trace/events/mmflags.h include/linux/compaction.h \
+ include/trace/define_trace.h arch/arm64/include/asm/mmu_context.h \
+ include/linux/sched/hotplug.h include/linux/pkeys.h \
+ arch/arm64/include/asm/pkeys.h arch/arm64/include/asm/daifflags.h \
+ arch/arm64/include/asm/arch_gicv3.h \
  include/linux/irqchip/arm-gic-common.h \
  include/linux/irqchip/arm-vgic-info.h include/asm-generic/mmu_context.h \
  arch/arm64/include/asm/pgalloc.h include/asm-generic/pgalloc.h \

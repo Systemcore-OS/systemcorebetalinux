@@ -1,4 +1,4 @@
-savedcmd_block/bio.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.bio.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"block/bio"' -DKBUILD_BASENAME='"bio"' -DKBUILD_MODNAME='"bio"' -D__KBUILD_MODNAME=kmod_bio -c -o block/bio.o block/bio.c  
+savedcmd_block/bio.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.bio.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"block/bio"' -DKBUILD_BASENAME='"bio"' -DKBUILD_MODNAME='"bio"' -D__KBUILD_MODNAME=kmod_bio -c -o block/bio.o block/bio.c  
 
 source_block/bio.o := block/bio.c
 
@@ -155,6 +155,7 @@ deps_block/bio.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -163,7 +164,6 @@ deps_block/bio.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/build_bug.h \
@@ -547,6 +547,7 @@ deps_block/bio.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -672,7 +673,6 @@ deps_block/bio.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -726,6 +726,7 @@ deps_block/bio.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_block/bio.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -875,8 +878,6 @@ deps_block/bio.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -958,6 +959,7 @@ deps_block/bio.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1000,7 +1002,6 @@ deps_block/bio.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1332,6 +1333,7 @@ deps_block/bio.o := \
     $(wildcard include/config/RELAY) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
@@ -1386,36 +1388,36 @@ deps_block/bio.o := \
 block/bio.o: $(deps_block/bio.o)
 
 $(deps_block/bio.o):
-#SYMVER fs_bio_set 0xab35e5a8
-#SYMVER bio_uninit 0xee6b392a
-#SYMVER bio_init 0x95a9aaf7
-#SYMVER bio_reset 0x58b6e1c6
-#SYMVER bio_chain 0x7f0d4a07
-#SYMVER blk_next_bio 0x9ae6de90
-#SYMVER bio_alloc_bioset 0x3aa6d7c6
-#SYMVER bio_kmalloc 0xebf9b9e6
-#SYMVER zero_fill_bio_iter 0x4e1fef57
-#SYMVER bio_put 0xfd410a5c
-#SYMVER bio_alloc_clone 0x34e431cc
-#SYMVER bio_init_clone 0x7a57aba7
-#SYMVER bio_add_pc_page 0x5ab81691
-#SYMVER bio_add_zone_append_page 0x0735959a
-#SYMVER __bio_add_page 0x7d7d169d
-#SYMVER bio_add_virt_nofail 0xef64e3fd
-#SYMVER bio_add_page 0xa6fb7d01
-#SYMVER bio_add_folio_nofail 0x39a739a9
-#SYMVER bio_add_folio 0xd53a440d
-#SYMVER __bio_release_pages 0x202e0db8
-#SYMVER bio_iov_iter_get_pages 0xf92e0b66
-#SYMVER submit_bio_wait 0x0c689cd6
-#SYMVER __bio_advance 0xde799879
-#SYMVER bio_copy_data_iter 0xf89d2816
-#SYMVER bio_copy_data 0x24a82351
-#SYMVER bio_free_pages 0xdbc15856
-#SYMVER bio_set_pages_dirty 0xb19bfaba
-#SYMVER bio_check_pages_dirty 0xe41eec0d
-#SYMVER bio_endio 0x08aba574
-#SYMVER bio_split 0xfe3c7072
-#SYMVER bio_trim 0xcd964533
-#SYMVER bioset_exit 0xf6d685fe
-#SYMVER bioset_init 0xf2a6ef6b
+#SYMVER fs_bio_set 0xdf3f240a
+#SYMVER bio_uninit 0x095b38f5
+#SYMVER bio_init 0xc5f6acf7
+#SYMVER bio_reset 0xfbb94684
+#SYMVER bio_chain 0xe7d7a1b8
+#SYMVER blk_next_bio 0x91c2911a
+#SYMVER bio_alloc_bioset 0xb591ba8e
+#SYMVER bio_kmalloc 0x92e25522
+#SYMVER zero_fill_bio_iter 0x20759c48
+#SYMVER bio_put 0x060dd639
+#SYMVER bio_alloc_clone 0xe1580548
+#SYMVER bio_init_clone 0xaf107265
+#SYMVER bio_add_pc_page 0xadf8f949
+#SYMVER bio_add_zone_append_page 0x2f6ee84f
+#SYMVER __bio_add_page 0x5c1a0d78
+#SYMVER bio_add_virt_nofail 0xe284ba95
+#SYMVER bio_add_page 0xa1211226
+#SYMVER bio_add_folio_nofail 0x8e73f1f1
+#SYMVER bio_add_folio 0xb4a74e41
+#SYMVER __bio_release_pages 0x48982c97
+#SYMVER bio_iov_iter_get_pages 0xa0bb1f01
+#SYMVER submit_bio_wait 0x35645a1b
+#SYMVER __bio_advance 0xd47dd859
+#SYMVER bio_copy_data_iter 0xe9992e85
+#SYMVER bio_copy_data 0x5bc840e2
+#SYMVER bio_free_pages 0x221620a7
+#SYMVER bio_set_pages_dirty 0x8073d1d2
+#SYMVER bio_check_pages_dirty 0x22e1884d
+#SYMVER bio_endio 0x9961e333
+#SYMVER bio_split 0x358a05c2
+#SYMVER bio_trim 0x08334f9c
+#SYMVER bioset_exit 0x589bb12f
+#SYMVER bioset_init 0xc2b2a573

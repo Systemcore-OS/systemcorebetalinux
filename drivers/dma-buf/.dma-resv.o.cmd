@@ -1,4 +1,4 @@
-savedcmd_drivers/dma-buf/dma-resv.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/dma-buf/.dma-resv.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/dma-buf/dma-resv"' -DKBUILD_BASENAME='"dma_resv"' -DKBUILD_MODNAME='"dma_resv"' -D__KBUILD_MODNAME=kmod_dma_resv -c -o drivers/dma-buf/dma-resv.o drivers/dma-buf/dma-resv.c  
+savedcmd_drivers/dma-buf/dma-resv.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/dma-buf/.dma-resv.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/dma-buf/dma-resv"' -DKBUILD_BASENAME='"dma_resv"' -DKBUILD_MODNAME='"dma_resv"' -D__KBUILD_MODNAME=kmod_dma_resv -c -o drivers/dma-buf/dma-resv.o drivers/dma-buf/dma-resv.c  
 
 source_drivers/dma-buf/dma-resv.o := drivers/dma-buf/dma-resv.c
 
@@ -580,6 +580,7 @@ deps_drivers/dma-buf/dma-resv.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -751,6 +752,8 @@ deps_drivers/dma-buf/dma-resv.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -777,14 +780,13 @@ deps_drivers/dma-buf/dma-resv.o := \
   include/linux/dma-fence-array.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   include/linux/rcuwait.h \
   include/linux/sched/signal.h \
     $(wildcard include/config/SCHED_AUTOGROUP) \
     $(wildcard include/config/BSD_PROCESS_ACCT) \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/STACK_GROWSUP) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/signal.h \
     $(wildcard include/config/DYNAMIC_SIGFRAME) \
     $(wildcard include/config/PROC_FS) \
@@ -827,6 +829,7 @@ deps_drivers/dma-buf/dma-resv.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1005,7 +1008,6 @@ deps_drivers/dma-buf/dma-resv.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1022,19 +1024,19 @@ drivers/dma-buf/dma-resv.o: $(deps_drivers/dma-buf/dma-resv.o)
 
 $(deps_drivers/dma-buf/dma-resv.o):
 #SYMVER reservation_ww_class 0xcc328a5c
-#SYMVER dma_resv_init 0x89eae2ca
-#SYMVER dma_resv_fini 0xbeb0136a
-#SYMVER dma_resv_reserve_fences 0x6df86d36
-#SYMVER dma_resv_add_fence 0x0bc329f8
-#SYMVER dma_resv_replace_fences 0x6315b357
-#SYMVER dma_resv_iter_first_unlocked 0x913fcb39
-#SYMVER dma_resv_iter_next_unlocked 0x211431f0
-#SYMVER dma_resv_iter_first 0x1181acb6
-#SYMVER dma_resv_iter_next 0x95d34c1a
-#SYMVER dma_resv_copy_fences 0xafbaa60b
-#SYMVER dma_resv_get_fences 0x4a5c0fcf
-#SYMVER dma_resv_get_singleton 0x50adcb19
-#SYMVER dma_resv_wait_timeout 0x91545a15
-#SYMVER dma_resv_set_deadline 0x8fcde8f2
-#SYMVER dma_resv_test_signaled 0xf70e7858
-#SYMVER dma_resv_describe 0xa50ee92b
+#SYMVER dma_resv_init 0x702b44e6
+#SYMVER dma_resv_fini 0xdea41ef8
+#SYMVER dma_resv_reserve_fences 0xea02e704
+#SYMVER dma_resv_add_fence 0x361fb693
+#SYMVER dma_resv_replace_fences 0x7a7e416c
+#SYMVER dma_resv_iter_first_unlocked 0x784907b7
+#SYMVER dma_resv_iter_next_unlocked 0x347d8af6
+#SYMVER dma_resv_iter_first 0x96ee60c3
+#SYMVER dma_resv_iter_next 0xf2bceb8b
+#SYMVER dma_resv_copy_fences 0x3c30faad
+#SYMVER dma_resv_get_fences 0xf756291a
+#SYMVER dma_resv_get_singleton 0x393bffd0
+#SYMVER dma_resv_wait_timeout 0xfeeb9b12
+#SYMVER dma_resv_set_deadline 0xb17d10e1
+#SYMVER dma_resv_test_signaled 0xb668b676
+#SYMVER dma_resv_describe 0x418a5afc

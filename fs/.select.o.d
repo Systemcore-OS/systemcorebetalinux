@@ -61,10 +61,10 @@ select.o: fs/select.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/linux/math.h arch/arm64/include/generated/asm/div64.h \
@@ -79,8 +79,8 @@ select.o: fs/select.c include/linux/compiler-version.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/spinlock_types_raw.h \
  arch/arm64/include/asm/spinlock_types.h \
  include/asm-generic/qspinlock_types.h \
@@ -89,8 +89,8 @@ select.o: fs/select.c include/linux/compiler-version.h \
  include/linux/container_of.h include/linux/hex.h include/linux/kstrtox.h \
  include/linux/log2.h include/linux/minmax.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/errno.h include/uapi/linux/errno.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/errno.h include/uapi/linux/errno.h \
  arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
@@ -328,20 +328,20 @@ select.o: fs/select.c include/linux/compiler-version.h \
  arch/arm64/include/asm/seccomp.h \
  arch/arm64/include/generated/asm/unistd_compat_32.h \
  include/asm-generic/seccomp.h arch/arm64/include/asm/ftrace.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
- include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
- include/linux/kthread.h include/linux/cgroup_subsys.h \
- include/linux/cgroup_refcnt.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/file.h \
- include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
- include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
+ include/linux/psi_types.h include/linux/kthread.h \
+ include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
+ include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/memcontrol.h \
  include/linux/page_counter.h include/linux/vmpressure.h \
  include/linux/eventfd.h include/uapi/linux/eventfd.h \

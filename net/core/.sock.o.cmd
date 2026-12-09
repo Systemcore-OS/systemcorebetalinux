@@ -1,4 +1,4 @@
-savedcmd_net/core/sock.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.sock.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/sock"' -DKBUILD_BASENAME='"sock"' -DKBUILD_MODNAME='"sock"' -D__KBUILD_MODNAME=kmod_sock -c -o net/core/sock.o net/core/sock.c  
+savedcmd_net/core/sock.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.sock.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/sock"' -DKBUILD_BASENAME='"sock"' -DKBUILD_MODNAME='"sock"' -D__KBUILD_MODNAME=kmod_sock -c -o net/core/sock.o net/core/sock.c  
 
 source_net/core/sock.o := net/core/sock.c
 
@@ -135,7 +135,7 @@ deps_net/core/sock.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
+    $(wildcard include/config/NET_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -296,6 +296,7 @@ deps_net/core/sock.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -351,7 +352,6 @@ deps_net/core/sock.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/string.h \
@@ -619,7 +619,7 @@ deps_net/core/sock.o := \
   arch/arm64/include/asm/tlbbatch.h \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
-    $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -918,6 +918,7 @@ deps_net/core/sock.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1136,7 +1137,6 @@ deps_net/core/sock.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1368,7 +1368,6 @@ deps_net/core/sock.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1723,102 +1722,102 @@ deps_net/core/sock.o := \
 net/core/sock.o: $(deps_net/core/sock.o)
 
 $(deps_net/core/sock.o):
-#SYMVER sk_ns_capable 0x42de081f
-#SYMVER sk_capable 0xd4ba0c92
-#SYMVER sk_net_capable 0xc38a09cc
+#SYMVER sk_ns_capable 0xa9d89671
+#SYMVER sk_capable 0xdc38834b
+#SYMVER sk_net_capable 0x6c890dbb
 #SYMVER sysctl_wmem_max 0xfac8865f
 #SYMVER sysctl_rmem_max 0xb05fc310
 #SYMVER memalloc_socks_key 0x77ecf68d
-#SYMVER sk_set_memalloc 0x8b88ea12
-#SYMVER sk_clear_memalloc 0x9fb38bf0
-#SYMVER __sk_backlog_rcv 0x6e8c0865
-#SYMVER sk_error_report 0xc2ef23ce
+#SYMVER sk_set_memalloc 0xa39362c6
+#SYMVER sk_clear_memalloc 0x6fce4cf6
+#SYMVER __sk_backlog_rcv 0xe4a26aff
+#SYMVER sk_error_report 0x0e532475
 #SYMVER sock_get_timeout 0xedd17b31
 #SYMVER sock_copy_user_timeval 0x5bdb7603
-#SYMVER __sock_queue_rcv_skb 0x9bec2952
-#SYMVER sock_queue_rcv_skb_reason 0x893e65ac
-#SYMVER __sk_receive_skb 0xaec32ef5
-#SYMVER __sk_dst_check 0x5ae861e0
-#SYMVER sk_dst_check 0xcb8fee54
-#SYMVER sock_bindtoindex 0x25cd0713
-#SYMVER sk_mc_loop 0xbbd2a880
-#SYMVER sock_set_reuseaddr 0x3707b155
-#SYMVER sock_set_reuseport 0xc4f5e5e7
-#SYMVER sock_no_linger 0xa83c18a0
-#SYMVER sock_set_priority 0x3f0a9c7f
-#SYMVER sock_set_sndtimeo 0x7c01194c
-#SYMVER sock_enable_timestamps 0xef224a32
-#SYMVER sock_set_keepalive 0x81e88c12
-#SYMVER sock_set_rcvbuf 0xf4356b06
-#SYMVER sock_set_mark 0x710af4e2
-#SYMVER sockopt_lock_sock 0x51dc3145
-#SYMVER sockopt_release_sock 0x3e535c33
-#SYMVER sockopt_ns_capable 0xf48ecfb5
+#SYMVER __sock_queue_rcv_skb 0xf0639c4a
+#SYMVER sock_queue_rcv_skb_reason 0x5c30f8b6
+#SYMVER __sk_receive_skb 0x6beb503d
+#SYMVER __sk_dst_check 0x47157d3a
+#SYMVER sk_dst_check 0x1894bf30
+#SYMVER sock_bindtoindex 0x69b73d4c
+#SYMVER sk_mc_loop 0xe539a005
+#SYMVER sock_set_reuseaddr 0xabf316f7
+#SYMVER sock_set_reuseport 0xd2374990
+#SYMVER sock_no_linger 0xed5d0fd5
+#SYMVER sock_set_priority 0x47b93632
+#SYMVER sock_set_sndtimeo 0xfa3c87c2
+#SYMVER sock_enable_timestamps 0x8d8bca2d
+#SYMVER sock_set_keepalive 0x83c90f2d
+#SYMVER sock_set_rcvbuf 0xb1e4b7d5
+#SYMVER sock_set_mark 0xa50f8e59
+#SYMVER sockopt_lock_sock 0xb2c886a4
+#SYMVER sockopt_release_sock 0xe3d910b9
+#SYMVER sockopt_ns_capable 0x1aa0b9f1
 #SYMVER sockopt_capable 0x2a6a5aac
-#SYMVER sock_setsockopt 0xa309b144
-#SYMVER sk_alloc 0x685ebb92
-#SYMVER sk_net_refcnt_upgrade 0x9312392f
-#SYMVER sk_free 0xc7e771b4
-#SYMVER sk_clone_lock 0x018ce70f
-#SYMVER sk_free_unlock_clone 0x0f291035
-#SYMVER sk_setup_caps 0x16f1231f
-#SYMVER sock_wfree 0xbe5a464f
-#SYMVER skb_set_owner_w 0xdcf5e6d9
-#SYMVER skb_orphan_partial 0x5165eeb1
-#SYMVER sock_rfree 0x3e81a935
-#SYMVER sock_efree 0x991b46f7
-#SYMVER sock_pfree 0xb0c5c67b
-#SYMVER sock_i_uid 0x9445d7cd
-#SYMVER __sock_i_ino 0xadd03a9b
-#SYMVER sock_i_ino 0x856550b7
-#SYMVER sock_wmalloc 0x693b6bbf
-#SYMVER sock_kmalloc 0xfeb845a0
-#SYMVER sock_kmemdup 0xe181df92
-#SYMVER sock_kfree_s 0x3001b32c
-#SYMVER sock_kzfree_s 0x1d11676e
-#SYMVER sock_alloc_send_pskb 0x0673e861
-#SYMVER __sock_cmsg_send 0xdbe996a8
-#SYMVER sock_cmsg_send 0x4c1c58d9
-#SYMVER skb_page_frag_refill 0x6971af68
-#SYMVER sk_page_frag_refill 0xab53de08
-#SYMVER __sk_flush_backlog 0x678115c4
-#SYMVER sk_wait_data 0xd590db50
-#SYMVER __sk_mem_schedule 0x34ffdcec
-#SYMVER __sk_mem_reclaim 0x50c01b50
-#SYMVER sk_set_peek_off 0x13cc7a2e
-#SYMVER sock_no_bind 0x463f4699
-#SYMVER sock_no_connect 0x8afbccb9
-#SYMVER sock_no_socketpair 0xe16e1810
-#SYMVER sock_no_accept 0xb97158d3
-#SYMVER sock_no_getname 0xdbabc734
-#SYMVER sock_no_ioctl 0x326cee62
-#SYMVER sock_no_listen 0x29a0c89e
-#SYMVER sock_no_shutdown 0x7f3879b1
-#SYMVER sock_no_sendmsg 0x34bc51b8
-#SYMVER sock_no_sendmsg_locked 0xb5ff934d
-#SYMVER sock_no_recvmsg 0x8e3ffbb7
-#SYMVER sock_no_mmap 0x6d2d5138
-#SYMVER sk_send_sigurg 0x8960843c
-#SYMVER sk_reset_timer 0x4cbd67e1
-#SYMVER sk_stop_timer 0xf01721dc
-#SYMVER sk_stop_timer_sync 0x1f8988ac
-#SYMVER sock_init_data_uid 0xe38ffb78
-#SYMVER sock_init_data 0x683130cd
-#SYMVER lock_sock_nested 0xfcc153fe
-#SYMVER release_sock 0xcbc8f0aa
-#SYMVER __lock_sock_fast 0xb027839b
-#SYMVER sock_gettstamp 0xa4d283cc
-#SYMVER sock_recv_errqueue 0x4b178d48
-#SYMVER sock_common_getsockopt 0xb478c590
-#SYMVER sock_common_recvmsg 0xa6c47c4d
-#SYMVER sock_common_setsockopt 0x08f8081b
-#SYMVER sk_common_release 0x49a6d1b5
-#SYMVER sock_prot_inuse_get 0xd4d121db
-#SYMVER sock_inuse_get 0x1af53c01
-#SYMVER proto_register 0xa2254858
-#SYMVER proto_unregister 0xef9417dc
+#SYMVER sock_setsockopt 0xcbfbfccb
+#SYMVER sk_alloc 0x1e12c25d
+#SYMVER sk_net_refcnt_upgrade 0x23edff79
+#SYMVER sk_free 0x0dc1086d
+#SYMVER sk_clone_lock 0x98ea59cd
+#SYMVER sk_free_unlock_clone 0xee4800af
+#SYMVER sk_setup_caps 0xcb9d4e5d
+#SYMVER sock_wfree 0x210095a1
+#SYMVER skb_set_owner_w 0xcf7feb20
+#SYMVER skb_orphan_partial 0xcba664e8
+#SYMVER sock_rfree 0xc7843fdb
+#SYMVER sock_efree 0xb6f70367
+#SYMVER sock_pfree 0x18562c80
+#SYMVER sock_i_uid 0xcf9ecdba
+#SYMVER __sock_i_ino 0x6986cc34
+#SYMVER sock_i_ino 0x88936a05
+#SYMVER sock_wmalloc 0x0cc5fa1c
+#SYMVER sock_kmalloc 0xc7bb3630
+#SYMVER sock_kmemdup 0x4d6c4df4
+#SYMVER sock_kfree_s 0xd2667a13
+#SYMVER sock_kzfree_s 0x946b4c08
+#SYMVER sock_alloc_send_pskb 0x19d1a0cd
+#SYMVER __sock_cmsg_send 0x1ddac0b6
+#SYMVER sock_cmsg_send 0xdac70e7d
+#SYMVER skb_page_frag_refill 0x15c54ff4
+#SYMVER sk_page_frag_refill 0x8e2647e8
+#SYMVER __sk_flush_backlog 0x2ac1ba6e
+#SYMVER sk_wait_data 0x30595e73
+#SYMVER __sk_mem_schedule 0x88d5904f
+#SYMVER __sk_mem_reclaim 0xd07783d9
+#SYMVER sk_set_peek_off 0x0e2b0347
+#SYMVER sock_no_bind 0x0a356a90
+#SYMVER sock_no_connect 0x13da6066
+#SYMVER sock_no_socketpair 0x06d23d3a
+#SYMVER sock_no_accept 0xe104a006
+#SYMVER sock_no_getname 0xf8244e0a
+#SYMVER sock_no_ioctl 0x8451568c
+#SYMVER sock_no_listen 0xcf9ca7ca
+#SYMVER sock_no_shutdown 0xf85bb1d7
+#SYMVER sock_no_sendmsg 0xbddc1dec
+#SYMVER sock_no_sendmsg_locked 0x1c37af8e
+#SYMVER sock_no_recvmsg 0x7ab1950b
+#SYMVER sock_no_mmap 0x6a69c900
+#SYMVER sk_send_sigurg 0x4871e908
+#SYMVER sk_reset_timer 0xaecbdfec
+#SYMVER sk_stop_timer 0xf23fa110
+#SYMVER sk_stop_timer_sync 0x13f562e1
+#SYMVER sock_init_data_uid 0x60bbadf5
+#SYMVER sock_init_data 0x8a206557
+#SYMVER lock_sock_nested 0x75ca17ca
+#SYMVER release_sock 0xb874b95e
+#SYMVER __lock_sock_fast 0x17911d09
+#SYMVER sock_gettstamp 0x3ab2bff5
+#SYMVER sock_recv_errqueue 0x51fa9518
+#SYMVER sock_common_getsockopt 0x4efd68b0
+#SYMVER sock_common_recvmsg 0x57282974
+#SYMVER sock_common_setsockopt 0x5a0801f5
+#SYMVER sk_common_release 0x1f27f6f1
+#SYMVER sock_prot_inuse_get 0xa38f7045
+#SYMVER sock_inuse_get 0x1d6e734b
+#SYMVER proto_register 0x6b525656
+#SYMVER proto_unregister 0xbc8db98f
 #SYMVER sock_load_diag_module 0xf665f74f
 #SYMVER sk_busy_loop_end 0xe590dea3
-#SYMVER sock_bind_add 0x70324dd0
-#SYMVER sock_ioctl_inout 0x64837611
-#SYMVER sk_ioctl 0xfa0073b1
+#SYMVER sock_bind_add 0xc1d62327
+#SYMVER sock_ioctl_inout 0xa0dbaeaa
+#SYMVER sk_ioctl 0xeb9e072a

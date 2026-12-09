@@ -27,7 +27,7 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
@@ -193,13 +193,13 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/memcontrol.h \
- include/linux/cgroup.h include/linux/rculist.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/fs.h \
+ include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \
@@ -335,27 +335,16 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/linux/pagevec.h include/linux/bio.h include/linux/mempool.h \
  include/linux/node.h include/linux/pagemap.h \
  include/linux/hugetlb_inline.h include/uapi/linux/mempolicy.h \
- include/linux/freezer.h drivers/net/wireless/marvell/mwifiex/main.h \
- include/linux/ip.h include/linux/skbuff.h include/net/checksum.h \
- arch/arm64/include/asm/checksum.h include/linux/in6.h \
- include/uapi/linux/in6.h include/asm-generic/checksum.h \
- include/linux/dma-mapping.h include/linux/scatterlist.h \
- include/linux/netdev_features.h include/net/flow_dissector.h \
- include/linux/siphash.h include/uapi/linux/if_ether.h \
- include/uapi/linux/pkt_cls.h include/uapi/linux/pkt_sched.h \
- include/uapi/linux/if_packet.h include/net/flow.h \
- include/linux/netfilter/nf_conntrack_common.h \
- include/uapi/linux/netfilter/nf_conntrack_common.h \
- include/net/net_debug.h include/net/dropreason-core.h \
- include/net/netmem.h include/uapi/linux/ip.h include/linux/if_arp.h \
- include/uapi/linux/if_arp.h include/linux/netdevice.h \
+ include/linux/freezer.h include/net/sock.h include/linux/netdevice.h \
  include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
  include/asm-generic/delay.h include/linux/prefetch.h \
  include/linux/dynamic_queue_limits.h include/net/net_namespace.h \
+ include/net/flow.h include/linux/in6.h include/uapi/linux/in6.h \
  include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
  include/uapi/linux/snmp.h include/net/netns/unix.h \
  include/net/netns/packet.h include/net/netns/ipv4.h \
- include/net/inet_frag.h include/net/netns/ipv6.h include/net/dst_ops.h \
+ include/net/inet_frag.h include/net/dropreason-core.h \
+ include/linux/siphash.h include/net/netns/ipv6.h include/net/dst_ops.h \
  include/uapi/linux/icmpv6.h include/net/netns/nexthop.h \
  include/net/netns/ieee802154_6lowpan.h include/net/netns/sctp.h \
  include/net/netns/netfilter.h include/linux/netfilter_defs.h \
@@ -365,6 +354,8 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/uapi/linux/netfilter/nf_conntrack_tcp.h \
  include/linux/netfilter/nf_conntrack_dccp.h \
  include/uapi/linux/netfilter/nf_conntrack_tuple_common.h \
+ include/linux/netfilter/nf_conntrack_common.h \
+ include/uapi/linux/netfilter/nf_conntrack_common.h \
  include/linux/netfilter/nf_conntrack_sctp.h \
  include/uapi/linux/netfilter/nf_conntrack_sctp.h \
  include/net/netns/flow_table.h include/net/netns/nftables.h \
@@ -372,15 +363,21 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/net/netns/mpls.h include/net/netns/can.h include/net/netns/xdp.h \
  include/net/netns/smc.h include/net/netns/bpf.h include/net/netns/mctp.h \
  include/net/net_trackers.h include/linux/ref_tracker.h \
- include/linux/stackdepot.h include/linux/seq_file_net.h \
- include/net/netprio_cgroup.h include/uapi/linux/neighbour.h \
- include/linux/netlink.h include/net/scm.h include/linux/net.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/file.h \
- include/linux/security.h include/linux/kernel_read_file.h \
- include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
- include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/stackdepot.h include/linux/skbuff.h include/net/checksum.h \
+ arch/arm64/include/asm/checksum.h include/asm-generic/checksum.h \
+ include/linux/dma-mapping.h include/linux/scatterlist.h \
+ include/linux/netdev_features.h include/net/flow_dissector.h \
+ include/uapi/linux/if_ether.h include/uapi/linux/pkt_cls.h \
+ include/uapi/linux/pkt_sched.h include/uapi/linux/if_packet.h \
+ include/net/net_debug.h include/net/netmem.h \
+ include/linux/seq_file_net.h include/net/netprio_cgroup.h \
+ include/uapi/linux/neighbour.h include/linux/netlink.h include/net/scm.h \
+ include/linux/net.h include/linux/sockptr.h include/uapi/linux/net.h \
+ include/linux/file.h include/linux/security.h \
+ include/linux/kernel_read_file.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
+ include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/static_call.h \
  include/linux/cpu.h include/linux/cpuhotplug.h include/linux/cpuhplock.h \
  include/linux/cpu_smt.h include/linux/cfi.h \
@@ -390,10 +387,7 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/linux/if_ether.h include/linux/if_link.h \
  include/uapi/linux/if_link.h include/uapi/linux/if_bonding.h \
  include/uapi/linux/netdev.h include/linux/hashtable.h \
- include/linux/etherdevice.h include/linux/crc32.h include/linux/bitrev.h \
- arch/arm64/include/asm/bitrev.h include/linux/unaligned.h \
- include/linux/unaligned/packed_struct.h include/vdso/unaligned.h \
- include/net/sock.h include/linux/rculist_nulls.h include/linux/poll.h \
+ include/linux/rculist_nulls.h include/linux/poll.h \
  include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/linux/indirect_call_wrapper.h include/net/dst.h \
@@ -403,8 +397,13 @@ main.o: drivers/net/wireless/marvell/mwifiex/main.c \
  include/net/tcp_states.h include/linux/net_tstamp.h \
  include/uapi/linux/net_tstamp.h include/net/l3mdev.h \
  include/net/fib_rules.h include/uapi/linux/fib_rules.h \
- include/net/fib_notifier.h include/net/lib80211.h \
- include/linux/ieee80211.h include/linux/vmalloc.h \
+ include/net/fib_notifier.h drivers/net/wireless/marvell/mwifiex/main.h \
+ include/linux/ip.h include/uapi/linux/ip.h include/linux/if_arp.h \
+ include/uapi/linux/if_arp.h include/linux/etherdevice.h \
+ include/linux/crc32.h include/linux/bitrev.h \
+ arch/arm64/include/asm/bitrev.h include/linux/unaligned.h \
+ include/linux/unaligned/packed_struct.h include/vdso/unaligned.h \
+ include/net/lib80211.h include/linux/ieee80211.h include/linux/vmalloc.h \
  arch/arm64/include/asm/vmalloc.h include/linux/firmware.h \
  include/linux/of.h include/linux/mod_devicetable.h \
  include/uapi/linux/mei.h include/uapi/linux/mei_uuid.h \

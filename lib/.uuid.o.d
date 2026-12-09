@@ -84,5 +84,5 @@ uuid.o: lib/uuid.c include/linux/compiler-version.h \
  include/uapi/linux/ioctl.h arch/arm64/include/generated/uapi/asm/ioctl.h \
  include/asm-generic/ioctl.h include/uapi/asm-generic/ioctl.h \
  include/linux/irqnr.h include/uapi/linux/irqnr.h include/linux/prandom.h \
- include/linux/once.h include/linux/jump_label.h \
+ include/linux/once.h include/linux/jump_label.h include/linux/cleanup.h \
  arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h

@@ -1,4 +1,4 @@
-savedcmd_net/core/flow_offload.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.flow_offload.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/flow_offload"' -DKBUILD_BASENAME='"flow_offload"' -DKBUILD_MODNAME='"flow_offload"' -D__KBUILD_MODNAME=kmod_flow_offload -c -o net/core/flow_offload.o net/core/flow_offload.c  
+savedcmd_net/core/flow_offload.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.flow_offload.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/flow_offload"' -DKBUILD_BASENAME='"flow_offload"' -DKBUILD_MODNAME='"flow_offload"' -D__KBUILD_MODNAME=kmod_flow_offload -c -o net/core/flow_offload.o net/core/flow_offload.c  
 
 source_net/core/flow_offload.o := net/core/flow_offload.c
 
@@ -256,6 +256,7 @@ deps_net/core/flow_offload.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -311,7 +312,6 @@ deps_net/core/flow_offload.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -515,6 +515,7 @@ deps_net/core/flow_offload.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -642,7 +643,6 @@ deps_net/core/flow_offload.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -696,6 +696,7 @@ deps_net/core/flow_offload.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -747,6 +748,8 @@ deps_net/core/flow_offload.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -796,7 +799,6 @@ deps_net/core/flow_offload.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -832,8 +834,6 @@ deps_net/core/flow_offload.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -918,6 +918,7 @@ deps_net/core/flow_offload.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1129,7 +1130,6 @@ deps_net/core/flow_offload.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1464,7 +1464,6 @@ deps_net/core/flow_offload.o := \
   include/net/net_namespace.h \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1573,45 +1572,45 @@ deps_net/core/flow_offload.o := \
 net/core/flow_offload.o: $(deps_net/core/flow_offload.o)
 
 $(deps_net/core/flow_offload.o):
-#SYMVER flow_rule_alloc 0x30a9b2a1
-#SYMVER flow_rule_match_meta 0x267edf96
-#SYMVER flow_rule_match_basic 0xd4a79621
-#SYMVER flow_rule_match_control 0x31b903e7
-#SYMVER flow_rule_match_eth_addrs 0x1ae51734
-#SYMVER flow_rule_match_vlan 0x6864a011
-#SYMVER flow_rule_match_cvlan 0x6e9ebc4b
-#SYMVER flow_rule_match_arp 0x8c3aa134
-#SYMVER flow_rule_match_ipv4_addrs 0x77a518cc
-#SYMVER flow_rule_match_ipv6_addrs 0x444cd58f
-#SYMVER flow_rule_match_ip 0xb0e02e7f
-#SYMVER flow_rule_match_ports 0x095803d2
-#SYMVER flow_rule_match_ports_range 0xc513245c
-#SYMVER flow_rule_match_tcp 0x185f941f
-#SYMVER flow_rule_match_ipsec 0x24c4387b
-#SYMVER flow_rule_match_icmp 0xbe077a5b
-#SYMVER flow_rule_match_mpls 0x59ceba88
-#SYMVER flow_rule_match_enc_control 0xb7e33ed0
-#SYMVER flow_rule_match_enc_ipv4_addrs 0x5cc29971
-#SYMVER flow_rule_match_enc_ipv6_addrs 0xc5caf5f4
-#SYMVER flow_rule_match_enc_ip 0xcdd73d6e
-#SYMVER flow_rule_match_enc_ports 0x8bd81659
-#SYMVER flow_rule_match_enc_keyid 0x6637b0c8
-#SYMVER flow_rule_match_enc_opts 0xa84f09f5
+#SYMVER flow_rule_alloc 0x621d7c53
+#SYMVER flow_rule_match_meta 0x941c436e
+#SYMVER flow_rule_match_basic 0x27f290db
+#SYMVER flow_rule_match_control 0xffe208c2
+#SYMVER flow_rule_match_eth_addrs 0xdc57118e
+#SYMVER flow_rule_match_vlan 0xd5f95dcf
+#SYMVER flow_rule_match_cvlan 0xec1508fd
+#SYMVER flow_rule_match_arp 0x9627dc66
+#SYMVER flow_rule_match_ipv4_addrs 0xbcd2de25
+#SYMVER flow_rule_match_ipv6_addrs 0xdaf698a6
+#SYMVER flow_rule_match_ip 0x571797a2
+#SYMVER flow_rule_match_ports 0x500232df
+#SYMVER flow_rule_match_ports_range 0x085c9370
+#SYMVER flow_rule_match_tcp 0xc30fad39
+#SYMVER flow_rule_match_ipsec 0xa72f410f
+#SYMVER flow_rule_match_icmp 0x17e71e58
+#SYMVER flow_rule_match_mpls 0xd48b6444
+#SYMVER flow_rule_match_enc_control 0x142b5b54
+#SYMVER flow_rule_match_enc_ipv4_addrs 0x00100d74
+#SYMVER flow_rule_match_enc_ipv6_addrs 0x307da839
+#SYMVER flow_rule_match_enc_ip 0x041816bb
+#SYMVER flow_rule_match_enc_ports 0x320c1378
+#SYMVER flow_rule_match_enc_keyid 0x01348947
+#SYMVER flow_rule_match_enc_opts 0x8e1a9233
 #SYMVER flow_action_cookie_create 0x5bd4ff88
 #SYMVER flow_action_cookie_destroy 0x63a58370
-#SYMVER flow_rule_match_ct 0x5f954385
-#SYMVER flow_rule_match_pppoe 0x7d6b5fbe
-#SYMVER flow_rule_match_l2tpv3 0x4a363cdb
-#SYMVER flow_block_cb_alloc 0xcd35b25f
-#SYMVER flow_block_cb_free 0x3cb685d6
-#SYMVER flow_block_cb_lookup 0xa5bc1c98
-#SYMVER flow_block_cb_priv 0x3a5652ed
-#SYMVER flow_block_cb_incref 0xa4d8a8e7
-#SYMVER flow_block_cb_decref 0xcc393fe7
+#SYMVER flow_rule_match_ct 0x01819dfe
+#SYMVER flow_rule_match_pppoe 0x4517c698
+#SYMVER flow_rule_match_l2tpv3 0x7f3461e7
+#SYMVER flow_block_cb_alloc 0xec51f183
+#SYMVER flow_block_cb_free 0x06552b9f
+#SYMVER flow_block_cb_lookup 0xce7dc275
+#SYMVER flow_block_cb_priv 0xe7168f7c
+#SYMVER flow_block_cb_incref 0xd580bd00
+#SYMVER flow_block_cb_decref 0x1d9f87d0
 #SYMVER flow_block_cb_is_busy 0xdfd8110c
-#SYMVER flow_block_cb_setup_simple 0xf51577ff
-#SYMVER flow_indr_dev_register 0x9a2acabb
-#SYMVER flow_indr_dev_unregister 0x3b592ca2
-#SYMVER flow_indr_block_cb_alloc 0x18145ce8
-#SYMVER flow_indr_dev_setup_offload 0x3117c92c
+#SYMVER flow_block_cb_setup_simple 0x092cbfff
+#SYMVER flow_indr_dev_register 0xc8329cf5
+#SYMVER flow_indr_dev_unregister 0x8ee1c7c6
+#SYMVER flow_indr_block_cb_alloc 0x7ebd3660
+#SYMVER flow_indr_dev_setup_offload 0x7bc2efbe
 #SYMVER flow_indr_dev_exists 0x7a53a06d

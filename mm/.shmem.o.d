@@ -34,7 +34,7 @@ shmem.o: mm/shmem.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -376,8 +376,9 @@ shmem.o: mm/shmem.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/memfd.h \
  include/uapi/linux/memfd.h include/linux/rmap.h include/linux/quotaops.h \
  include/linux/rcupdate_wait.h mm/internal.h include/linux/khugepaged.h \
  include/linux/mm_inline.h include/linux/pagewalk.h \

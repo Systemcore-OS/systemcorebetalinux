@@ -1,4 +1,4 @@
-savedcmd_drivers/media/v4l2-core/v4l2-ctrls-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-ctrls-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_ctrls_core"' -DKBUILD_MODNAME='"videodev"' -D__KBUILD_MODNAME=kmod_videodev -c -o drivers/media/v4l2-core/v4l2-ctrls-core.o drivers/media/v4l2-core/v4l2-ctrls-core.c  
+savedcmd_drivers/media/v4l2-core/v4l2-ctrls-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-ctrls-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_ctrls_core"' -DKBUILD_MODNAME='"videodev"' -D__KBUILD_MODNAME=kmod_videodev -c -o drivers/media/v4l2-core/v4l2-ctrls-core.o drivers/media/v4l2-core/v4l2-ctrls-core.c  
 
 source_drivers/media/v4l2-core/v4l2-ctrls-core.o := drivers/media/v4l2-core/v4l2-ctrls-core.c
 
@@ -155,6 +155,7 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -163,7 +164,6 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/build_bug.h \
@@ -543,6 +543,7 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -669,7 +670,6 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -723,6 +723,7 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -775,6 +776,8 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -872,8 +875,6 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -955,6 +956,7 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -997,7 +999,6 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1228,27 +1229,27 @@ deps_drivers/media/v4l2-core/v4l2-ctrls-core.o := \
 drivers/media/v4l2-core/v4l2-ctrls-core.o: $(deps_drivers/media/v4l2-core/v4l2-ctrls-core.o)
 
 $(deps_drivers/media/v4l2-core/v4l2-ctrls-core.o):
-#SYMVER v4l2_ctrl_type_op_equal 0xd3a81604
-#SYMVER v4l2_ctrl_type_op_init 0xcc85927f
-#SYMVER v4l2_ctrl_type_op_log 0x6b7f40f0
-#SYMVER v4l2_ctrl_type_op_validate 0x27738675
-#SYMVER v4l2_ctrl_notify 0x6360db6a
-#SYMVER v4l2_ctrl_handler_init_class 0x2ec3ac20
-#SYMVER v4l2_ctrl_handler_free 0x1fb6771d
-#SYMVER v4l2_ctrl_find 0xd2c22ef3
-#SYMVER v4l2_ctrl_new_custom 0xfaa648d1
-#SYMVER v4l2_ctrl_new_std 0x6d1689b0
-#SYMVER v4l2_ctrl_new_std_menu 0xb6a45c27
-#SYMVER v4l2_ctrl_new_std_menu_items 0x2465e4b8
-#SYMVER v4l2_ctrl_new_std_compound 0xf21d159e
-#SYMVER v4l2_ctrl_new_int_menu 0x7b337f75
-#SYMVER v4l2_ctrl_add_handler 0x2d324863
-#SYMVER v4l2_ctrl_radio_filter 0x2cdf2dc7
-#SYMVER v4l2_ctrl_cluster 0x2add869e
-#SYMVER v4l2_ctrl_auto_cluster 0xf67c7cd1
-#SYMVER v4l2_ctrl_activate 0x2916f6ae
-#SYMVER __v4l2_ctrl_grab 0x5c6849e5
-#SYMVER __v4l2_ctrl_handler_setup 0xb5b78d09
-#SYMVER v4l2_ctrl_handler_setup 0x2a2cebc6
-#SYMVER v4l2_ctrl_handler_log_status 0xb26d0e1c
-#SYMVER v4l2_ctrl_new_fwnode_properties 0xd51322cc
+#SYMVER v4l2_ctrl_type_op_equal 0x083a5955
+#SYMVER v4l2_ctrl_type_op_init 0x9a20a0a8
+#SYMVER v4l2_ctrl_type_op_log 0x872d9b72
+#SYMVER v4l2_ctrl_type_op_validate 0xd0ab0270
+#SYMVER v4l2_ctrl_notify 0x6dcd1a39
+#SYMVER v4l2_ctrl_handler_init_class 0x2659aa66
+#SYMVER v4l2_ctrl_handler_free 0x0c1440bf
+#SYMVER v4l2_ctrl_find 0xcd4e64f1
+#SYMVER v4l2_ctrl_new_custom 0xb968f167
+#SYMVER v4l2_ctrl_new_std 0x73a99325
+#SYMVER v4l2_ctrl_new_std_menu 0x382d3caf
+#SYMVER v4l2_ctrl_new_std_menu_items 0x36111dfe
+#SYMVER v4l2_ctrl_new_std_compound 0xe8641bc3
+#SYMVER v4l2_ctrl_new_int_menu 0x4732e61c
+#SYMVER v4l2_ctrl_add_handler 0x05ee4de9
+#SYMVER v4l2_ctrl_radio_filter 0xd3298ee9
+#SYMVER v4l2_ctrl_cluster 0x46cde6dd
+#SYMVER v4l2_ctrl_auto_cluster 0x564e3c26
+#SYMVER v4l2_ctrl_activate 0x180f910f
+#SYMVER __v4l2_ctrl_grab 0xb614b48c
+#SYMVER __v4l2_ctrl_handler_setup 0xbba10426
+#SYMVER v4l2_ctrl_handler_setup 0xe906c672
+#SYMVER v4l2_ctrl_handler_log_status 0x3f58b599
+#SYMVER v4l2_ctrl_new_fwnode_properties 0x42c25b4c

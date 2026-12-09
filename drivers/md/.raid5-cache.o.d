@@ -338,8 +338,9 @@ raid5-cache.o: drivers/md/raid5-cache.c include/linux/compiler-version.h \
  include/linux/blktrace_api.h include/linux/blk-mq.h \
  include/linux/scatterlist.h include/linux/prefetch.h \
  include/linux/relay.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/poll.h \
- include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/poll.h include/uapi/linux/poll.h \
+ arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/uapi/linux/blktrace_api.h include/linux/buffer_head.h \
  include/linux/pagemap.h include/linux/hugetlb_inline.h \

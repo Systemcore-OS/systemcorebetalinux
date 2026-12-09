@@ -1,4 +1,4 @@
-savedcmd_fs/nfs/pnfs_nfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.pnfs_nfs.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"pnfs_nfs"' -DKBUILD_MODNAME='"nfsv4"' -D__KBUILD_MODNAME=kmod_nfsv4 -c -o fs/nfs/pnfs_nfs.o fs/nfs/pnfs_nfs.c  
+savedcmd_fs/nfs/pnfs_nfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.pnfs_nfs.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"pnfs_nfs"' -DKBUILD_MODNAME='"nfsv4"' -D__KBUILD_MODNAME=kmod_nfsv4 -c -o fs/nfs/pnfs_nfs.o fs/nfs/pnfs_nfs.c  
 
 source_fs/nfs/pnfs_nfs.o := fs/nfs/pnfs_nfs.c
 
@@ -323,6 +323,7 @@ deps_fs/nfs/pnfs_nfs.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/TRANSPARENT_HUGEPAGE) \
@@ -620,7 +621,6 @@ deps_fs/nfs/pnfs_nfs.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -678,6 +678,7 @@ deps_fs/nfs/pnfs_nfs.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -797,6 +798,8 @@ deps_fs/nfs/pnfs_nfs.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_fs/nfs/pnfs_nfs.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -975,6 +976,7 @@ deps_fs/nfs/pnfs_nfs.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1017,7 +1019,6 @@ deps_fs/nfs/pnfs_nfs.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1232,7 +1233,6 @@ deps_fs/nfs/pnfs_nfs.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1337,7 +1337,6 @@ deps_fs/nfs/pnfs_nfs.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1675,21 +1674,22 @@ fs/nfs/pnfs_nfs.o: $(deps_fs/nfs/pnfs_nfs.o)
 
 $(deps_fs/nfs/pnfs_nfs.o):
 #SYMVER pnfs_generic_rw_release 0x69d3558d
-#SYMVER pnfs_generic_prepare_to_resend_writes 0xd117d0b4
-#SYMVER pnfs_generic_write_commit_done 0xf642dcd3
+#SYMVER pnfs_generic_prepare_to_resend_writes 0x04f34cac
+#SYMVER pnfs_generic_write_commit_done 0x1fad932c
 #SYMVER pnfs_generic_commit_release 0xf999267e
-#SYMVER pnfs_generic_clear_request_commit 0x1782c35b
-#SYMVER pnfs_alloc_commit_array 0xe1ecd2ff
-#SYMVER pnfs_free_commit_array 0x17bfac14
-#SYMVER pnfs_add_commit_array 0x1b7c5ca7
-#SYMVER pnfs_generic_ds_cinfo_release_lseg 0x376573ec
-#SYMVER pnfs_generic_ds_cinfo_destroy 0xeb05a17e
-#SYMVER pnfs_generic_scan_commit_lists 0x45ab257b
-#SYMVER pnfs_generic_recover_commit_reqs 0x23184f6e
-#SYMVER pnfs_generic_commit_pagelist 0x23ce5a30
-#SYMVER nfs4_pnfs_ds_put 0xdca77375
-#SYMVER nfs4_pnfs_ds_add 0x351aa087
-#SYMVER nfs4_pnfs_ds_connect 0x7583c0d3
-#SYMVER nfs4_decode_mp_ds_addr 0x07f83b2a
-#SYMVER pnfs_layout_mark_request_commit 0x7316d7b0
-#SYMVER pnfs_nfs_generic_sync 0x44f676e3
+#SYMVER pnfs_generic_clear_request_commit 0x2454626c
+#SYMVER pnfs_alloc_commit_array 0xbd369389
+#SYMVER pnfs_free_commit_array 0xf3fe3ee9
+#SYMVER pnfs_add_commit_array 0x3b49a918
+#SYMVER pnfs_generic_ds_cinfo_release_lseg 0x203a84f5
+#SYMVER pnfs_generic_ds_cinfo_destroy 0x840373e5
+#SYMVER pnfs_generic_scan_commit_lists 0xf7d442d8
+#SYMVER pnfs_generic_recover_commit_reqs 0x60a9833d
+#SYMVER pnfs_generic_commit_pagelist 0x9d59a1d7
+#SYMVER nfs4_pnfs_ds_addr_list_free 0xd22aa7cb
+#SYMVER nfs4_pnfs_ds_put 0x72355ebd
+#SYMVER nfs4_pnfs_ds_add 0xcf92e179
+#SYMVER nfs4_pnfs_ds_connect 0xddea88c5
+#SYMVER nfs4_decode_mp_ds_addr 0x7f102d44
+#SYMVER pnfs_layout_mark_request_commit 0xaa8ef2f1
+#SYMVER pnfs_nfs_generic_sync 0x5e3fbb16

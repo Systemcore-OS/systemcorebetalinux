@@ -1,4 +1,4 @@
-savedcmd_sound/soc/generic/simple-card-utils.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/generic/.simple-card-utils.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"simple_card_utils"' -DKBUILD_MODNAME='"snd_soc_simple_card_utils"' -D__KBUILD_MODNAME=kmod_snd_soc_simple_card_utils -c -o sound/soc/generic/simple-card-utils.o sound/soc/generic/simple-card-utils.c  
+savedcmd_sound/soc/generic/simple-card-utils.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/generic/.simple-card-utils.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"simple_card_utils"' -DKBUILD_MODNAME='"snd_soc_simple_card_utils"' -D__KBUILD_MODNAME=kmod_snd_soc_simple_card_utils -c -o sound/soc/generic/simple-card-utils.o sound/soc/generic/simple-card-utils.c  
 
 source_sound/soc/generic/simple-card-utils.o := sound/soc/generic/simple-card-utils.c
 
@@ -490,6 +490,8 @@ deps_sound/soc/generic/simple-card-utils.o := \
   include/linux/context_tracking_irq.h \
     $(wildcard include/config/CONTEXT_TRACKING_IDLE) \
   include/linux/rcutree.h \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/workqueue.h \
     $(wildcard include/config/DEBUG_OBJECTS_WORK) \
     $(wildcard include/config/FREEZER) \
@@ -633,6 +635,7 @@ deps_sound/soc/generic/simple-card-utils.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -835,8 +838,6 @@ deps_sound/soc/generic/simple-card-utils.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -910,6 +911,7 @@ deps_sound/soc/generic/simple-card-utils.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1134,7 +1136,6 @@ deps_sound/soc/generic/simple-card-utils.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1252,30 +1253,30 @@ sound/soc/generic/simple-card-utils.o: $(deps_sound/soc/generic/simple-card-util
 
 $(deps_sound/soc/generic/simple-card-utils.o):
 #SYMVER simple_util_get_sample_fmt 0x2be78522
-#SYMVER simple_util_parse_convert 0x99a7c13e
+#SYMVER simple_util_parse_convert 0x714319b6
 #SYMVER simple_util_is_convert_required 0xa0c800c8
-#SYMVER simple_util_parse_daifmt 0x35794611
-#SYMVER simple_util_parse_tdm_width_map 0x32b60338
-#SYMVER simple_util_set_dailink_name 0xb7ced83e
-#SYMVER simple_util_parse_card_name 0x1340061e
-#SYMVER simple_util_parse_clk 0x45f9190b
-#SYMVER simple_util_startup 0x3ab454d7
-#SYMVER simple_util_shutdown 0x01fa9e7e
-#SYMVER simple_util_hw_params 0x3a41c127
-#SYMVER simple_util_be_hw_params_fixup 0xbece1a4c
-#SYMVER simple_util_dai_init 0xc30c39cd
-#SYMVER simple_util_canonicalize_platform 0x51a1242a
-#SYMVER simple_util_canonicalize_cpu 0xefdc4b33
-#SYMVER simple_util_clean_reference 0x270a6d7f
-#SYMVER simple_util_parse_routing 0x1c51ad28
-#SYMVER simple_util_parse_widgets 0xa2124255
-#SYMVER simple_util_parse_pin_switches 0x715de594
-#SYMVER simple_util_init_jack 0xe517e489
-#SYMVER simple_util_init_aux_jacks 0x0d2bd27e
-#SYMVER simple_util_init_priv 0x90f67b76
-#SYMVER simple_util_remove 0xb372f467
-#SYMVER graph_util_card_probe 0x677b8265
-#SYMVER graph_util_is_ports0 0xedbaae6a
-#SYMVER graph_util_parse_dai 0x1758dac4
-#SYMVER graph_util_parse_link_direction 0x66264e84
-#SYMVER graph_util_parse_trigger_order 0x3a226cc5
+#SYMVER simple_util_parse_daifmt 0x92f9a59f
+#SYMVER simple_util_parse_tdm_width_map 0x2bf14a01
+#SYMVER simple_util_set_dailink_name 0x689d18cd
+#SYMVER simple_util_parse_card_name 0x33dccfc9
+#SYMVER simple_util_parse_clk 0xca2c91f0
+#SYMVER simple_util_startup 0x66d0d95c
+#SYMVER simple_util_shutdown 0xe2ec2261
+#SYMVER simple_util_hw_params 0xa573803b
+#SYMVER simple_util_be_hw_params_fixup 0xd667292e
+#SYMVER simple_util_dai_init 0xc9c1fc59
+#SYMVER simple_util_canonicalize_platform 0xcd2c10f9
+#SYMVER simple_util_canonicalize_cpu 0xb965eda5
+#SYMVER simple_util_clean_reference 0xc9736cd1
+#SYMVER simple_util_parse_routing 0xbf69a8ca
+#SYMVER simple_util_parse_widgets 0xbe25232e
+#SYMVER simple_util_parse_pin_switches 0x4f082a21
+#SYMVER simple_util_init_jack 0xf3465751
+#SYMVER simple_util_init_aux_jacks 0xcb58fb45
+#SYMVER simple_util_init_priv 0x4f0072dd
+#SYMVER simple_util_remove 0x5c345e3f
+#SYMVER graph_util_card_probe 0x5319bd82
+#SYMVER graph_util_is_ports0 0x136d064f
+#SYMVER graph_util_parse_dai 0xc109fbb5
+#SYMVER graph_util_parse_link_direction 0x84bbd531
+#SYMVER graph_util_parse_trigger_order 0x1ee2b142

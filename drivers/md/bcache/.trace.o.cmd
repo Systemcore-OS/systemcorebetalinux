@@ -1,4 +1,4 @@
-savedcmd_drivers/md/bcache/trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/bcache/.trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"trace"' -DKBUILD_MODNAME='"bcache"' -D__KBUILD_MODNAME=kmod_bcache -c -o drivers/md/bcache/trace.o drivers/md/bcache/trace.c  
+savedcmd_drivers/md/bcache/trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/bcache/.trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"trace"' -DKBUILD_MODNAME='"bcache"' -D__KBUILD_MODNAME=kmod_bcache -c -o drivers/md/bcache/trace.o drivers/md/bcache/trace.c  
 
 source_drivers/md/bcache/trace.o := drivers/md/bcache/trace.c
 
@@ -37,6 +37,8 @@ deps_drivers/md/bcache/trace.o := \
   drivers/md/bcache/bcache.h \
     $(wildcard include/config/BCACHE_DEBUG) \
   include/linux/bio.h \
+    $(wildcard include/config/PREEMPTION) \
+    $(wildcard include/config/PREEMPT_COUNT) \
     $(wildcard include/config/BLK_CGROUP) \
     $(wildcard include/config/BLK_DEV_INTEGRITY) \
     $(wildcard include/config/BLK_DEV_ZONED) \
@@ -128,7 +130,6 @@ deps_drivers/md/bcache/trace.o := \
     $(wildcard include/config/ARCH_HAS_PARANOID_L1D_FLUSH) \
     $(wildcard include/config/RV) \
     $(wildcard include/config/USER_EVENTS) \
-    $(wildcard include/config/PREEMPTION) \
     $(wildcard include/config/PREEMPT_DYNAMIC) \
     $(wildcard include/config/HAVE_PREEMPT_DYNAMIC_CALL) \
     $(wildcard include/config/HAVE_PREEMPT_DYNAMIC_KEY) \
@@ -275,6 +276,7 @@ deps_drivers/md/bcache/trace.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -414,7 +416,6 @@ deps_drivers/md/bcache/trace.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -474,7 +475,6 @@ deps_drivers/md/bcache/trace.o := \
   include/linux/llist.h \
     $(wildcard include/config/ARCH_HAVE_NMI_SAFE_CMPXCHG) \
   include/linux/preempt.h \
-    $(wildcard include/config/PREEMPT_COUNT) \
     $(wildcard include/config/TRACE_PREEMPT_TOGGLE) \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
@@ -544,6 +544,7 @@ deps_drivers/md/bcache/trace.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -885,6 +886,7 @@ deps_drivers/md/bcache/trace.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1106,7 +1108,6 @@ deps_drivers/md/bcache/trace.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1293,6 +1294,7 @@ deps_drivers/md/bcache/trace.o := \
     $(wildcard include/config/RELAY) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
@@ -1439,25 +1441,25 @@ drivers/md/bcache/trace.o: $(deps_drivers/md/bcache/trace.o)
 
 $(deps_drivers/md/bcache/trace.o):
 #SYMVER __tracepoint_bcache_request_start 0xea3a1ab2
-#SYMVER __traceiter_bcache_request_start 0x3b9096f5
+#SYMVER __traceiter_bcache_request_start 0x6dda8882
 #SYMVER __SCK__tp_func_bcache_request_start 0x8ad20d61
 #SYMVER __tracepoint_bcache_request_end 0x71a90620
-#SYMVER __traceiter_bcache_request_end 0xb5774275
+#SYMVER __traceiter_bcache_request_end 0x9d883cfe
 #SYMVER __SCK__tp_func_bcache_request_end 0x80e3881d
 #SYMVER __tracepoint_bcache_bypass_sequential 0xfd5d057b
-#SYMVER __traceiter_bcache_bypass_sequential 0x553a8949
+#SYMVER __traceiter_bcache_bypass_sequential 0x9a725d98
 #SYMVER __SCK__tp_func_bcache_bypass_sequential 0x0bc0be45
 #SYMVER __tracepoint_bcache_bypass_congested 0x44bb87a3
-#SYMVER __traceiter_bcache_bypass_congested 0xee3d9cc9
+#SYMVER __traceiter_bcache_bypass_congested 0xcf51bdd1
 #SYMVER __SCK__tp_func_bcache_bypass_congested 0x6026e276
 #SYMVER __tracepoint_bcache_read 0x3a3eb678
-#SYMVER __traceiter_bcache_read 0xbf2c5155
+#SYMVER __traceiter_bcache_read 0xba3273ed
 #SYMVER __SCK__tp_func_bcache_read 0x9a6f4d9f
 #SYMVER __tracepoint_bcache_write 0x6119e203
-#SYMVER __traceiter_bcache_write 0x541d1b8a
+#SYMVER __traceiter_bcache_write 0x3904ca78
 #SYMVER __SCK__tp_func_bcache_write 0x5fd7c423
 #SYMVER __tracepoint_bcache_read_retry 0x8b9fa1d8
-#SYMVER __traceiter_bcache_read_retry 0xee975baa
+#SYMVER __traceiter_bcache_read_retry 0x053f70d5
 #SYMVER __SCK__tp_func_bcache_read_retry 0x15f3de09
 #SYMVER __tracepoint_bcache_cache_insert 0x05058957
 #SYMVER __traceiter_bcache_cache_insert 0xb5a62a8c
@@ -1466,40 +1468,40 @@ $(deps_drivers/md/bcache/trace.o):
 #SYMVER __traceiter_bcache_journal_replay_key 0x2766fb04
 #SYMVER __SCK__tp_func_bcache_journal_replay_key 0xf6249e5f
 #SYMVER __tracepoint_bcache_journal_write 0xfc0a0b57
-#SYMVER __traceiter_bcache_journal_write 0x84610d2c
+#SYMVER __traceiter_bcache_journal_write 0x5b53d4dd
 #SYMVER __SCK__tp_func_bcache_journal_write 0x9ce21c84
 #SYMVER __tracepoint_bcache_journal_full 0xfed8327b
-#SYMVER __traceiter_bcache_journal_full 0xf1f212f6
+#SYMVER __traceiter_bcache_journal_full 0xafd8f157
 #SYMVER __SCK__tp_func_bcache_journal_full 0xa64134e4
 #SYMVER __tracepoint_bcache_journal_entry_full 0xdd1455a7
-#SYMVER __traceiter_bcache_journal_entry_full 0x38ec8b50
+#SYMVER __traceiter_bcache_journal_entry_full 0x56e958fb
 #SYMVER __SCK__tp_func_bcache_journal_entry_full 0x1c83d5b7
 #SYMVER __tracepoint_bcache_btree_cache_cannibalize 0x4b96c8a0
-#SYMVER __traceiter_bcache_btree_cache_cannibalize 0x5f4ede8e
+#SYMVER __traceiter_bcache_btree_cache_cannibalize 0xccd97c46
 #SYMVER __SCK__tp_func_bcache_btree_cache_cannibalize 0xec92a163
 #SYMVER __tracepoint_bcache_btree_read 0xd8aa1746
-#SYMVER __traceiter_bcache_btree_read 0x9aa350e1
+#SYMVER __traceiter_bcache_btree_read 0x354ed953
 #SYMVER __SCK__tp_func_bcache_btree_read 0x46c66897
 #SYMVER __tracepoint_bcache_btree_write 0xa09a6b09
-#SYMVER __traceiter_bcache_btree_write 0x39c941a5
+#SYMVER __traceiter_bcache_btree_write 0x19c0b415
 #SYMVER __SCK__tp_func_bcache_btree_write 0x51d0e534
 #SYMVER __tracepoint_bcache_btree_node_alloc 0xec3327c6
-#SYMVER __traceiter_bcache_btree_node_alloc 0x56f7ab13
+#SYMVER __traceiter_bcache_btree_node_alloc 0x40c0a19a
 #SYMVER __SCK__tp_func_bcache_btree_node_alloc 0xc8ae4213
 #SYMVER __tracepoint_bcache_btree_node_alloc_fail 0x93c8c39b
-#SYMVER __traceiter_bcache_btree_node_alloc_fail 0xf94d637e
+#SYMVER __traceiter_bcache_btree_node_alloc_fail 0x934ba769
 #SYMVER __SCK__tp_func_bcache_btree_node_alloc_fail 0xda06fe86
 #SYMVER __tracepoint_bcache_btree_node_free 0x47b2af54
-#SYMVER __traceiter_bcache_btree_node_free 0x82bdddc5
+#SYMVER __traceiter_bcache_btree_node_free 0x3a4c5ccd
 #SYMVER __SCK__tp_func_bcache_btree_node_free 0x6e74dca7
 #SYMVER __tracepoint_bcache_btree_gc_coalesce 0xf021519f
 #SYMVER __traceiter_bcache_btree_gc_coalesce 0x1c599ebe
 #SYMVER __SCK__tp_func_bcache_btree_gc_coalesce 0x06bceaa1
 #SYMVER __tracepoint_bcache_gc_start 0x66232cfe
-#SYMVER __traceiter_bcache_gc_start 0x08022efa
+#SYMVER __traceiter_bcache_gc_start 0x69e6cce4
 #SYMVER __SCK__tp_func_bcache_gc_start 0xe16c06b3
 #SYMVER __tracepoint_bcache_gc_end 0x81d4d2d1
-#SYMVER __traceiter_bcache_gc_end 0x9c567bb6
+#SYMVER __traceiter_bcache_gc_end 0xf61ef09c
 #SYMVER __SCK__tp_func_bcache_gc_end 0xba843c3f
 #SYMVER __tracepoint_bcache_gc_copy 0x5f9386a1
 #SYMVER __traceiter_bcache_gc_copy 0xad6440b4
@@ -1508,22 +1510,22 @@ $(deps_drivers/md/bcache/trace.o):
 #SYMVER __traceiter_bcache_gc_copy_collision 0xec29e22a
 #SYMVER __SCK__tp_func_bcache_gc_copy_collision 0x79eeb380
 #SYMVER __tracepoint_bcache_btree_insert_key 0xd9f63855
-#SYMVER __traceiter_bcache_btree_insert_key 0x8eca39ef
+#SYMVER __traceiter_bcache_btree_insert_key 0x4ea64e70
 #SYMVER __SCK__tp_func_bcache_btree_insert_key 0xfd6b5d80
 #SYMVER __tracepoint_bcache_btree_node_split 0x063306f1
-#SYMVER __traceiter_bcache_btree_node_split 0xb8988d33
+#SYMVER __traceiter_bcache_btree_node_split 0xb395d43e
 #SYMVER __SCK__tp_func_bcache_btree_node_split 0x22ae6324
 #SYMVER __tracepoint_bcache_btree_node_compact 0x8bba9251
-#SYMVER __traceiter_bcache_btree_node_compact 0xbdb9718f
+#SYMVER __traceiter_bcache_btree_node_compact 0x801f423e
 #SYMVER __SCK__tp_func_bcache_btree_node_compact 0x4a2d1241
 #SYMVER __tracepoint_bcache_btree_set_root 0x04b25810
-#SYMVER __traceiter_bcache_btree_set_root 0x5104b9db
+#SYMVER __traceiter_bcache_btree_set_root 0x56ce562a
 #SYMVER __SCK__tp_func_bcache_btree_set_root 0x1b083369
 #SYMVER __tracepoint_bcache_invalidate 0x362eda19
-#SYMVER __traceiter_bcache_invalidate 0x2ddfa8db
+#SYMVER __traceiter_bcache_invalidate 0x8cb6f0dd
 #SYMVER __SCK__tp_func_bcache_invalidate 0xa842a5c8
 #SYMVER __tracepoint_bcache_alloc_fail 0x3feb7def
-#SYMVER __traceiter_bcache_alloc_fail 0xf054d423
+#SYMVER __traceiter_bcache_alloc_fail 0x2af61eb2
 #SYMVER __SCK__tp_func_bcache_alloc_fail 0xa187023e
 #SYMVER __tracepoint_bcache_writeback 0x6e7df078
 #SYMVER __traceiter_bcache_writeback 0x17a83e40

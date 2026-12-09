@@ -1,4 +1,4 @@
-savedcmd_drivers/dma-buf/dma-fence.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/dma-buf/.dma-fence.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/dma-buf/dma-fence"' -DKBUILD_BASENAME='"dma_fence"' -DKBUILD_MODNAME='"dma_fence"' -D__KBUILD_MODNAME=kmod_dma_fence -c -o drivers/dma-buf/dma-fence.o drivers/dma-buf/dma-fence.c  
+savedcmd_drivers/dma-buf/dma-fence.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/dma-buf/.dma-fence.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/dma-buf/dma-fence"' -DKBUILD_BASENAME='"dma_fence"' -DKBUILD_MODNAME='"dma_fence"' -D__KBUILD_MODNAME=kmod_dma_fence -c -o drivers/dma-buf/dma-fence.o drivers/dma-buf/dma-fence.c  
 
 source_drivers/dma-buf/dma-fence.o := drivers/dma-buf/dma-fence.c
 
@@ -99,6 +99,7 @@ deps_drivers/dma-buf/dma-fence.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -107,7 +108,6 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -227,6 +227,7 @@ deps_drivers/dma-buf/dma-fence.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -283,7 +284,6 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -515,6 +515,7 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -642,7 +643,6 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -696,6 +696,7 @@ deps_drivers/dma-buf/dma-fence.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -747,6 +748,8 @@ deps_drivers/dma-buf/dma-fence.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -776,8 +779,6 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/BSD_PROCESS_ACCT) \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/STACK_GROWSUP) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/signal.h \
     $(wildcard include/config/DYNAMIC_SIGFRAME) \
     $(wildcard include/config/PROC_FS) \
@@ -820,6 +821,7 @@ deps_drivers/dma-buf/dma-fence.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1112,7 +1114,6 @@ deps_drivers/dma-buf/dma-fence.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1270,6 +1271,7 @@ deps_drivers/dma-buf/dma-fence.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1398,30 +1400,30 @@ drivers/dma-buf/dma-fence.o: $(deps_drivers/dma-buf/dma-fence.o)
 
 $(deps_drivers/dma-buf/dma-fence.o):
 #SYMVER __tracepoint_dma_fence_emit 0xa8676398
-#SYMVER __traceiter_dma_fence_emit 0xfb5aeca6
+#SYMVER __traceiter_dma_fence_emit 0xd15e518f
 #SYMVER __SCK__tp_func_dma_fence_emit 0xefeefc09
 #SYMVER __tracepoint_dma_fence_enable_signal 0x282c7e12
-#SYMVER __traceiter_dma_fence_enable_signal 0x5fd6da8b
+#SYMVER __traceiter_dma_fence_enable_signal 0x178d628b
 #SYMVER __SCK__tp_func_dma_fence_enable_signal 0x0cb11bc7
 #SYMVER __tracepoint_dma_fence_signaled 0x28f264d7
-#SYMVER __traceiter_dma_fence_signaled 0x8f09805c
+#SYMVER __traceiter_dma_fence_signaled 0x4e7c25e0
 #SYMVER __SCK__tp_func_dma_fence_signaled 0xd9b8eaea
-#SYMVER dma_fence_get_stub 0x23a8736e
-#SYMVER dma_fence_allocate_private_stub 0xb5cf4c3a
+#SYMVER dma_fence_get_stub 0x871f9ace
+#SYMVER dma_fence_allocate_private_stub 0x1a037d66
 #SYMVER dma_fence_context_alloc 0x14605535
-#SYMVER dma_fence_signal_timestamp_locked 0x093a3993
-#SYMVER dma_fence_signal_timestamp 0x7aae89a3
-#SYMVER dma_fence_signal_locked 0x35a1496f
-#SYMVER dma_fence_signal 0x34d8df88
-#SYMVER dma_fence_wait_timeout 0x30c67de9
+#SYMVER dma_fence_signal_timestamp_locked 0x785bf8a7
+#SYMVER dma_fence_signal_timestamp 0x33fb5827
+#SYMVER dma_fence_signal_locked 0x4120b2a7
+#SYMVER dma_fence_signal 0x2f32356f
+#SYMVER dma_fence_wait_timeout 0xb195ce0d
 #SYMVER dma_fence_release 0xe123f3d9
-#SYMVER dma_fence_free 0x03c77970
-#SYMVER dma_fence_enable_sw_signaling 0xec0aa20d
-#SYMVER dma_fence_add_callback 0x7981074e
-#SYMVER dma_fence_get_status 0x9f031203
-#SYMVER dma_fence_remove_callback 0xded60109
-#SYMVER dma_fence_default_wait 0xbc78cbae
-#SYMVER dma_fence_wait_any_timeout 0x534c8b5f
-#SYMVER dma_fence_set_deadline 0x74e097dd
-#SYMVER dma_fence_describe 0x0da6126b
-#SYMVER dma_fence_init 0x4bc0621d
+#SYMVER dma_fence_free 0xfa0cefad
+#SYMVER dma_fence_enable_sw_signaling 0xce37a9ad
+#SYMVER dma_fence_add_callback 0x3a531bbe
+#SYMVER dma_fence_get_status 0x2f073430
+#SYMVER dma_fence_remove_callback 0x32bbe660
+#SYMVER dma_fence_default_wait 0xba157179
+#SYMVER dma_fence_wait_any_timeout 0x6a0e928c
+#SYMVER dma_fence_set_deadline 0x8f1e5107
+#SYMVER dma_fence_describe 0xac5347ad
+#SYMVER dma_fence_init 0x68993794

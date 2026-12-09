@@ -1,4 +1,4 @@
-savedcmd_net/ethernet/eth.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ethernet/.eth.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/ethernet/eth"' -DKBUILD_BASENAME='"eth"' -DKBUILD_MODNAME='"eth"' -D__KBUILD_MODNAME=kmod_eth -c -o net/ethernet/eth.o net/ethernet/eth.c  
+savedcmd_net/ethernet/eth.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ethernet/.eth.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/ethernet/eth"' -DKBUILD_BASENAME='"eth"' -DKBUILD_MODNAME='"eth"' -D__KBUILD_MODNAME=kmod_eth -c -o net/ethernet/eth.o net/ethernet/eth.c  
 
 source_net/ethernet/eth.o := net/ethernet/eth.c
 
@@ -211,6 +211,7 @@ deps_net/ethernet/eth.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -270,6 +271,7 @@ deps_net/ethernet/eth.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +279,6 @@ deps_net/ethernet/eth.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_net/ethernet/eth.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_net/ethernet/eth.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_net/ethernet/eth.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_net/ethernet/eth.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_net/ethernet/eth.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1036,7 +1038,6 @@ deps_net/ethernet/eth.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1065,7 +1066,6 @@ deps_net/ethernet/eth.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1172,7 +1172,6 @@ deps_net/ethernet/eth.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1721,24 +1720,24 @@ deps_net/ethernet/eth.o := \
 net/ethernet/eth.o: $(deps_net/ethernet/eth.o)
 
 $(deps_net/ethernet/eth.o):
-#SYMVER eth_header 0x96758133
-#SYMVER eth_get_headlen 0x2dc19cbd
-#SYMVER eth_type_trans 0x6b1aa404
-#SYMVER eth_header_parse 0xb575a617
-#SYMVER eth_header_cache 0xeaadcd97
-#SYMVER eth_header_cache_update 0xc3b7021e
-#SYMVER eth_header_parse_protocol 0x1754ff15
-#SYMVER eth_prepare_mac_addr_change 0x4803bb70
-#SYMVER eth_commit_mac_addr_change 0x5a4b6a23
-#SYMVER eth_mac_addr 0x3e0bd0c6
-#SYMVER eth_validate_addr 0xdb313286
-#SYMVER ether_setup 0x4feb0a50
-#SYMVER alloc_etherdev_mqs 0xf347941e
+#SYMVER eth_header 0x30e29030
+#SYMVER eth_get_headlen 0x373ab51d
+#SYMVER eth_type_trans 0x4099f7b0
+#SYMVER eth_header_parse 0x27a47fa2
+#SYMVER eth_header_cache 0x5718aa33
+#SYMVER eth_header_cache_update 0xff86ee7c
+#SYMVER eth_header_parse_protocol 0xb7978fe7
+#SYMVER eth_prepare_mac_addr_change 0xfd256fc9
+#SYMVER eth_commit_mac_addr_change 0xb8895e22
+#SYMVER eth_mac_addr 0xfd426cc2
+#SYMVER eth_validate_addr 0x3bfafc95
+#SYMVER ether_setup 0xe51c8ca3
+#SYMVER alloc_etherdev_mqs 0x900617b4
 #SYMVER sysfs_format_mac 0x81533963
-#SYMVER eth_gro_receive 0x72006d0e
-#SYMVER eth_gro_complete 0x4ab3f900
-#SYMVER eth_platform_get_mac_address 0xa32979f5
-#SYMVER platform_get_ethdev_address 0x5cf17178
-#SYMVER fwnode_get_mac_address 0xdd33a95e
-#SYMVER device_get_mac_address 0x585034e9
-#SYMVER device_get_ethdev_address 0xa4472550
+#SYMVER eth_gro_receive 0xfe86ea2f
+#SYMVER eth_gro_complete 0xb9c87bd9
+#SYMVER eth_platform_get_mac_address 0x5d779935
+#SYMVER platform_get_ethdev_address 0x8b8b64a9
+#SYMVER fwnode_get_mac_address 0x10a08c98
+#SYMVER device_get_mac_address 0xb33adca5
+#SYMVER device_get_ethdev_address 0x947562bd

@@ -1,4 +1,4 @@
-savedcmd_fs/libfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.libfs.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/libfs"' -DKBUILD_BASENAME='"libfs"' -DKBUILD_MODNAME='"libfs"' -D__KBUILD_MODNAME=kmod_libfs -c -o fs/libfs.o fs/libfs.c  
+savedcmd_fs/libfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.libfs.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/libfs"' -DKBUILD_BASENAME='"libfs"' -DKBUILD_MODNAME='"libfs"' -D__KBUILD_MODNAME=kmod_libfs -c -o fs/libfs.o fs/libfs.c  
 
 source_fs/libfs.o := fs/libfs.c
 
@@ -196,6 +196,7 @@ deps_fs/libfs.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -205,7 +206,6 @@ deps_fs/libfs.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -668,6 +668,7 @@ deps_fs/libfs.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -887,6 +888,7 @@ deps_fs/libfs.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1108,7 +1110,6 @@ deps_fs/libfs.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1388,62 +1389,62 @@ deps_fs/libfs.o := \
 fs/libfs.o: $(deps_fs/libfs.o)
 
 $(deps_fs/libfs.o):
-#SYMVER simple_getattr 0x20b12d0d
-#SYMVER simple_statfs 0xe9d8e12a
-#SYMVER always_delete_dentry 0x0a41c4d6
-#SYMVER simple_dentry_operations 0x0e943ba4
-#SYMVER simple_lookup 0xd871eaa8
-#SYMVER dcache_dir_open 0x9d3ed5b3
-#SYMVER dcache_dir_close 0x41a1f047
-#SYMVER dcache_dir_lseek 0x31e440a2
-#SYMVER dcache_readdir 0x741a9564
-#SYMVER generic_read_dir 0xf44973e6
-#SYMVER simple_dir_operations 0xd433c90b
-#SYMVER simple_dir_inode_operations 0x0c7ebd8f
-#SYMVER simple_recursive_removal 0x1e5a83e9
-#SYMVER init_pseudo 0x38b54fb7
-#SYMVER simple_open 0x1cfb002c
-#SYMVER simple_link 0x0239a570
-#SYMVER simple_empty 0x3bcb338e
-#SYMVER simple_unlink 0xd5b9da41
-#SYMVER simple_rmdir 0x23b58e02
-#SYMVER simple_rename_timestamp 0xfdce4e44
-#SYMVER simple_rename_exchange 0xd16d1545
-#SYMVER simple_rename 0x9a8fba57
-#SYMVER simple_setattr 0x6b919958
-#SYMVER simple_write_begin 0x97f191ff
-#SYMVER ram_aops 0xc1e07385
-#SYMVER simple_fill_super 0x83d1f7c6
-#SYMVER simple_pin_fs 0xd6ff67f0
-#SYMVER simple_release_fs 0xfe71fb02
+#SYMVER simple_getattr 0xfe0b35fd
+#SYMVER simple_statfs 0xb5848a90
+#SYMVER always_delete_dentry 0xa31fe548
+#SYMVER simple_dentry_operations 0x5cf9fac6
+#SYMVER simple_lookup 0xabaf1f84
+#SYMVER dcache_dir_open 0xca90389c
+#SYMVER dcache_dir_close 0x7be7c5da
+#SYMVER dcache_dir_lseek 0xc7848aa2
+#SYMVER dcache_readdir 0x9c6d617b
+#SYMVER generic_read_dir 0x1e7e06ec
+#SYMVER simple_dir_operations 0xf66987c2
+#SYMVER simple_dir_inode_operations 0xca065dc5
+#SYMVER simple_recursive_removal 0x166261de
+#SYMVER init_pseudo 0x9e216633
+#SYMVER simple_open 0x50d636e2
+#SYMVER simple_link 0xbc29036b
+#SYMVER simple_empty 0xd532f7f5
+#SYMVER simple_unlink 0x7b4b7077
+#SYMVER simple_rmdir 0xfa4fac11
+#SYMVER simple_rename_timestamp 0x14cca701
+#SYMVER simple_rename_exchange 0xb417a090
+#SYMVER simple_rename 0x7fffa83f
+#SYMVER simple_setattr 0x7045a3f2
+#SYMVER simple_write_begin 0xa0a80a2a
+#SYMVER ram_aops 0x4dee5dbf
+#SYMVER simple_fill_super 0xd9d3a3c5
+#SYMVER simple_pin_fs 0x7ed7c9ba
+#SYMVER simple_release_fs 0x2f68d701
 #SYMVER simple_read_from_buffer 0x619cb7dd
 #SYMVER simple_write_to_buffer 0xbb4f4766
 #SYMVER memory_read_from_buffer 0x65e0d6d7
-#SYMVER simple_transaction_set 0x0085dc15
-#SYMVER simple_transaction_get 0x7ed5fa0a
-#SYMVER simple_transaction_read 0xee45d3ec
-#SYMVER simple_transaction_release 0x14336256
-#SYMVER simple_attr_open 0xac0e6fd8
-#SYMVER simple_attr_release 0xb294f647
-#SYMVER simple_attr_read 0x053aab71
-#SYMVER simple_attr_write 0x450bf1d1
-#SYMVER simple_attr_write_signed 0x6a81a2af
-#SYMVER generic_encode_ino32_fh 0x3de1b06e
-#SYMVER generic_fh_to_dentry 0x0a15ecb7
-#SYMVER generic_fh_to_parent 0xaa73948e
-#SYMVER __generic_file_fsync 0x8d41ebe7
-#SYMVER generic_file_fsync 0xe768219e
+#SYMVER simple_transaction_set 0xaf01075c
+#SYMVER simple_transaction_get 0x519ae272
+#SYMVER simple_transaction_read 0x5a009549
+#SYMVER simple_transaction_release 0x9239f6ef
+#SYMVER simple_attr_open 0xf8e107af
+#SYMVER simple_attr_release 0x803afc52
+#SYMVER simple_attr_read 0x4583f1b1
+#SYMVER simple_attr_write 0x1c7b1f7c
+#SYMVER simple_attr_write_signed 0xd5b8a3ea
+#SYMVER generic_encode_ino32_fh 0x3b9584e8
+#SYMVER generic_fh_to_dentry 0x6f1036a6
+#SYMVER generic_fh_to_parent 0xcf764e9f
+#SYMVER __generic_file_fsync 0x50ffa497
+#SYMVER generic_file_fsync 0x0fa5a901
 #SYMVER generic_check_addressable 0xa095e02e
-#SYMVER noop_fsync 0x41ed16ea
-#SYMVER noop_direct_IO 0xcef1ed3a
+#SYMVER noop_fsync 0x207c1308
+#SYMVER noop_direct_IO 0xe5b76fff
 #SYMVER kfree_link 0xb8b043f2
-#SYMVER alloc_anon_inode 0x0725e6c5
-#SYMVER simple_nosetlease 0x5ffdf43d
-#SYMVER simple_get_link 0xfc4af575
-#SYMVER simple_symlink_inode_operations 0xc9c7e203
-#SYMVER generic_ci_match 0x3c053e93
-#SYMVER generic_set_sb_d_ops 0x314f6e43
-#SYMVER inode_maybe_inc_iversion 0xdf99a0b0
-#SYMVER inode_query_iversion 0x85807c83
-#SYMVER direct_write_fallback 0x6fcaf61e
-#SYMVER simple_inode_init_ts 0xe6dc9b86
+#SYMVER alloc_anon_inode 0xb767d3f5
+#SYMVER simple_nosetlease 0xbe620553
+#SYMVER simple_get_link 0x325ac8c1
+#SYMVER simple_symlink_inode_operations 0x016d1e81
+#SYMVER generic_ci_match 0x3a39e6d3
+#SYMVER generic_set_sb_d_ops 0x6c3c3aa9
+#SYMVER inode_maybe_inc_iversion 0x5f1e878b
+#SYMVER inode_query_iversion 0x9cba3733
+#SYMVER direct_write_fallback 0xb48fc646
+#SYMVER simple_inode_init_ts 0x36627e1e

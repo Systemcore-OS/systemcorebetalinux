@@ -20,8 +20,8 @@ namei.o: fs/namei.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h arch/arm64/include/asm/brk-imm.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
  include/vdso/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
@@ -72,14 +72,14 @@ namei.o: fs/namei.c include/linux/compiler-version.h \
  include/asm-generic/bitops/le.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/gfp.h \
  include/linux/gfp_types.h include/linux/mmzone.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
@@ -194,7 +194,7 @@ namei.o: fs/namei.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -204,10 +204,10 @@ namei.o: fs/namei.c include/linux/compiler-version.h \
  include/linux/hash.h include/linux/kasan.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
- include/linux/stat.h arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
+ arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \
@@ -362,20 +362,20 @@ namei.o: fs/namei.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/device_cgroup.h include/linux/fs_struct.h \
- include/linux/posix_acl.h include/uapi/linux/posix_acl.h \
- include/linux/init_task.h include/linux/utsname.h \
- include/uapi/linux/utsname.h include/linux/securebits.h \
- include/uapi/linux/securebits.h include/linux/sched/autogroup.h \
- include/net/net_namespace.h include/net/flow.h include/linux/in6.h \
- include/uapi/linux/in6.h include/net/netns/core.h \
- include/net/netns/mib.h include/net/snmp.h include/uapi/linux/snmp.h \
- include/net/netns/unix.h include/net/netns/packet.h \
- include/net/netns/ipv4.h include/net/inet_frag.h \
- include/net/dropreason-core.h include/linux/siphash.h \
- include/net/netns/ipv6.h include/net/dst_ops.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/device_cgroup.h \
+ include/linux/fs_struct.h include/linux/posix_acl.h \
+ include/uapi/linux/posix_acl.h include/linux/init_task.h \
+ include/linux/utsname.h include/uapi/linux/utsname.h \
+ include/linux/securebits.h include/uapi/linux/securebits.h \
+ include/linux/sched/autogroup.h include/net/net_namespace.h \
+ include/net/flow.h include/linux/in6.h include/uapi/linux/in6.h \
+ include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
+ include/uapi/linux/snmp.h include/net/netns/unix.h \
+ include/net/netns/packet.h include/net/netns/ipv4.h \
+ include/net/inet_frag.h include/net/dropreason-core.h \
+ include/linux/siphash.h include/net/netns/ipv6.h include/net/dst_ops.h \
  include/uapi/linux/icmpv6.h include/net/netns/nexthop.h \
  include/net/netns/ieee802154_6lowpan.h include/net/netns/sctp.h \
  include/net/netns/netfilter.h include/linux/netfilter_defs.h \

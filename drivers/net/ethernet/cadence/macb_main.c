@@ -3210,6 +3210,12 @@ static int macb_close(struct net_device *dev)
 		napi_disable(&queue->napi_tx);
 	}
 
+	/* NAPI instances still access Rx/Tx rings after their
+	 * napi_complete_done() calls! We free the rings below, so wait for all
+	 * NAPI handlers to be done.
+	 */
+	synchronize_net();
+
 	phylink_stop(bp->phylink);
 	phylink_disconnect_phy(bp->phylink);
 

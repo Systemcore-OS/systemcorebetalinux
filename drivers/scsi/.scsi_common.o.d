@@ -19,7 +19,7 @@ scsi_common.o: drivers/scsi/scsi_common.c \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -88,10 +88,10 @@ scsi_common.o: drivers/scsi/scsi_common.c \
  include/uapi/asm-generic/stat.h include/linux/time.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
@@ -100,9 +100,9 @@ scsi_common.o: drivers/scsi/scsi_common.c \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/cpumask.h \
- include/linux/cleanup.h include/linux/bitmap.h include/linux/find.h \
- include/linux/bitmap-str.h include/linux/cpumask_types.h \
- include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/cpumask_types.h include/linux/threads.h \
+ include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/memory.h include/linux/sizes.h \
  arch/arm64/include/asm/page-def.h include/linux/mmdebug.h \
@@ -202,23 +202,23 @@ scsi_common.o: drivers/scsi/scsi_common.c \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/sysctl.h include/uapi/linux/sysctl.h include/linux/elf.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/sysctl.h \
+ include/uapi/linux/sysctl.h include/linux/elf.h \
  arch/arm64/include/asm/elf.h arch/arm64/include/generated/asm/user.h \
  include/asm-generic/user.h include/uapi/linux/elf.h \
  include/uapi/linux/elf-em.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/xarray.h \
- include/linux/kconfig.h include/linux/sched/mm.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/bit_spinlock.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
+ include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
+ include/linux/xarray.h include/linux/kconfig.h include/linux/sched/mm.h \
  include/linux/sync_core.h include/linux/sched/coredump.h \
  include/linux/radix-tree.h include/linux/pid.h \
  include/linux/capability.h include/uapi/linux/capability.h \
@@ -256,4 +256,5 @@ scsi_common.o: drivers/scsi/scsi_common.c \
  arch/arm64/include/asm/module.h include/asm-generic/module.h \
  include/uapi/linux/pr.h include/linux/unaligned.h \
  include/linux/unaligned/packed_struct.h include/vdso/unaligned.h \
- include/scsi/scsi_common.h include/scsi/scsi_proto.h
+ include/scsi/scsi_common.h include/scsi/scsi_proto.h \
+ include/scsi/scsi_sense.h

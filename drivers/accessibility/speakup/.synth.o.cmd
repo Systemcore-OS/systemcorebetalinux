@@ -1,4 +1,4 @@
-savedcmd_drivers/accessibility/speakup/synth.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/accessibility/speakup/.synth.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"synth"' -DKBUILD_MODNAME='"speakup"' -D__KBUILD_MODNAME=kmod_speakup -c -o drivers/accessibility/speakup/synth.o drivers/accessibility/speakup/synth.c  
+savedcmd_drivers/accessibility/speakup/synth.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/accessibility/speakup/.synth.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"synth"' -DKBUILD_MODNAME='"speakup"' -D__KBUILD_MODNAME=kmod_speakup -c -o drivers/accessibility/speakup/synth.o drivers/accessibility/speakup/synth.c  
 
 source_drivers/accessibility/speakup/synth.o := drivers/accessibility/speakup/synth.c
 
@@ -180,6 +180,7 @@ deps_drivers/accessibility/speakup/synth.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -189,7 +190,6 @@ deps_drivers/accessibility/speakup/synth.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -654,6 +654,7 @@ deps_drivers/accessibility/speakup/synth.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -874,6 +875,7 @@ deps_drivers/accessibility/speakup/synth.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -998,7 +1000,6 @@ deps_drivers/accessibility/speakup/synth.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1199,6 +1200,7 @@ deps_drivers/accessibility/speakup/synth.o := \
     $(wildcard include/config/VT) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/uapi/linux/vesa.h \
   include/linux/sysrq.h \
@@ -1208,13 +1210,13 @@ deps_drivers/accessibility/speakup/synth.o := \
 drivers/accessibility/speakup/synth.o: $(deps_drivers/accessibility/speakup/synth.o)
 
 $(deps_drivers/accessibility/speakup/synth.o):
-#SYMVER speakup_info 0x2d7d2015
-#SYMVER spk_do_catch_up 0xd8ca7a5d
-#SYMVER spk_do_catch_up_unicode 0xcc9ba238
-#SYMVER spk_synth_flush 0xaa4618c2
-#SYMVER spk_synth_get_index 0x566793e9
-#SYMVER spk_synth_is_alive_nop 0xa7d40150
-#SYMVER spk_synth_is_alive_restart 0x6960f35b
+#SYMVER speakup_info 0x8aafe754
+#SYMVER spk_do_catch_up 0x4a44f6d6
+#SYMVER spk_do_catch_up_unicode 0x1df8f0fb
+#SYMVER spk_synth_flush 0x3f9bd1cf
+#SYMVER spk_synth_get_index 0xe450da18
+#SYMVER spk_synth_is_alive_nop 0xe8dae36b
+#SYMVER spk_synth_is_alive_restart 0xe02739d5
 #SYMVER synth_printf 0xe194d0ef
 #SYMVER synth_putwc 0x466f5eb7
 #SYMVER synth_putwc_s 0x8fe0db01
@@ -1222,6 +1224,6 @@ $(deps_drivers/accessibility/speakup/synth.o):
 #SYMVER synth_putws_s 0xc319c604
 #SYMVER synth_request_region 0x8c82dfca
 #SYMVER synth_release_region 0xd8fd86cf
-#SYMVER synth_add 0x0e16d5da
-#SYMVER synth_remove 0x7546406c
-#SYMVER synth_current 0x1a1d817d
+#SYMVER synth_add 0x913744e2
+#SYMVER synth_remove 0x85975ec1
+#SYMVER synth_current 0x8a7ad160

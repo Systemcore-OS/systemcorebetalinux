@@ -35,7 +35,7 @@ trace_dynevent.o: kernel/trace/trace_dynevent.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -336,20 +336,20 @@ trace_dynevent.o: kernel/trace/trace_dynevent.c \
  arch/arm64/include/asm/perf_event.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
- include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
- include/linux/kthread.h include/linux/cgroup_subsys.h \
- include/linux/cgroup_refcnt.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/file.h \
- include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
- include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
+ include/linux/psi_types.h include/linux/kthread.h \
+ include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
+ include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/memcontrol.h \
  include/linux/page_counter.h include/linux/vmpressure.h \
  include/linux/eventfd.h include/uapi/linux/eventfd.h \

@@ -21,8 +21,8 @@ tty_io.o: drivers/tty/tty_io.c include/linux/compiler-version.h \
  include/linux/compiler.h arch/arm64/include/asm/rwonce.h \
  include/asm-generic/rwonce.h include/linux/kasan-checks.h \
  include/linux/kcsan-checks.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/build_bug.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
@@ -96,22 +96,22 @@ tty_io.o: drivers/tty/tty_io.c include/linux/compiler-version.h \
  include/uapi/asm-generic/stat.h include/linux/time.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/mte-def.h include/linux/math64.h \
- include/linux/math.h arch/arm64/include/generated/asm/div64.h \
- include/asm-generic/div64.h include/vdso/math64.h include/linux/time64.h \
- include/vdso/time64.h include/uapi/linux/time.h \
- include/uapi/linux/time_types.h include/linux/time32.h \
- include/linux/timex.h include/uapi/linux/timex.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/mte-def.h \
+ include/linux/math64.h include/linux/math.h \
+ arch/arm64/include/generated/asm/div64.h include/asm-generic/div64.h \
+ include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
+ include/uapi/linux/time.h include/uapi/linux/time_types.h \
+ include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/kernel.h \
  include/linux/align.h include/linux/hex.h include/linux/kstrtox.h \
  include/linux/log2.h include/linux/minmax.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/find.h include/linux/bitmap-str.h \
  include/linux/cpumask_types.h include/linux/threads.h \
  include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
@@ -296,12 +296,12 @@ tty_io.o: drivers/tty/tty_io.c include/linux/compiler-version.h \
  include/uapi/linux/tty.h include/linux/tty_flip.h \
  include/linux/devpts_fs.h include/linux/file.h include/linux/fdtable.h \
  include/linux/console.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/uapi/linux/vesa.h \
- include/uapi/linux/kd.h include/linux/mm.h include/linux/pgalloc_tag.h \
- include/linux/range.h include/linux/page_ext.h \
- include/linux/stacktrace.h include/linux/page_ref.h \
- include/linux/memremap.h include/linux/huge_mm.h \
- include/linux/secretmem.h include/linux/vmstat.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/uapi/linux/vesa.h include/uapi/linux/kd.h include/linux/mm.h \
+ include/linux/pgalloc_tag.h include/linux/range.h \
+ include/linux/page_ext.h include/linux/stacktrace.h \
+ include/linux/page_ref.h include/linux/memremap.h \
+ include/linux/huge_mm.h include/linux/secretmem.h include/linux/vmstat.h \
  include/linux/vm_event_item.h include/linux/poll.h \
  include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \

@@ -37,8 +37,8 @@ sync_file.o: drivers/dma-buf/sync_file.c include/linux/compiler-version.h \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -249,5 +249,5 @@ sync_file.o: drivers/dma-buf/sync_file.c include/linux/compiler-version.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/linux/anon_inodes.h include/linux/sync_file.h \
  include/linux/dma-fence.h include/linux/dma-fence-array.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/uapi/linux/sync_file.h
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/uapi/linux/sync_file.h

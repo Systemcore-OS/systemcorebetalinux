@@ -1,4 +1,4 @@
-savedcmd_sound/soc/soc-dapm.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-dapm.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"soc_dapm"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-dapm.o sound/soc/soc-dapm.c  
+savedcmd_sound/soc/soc-dapm.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-dapm.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"soc_dapm"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-dapm.o sound/soc/soc-dapm.c  
 
 source_sound/soc/soc-dapm.o := sound/soc/soc-dapm.c
 
@@ -211,6 +211,7 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -270,6 +271,7 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +279,6 @@ deps_sound/soc/soc-dapm.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_sound/soc/soc-dapm.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1210,7 +1212,6 @@ deps_sound/soc/soc-dapm.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1429,47 +1430,47 @@ deps_sound/soc/soc-dapm.o := \
 sound/soc/soc-dapm.o: $(deps_sound/soc/soc-dapm.o)
 
 $(deps_sound/soc/soc-dapm.o):
-#SYMVER dapm_mark_endpoints_dirty 0x06d43666
-#SYMVER dapm_kcontrol_get_value 0x685ee579
-#SYMVER snd_soc_dapm_kcontrol_widget 0x66439cd0
-#SYMVER snd_soc_dapm_kcontrol_dapm 0xd6b8f39e
-#SYMVER snd_soc_dapm_force_bias_level 0x6ce584ad
-#SYMVER snd_soc_dapm_dai_get_connected_widgets 0x8e57944b
-#SYMVER snd_soc_dapm_dai_free_widgets 0x58e0aa10
-#SYMVER dapm_regulator_event 0x3d8fa9a4
-#SYMVER dapm_pinctrl_event 0xb05347b3
-#SYMVER dapm_clock_event 0x5cbea1bf
-#SYMVER snd_soc_dapm_mux_update_power 0x900d9608
-#SYMVER snd_soc_dapm_mixer_update_power 0xa50c4fc6
-#SYMVER snd_soc_dapm_free_widget 0x0610788e
-#SYMVER snd_soc_dapm_sync_unlocked 0xe3037398
-#SYMVER snd_soc_dapm_sync 0x0debaaea
-#SYMVER snd_soc_dapm_update_dai 0xed6f3c73
-#SYMVER snd_soc_dapm_widget_name_cmp 0xce26a92a
-#SYMVER snd_soc_dapm_add_routes 0x33ce52a9
-#SYMVER snd_soc_dapm_del_routes 0x208c874a
-#SYMVER snd_soc_dapm_weak_routes 0x96c1adc4
-#SYMVER snd_soc_dapm_new_widgets 0x1304b982
-#SYMVER snd_soc_dapm_get_volsw 0x4055a866
-#SYMVER snd_soc_dapm_put_volsw 0x3db2ca49
-#SYMVER snd_soc_dapm_get_enum_double 0x0fc1d193
-#SYMVER snd_soc_dapm_put_enum_double 0x0d48c0df
-#SYMVER snd_soc_dapm_info_pin_switch 0x9e1eeeca
-#SYMVER snd_soc_dapm_get_pin_switch 0x8365b36e
-#SYMVER snd_soc_dapm_put_pin_switch 0x67e7f5ad
-#SYMVER snd_soc_dapm_new_control 0xe38c3274
-#SYMVER snd_soc_dapm_new_controls 0x4cab1a6b
-#SYMVER snd_soc_dapm_new_dai_widgets 0xb7083bdc
-#SYMVER snd_soc_dapm_stream_stop 0x3b3a4251
-#SYMVER snd_soc_dapm_enable_pin_unlocked 0xf3df7e1b
-#SYMVER snd_soc_dapm_enable_pin 0xd82b1206
-#SYMVER snd_soc_dapm_force_enable_pin_unlocked 0x9ba729d6
-#SYMVER snd_soc_dapm_force_enable_pin 0x454411d4
-#SYMVER snd_soc_dapm_disable_pin_unlocked 0xe0422132
-#SYMVER snd_soc_dapm_disable_pin 0xa8ec18a1
-#SYMVER snd_soc_dapm_nc_pin_unlocked 0x5f88daa9
-#SYMVER snd_soc_dapm_nc_pin 0x3cbfabbe
-#SYMVER snd_soc_dapm_get_pin_status 0xb7fd14e2
-#SYMVER snd_soc_dapm_ignore_suspend 0x6fefb97c
-#SYMVER snd_soc_dapm_free 0x56a887c7
-#SYMVER snd_soc_dapm_init 0x7c544c86
+#SYMVER dapm_mark_endpoints_dirty 0x8b0ddc01
+#SYMVER dapm_kcontrol_get_value 0xa8be9963
+#SYMVER snd_soc_dapm_kcontrol_widget 0x5942b6ae
+#SYMVER snd_soc_dapm_kcontrol_dapm 0x33279075
+#SYMVER snd_soc_dapm_force_bias_level 0x4dccbe16
+#SYMVER snd_soc_dapm_dai_get_connected_widgets 0x7d15f5f3
+#SYMVER snd_soc_dapm_dai_free_widgets 0xf7d7bc5f
+#SYMVER dapm_regulator_event 0x19b56d08
+#SYMVER dapm_pinctrl_event 0xacbb0269
+#SYMVER dapm_clock_event 0xe9938d08
+#SYMVER snd_soc_dapm_mux_update_power 0x5eff97cf
+#SYMVER snd_soc_dapm_mixer_update_power 0x06e9f252
+#SYMVER snd_soc_dapm_free_widget 0x18855ce9
+#SYMVER snd_soc_dapm_sync_unlocked 0x1ca8f5bc
+#SYMVER snd_soc_dapm_sync 0xe36c2b51
+#SYMVER snd_soc_dapm_update_dai 0x6038b319
+#SYMVER snd_soc_dapm_widget_name_cmp 0x4dad221a
+#SYMVER snd_soc_dapm_add_routes 0x02977455
+#SYMVER snd_soc_dapm_del_routes 0xbcd8d969
+#SYMVER snd_soc_dapm_weak_routes 0xe369a388
+#SYMVER snd_soc_dapm_new_widgets 0xd748b60d
+#SYMVER snd_soc_dapm_get_volsw 0x5d9b5390
+#SYMVER snd_soc_dapm_put_volsw 0x88733b33
+#SYMVER snd_soc_dapm_get_enum_double 0x91808801
+#SYMVER snd_soc_dapm_put_enum_double 0x3fc349c1
+#SYMVER snd_soc_dapm_info_pin_switch 0x6b23ee33
+#SYMVER snd_soc_dapm_get_pin_switch 0x35b1eebf
+#SYMVER snd_soc_dapm_put_pin_switch 0xa71a6457
+#SYMVER snd_soc_dapm_new_control 0xab92d41c
+#SYMVER snd_soc_dapm_new_controls 0x59fd8996
+#SYMVER snd_soc_dapm_new_dai_widgets 0xfdf04e1d
+#SYMVER snd_soc_dapm_stream_stop 0x1504b7ec
+#SYMVER snd_soc_dapm_enable_pin_unlocked 0x0df43383
+#SYMVER snd_soc_dapm_enable_pin 0xa2369a1e
+#SYMVER snd_soc_dapm_force_enable_pin_unlocked 0x979c9309
+#SYMVER snd_soc_dapm_force_enable_pin 0x2d5d5b30
+#SYMVER snd_soc_dapm_disable_pin_unlocked 0xd3d8d5de
+#SYMVER snd_soc_dapm_disable_pin 0x9305f5dd
+#SYMVER snd_soc_dapm_nc_pin_unlocked 0x9a9e3046
+#SYMVER snd_soc_dapm_nc_pin 0x8bd15655
+#SYMVER snd_soc_dapm_get_pin_status 0xfe722592
+#SYMVER snd_soc_dapm_ignore_suspend 0x50dbc020
+#SYMVER snd_soc_dapm_free 0x14b5698e
+#SYMVER snd_soc_dapm_init 0x381644e9

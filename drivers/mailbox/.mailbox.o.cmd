@@ -1,4 +1,4 @@
-savedcmd_drivers/mailbox/mailbox.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mailbox/.mailbox.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/mailbox/mailbox"' -DKBUILD_BASENAME='"mailbox"' -DKBUILD_MODNAME='"mailbox"' -D__KBUILD_MODNAME=kmod_mailbox -c -o drivers/mailbox/mailbox.o drivers/mailbox/mailbox.c  
+savedcmd_drivers/mailbox/mailbox.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mailbox/.mailbox.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/mailbox/mailbox"' -DKBUILD_BASENAME='"mailbox"' -DKBUILD_MODNAME='"mailbox"' -D__KBUILD_MODNAME=kmod_mailbox -c -o drivers/mailbox/mailbox.o drivers/mailbox/mailbox.c  
 
 source_drivers/mailbox/mailbox.o := drivers/mailbox/mailbox.c
 
@@ -539,6 +539,7 @@ deps_drivers/mailbox/mailbox.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_drivers/mailbox/mailbox.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -897,8 +900,6 @@ deps_drivers/mailbox/mailbox.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -961,6 +962,7 @@ deps_drivers/mailbox/mailbox.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1030,17 +1032,17 @@ deps_drivers/mailbox/mailbox.o := \
 drivers/mailbox/mailbox.o: $(deps_drivers/mailbox/mailbox.o)
 
 $(deps_drivers/mailbox/mailbox.o):
-#SYMVER mbox_chan_received_data 0xe22dcb3c
-#SYMVER mbox_chan_txdone 0x391dc22e
-#SYMVER mbox_client_txdone 0xe082c3ec
-#SYMVER mbox_client_peek_data 0x45f60f98
-#SYMVER mbox_send_message 0x21f13958
-#SYMVER mbox_flush 0x1359e5db
-#SYMVER mbox_bind_client 0x596bb188
-#SYMVER mbox_request_channel 0x308d1e0d
-#SYMVER mbox_request_channel_byname 0x033cf28b
-#SYMVER mbox_free_channel 0x89b20cad
-#SYMVER mbox_controller_register 0xbdf01935
-#SYMVER mbox_controller_unregister 0x135bdbee
-#SYMVER devm_mbox_controller_register 0xb291b6b0
-#SYMVER devm_mbox_controller_unregister 0x72d974e6
+#SYMVER mbox_chan_received_data 0x1ff54351
+#SYMVER mbox_chan_txdone 0xa229c2e2
+#SYMVER mbox_client_txdone 0x8bee664e
+#SYMVER mbox_client_peek_data 0xf9797c90
+#SYMVER mbox_send_message 0xc02e6388
+#SYMVER mbox_flush 0x4f38f8da
+#SYMVER mbox_bind_client 0x3f46752e
+#SYMVER mbox_request_channel 0x9f7e6475
+#SYMVER mbox_request_channel_byname 0xef03bbcc
+#SYMVER mbox_free_channel 0xfd3e1553
+#SYMVER mbox_controller_register 0xa7d5d628
+#SYMVER mbox_controller_unregister 0x345740c7
+#SYMVER devm_mbox_controller_register 0x905379de
+#SYMVER devm_mbox_controller_unregister 0xaf5e199a

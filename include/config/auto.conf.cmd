@@ -437,6 +437,7 @@ deps_config := \
 	drivers/net/phy/aquantia/Kconfig \
 	drivers/net/phy/mediatek/Kconfig \
 	drivers/net/phy/qcom/Kconfig \
+	drivers/net/phy/realtek/Kconfig \
 	drivers/net/pse-pd/Kconfig \
 	drivers/net/can/Kconfig \
 	drivers/net/can/c_can/Kconfig \
@@ -1182,7 +1183,6 @@ deps_config := \
 	drivers/staging/most/net/Kconfig \
 	drivers/staging/most/video/Kconfig \
 	drivers/staging/most/dim2/Kconfig \
-	drivers/staging/most/i2c/Kconfig \
 	drivers/staging/greybus/Kconfig \
 	drivers/staging/vc04_services/Kconfig \
 	drivers/staging/vc04_services/bcm2835-audio/Kconfig \
@@ -1624,7 +1624,7 @@ ifneq "$(ARCH)" "arm64"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(KERNELVERSION)" "6.12.112"
+ifneq "$(KERNELVERSION)" "6.12.121"
 $(autoconfig): FORCE
 endif
 
@@ -1660,7 +1660,7 @@ ifneq "$(PAHOLE)" "pahole"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(RUSTC_VERSION_TEXT)" "rustc 1.99.0 (b940084d7 2026-09-28)"
+ifneq "$(RUSTC_VERSION_TEXT)" "rustc 1.100.1 (20ddd0171 2026-11-25)"
 $(autoconfig): FORCE
 endif
 

@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/realtek/rtw89/phy.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw89/.phy.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"phy"' -DKBUILD_MODNAME='"rtw89_core"' -D__KBUILD_MODNAME=kmod_rtw89_core -c -o drivers/net/wireless/realtek/rtw89/phy.o drivers/net/wireless/realtek/rtw89/phy.c  
+savedcmd_drivers/net/wireless/realtek/rtw89/phy.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw89/.phy.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"phy"' -DKBUILD_MODNAME='"rtw89_core"' -D__KBUILD_MODNAME=kmod_rtw89_core -c -o drivers/net/wireless/realtek/rtw89/phy.o drivers/net/wireless/realtek/rtw89/phy.c  
 
 source_drivers/net/wireless/realtek/rtw89/phy.o := drivers/net/wireless/realtek/rtw89/phy.c
 
@@ -88,6 +88,7 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -97,7 +98,6 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -570,6 +570,7 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -755,6 +756,8 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -884,7 +887,6 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -919,8 +921,6 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -984,6 +984,7 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1147,7 +1148,6 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1371,7 +1371,6 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1608,33 +1607,33 @@ deps_drivers/net/wireless/realtek/rtw89/phy.o := \
 drivers/net/wireless/realtek/rtw89/phy.o: $(deps_drivers/net/wireless/realtek/rtw89/phy.o)
 
 $(deps_drivers/net/wireless/realtek/rtw89/phy.o):
-#SYMVER rtw89_phy_get_txsc 0xd4a96e26
-#SYMVER rtw89_phy_get_txsb 0x22dbb2f1
-#SYMVER rtw89_phy_read_rf 0x1f11208a
-#SYMVER rtw89_phy_read_rf_v1 0x97b64858
-#SYMVER rtw89_phy_read_rf_v2 0xc39b263e
-#SYMVER rtw89_phy_write_rf 0x8ae5e7e8
-#SYMVER rtw89_phy_write_rf_v1 0xfceaf62d
-#SYMVER rtw89_phy_write_rf_v2 0x8da36d83
-#SYMVER rtw89_phy_config_rf_reg_v1 0x8fe1094b
-#SYMVER rtw89_phy_write32_idx 0x748d550f
-#SYMVER rtw89_phy_read32_idx 0x95a06b61
-#SYMVER rtw89_phy_set_phy_regs 0x1c35ed5f
-#SYMVER rtw89_phy_write_reg3_tbl 0x220e405f
-#SYMVER rtw89_phy_load_txpwr_byrate 0xed75495f
-#SYMVER rtw89_phy_read_txpwr_limit 0xda2fb4bd
-#SYMVER rtw89_phy_rfk_pre_ntfy_and_wait 0xfd7d31d3
-#SYMVER rtw89_phy_rfk_tssi_and_wait 0xa15d502c
-#SYMVER rtw89_phy_rfk_iqk_and_wait 0x56693c8f
-#SYMVER rtw89_phy_rfk_dpk_and_wait 0xc96a1e21
-#SYMVER rtw89_phy_rfk_txgapk_and_wait 0x877c770e
-#SYMVER rtw89_phy_rfk_dack_and_wait 0xa29585ea
-#SYMVER rtw89_phy_rfk_rxdck_and_wait 0x6d590188
-#SYMVER rtw89_rfk_chan_lookup 0xe0de67f4
-#SYMVER rtw89_rfk_parser 0xe55ef19b
-#SYMVER rtw89_phy_tssi_ctrl_set_bandedge_cfg 0xd3e5e4db
-#SYMVER rtw89_encode_chan_idx 0x38502c40
-#SYMVER rtw89_decode_chan_idx 0x9961e336
-#SYMVER rtw89_phy_get_kpath 0xac781281
-#SYMVER rtw89_phy_get_syn_sel 0x097ec0e3
-#SYMVER rtw89_phy_gen_ax 0xa9d65e3c
+#SYMVER rtw89_phy_get_txsc 0x69abb0ed
+#SYMVER rtw89_phy_get_txsb 0x6d3184b0
+#SYMVER rtw89_phy_read_rf 0x0cf9c6af
+#SYMVER rtw89_phy_read_rf_v1 0xb00447e0
+#SYMVER rtw89_phy_read_rf_v2 0xf02397fd
+#SYMVER rtw89_phy_write_rf 0xec3e7059
+#SYMVER rtw89_phy_write_rf_v1 0x24eb7fb3
+#SYMVER rtw89_phy_write_rf_v2 0xd33fcef5
+#SYMVER rtw89_phy_config_rf_reg_v1 0xf3107676
+#SYMVER rtw89_phy_write32_idx 0x015aa403
+#SYMVER rtw89_phy_read32_idx 0x6b2eb0eb
+#SYMVER rtw89_phy_set_phy_regs 0xaf55f1d4
+#SYMVER rtw89_phy_write_reg3_tbl 0xd74072bc
+#SYMVER rtw89_phy_load_txpwr_byrate 0x55bdc699
+#SYMVER rtw89_phy_read_txpwr_limit 0x45c72062
+#SYMVER rtw89_phy_rfk_pre_ntfy_and_wait 0xcfd70b71
+#SYMVER rtw89_phy_rfk_tssi_and_wait 0x8521464b
+#SYMVER rtw89_phy_rfk_iqk_and_wait 0x2b1a2191
+#SYMVER rtw89_phy_rfk_dpk_and_wait 0xb1444639
+#SYMVER rtw89_phy_rfk_txgapk_and_wait 0x24d204a8
+#SYMVER rtw89_phy_rfk_dack_and_wait 0x22b074fc
+#SYMVER rtw89_phy_rfk_rxdck_and_wait 0x18b86a8b
+#SYMVER rtw89_rfk_chan_lookup 0xb73d4ec6
+#SYMVER rtw89_rfk_parser 0xd8539880
+#SYMVER rtw89_phy_tssi_ctrl_set_bandedge_cfg 0xd90d2bb6
+#SYMVER rtw89_encode_chan_idx 0xa1dbf8cb
+#SYMVER rtw89_decode_chan_idx 0x9b371beb
+#SYMVER rtw89_phy_get_kpath 0x91cb1cd1
+#SYMVER rtw89_phy_get_syn_sel 0xa55d8fa6
+#SYMVER rtw89_phy_gen_ax 0x66fa00cd

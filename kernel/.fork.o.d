@@ -19,8 +19,8 @@ fork.o: kernel/fork.c include/linux/compiler-version.h \
  include/linux/compiler.h arch/arm64/include/asm/rwonce.h \
  include/asm-generic/rwonce.h include/linux/kasan-checks.h \
  include/linux/kcsan-checks.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/build_bug.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
@@ -73,14 +73,14 @@ fork.o: kernel/fork.c include/linux/compiler-version.h \
  include/asm-generic/bitops/le.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/gfp.h \
  include/linux/gfp_types.h include/linux/mmzone.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
@@ -195,7 +195,7 @@ fork.o: kernel/fork.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -216,8 +216,7 @@ fork.o: kernel/fork.c include/linux/compiler-version.h \
  arch/arm64/include/asm/extable.h include/asm-generic/access_ok.h \
  include/linux/sched/task_stack.h include/uapi/linux/magic.h \
  include/linux/sched/cputime.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/cred.h \
+ include/linux/signal.h include/linux/sched/jobctl.h include/linux/cred.h \
  include/linux/capability.h include/uapi/linux/capability.h \
  include/linux/key.h include/linux/sysctl.h include/uapi/linux/sysctl.h \
  include/linux/assoc_array.h include/linux/pid.h \
@@ -373,8 +372,9 @@ fork.o: kernel/fork.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h \
  include/linux/syscall_user_dispatch.h include/linux/futex.h \
  include/uapi/linux/futex.h include/linux/task_io_accounting_ops.h \
  include/linux/audit.h include/linux/audit_arch.h \

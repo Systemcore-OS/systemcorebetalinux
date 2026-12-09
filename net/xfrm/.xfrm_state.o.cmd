@@ -1,4 +1,4 @@
-savedcmd_net/xfrm/xfrm_state.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/xfrm/.xfrm_state.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/xfrm/xfrm_state"' -DKBUILD_BASENAME='"xfrm_state"' -DKBUILD_MODNAME='"xfrm_state"' -D__KBUILD_MODNAME=kmod_xfrm_state -c -o net/xfrm/xfrm_state.o net/xfrm/xfrm_state.c  
+savedcmd_net/xfrm/xfrm_state.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/xfrm/.xfrm_state.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/xfrm/xfrm_state"' -DKBUILD_BASENAME='"xfrm_state"' -DKBUILD_MODNAME='"xfrm_state"' -D__KBUILD_MODNAME=kmod_xfrm_state -c -o net/xfrm/xfrm_state.o net/xfrm/xfrm_state.c  
 
 source_net/xfrm/xfrm_state.o := net/xfrm/xfrm_state.c
 
@@ -192,6 +192,7 @@ deps_net/xfrm/xfrm_state.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -252,6 +253,7 @@ deps_net/xfrm/xfrm_state.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -261,7 +263,6 @@ deps_net/xfrm/xfrm_state.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -305,7 +306,6 @@ deps_net/xfrm/xfrm_state.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -579,6 +579,7 @@ deps_net/xfrm/xfrm_state.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -907,6 +908,7 @@ deps_net/xfrm/xfrm_state.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -977,7 +979,6 @@ deps_net/xfrm/xfrm_state.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1171,7 +1172,6 @@ deps_net/xfrm/xfrm_state.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1378,7 +1378,6 @@ deps_net/xfrm/xfrm_state.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1645,57 +1644,57 @@ deps_net/xfrm/xfrm_state.o := \
 net/xfrm/xfrm_state.o: $(deps_net/xfrm/xfrm_state.o)
 
 $(deps_net/xfrm/xfrm_state.o):
-#SYMVER xfrm_register_type 0x847e7b93
-#SYMVER xfrm_unregister_type 0x316fe4c4
-#SYMVER xfrm_register_type_offload 0x4763b49c
-#SYMVER xfrm_unregister_type_offload 0x6d2f8ed5
-#SYMVER xfrm_state_free 0x8ad46016
-#SYMVER xfrm_state_alloc 0x3cd70dc4
-#SYMVER xfrm_dev_state_delete 0x6a6ca9bf
-#SYMVER __xfrm_state_destroy 0x05fb79ee
-#SYMVER __xfrm_state_delete 0x4fec9efa
-#SYMVER xfrm_state_delete 0x5145157e
-#SYMVER xfrm_state_flush 0x2ad874c0
-#SYMVER xfrm_dev_state_flush 0x69b6f194
-#SYMVER xfrm_sad_getinfo 0x906a2947
-#SYMVER xfrm_input_state_lookup 0x8fc89185
-#SYMVER xfrm_stateonly_find 0x87195656
-#SYMVER xfrm_state_lookup_byspi 0x38b3c7bc
-#SYMVER xfrm_state_insert 0x4e5bd2b1
-#SYMVER xfrm_state_add 0xd93300ef
-#SYMVER xfrm_state_update 0xab8b265a
-#SYMVER xfrm_state_check_expire 0x8373ee35
-#SYMVER xfrm_state_lookup 0x967cf097
-#SYMVER xfrm_state_lookup_byaddr 0x714c5250
-#SYMVER xfrm_find_acq 0x076e40da
-#SYMVER xfrm_find_acq_byseq 0x4d509f95
+#SYMVER xfrm_register_type 0x136a0488
+#SYMVER xfrm_unregister_type 0xd29b7e67
+#SYMVER xfrm_register_type_offload 0x0694b853
+#SYMVER xfrm_unregister_type_offload 0xb8f3c848
+#SYMVER xfrm_state_free 0x6562a0cd
+#SYMVER xfrm_state_alloc 0xbdd3dd83
+#SYMVER xfrm_dev_state_delete 0x1390f1e2
+#SYMVER __xfrm_state_destroy 0x69e686c5
+#SYMVER __xfrm_state_delete 0xb3f56824
+#SYMVER xfrm_state_delete 0x0644efa2
+#SYMVER xfrm_state_flush 0x6759a51b
+#SYMVER xfrm_dev_state_flush 0xc25df8e4
+#SYMVER xfrm_sad_getinfo 0xea538fe5
+#SYMVER xfrm_input_state_lookup 0xec22028a
+#SYMVER xfrm_stateonly_find 0x498360a7
+#SYMVER xfrm_state_lookup_byspi 0xdd2b39f4
+#SYMVER xfrm_state_insert 0x481c418b
+#SYMVER xfrm_state_add 0xbf3a0ecc
+#SYMVER xfrm_state_update 0x7bcb1990
+#SYMVER xfrm_state_check_expire 0xe96b4225
+#SYMVER xfrm_state_lookup 0x0132b5bb
+#SYMVER xfrm_state_lookup_byaddr 0xbfd664a1
+#SYMVER xfrm_find_acq 0x251793ca
+#SYMVER xfrm_find_acq_byseq 0xc6c842a1
 #SYMVER xfrm_get_acqseq 0xb01bebf9
 #SYMVER verify_spi_info 0x37e497e8
-#SYMVER xfrm_alloc_spi 0x9525d3f0
-#SYMVER xfrm_state_walk 0x73423e74
+#SYMVER xfrm_alloc_spi 0xa1dfae15
+#SYMVER xfrm_state_walk 0xfacfb788
 #SYMVER xfrm_state_walk_init 0x2782b393
-#SYMVER xfrm_state_walk_done 0xf0c70adc
-#SYMVER km_policy_notify 0xc7dc7bc9
-#SYMVER km_state_notify 0xcfae7a69
-#SYMVER km_state_expired 0xfb1f673e
-#SYMVER km_query 0xbd3e45ce
-#SYMVER km_new_mapping 0xb26bb16a
-#SYMVER km_policy_expired 0xf35c0ee7
-#SYMVER km_report 0xafd3ce5d
-#SYMVER xfrm_user_policy 0x5814daeb
-#SYMVER xfrm_register_km 0x8bc1b2f8
-#SYMVER xfrm_unregister_km 0x0d3e1e70
-#SYMVER xfrm_state_register_afinfo 0x547d11f4
-#SYMVER xfrm_state_unregister_afinfo 0x17ea3161
-#SYMVER xfrm_state_afinfo_get_rcu 0x26d9013d
+#SYMVER xfrm_state_walk_done 0x70722604
+#SYMVER km_policy_notify 0xe10285a6
+#SYMVER km_state_notify 0x61d1e1fc
+#SYMVER km_state_expired 0x5ae7f141
+#SYMVER km_query 0x0fe79c9d
+#SYMVER km_new_mapping 0x455d401f
+#SYMVER km_policy_expired 0xb6d250bb
+#SYMVER km_report 0x2442fa4a
+#SYMVER xfrm_user_policy 0x3bb25806
+#SYMVER xfrm_register_km 0x4f5b45b3
+#SYMVER xfrm_unregister_km 0x8e7f7c9f
+#SYMVER xfrm_state_register_afinfo 0xe6fe8557
+#SYMVER xfrm_state_unregister_afinfo 0xb021f437
+#SYMVER xfrm_state_afinfo_get_rcu 0xf103b8ee
 #SYMVER xfrm_flush_gc 0x659ded26
-#SYMVER xfrm_state_mtu 0xb3ab1dd8
-#SYMVER __xfrm_init_state 0x69a67eb6
-#SYMVER xfrm_init_state 0x51535953
-#SYMVER xfrm_audit_state_add 0x9f16782a
-#SYMVER xfrm_audit_state_delete 0x2eb4f44a
-#SYMVER xfrm_audit_state_replay_overflow 0x1c063eea
-#SYMVER xfrm_audit_state_replay 0x8fbb9332
-#SYMVER xfrm_audit_state_notfound_simple 0x961f3020
-#SYMVER xfrm_audit_state_notfound 0x07847fae
-#SYMVER xfrm_audit_state_icvfail 0x6d1c6cb1
+#SYMVER xfrm_state_mtu 0xe8f244ea
+#SYMVER __xfrm_init_state 0xbf5ebf35
+#SYMVER xfrm_init_state 0x8facc82a
+#SYMVER xfrm_audit_state_add 0x44090db8
+#SYMVER xfrm_audit_state_delete 0xdb01da69
+#SYMVER xfrm_audit_state_replay_overflow 0x342e6075
+#SYMVER xfrm_audit_state_replay 0xd14964bd
+#SYMVER xfrm_audit_state_notfound_simple 0xa3dbca7a
+#SYMVER xfrm_audit_state_notfound 0x0c0b5dce
+#SYMVER xfrm_audit_state_icvfail 0xe6022231

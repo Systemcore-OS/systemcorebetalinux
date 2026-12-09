@@ -370,10 +370,11 @@ build_policy.o: kernel/sched/build_policy.c \
  include/linux/cpu_smt.h include/linux/pm_opp.h include/linux/pm_qos.h \
  include/linux/plist.h include/linux/cpumask_api.h include/linux/file.h \
  include/linux/fs_api.h include/linux/hrtimer_api.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/kref_api.h include/linux/ktime_api.h \
- include/linux/lockdep_api.h include/linux/mutex_api.h \
- include/linux/proc_fs.h include/linux/profile.h include/linux/softirq.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/kref_api.h \
+ include/linux/ktime_api.h include/linux/lockdep_api.h \
+ include/linux/mutex_api.h include/linux/proc_fs.h \
+ include/linux/profile.h include/linux/softirq.h \
  include/linux/spinlock_api.h include/linux/stop_machine.h \
  include/linux/syscalls_api.h include/linux/syscalls.h \
  include/trace/syscall.h include/linux/tracepoint.h \

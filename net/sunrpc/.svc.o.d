@@ -16,7 +16,7 @@ svc.o: net/sunrpc/svc.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  arch/arm64/include/asm/linkage.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/list.h \
+ include/linux/cleanup.h include/linux/rculist.h include/linux/list.h \
  include/linux/container_of.h include/linux/build_bug.h \
  include/linux/poison.h include/linux/const.h include/vdso/const.h \
  include/uapi/linux/const.h arch/arm64/include/asm/barrier.h \
@@ -35,10 +35,10 @@ svc.o: net/sunrpc/svc.c include/linux/compiler-version.h \
  include/linux/atomic/atomic-instrumented.h include/linux/instrumented.h \
  include/linux/kmsan-checks.h include/linux/irqflags.h \
  include/linux/irqflags_types.h include/linux/typecheck.h \
- include/linux/cleanup.h arch/arm64/include/asm/irqflags.h \
- arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
+ arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
+ arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/bits.h \
+ include/uapi/linux/bits.h include/linux/overflow.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
  include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
@@ -70,8 +70,8 @@ svc.o: net/sunrpc/svc.c include/linux/compiler-version.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \
@@ -255,13 +255,13 @@ svc.o: net/sunrpc/svc.c include/linux/compiler-version.h \
  include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
  include/linux/idr.h include/linux/kobject_ns.h include/linux/secretmem.h \
  include/linux/vmstat.h include/linux/vm_event_item.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/socket.h \
+ include/linux/sockptr.h include/linux/uio.h include/uapi/linux/uio.h \
+ include/uapi/linux/net.h include/linux/socket.h \
  arch/arm64/include/generated/uapi/asm/socket.h \
  include/uapi/asm-generic/socket.h \
  arch/arm64/include/generated/uapi/asm/sockios.h \
  include/uapi/asm-generic/sockios.h include/uapi/linux/sockios.h \
- include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
- include/linux/in.h include/uapi/linux/in.h \
+ include/uapi/linux/socket.h include/linux/in.h include/uapi/linux/in.h \
  include/uapi/linux/libc-compat.h include/linux/interrupt.h \
  include/linux/irqreturn.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/ftrace_irq.h \

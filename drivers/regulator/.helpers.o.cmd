@@ -1,4 +1,4 @@
-savedcmd_drivers/regulator/helpers.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/regulator/.helpers.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/regulator/helpers"' -DKBUILD_BASENAME='"helpers"' -DKBUILD_MODNAME='"helpers"' -D__KBUILD_MODNAME=kmod_helpers -c -o drivers/regulator/helpers.o drivers/regulator/helpers.c  
+savedcmd_drivers/regulator/helpers.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/regulator/.helpers.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/regulator/helpers"' -DKBUILD_BASENAME='"helpers"' -DKBUILD_MODNAME='"helpers"' -D__KBUILD_MODNAME=kmod_helpers -c -o drivers/regulator/helpers.o drivers/regulator/helpers.c  
 
 source_drivers/regulator/helpers.o := drivers/regulator/helpers.c
 
@@ -273,6 +273,7 @@ deps_drivers/regulator/helpers.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -409,7 +410,6 @@ deps_drivers/regulator/helpers.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -539,6 +539,7 @@ deps_drivers/regulator/helpers.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -744,6 +745,8 @@ deps_drivers/regulator/helpers.o := \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/TREE_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_drivers/regulator/helpers.o := \
     $(wildcard include/config/SOCK_CGROUP_DATA) \
     $(wildcard include/config/CGROUP_DATA) \
     $(wildcard include/config/CGROUP_BPF) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/uapi/linux/cgroupstats.h \
   include/uapi/linux/taskstats.h \
   include/linux/fs.h \
@@ -951,6 +952,7 @@ deps_drivers/regulator/helpers.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1126,7 +1128,6 @@ deps_drivers/regulator/helpers.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1329,32 +1330,32 @@ deps_drivers/regulator/helpers.o := \
 drivers/regulator/helpers.o: $(deps_drivers/regulator/helpers.o)
 
 $(deps_drivers/regulator/helpers.o):
-#SYMVER regulator_is_enabled_regmap 0x1ea7ba6b
-#SYMVER regulator_enable_regmap 0x27198d13
-#SYMVER regulator_disable_regmap 0x45b10a1a
-#SYMVER regulator_get_voltage_sel_pickable_regmap 0xc0d50496
-#SYMVER regulator_set_voltage_sel_pickable_regmap 0x0efa7179
-#SYMVER regulator_get_voltage_sel_regmap 0xee3d4740
-#SYMVER regulator_set_voltage_sel_regmap 0x76621bcb
-#SYMVER regulator_map_voltage_iterate 0x2cd796ec
-#SYMVER regulator_map_voltage_ascend 0x97d78c40
-#SYMVER regulator_map_voltage_linear 0xeca2b020
-#SYMVER regulator_map_voltage_linear_range 0x456f7a0a
-#SYMVER regulator_map_voltage_pickable_linear_range 0x3689f165
-#SYMVER regulator_desc_list_voltage_linear 0x5d0eda43
-#SYMVER regulator_list_voltage_linear 0x55ca4f94
-#SYMVER regulator_list_voltage_pickable_linear_range 0x7fa3e004
-#SYMVER regulator_desc_list_voltage_linear_range 0xbd9a8b90
-#SYMVER regulator_list_voltage_linear_range 0x27df7e53
-#SYMVER regulator_list_voltage_table 0xeac5154e
-#SYMVER regulator_set_bypass_regmap 0x2ec6fc00
-#SYMVER regulator_set_soft_start_regmap 0xab7202ea
-#SYMVER regulator_set_pull_down_regmap 0xf3216a30
-#SYMVER regulator_get_bypass_regmap 0x392987f5
-#SYMVER regulator_set_active_discharge_regmap 0xb3de1f10
-#SYMVER regulator_set_current_limit_regmap 0x294f62ce
-#SYMVER regulator_get_current_limit_regmap 0x8f169c16
-#SYMVER regulator_bulk_set_supply_names 0x8885be1b
-#SYMVER regulator_is_equal 0x329ae974
+#SYMVER regulator_is_enabled_regmap 0x39867c63
+#SYMVER regulator_enable_regmap 0xaf1bff32
+#SYMVER regulator_disable_regmap 0x025e75bc
+#SYMVER regulator_get_voltage_sel_pickable_regmap 0xe64edd2b
+#SYMVER regulator_set_voltage_sel_pickable_regmap 0x71e5b92c
+#SYMVER regulator_get_voltage_sel_regmap 0xd4df02fd
+#SYMVER regulator_set_voltage_sel_regmap 0x60e45ac6
+#SYMVER regulator_map_voltage_iterate 0xbf3d5eb9
+#SYMVER regulator_map_voltage_ascend 0x479093f3
+#SYMVER regulator_map_voltage_linear 0x1e4c7a59
+#SYMVER regulator_map_voltage_linear_range 0x99e7f7f1
+#SYMVER regulator_map_voltage_pickable_linear_range 0x9e6d5883
+#SYMVER regulator_desc_list_voltage_linear 0xfb5516de
+#SYMVER regulator_list_voltage_linear 0xeacb58ef
+#SYMVER regulator_list_voltage_pickable_linear_range 0x4bbb682f
+#SYMVER regulator_desc_list_voltage_linear_range 0x4f38be8b
+#SYMVER regulator_list_voltage_linear_range 0x8a382c5b
+#SYMVER regulator_list_voltage_table 0xa309557f
+#SYMVER regulator_set_bypass_regmap 0x07f70a7d
+#SYMVER regulator_set_soft_start_regmap 0xd00e10cf
+#SYMVER regulator_set_pull_down_regmap 0x96d7fbaa
+#SYMVER regulator_get_bypass_regmap 0xef0b74f9
+#SYMVER regulator_set_active_discharge_regmap 0x9b7e9a7f
+#SYMVER regulator_set_current_limit_regmap 0x7ddb47a9
+#SYMVER regulator_get_current_limit_regmap 0xfbc5175f
+#SYMVER regulator_bulk_set_supply_names 0xfc84ecd5
+#SYMVER regulator_is_equal 0x4375d4e0
 #SYMVER regulator_find_closest_bigger 0x8118caef
-#SYMVER regulator_set_ramp_delay_regmap 0x397b3d31
+#SYMVER regulator_set_ramp_delay_regmap 0x7a96fc03

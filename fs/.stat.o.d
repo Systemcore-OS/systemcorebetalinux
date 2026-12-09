@@ -35,7 +35,7 @@ stat.o: fs/stat.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -359,7 +359,8 @@ stat.o: fs/stat.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/pagemap.h include/linux/hugetlb_inline.h \
- include/linux/iversion.h fs/internal.h fs/mount.h include/linux/fs_pin.h
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/pagemap.h \
+ include/linux/hugetlb_inline.h include/linux/iversion.h fs/internal.h \
+ fs/mount.h include/linux/fs_pin.h

@@ -62,10 +62,10 @@ dm-audit.o: drivers/md/dm-audit.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
@@ -99,10 +99,9 @@ dm-audit.o: drivers/md/dm-audit.c include/linux/compiler-version.h \
  include/asm-generic/div64.h include/linux/minmax.h \
  include/linux/sprintf.h include/linux/static_call_types.h \
  include/linux/instruction_pointer.h include/linux/wordpart.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/find.h include/linux/bitmap-str.h \
- include/linux/cpumask_types.h include/linux/threads.h \
- include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/find.h \
+ include/linux/bitmap-str.h include/linux/cpumask_types.h \
+ include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/pgtable-hwdef.h \
  arch/arm64/include/asm/pgtable-types.h \
@@ -331,8 +330,9 @@ dm-audit.o: drivers/md/dm-audit.c include/linux/compiler-version.h \
  include/linux/blk-crypto-profile.h include/linux/blk-crypto.h \
  include/trace/events/block.h include/linux/blktrace_api.h \
  include/linux/relay.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/poll.h \
- include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/poll.h include/uapi/linux/poll.h \
+ arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/uapi/linux/blktrace_api.h include/linux/buffer_head.h \
  include/linux/pagemap.h include/linux/hugetlb_inline.h \

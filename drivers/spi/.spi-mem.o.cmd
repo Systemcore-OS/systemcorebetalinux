@@ -1,4 +1,4 @@
-savedcmd_drivers/spi/spi-mem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/spi/.spi-mem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/spi/spi-mem"' -DKBUILD_BASENAME='"spi_mem"' -DKBUILD_MODNAME='"spi_mem"' -D__KBUILD_MODNAME=kmod_spi_mem -c -o drivers/spi/spi-mem.o drivers/spi/spi-mem.c  
+savedcmd_drivers/spi/spi-mem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/spi/.spi-mem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/spi/spi-mem"' -DKBUILD_BASENAME='"spi_mem"' -DKBUILD_MODNAME='"spi_mem"' -D__KBUILD_MODNAME=kmod_spi_mem -c -o drivers/spi/spi-mem.o drivers/spi/spi-mem.c  
 
 source_drivers/spi/spi-mem.o := drivers/spi/spi-mem.c
 
@@ -316,6 +316,7 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -436,7 +437,6 @@ deps_drivers/spi/spi-mem.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -566,6 +566,7 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -901,8 +904,6 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -965,6 +966,7 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1096,7 +1098,6 @@ deps_drivers/spi/spi-mem.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1207,20 +1208,20 @@ deps_drivers/spi/spi-mem.o := \
 drivers/spi/spi-mem.o: $(deps_drivers/spi/spi-mem.o)
 
 $(deps_drivers/spi/spi-mem.o):
-#SYMVER spi_controller_dma_map_mem_op_data 0xc0375839
-#SYMVER spi_controller_dma_unmap_mem_op_data 0x875efe44
-#SYMVER spi_mem_default_supports_op 0xf959c4f9
-#SYMVER spi_mem_supports_op 0x0c3ce09a
-#SYMVER spi_mem_exec_op 0xb38433fd
-#SYMVER spi_mem_get_name 0x2c03833c
-#SYMVER spi_mem_adjust_op_size 0xf036b33e
-#SYMVER spi_mem_adjust_op_freq 0xb0f114b6
-#SYMVER spi_mem_dirmap_create 0x6f282601
-#SYMVER spi_mem_dirmap_destroy 0x04efbe07
-#SYMVER devm_spi_mem_dirmap_create 0x43441f9f
-#SYMVER devm_spi_mem_dirmap_destroy 0xc61aecc9
-#SYMVER spi_mem_dirmap_read 0x5c1bf33e
-#SYMVER spi_mem_dirmap_write 0xf198f332
-#SYMVER spi_mem_poll_status 0x46858904
-#SYMVER spi_mem_driver_register_with_owner 0x05ee22be
-#SYMVER spi_mem_driver_unregister 0xf75eb4f3
+#SYMVER spi_controller_dma_map_mem_op_data 0xd3e95003
+#SYMVER spi_controller_dma_unmap_mem_op_data 0x2aacd69c
+#SYMVER spi_mem_default_supports_op 0x8435f8a7
+#SYMVER spi_mem_supports_op 0x1cbdb7bf
+#SYMVER spi_mem_exec_op 0x775141bb
+#SYMVER spi_mem_get_name 0x5358f606
+#SYMVER spi_mem_adjust_op_size 0xfe3f894c
+#SYMVER spi_mem_adjust_op_freq 0xf9c19802
+#SYMVER spi_mem_dirmap_create 0xab19a18e
+#SYMVER spi_mem_dirmap_destroy 0x70d03f14
+#SYMVER devm_spi_mem_dirmap_create 0x47f63631
+#SYMVER devm_spi_mem_dirmap_destroy 0x777e7683
+#SYMVER spi_mem_dirmap_read 0x92d7c34d
+#SYMVER spi_mem_dirmap_write 0x80989b23
+#SYMVER spi_mem_poll_status 0xcf126f4a
+#SYMVER spi_mem_driver_register_with_owner 0x587e2a8a
+#SYMVER spi_mem_driver_unregister 0x5ecbcecb

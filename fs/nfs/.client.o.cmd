@@ -1,4 +1,4 @@
-savedcmd_fs/nfs/client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"client"' -DKBUILD_MODNAME='"nfs"' -D__KBUILD_MODNAME=kmod_nfs -c -o fs/nfs/client.o fs/nfs/client.c  
+savedcmd_fs/nfs/client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"client"' -DKBUILD_MODNAME='"nfs"' -D__KBUILD_MODNAME=kmod_nfs -c -o fs/nfs/client.o fs/nfs/client.c  
 
 source_fs/nfs/client.o := fs/nfs/client.c
 
@@ -216,6 +216,7 @@ deps_fs/nfs/client.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -275,6 +276,7 @@ deps_fs/nfs/client.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -282,7 +284,6 @@ deps_fs/nfs/client.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -323,7 +324,6 @@ deps_fs/nfs/client.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -592,6 +592,7 @@ deps_fs/nfs/client.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -782,6 +783,8 @@ deps_fs/nfs/client.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -831,8 +834,6 @@ deps_fs/nfs/client.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -905,6 +906,7 @@ deps_fs/nfs/client.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1040,7 +1042,6 @@ deps_fs/nfs/client.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1101,7 +1102,6 @@ deps_fs/nfs/client.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1381,7 +1381,6 @@ deps_fs/nfs/client.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1700,6 +1699,8 @@ deps_fs/nfs/client.o := \
     $(wildcard include/config/FSCACHE) \
     $(wildcard include/config/FSCACHE_STATS) \
   include/linux/netfs.h \
+  include/linux/rolling_buffer.h \
+  include/linux/folio_queue.h \
   include/linux/iversion.h \
   fs/nfs/pnfs.h \
   fs/nfs/nfs.h \
@@ -1713,27 +1714,27 @@ deps_fs/nfs/client.o := \
 fs/nfs/client.o: $(deps_fs/nfs/client.o)
 
 $(deps_fs/nfs/client.o):
-#SYMVER register_nfs_version 0xeeaa5a4e
-#SYMVER unregister_nfs_version 0x68dc17cb
-#SYMVER nfs_alloc_client 0x57c26daf
-#SYMVER nfs_cb_idr_remove 0x78564efa
-#SYMVER nfs_free_client 0x0bd8a809
-#SYMVER nfs_put_client 0x8991763e
-#SYMVER nfs_client_init_is_complete 0xbfd29c09
-#SYMVER nfs_client_init_status 0x461bebc2
-#SYMVER nfs_wait_client_init_complete 0x8a36d4a0
-#SYMVER nfs_get_client 0xb0d47424
-#SYMVER nfs_mark_client_ready 0x96071f68
+#SYMVER register_nfs_version 0x40404f63
+#SYMVER unregister_nfs_version 0xa82de156
+#SYMVER nfs_alloc_client 0x94191fb4
+#SYMVER nfs_cb_idr_remove 0x52c9a0df
+#SYMVER nfs_free_client 0xb4ce813e
+#SYMVER nfs_put_client 0xb4a5f2db
+#SYMVER nfs_client_init_is_complete 0xc7868f6b
+#SYMVER nfs_client_init_status 0x9c3ba762
+#SYMVER nfs_wait_client_init_complete 0x0d9a8444
+#SYMVER nfs_get_client 0x41bc67c5
+#SYMVER nfs_mark_client_ready 0xfd643a60
 #SYMVER nfs_init_timeout_values 0x98b0ece8
-#SYMVER nfs_create_rpc_client 0x339f4215
-#SYMVER nfs_init_server_rpcclient 0xdd666871
-#SYMVER nfs_init_client 0x5e62a960
-#SYMVER nfs_server_set_init_caps 0xecbb3f25
-#SYMVER nfs_probe_server 0xd79006ad
-#SYMVER nfs_server_copy_userdata 0xf241ddcf
-#SYMVER nfs_server_insert_lists 0x0f7f9d4f
-#SYMVER nfs_server_remove_lists 0x2643921b
-#SYMVER nfs_alloc_server 0x57fdf594
-#SYMVER nfs_free_server 0xdbfcc25d
-#SYMVER nfs_create_server 0x8ec00bd1
-#SYMVER nfs_clone_server 0xa83cd33d
+#SYMVER nfs_create_rpc_client 0xe7283ba4
+#SYMVER nfs_init_server_rpcclient 0xc89334ec
+#SYMVER nfs_init_client 0xdeaac270
+#SYMVER nfs_server_set_init_caps 0xa2d2b92e
+#SYMVER nfs_probe_server 0xf1506c4a
+#SYMVER nfs_server_copy_userdata 0xda81ab83
+#SYMVER nfs_server_insert_lists 0x2757b4fb
+#SYMVER nfs_server_remove_lists 0x79271cf0
+#SYMVER nfs_alloc_server 0xb023bab3
+#SYMVER nfs_free_server 0x5fde9d70
+#SYMVER nfs_create_server 0x467cb8d7
+#SYMVER nfs_clone_server 0xe9c7afe8

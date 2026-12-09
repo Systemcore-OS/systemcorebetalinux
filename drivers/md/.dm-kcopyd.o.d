@@ -42,8 +42,8 @@ dm-kcopyd.o: drivers/md/dm-kcopyd.c include/linux/compiler-version.h \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -334,8 +334,9 @@ dm-kcopyd.o: drivers/md/dm-kcopyd.c include/linux/compiler-version.h \
  include/linux/blk-crypto-profile.h include/linux/blk-crypto.h \
  include/trace/events/block.h include/linux/blktrace_api.h \
  include/linux/relay.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/poll.h \
- include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/poll.h include/uapi/linux/poll.h \
+ arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/uapi/linux/blktrace_api.h include/linux/buffer_head.h \
  include/linux/tracepoint.h include/linux/static_call.h \

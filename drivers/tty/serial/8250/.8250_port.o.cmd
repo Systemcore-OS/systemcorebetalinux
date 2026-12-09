@@ -1,4 +1,4 @@
-savedcmd_drivers/tty/serial/8250/8250_port.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/serial/8250/.8250_port.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/tty/serial/8250/8250_base"' -DKBUILD_BASENAME='"8250_port"' -DKBUILD_MODNAME='"8250_base"' -D__KBUILD_MODNAME=kmod_8250_base -c -o drivers/tty/serial/8250/8250_port.o drivers/tty/serial/8250/8250_port.c  
+savedcmd_drivers/tty/serial/8250/8250_port.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/serial/8250/.8250_port.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/tty/serial/8250/8250_base"' -DKBUILD_BASENAME='"8250_port"' -DKBUILD_MODNAME='"8250_base"' -D__KBUILD_MODNAME=kmod_8250_base -c -o drivers/tty/serial/8250/8250_port.o drivers/tty/serial/8250/8250_port.c  
 
 source_drivers/tty/serial/8250/8250_port.o := drivers/tty/serial/8250/8250_port.c
 
@@ -214,6 +214,7 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -273,6 +274,7 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -280,7 +282,6 @@ deps_drivers/tty/serial/8250/8250_port.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -321,7 +322,6 @@ deps_drivers/tty/serial/8250/8250_port.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -590,6 +590,7 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -829,8 +832,6 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -904,6 +905,7 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1045,6 +1047,7 @@ deps_drivers/tty/serial/8250/8250_port.o := \
     $(wildcard include/config/TTY) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/uapi/linux/vesa.h \
   include/linux/gpio/consumer.h \
@@ -1231,7 +1234,6 @@ deps_drivers/tty/serial/8250/8250_port.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1244,29 +1246,29 @@ deps_drivers/tty/serial/8250/8250_port.o := \
 drivers/tty/serial/8250/8250_port.o: $(deps_drivers/tty/serial/8250/8250_port.o)
 
 $(deps_drivers/tty/serial/8250/8250_port.o):
-#SYMVER serial8250_clear_and_reinit_fifos 0xf089cbc3
-#SYMVER serial8250_rpm_get 0x71dbe865
-#SYMVER serial8250_rpm_put 0x61d13f8c
-#SYMVER serial8250_em485_destroy 0x111e0a58
+#SYMVER serial8250_clear_and_reinit_fifos 0x4a60b509
+#SYMVER serial8250_rpm_get 0x06d3db26
+#SYMVER serial8250_rpm_put 0xa508b026
+#SYMVER serial8250_em485_destroy 0xf2e463b3
 #SYMVER serial8250_em485_supported 0xf2ff4bc2
-#SYMVER serial8250_em485_config 0xca570d78
-#SYMVER serial8250_rpm_get_tx 0x8d804228
-#SYMVER serial8250_rpm_put_tx 0x051f13d1
-#SYMVER serial8250_em485_stop_tx 0x08393fe8
-#SYMVER serial8250_em485_start_tx 0x461221a9
-#SYMVER serial8250_read_char 0xbd2181b9
-#SYMVER serial8250_rx_chars 0x91ec5ee8
-#SYMVER serial8250_tx_chars 0x697ee9de
-#SYMVER serial8250_modem_status 0x9978ee23
-#SYMVER serial8250_handle_irq 0xa7254d11
-#SYMVER serial8250_do_get_mctrl 0x1f92eb08
-#SYMVER serial8250_do_set_mctrl 0x34b89f11
-#SYMVER serial8250_do_startup 0x31953fc1
-#SYMVER serial8250_do_shutdown 0x9fa5bbc2
-#SYMVER serial8250_do_set_divisor 0x17530ed5
-#SYMVER serial8250_update_uartclk 0xa3e87b74
-#SYMVER serial8250_do_set_termios 0xbf3f77cd
-#SYMVER serial8250_do_set_ldisc 0x83167788
-#SYMVER serial8250_do_pm 0x01f86cd4
-#SYMVER serial8250_init_port 0x0b5f8468
-#SYMVER serial8250_set_defaults 0xd1e6791a
+#SYMVER serial8250_em485_config 0x6f18a999
+#SYMVER serial8250_rpm_get_tx 0x3d32c4ac
+#SYMVER serial8250_rpm_put_tx 0xaa3a7d3f
+#SYMVER serial8250_em485_stop_tx 0xa2a19df0
+#SYMVER serial8250_em485_start_tx 0xc725c539
+#SYMVER serial8250_read_char 0x7df0d702
+#SYMVER serial8250_rx_chars 0x8ef352a6
+#SYMVER serial8250_tx_chars 0xea09dc00
+#SYMVER serial8250_modem_status 0x0effbe10
+#SYMVER serial8250_handle_irq 0x7fe75ba7
+#SYMVER serial8250_do_get_mctrl 0xd33d320a
+#SYMVER serial8250_do_set_mctrl 0xd95744a7
+#SYMVER serial8250_do_startup 0xd750195e
+#SYMVER serial8250_do_shutdown 0xb9d73e38
+#SYMVER serial8250_do_set_divisor 0xa1d2a272
+#SYMVER serial8250_update_uartclk 0xb94d4a42
+#SYMVER serial8250_do_set_termios 0x88ed79cc
+#SYMVER serial8250_do_set_ldisc 0x3df699a4
+#SYMVER serial8250_do_pm 0xf38ccfe9
+#SYMVER serial8250_init_port 0xe86e04c1
+#SYMVER serial8250_set_defaults 0x01559903

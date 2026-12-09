@@ -1,4 +1,4 @@
-savedcmd_drivers/tty/tty_port.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/.tty_port.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/tty/tty_port"' -DKBUILD_BASENAME='"tty_port"' -DKBUILD_MODNAME='"tty_port"' -D__KBUILD_MODNAME=kmod_tty_port -c -o drivers/tty/tty_port.o drivers/tty/tty_port.c  
+savedcmd_drivers/tty/tty_port.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/.tty_port.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/tty/tty_port"' -DKBUILD_BASENAME='"tty_port"' -DKBUILD_MODNAME='"tty_port"' -D__KBUILD_MODNAME=kmod_tty_port -c -o drivers/tty/tty_port.o drivers/tty/tty_port.c  
 
 source_drivers/tty/tty_port.o := drivers/tty/tty_port.c
 
@@ -187,6 +187,7 @@ deps_drivers/tty/tty_port.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -196,7 +197,6 @@ deps_drivers/tty/tty_port.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -655,6 +655,7 @@ deps_drivers/tty/tty_port.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -875,6 +876,7 @@ deps_drivers/tty/tty_port.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1094,29 +1096,30 @@ deps_drivers/tty/tty_port.o := \
 drivers/tty/tty_port.o: $(deps_drivers/tty/tty_port.o)
 
 $(deps_drivers/tty/tty_port.o):
-#SYMVER tty_port_default_client_ops 0xa2eaa52a
-#SYMVER tty_port_init 0xd74c7ade
-#SYMVER tty_port_link_device 0xdaf87df5
-#SYMVER tty_port_register_device 0xb36850db
-#SYMVER tty_port_register_device_attr 0xc14a985f
-#SYMVER tty_port_register_device_attr_serdev 0xec6b5bc5
-#SYMVER tty_port_register_device_serdev 0xc67d7acb
-#SYMVER tty_port_unregister_device 0xe6d9ccd4
-#SYMVER tty_port_alloc_xmit_buf 0xfbbdc04d
-#SYMVER tty_port_free_xmit_buf 0x578a694e
-#SYMVER tty_port_destroy 0x877c6a41
-#SYMVER tty_port_put 0xf6f1a2b4
-#SYMVER tty_port_tty_get 0xbe0269b8
-#SYMVER tty_port_tty_set 0xbfca0a00
-#SYMVER tty_port_hangup 0x05b3893f
-#SYMVER __tty_port_tty_hangup 0x8fd6be7d
-#SYMVER tty_port_tty_wakeup 0xedc16a77
-#SYMVER tty_port_carrier_raised 0xa8e0af23
-#SYMVER tty_port_raise_dtr_rts 0x989b194f
-#SYMVER tty_port_lower_dtr_rts 0x67772b2f
-#SYMVER tty_port_block_til_ready 0x06c98f3e
-#SYMVER tty_port_close_start 0x081d33a8
-#SYMVER tty_port_close_end 0x3c8f2d9f
-#SYMVER tty_port_close 0x5ae5a2c3
-#SYMVER tty_port_install 0x4ead1ff1
-#SYMVER tty_port_open 0x349d88d9
+#SYMVER tty_port_default_client_ops 0x8bf88a05
+#SYMVER tty_port_init 0x46e92b1f
+#SYMVER tty_port_link_device 0x371f6d95
+#SYMVER tty_port_register_device 0x3e7b417d
+#SYMVER tty_port_register_device_attr 0x28b690e4
+#SYMVER tty_port_register_device_attr_serdev 0xcce8eba4
+#SYMVER tty_port_register_device_serdev 0x845c5c66
+#SYMVER tty_port_unregister_device 0x4ade9389
+#SYMVER tty_port_alloc_xmit_buf 0x2cc76184
+#SYMVER tty_port_free_xmit_buf 0xc63751c7
+#SYMVER tty_port_destroy 0x8681c5ae
+#SYMVER tty_port_put 0x72390623
+#SYMVER tty_port_tty_get 0xcf81e26e
+#SYMVER tty_port_tty_set 0xa89066ea
+#SYMVER tty_port_hangup 0x58c5c344
+#SYMVER tty_port_tty_hangup 0xd1ee19d7
+#SYMVER tty_port_tty_vhangup 0x0d42e017
+#SYMVER tty_port_tty_wakeup 0x364180f1
+#SYMVER tty_port_carrier_raised 0x20fe2ca2
+#SYMVER tty_port_raise_dtr_rts 0xe7cf67ba
+#SYMVER tty_port_lower_dtr_rts 0x4b96123d
+#SYMVER tty_port_block_til_ready 0x24ad1076
+#SYMVER tty_port_close_start 0xfb954360
+#SYMVER tty_port_close_end 0xad2df51f
+#SYMVER tty_port_close 0x995d44bf
+#SYMVER tty_port_install 0x5737160e
+#SYMVER tty_port_open 0x7126732e

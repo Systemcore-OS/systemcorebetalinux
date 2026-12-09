@@ -1,4 +1,4 @@
-savedcmd_net/vmw_vsock/virtio_transport_common.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/vmw_vsock/.virtio_transport_common.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"virtio_transport_common"' -DKBUILD_MODNAME='"vmw_vsock_virtio_transport_common"' -D__KBUILD_MODNAME=kmod_vmw_vsock_virtio_transport_common -c -o net/vmw_vsock/virtio_transport_common.o net/vmw_vsock/virtio_transport_common.c  
+savedcmd_net/vmw_vsock/virtio_transport_common.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/vmw_vsock/.virtio_transport_common.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"virtio_transport_common"' -DKBUILD_MODNAME='"vmw_vsock_virtio_transport_common"' -D__KBUILD_MODNAME=kmod_vmw_vsock_virtio_transport_common -c -o net/vmw_vsock/virtio_transport_common.o net/vmw_vsock/virtio_transport_common.c  
 
 source_net/vmw_vsock/virtio_transport_common.o := net/vmw_vsock/virtio_transport_common.c
 
@@ -124,6 +124,7 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -133,7 +134,6 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -612,6 +612,7 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1051,7 +1053,6 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1246,7 +1247,6 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/IP_VS) \
@@ -1346,7 +1346,6 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NETWORK_SECMARK) \
     $(wildcard include/config/DEBUG_NET) \
@@ -1611,6 +1610,7 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1630,43 +1630,43 @@ deps_net/vmw_vsock/virtio_transport_common.o := \
 net/vmw_vsock/virtio_transport_common.o: $(deps_net/vmw_vsock/virtio_transport_common.o)
 
 $(deps_net/vmw_vsock/virtio_transport_common.o):
-#SYMVER virtio_transport_deliver_tap_pkt 0xf74d1acd
-#SYMVER virtio_transport_inc_tx_pkt 0xf75ec71f
-#SYMVER virtio_transport_consume_skb_sent 0x611de1f8
-#SYMVER virtio_transport_get_credit 0x63629768
-#SYMVER virtio_transport_put_credit 0x95d96285
-#SYMVER virtio_transport_stream_dequeue 0x2c2a7601
-#SYMVER virtio_transport_seqpacket_dequeue 0xcb7cc67b
-#SYMVER virtio_transport_seqpacket_enqueue 0x62dd4f11
-#SYMVER virtio_transport_dgram_dequeue 0x3cb5d28d
-#SYMVER virtio_transport_stream_has_data 0x5895415f
-#SYMVER virtio_transport_seqpacket_has_data 0x7c16c328
-#SYMVER virtio_transport_stream_has_space 0xf02419a1
-#SYMVER virtio_transport_do_socket_init 0xcdc2051c
-#SYMVER virtio_transport_notify_buffer_size 0x5e308978
-#SYMVER virtio_transport_notify_poll_in 0xbcbdf6a3
-#SYMVER virtio_transport_notify_poll_out 0x697c608f
-#SYMVER virtio_transport_notify_recv_init 0x5d1253be
-#SYMVER virtio_transport_notify_recv_pre_block 0x49277424
-#SYMVER virtio_transport_notify_recv_pre_dequeue 0x761a78b5
-#SYMVER virtio_transport_notify_recv_post_dequeue 0x575c05b6
-#SYMVER virtio_transport_notify_send_init 0x3dddf8eb
-#SYMVER virtio_transport_notify_send_pre_block 0xbd3baaa9
-#SYMVER virtio_transport_notify_send_pre_enqueue 0x721edd31
-#SYMVER virtio_transport_notify_send_post_enqueue 0x39cd31ef
-#SYMVER virtio_transport_stream_rcvhiwat 0xa1bebcf2
-#SYMVER virtio_transport_stream_is_active 0x29df7db5
+#SYMVER virtio_transport_deliver_tap_pkt 0x7ed3a4aa
+#SYMVER virtio_transport_inc_tx_pkt 0x5af21ee2
+#SYMVER virtio_transport_consume_skb_sent 0xfcdda9ea
+#SYMVER virtio_transport_get_credit 0xe7e2c5aa
+#SYMVER virtio_transport_put_credit 0xeba43827
+#SYMVER virtio_transport_stream_dequeue 0x243dea22
+#SYMVER virtio_transport_seqpacket_dequeue 0x2a6dd52b
+#SYMVER virtio_transport_seqpacket_enqueue 0xc6148b94
+#SYMVER virtio_transport_dgram_dequeue 0x81aa8d04
+#SYMVER virtio_transport_stream_has_data 0xdbf47fff
+#SYMVER virtio_transport_seqpacket_has_data 0x43861164
+#SYMVER virtio_transport_stream_has_space 0x61437c17
+#SYMVER virtio_transport_do_socket_init 0x8d8d2ffd
+#SYMVER virtio_transport_notify_buffer_size 0x3b96272a
+#SYMVER virtio_transport_notify_poll_in 0x3391786c
+#SYMVER virtio_transport_notify_poll_out 0x1f5a1322
+#SYMVER virtio_transport_notify_recv_init 0x37f23611
+#SYMVER virtio_transport_notify_recv_pre_block 0xa3645991
+#SYMVER virtio_transport_notify_recv_pre_dequeue 0x54db0a7a
+#SYMVER virtio_transport_notify_recv_post_dequeue 0x7744e674
+#SYMVER virtio_transport_notify_send_init 0xe0142f17
+#SYMVER virtio_transport_notify_send_pre_block 0xe0ef3cee
+#SYMVER virtio_transport_notify_send_pre_enqueue 0x901c13bb
+#SYMVER virtio_transport_notify_send_post_enqueue 0x77d203e3
+#SYMVER virtio_transport_stream_rcvhiwat 0x3c66a4d8
+#SYMVER virtio_transport_stream_is_active 0x586cb1ef
 #SYMVER virtio_transport_stream_allow 0x03a81e69
-#SYMVER virtio_transport_dgram_bind 0xf8addf6e
+#SYMVER virtio_transport_dgram_bind 0xeff542f7
 #SYMVER virtio_transport_dgram_allow 0xbabd30f5
-#SYMVER virtio_transport_connect 0xcb5fd7db
-#SYMVER virtio_transport_shutdown 0x4827cda1
-#SYMVER virtio_transport_dgram_enqueue 0x5f188b95
-#SYMVER virtio_transport_stream_enqueue 0x9ec2a394
-#SYMVER virtio_transport_destruct 0x72dbb8aa
-#SYMVER virtio_transport_unsent_bytes 0x83275f80
-#SYMVER virtio_transport_release 0x65403da7
-#SYMVER virtio_transport_recv_pkt 0x3b2dac07
-#SYMVER virtio_transport_purge_skbs 0xbfdabe42
-#SYMVER virtio_transport_read_skb 0x64d46f21
-#SYMVER virtio_transport_notify_set_rcvlowat 0xd9c1f872
+#SYMVER virtio_transport_connect 0xc98a5a00
+#SYMVER virtio_transport_shutdown 0xb3f0ffdb
+#SYMVER virtio_transport_dgram_enqueue 0xf1e71587
+#SYMVER virtio_transport_stream_enqueue 0x2b3b33da
+#SYMVER virtio_transport_destruct 0x64b5f498
+#SYMVER virtio_transport_unsent_bytes 0x76d47dbd
+#SYMVER virtio_transport_release 0x732420cc
+#SYMVER virtio_transport_recv_pkt 0x531d109f
+#SYMVER virtio_transport_purge_skbs 0x5811e978
+#SYMVER virtio_transport_read_skb 0x097fc11d
+#SYMVER virtio_transport_notify_set_rcvlowat 0xf0983ba8

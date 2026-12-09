@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/mediatek/mt76/tx.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.tx.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"tx"' -DKBUILD_MODNAME='"mt76"' -D__KBUILD_MODNAME=kmod_mt76 -c -o drivers/net/wireless/mediatek/mt76/tx.o drivers/net/wireless/mediatek/mt76/tx.c  
+savedcmd_drivers/net/wireless/mediatek/mt76/tx.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.tx.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"tx"' -DKBUILD_MODNAME='"mt76"' -D__KBUILD_MODNAME=kmod_mt76 -c -o drivers/net/wireless/mediatek/mt76/tx.o drivers/net/wireless/mediatek/mt76/tx.c  
 
 source_drivers/net/wireless/mediatek/mt76/tx.o := drivers/net/wireless/mediatek/mt76/tx.c
 
@@ -318,6 +318,7 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   include/linux/page-flags.h \
@@ -343,6 +344,7 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -367,7 +369,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -633,7 +634,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -691,6 +691,7 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -741,6 +742,8 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/TREE_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -783,7 +786,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -818,8 +820,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -955,6 +955,7 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1127,7 +1128,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1408,7 +1408,6 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1637,26 +1636,26 @@ deps_drivers/net/wireless/mediatek/mt76/tx.o := \
 drivers/net/wireless/mediatek/mt76/tx.o: $(deps_drivers/net/wireless/mediatek/mt76/tx.o)
 
 $(deps_drivers/net/wireless/mediatek/mt76/tx.o):
-#SYMVER mt76_tx_check_agg_ssn 0xcf3ddf86
-#SYMVER mt76_tx_status_lock 0xa08d7a41
-#SYMVER mt76_tx_status_unlock 0x0684a249
-#SYMVER mt76_tx_status_skb_done 0xd0443b30
-#SYMVER mt76_tx_status_skb_add 0x4e7bda5c
-#SYMVER mt76_tx_status_skb_get 0x3c60a92f
-#SYMVER mt76_tx_status_check 0xeb52a7e3
-#SYMVER __mt76_tx_complete_skb 0xe70f4923
-#SYMVER mt76_tx 0x1fe73101
-#SYMVER mt76_release_buffered_frames 0x169ab190
-#SYMVER mt76_txq_schedule 0x4fb00919
-#SYMVER mt76_txq_schedule_all 0x03c8a2f1
-#SYMVER mt76_tx_worker_run 0x7d90aa68
-#SYMVER mt76_stop_tx_queues 0x5e8dd888
-#SYMVER mt76_wake_tx_queue 0x8470c3ae
+#SYMVER mt76_tx_check_agg_ssn 0x4ca960f6
+#SYMVER mt76_tx_status_lock 0xe7144e49
+#SYMVER mt76_tx_status_unlock 0xca49bbbc
+#SYMVER mt76_tx_status_skb_done 0xb675f539
+#SYMVER mt76_tx_status_skb_add 0x84049646
+#SYMVER mt76_tx_status_skb_get 0xfa926d5d
+#SYMVER mt76_tx_status_check 0x4e7dd157
+#SYMVER __mt76_tx_complete_skb 0x925068e9
+#SYMVER mt76_tx 0x54a1007b
+#SYMVER mt76_release_buffered_frames 0xe7c4d19e
+#SYMVER mt76_txq_schedule 0x60d906f2
+#SYMVER mt76_txq_schedule_all 0x8e1d06ec
+#SYMVER mt76_tx_worker_run 0x66644ee9
+#SYMVER mt76_stop_tx_queues 0x84eb5f29
+#SYMVER mt76_wake_tx_queue 0x4e567b9f
 #SYMVER mt76_ac_to_hwq 0xc6634315
-#SYMVER mt76_skb_adjust_pad 0x474170e0
-#SYMVER mt76_queue_tx_complete 0xf8cff015
-#SYMVER __mt76_set_tx_blocked 0x3b5bd16c
-#SYMVER mt76_token_consume 0x11103c85
-#SYMVER mt76_rx_token_consume 0x95d0101e
-#SYMVER mt76_token_release 0xb5a7a692
-#SYMVER mt76_rx_token_release 0x50b3c0ca
+#SYMVER mt76_skb_adjust_pad 0x50ed5884
+#SYMVER mt76_queue_tx_complete 0x6e17d3cc
+#SYMVER __mt76_set_tx_blocked 0xe13c1ccf
+#SYMVER mt76_token_consume 0xfd1b405e
+#SYMVER mt76_rx_token_consume 0x5f7fe83e
+#SYMVER mt76_token_release 0x7c0b27a1
+#SYMVER mt76_rx_token_release 0x1e7e1db8

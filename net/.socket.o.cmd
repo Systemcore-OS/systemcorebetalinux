@@ -1,4 +1,4 @@
-savedcmd_net/socket.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/.socket.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/socket"' -DKBUILD_BASENAME='"socket"' -DKBUILD_MODNAME='"socket"' -D__KBUILD_MODNAME=kmod_socket -c -o net/socket.o net/socket.c  
+savedcmd_net/socket.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/.socket.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/socket"' -DKBUILD_BASENAME='"socket"' -DKBUILD_MODNAME='"socket"' -D__KBUILD_MODNAME=kmod_socket -c -o net/socket.o net/socket.c  
 
 source_net/socket.o := net/socket.c
 
@@ -164,6 +164,7 @@ deps_net/socket.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -173,7 +174,6 @@ deps_net/socket.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -264,6 +264,7 @@ deps_net/socket.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -337,7 +338,6 @@ deps_net/socket.o := \
     $(wildcard include/config/FORCE_NR_CPUS) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -804,6 +804,8 @@ deps_net/socket.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -853,8 +855,6 @@ deps_net/socket.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -925,6 +925,7 @@ deps_net/socket.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1061,7 +1062,6 @@ deps_net/socket.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1495,7 +1495,6 @@ deps_net/socket.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NETWORK_SECMARK) \
     $(wildcard include/config/DEBUG_NET) \
@@ -1638,6 +1637,7 @@ deps_net/socket.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1761,38 +1761,38 @@ deps_net/socket.o := \
 net/socket.o: $(deps_net/socket.o)
 
 $(deps_net/socket.o):
-#SYMVER sock_alloc_file 0x1bb6bf4d
-#SYMVER sock_from_file 0xda2d8b6a
-#SYMVER sockfd_lookup 0x93d4a639
-#SYMVER sock_alloc 0x0c005117
-#SYMVER sock_release 0xf3dc47cb
+#SYMVER sock_alloc_file 0x0dd498ce
+#SYMVER sock_from_file 0x98b47254
+#SYMVER sockfd_lookup 0xfb2ef81b
+#SYMVER sock_alloc 0x36e28bff
+#SYMVER sock_release 0xd0e18b7a
 #SYMVER __sock_tx_timestamp 0x437a0d6d
-#SYMVER sock_sendmsg 0x254a6390
-#SYMVER kernel_sendmsg 0x7aaa7f5b
-#SYMVER kernel_sendmsg_locked 0xaea39102
-#SYMVER __sock_recv_timestamp 0xfc046921
-#SYMVER __sock_recv_wifi_status 0x4e287714
-#SYMVER __sock_recv_cmsgs 0x955d3ae7
-#SYMVER sock_recvmsg 0xab902b8b
-#SYMVER kernel_recvmsg 0xcac8cb7e
-#SYMVER brioctl_set 0xec5089a1
-#SYMVER vlan_ioctl_set 0x20d9e8eb
-#SYMVER sock_create_lite 0x42e454f7
-#SYMVER sock_wake_async 0xaccf3256
-#SYMVER __sock_create 0x5dc01064
-#SYMVER sock_create 0x7daecca4
-#SYMVER sock_create_kern 0x06539fa2
-#SYMVER do_sock_setsockopt 0xe4023d18
-#SYMVER do_sock_getsockopt 0xecb2b5d5
-#SYMVER sock_register 0xa4b53c03
+#SYMVER sock_sendmsg 0xd7bf252b
+#SYMVER kernel_sendmsg 0x8c91a04c
+#SYMVER kernel_sendmsg_locked 0x1f93bccd
+#SYMVER __sock_recv_timestamp 0x12bdf598
+#SYMVER __sock_recv_wifi_status 0xc97deb8f
+#SYMVER __sock_recv_cmsgs 0xb321b152
+#SYMVER sock_recvmsg 0xd88a4642
+#SYMVER kernel_recvmsg 0x5a3e3e2b
+#SYMVER brioctl_set 0x28db830f
+#SYMVER vlan_ioctl_set 0xa68806c4
+#SYMVER sock_create_lite 0xb3bec173
+#SYMVER sock_wake_async 0x2af865bf
+#SYMVER __sock_create 0xe8cf18e6
+#SYMVER sock_create 0x7d35180b
+#SYMVER sock_create_kern 0xeefc9cb1
+#SYMVER do_sock_setsockopt 0x96a52f6e
+#SYMVER do_sock_getsockopt 0xa46bcc9f
+#SYMVER sock_register 0x9c047dfe
 #SYMVER sock_unregister 0x62737e1d
 #SYMVER get_user_ifreq 0x80816f26
 #SYMVER put_user_ifreq 0x87809aeb
-#SYMVER kernel_bind 0x98220e44
-#SYMVER kernel_listen 0x13d1b276
-#SYMVER kernel_accept 0x5889359f
-#SYMVER kernel_connect 0xbdc06d58
-#SYMVER kernel_getsockname 0x121f90ba
-#SYMVER kernel_getpeername 0x89f452e3
-#SYMVER kernel_sock_shutdown 0x8162e77d
-#SYMVER kernel_sock_ip_overhead 0x0e346834
+#SYMVER kernel_bind 0xbd024186
+#SYMVER kernel_listen 0xa0b585f0
+#SYMVER kernel_accept 0x56d548f4
+#SYMVER kernel_connect 0x20feca1d
+#SYMVER kernel_getsockname 0xc821cbc8
+#SYMVER kernel_getpeername 0xa96e5cea
+#SYMVER kernel_sock_shutdown 0x7498aa61
+#SYMVER kernel_sock_ip_overhead 0x685cb983

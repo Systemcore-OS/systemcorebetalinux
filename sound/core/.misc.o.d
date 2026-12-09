@@ -74,9 +74,10 @@ misc.o: sound/core/misc.c include/linux/compiler-version.h \
  include/linux/wordpart.h include/linux/time.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
@@ -87,9 +88,8 @@ misc.o: sound/core/misc.c include/linux/compiler-version.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -191,20 +191,20 @@ misc.o: sound/core/misc.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/percpu-refcount.h include/linux/hash.h \
- include/linux/kasan.h include/linux/ioport.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/percpu-refcount.h \
+ include/linux/hash.h include/linux/kasan.h include/linux/ioport.h \
+ include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
- include/linux/stat.h arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
+ arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

@@ -1,4 +1,4 @@
-savedcmd_net/netfilter/nf_conntrack_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/netfilter/.nf_conntrack_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"nf_conntrack_helper"' -DKBUILD_MODNAME='"nf_conntrack"' -D__KBUILD_MODNAME=kmod_nf_conntrack -c -o net/netfilter/nf_conntrack_helper.o net/netfilter/nf_conntrack_helper.c  
+savedcmd_net/netfilter/nf_conntrack_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/netfilter/.nf_conntrack_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"nf_conntrack_helper"' -DKBUILD_MODNAME='"nf_conntrack"' -D__KBUILD_MODNAME=kmod_nf_conntrack -c -o net/netfilter/nf_conntrack_helper.o net/netfilter/nf_conntrack_helper.c  
 
 source_net/netfilter/nf_conntrack_helper.o := net/netfilter/nf_conntrack_helper.c
 
@@ -98,7 +98,7 @@ deps_net/netfilter/nf_conntrack_helper.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
+    $(wildcard include/config/NET_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -272,6 +272,7 @@ deps_net/netfilter/nf_conntrack_helper.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -327,7 +328,6 @@ deps_net/netfilter/nf_conntrack_helper.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -602,7 +602,6 @@ deps_net/netfilter/nf_conntrack_helper.o := \
   arch/arm64/include/asm/tlbbatch.h \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
-    $(wildcard include/config/NET_EGRESS) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -910,6 +909,7 @@ deps_net/netfilter/nf_conntrack_helper.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1129,7 +1129,6 @@ deps_net/netfilter/nf_conntrack_helper.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1686,23 +1685,24 @@ net/netfilter/nf_conntrack_helper.o: $(deps_net/netfilter/nf_conntrack_helper.o)
 $(deps_net/netfilter/nf_conntrack_helper.o):
 #SYMVER nf_ct_helper_hash 0x693c3961
 #SYMVER nf_ct_helper_hsize 0xc40f284c
-#SYMVER __nf_conntrack_helper_find 0x49372435
-#SYMVER nf_conntrack_helper_try_module_get 0x5f2b0574
-#SYMVER nf_conntrack_helper_put 0x27576888
+#SYMVER __nf_conntrack_helper_find 0x581800bb
+#SYMVER nf_conntrack_helper_try_module_get 0x891286c2
+#SYMVER nf_conntrack_helper_put 0x3a027236
 #SYMVER nf_nat_helper_try_module_get 0x0bc00f80
-#SYMVER nf_nat_helper_put 0xd393fff5
-#SYMVER nf_ct_helper_ext_add 0x97ee0f18
-#SYMVER __nf_ct_try_assign_helper 0x142090f5
-#SYMVER nf_ct_helper_expectfn_register 0xe37aa720
-#SYMVER nf_ct_helper_expectfn_unregister 0xc225d4b0
-#SYMVER nf_ct_helper_expectfn_destroy 0x0e4ce8ab
-#SYMVER nf_ct_helper_expectfn_find_by_name 0xd1f8d5cb
-#SYMVER nf_ct_helper_expectfn_find_by_symbol 0xce4f80ab
-#SYMVER nf_ct_helper_log 0x8f31ffd0
-#SYMVER nf_conntrack_helper_register 0xeb1ec105
-#SYMVER nf_conntrack_helper_unregister 0x918184a6
-#SYMVER nf_ct_helper_init 0xbd167aa2
-#SYMVER nf_conntrack_helpers_register 0xed6730af
-#SYMVER nf_conntrack_helpers_unregister 0x126ef31c
-#SYMVER nf_nat_helper_register 0x8c7225ab
-#SYMVER nf_nat_helper_unregister 0x825bec41
+#SYMVER nf_nat_helper_put 0xa269fa36
+#SYMVER nf_ct_helper_ext_add 0x1512af9c
+#SYMVER __nf_ct_try_assign_helper 0x91dfa5bd
+#SYMVER nf_ct_helper_expectfn_register 0xb49015a4
+#SYMVER nf_ct_helper_expectfn_unregister 0xe56bd313
+#SYMVER nf_ct_helper_expectfn_destroy 0x99346d49
+#SYMVER nf_ct_helper_expectfn_find_by_name 0xcf16766f
+#SYMVER nf_ct_helper_expectfn_find_by_symbol 0x4bfb15fa
+#SYMVER nf_ct_helper_log 0x0c5208a1
+#SYMVER nf_conntrack_helper_register 0x901f1068
+#SYMVER nf_conntrack_helper_release 0x78ad00b7
+#SYMVER nf_conntrack_helper_unregister 0xfc0772e6
+#SYMVER nf_ct_helper_init 0x24a326ca
+#SYMVER nf_conntrack_helpers_register 0xedc8fabc
+#SYMVER nf_conntrack_helpers_unregister 0xd2aba1c7
+#SYMVER nf_nat_helper_register 0x8e5e4f56
+#SYMVER nf_nat_helper_unregister 0x5d30150f

@@ -4,12 +4,11 @@ dvb_demux.o: drivers/media/dvb-core/dvb_demux.c \
  include/linux/compiler-context-analysis.h \
  include/linux/compiler_attributes.h include/linux/compiler-gcc.h \
  arch/arm64/include/asm/compiler.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/list.h \
- include/linux/container_of.h include/linux/build_bug.h \
- include/linux/compiler.h include/linux/compiler_types.h \
- arch/arm64/include/asm/rwonce.h include/asm-generic/rwonce.h \
- include/linux/kasan-checks.h include/linux/types.h \
- include/uapi/linux/types.h arch/arm64/include/generated/uapi/asm/types.h \
+ include/linux/cleanup.h include/linux/compiler.h \
+ include/linux/compiler_types.h arch/arm64/include/asm/rwonce.h \
+ include/asm-generic/rwonce.h include/linux/kasan-checks.h \
+ include/linux/types.h include/uapi/linux/types.h \
+ arch/arm64/include/generated/uapi/asm/types.h \
  include/uapi/asm-generic/types.h include/asm-generic/int-ll64.h \
  include/uapi/asm-generic/int-ll64.h \
  arch/arm64/include/uapi/asm/bitsperlong.h \
@@ -17,6 +16,8 @@ dvb_demux.o: drivers/media/dvb-core/dvb_demux.c \
  include/uapi/linux/posix_types.h include/linux/stddef.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
+ include/linux/rculist.h include/linux/list.h \
+ include/linux/container_of.h include/linux/build_bug.h \
  include/linux/poison.h include/linux/const.h include/vdso/const.h \
  include/uapi/linux/const.h arch/arm64/include/asm/barrier.h \
  arch/arm64/include/asm/alternative-macros.h include/vdso/bits.h \
@@ -35,10 +36,10 @@ dvb_demux.o: drivers/media/dvb-core/dvb_demux.c \
  include/linux/atomic/atomic-instrumented.h include/linux/instrumented.h \
  include/linux/kmsan-checks.h include/linux/irqflags.h \
  include/linux/irqflags_types.h include/linux/typecheck.h \
- include/linux/cleanup.h arch/arm64/include/asm/irqflags.h \
- arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
+ arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
+ arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/bits.h \
+ include/uapi/linux/bits.h include/linux/overflow.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
  include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
@@ -70,8 +71,8 @@ dvb_demux.o: drivers/media/dvb-core/dvb_demux.c \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \

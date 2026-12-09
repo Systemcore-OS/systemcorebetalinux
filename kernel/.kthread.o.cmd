@@ -1,4 +1,4 @@
-savedcmd_kernel/kthread.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/.kthread.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"kernel/kthread"' -DKBUILD_BASENAME='"kthread"' -DKBUILD_MODNAME='"kthread"' -D__KBUILD_MODNAME=kmod_kthread -c -o kernel/kthread.o kernel/kthread.c  
+savedcmd_kernel/kthread.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/.kthread.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"kernel/kthread"' -DKBUILD_BASENAME='"kthread"' -DKBUILD_MODNAME='"kthread"' -D__KBUILD_MODNAME=kmod_kthread -c -o kernel/kthread.o kernel/kthread.c  
 
 source_kernel/kthread.o := kernel/kthread.c
 
@@ -152,6 +152,7 @@ deps_kernel/kthread.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -160,7 +161,6 @@ deps_kernel/kthread.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/build_bug.h \
@@ -545,6 +545,7 @@ deps_kernel/kthread.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -670,7 +671,6 @@ deps_kernel/kthread.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -724,6 +724,7 @@ deps_kernel/kthread.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_kernel/kthread.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -873,8 +876,6 @@ deps_kernel/kthread.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -956,6 +957,7 @@ deps_kernel/kthread.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -998,7 +1000,6 @@ deps_kernel/kthread.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1349,31 +1350,31 @@ $(deps_kernel/kthread.o):
 #SYMVER kthread_should_stop 0xb3f7646e
 #SYMVER kthread_should_park 0x79defbe1
 #SYMVER kthread_freezable_should_stop 0xca7d8764
-#SYMVER kthread_func 0xf7617083
-#SYMVER kthread_data 0x13667212
+#SYMVER kthread_func 0xf7fdf868
+#SYMVER kthread_data 0xd486691e
 #SYMVER kthread_parkme 0xf95322f4
 #SYMVER kthread_exit 0x79539236
 #SYMVER kthread_complete_and_exit 0x6008689f
-#SYMVER kthread_create_on_node 0x9d51cae1
-#SYMVER kthread_bind 0x0ba0af28
-#SYMVER kthread_create_on_cpu 0x07b235cb
-#SYMVER kthread_unpark 0x681f2b6a
-#SYMVER kthread_park 0x1a5929ca
-#SYMVER kthread_stop 0x2c49e820
-#SYMVER kthread_stop_put 0x2250761d
-#SYMVER __kthread_init_worker 0x88fa5141
+#SYMVER kthread_create_on_node 0xacae615d
+#SYMVER kthread_bind 0xb01ee0ae
+#SYMVER kthread_create_on_cpu 0x3f324a71
+#SYMVER kthread_unpark 0x1e1a2e24
+#SYMVER kthread_park 0x4bd6c3f5
+#SYMVER kthread_stop 0x53853a43
+#SYMVER kthread_stop_put 0xb56c5efd
+#SYMVER __kthread_init_worker 0xf27a8ef7
 #SYMVER kthread_worker_fn 0x955b0e2e
-#SYMVER kthread_create_worker 0x0f3b7a81
-#SYMVER kthread_create_worker_on_cpu 0xbb69ef6e
-#SYMVER kthread_queue_work 0x4eae2e2b
+#SYMVER kthread_create_worker 0xdf50a9ea
+#SYMVER kthread_create_worker_on_cpu 0x5d270444
+#SYMVER kthread_queue_work 0x9826d336
 #SYMVER kthread_delayed_work_timer_fn 0x0f86f560
-#SYMVER kthread_queue_delayed_work 0xbedd4b0b
-#SYMVER kthread_flush_work 0x6e0b164d
-#SYMVER kthread_mod_delayed_work 0x6b8d417a
-#SYMVER kthread_cancel_work_sync 0xa39cc625
-#SYMVER kthread_cancel_delayed_work_sync 0x03c9fd83
-#SYMVER kthread_flush_worker 0x1df023db
-#SYMVER kthread_destroy_worker 0x2800fd1c
-#SYMVER kthread_use_mm 0x60bfc7e4
-#SYMVER kthread_unuse_mm 0xe4a7bb3a
-#SYMVER kthread_associate_blkcg 0xc62b8a33
+#SYMVER kthread_queue_delayed_work 0xe0618f1e
+#SYMVER kthread_flush_work 0xdc44e17f
+#SYMVER kthread_mod_delayed_work 0x9a9e468b
+#SYMVER kthread_cancel_work_sync 0x00cebc13
+#SYMVER kthread_cancel_delayed_work_sync 0x814da68b
+#SYMVER kthread_flush_worker 0xf6327226
+#SYMVER kthread_destroy_worker 0x7e8fe818
+#SYMVER kthread_use_mm 0x3e34d0cb
+#SYMVER kthread_unuse_mm 0x5f99d5dd
+#SYMVER kthread_associate_blkcg 0x0ab3697c

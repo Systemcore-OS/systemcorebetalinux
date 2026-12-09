@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_edid.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_edid.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_edid"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_edid.o drivers/gpu/drm/drm_edid.c  
+savedcmd_drivers/gpu/drm/drm_edid.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_edid.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_edid"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_edid.o drivers/gpu/drm/drm_edid.c  
 
 source_drivers/gpu/drm/drm_edid.o := drivers/gpu/drm/drm_edid.c
 
@@ -70,6 +70,7 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/kcsan-checks.h \
     $(wildcard include/config/KCSAN_WEAK_MEMORY) \
     $(wildcard include/config/KCSAN_IGNORE_ATOMICS) \
+  include/linux/typecheck.h \
   arch/arm64/include/uapi/asm/byteorder.h \
   include/linux/byteorder/little_endian.h \
   include/uapi/linux/byteorder/little_endian.h \
@@ -251,7 +252,6 @@ deps_drivers/gpu/drm/drm_edid.o := \
   arch/arm64/include/asm/cache.h \
     $(wildcard include/config/KASAN_HW_TAGS) \
   include/linux/bitops.h \
-  include/linux/typecheck.h \
   include/asm-generic/bitops/generic-non-atomic.h \
   arch/arm64/include/asm/barrier.h \
     $(wildcard include/config/ARM64_PSEUDO_NMI) \
@@ -327,6 +327,7 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -431,7 +432,6 @@ deps_drivers/gpu/drm/drm_edid.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -561,6 +561,7 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -775,6 +776,8 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -896,8 +899,6 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -960,6 +961,7 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1263,7 +1265,6 @@ deps_drivers/gpu/drm/drm_edid.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1496,40 +1497,40 @@ $(deps_drivers/gpu/drm/drm_edid.o):
 #SYMVER drm_edid_header_is_valid 0x9b9de1c1
 #SYMVER drm_edid_is_valid 0xc4200dab
 #SYMVER drm_edid_valid 0xb3750192
-#SYMVER drm_edid_override_connector_update 0x6eb91ab1
+#SYMVER drm_edid_override_connector_update 0x21e8509e
 #SYMVER drm_edid_raw 0x98fed39f
 #SYMVER drm_edid_alloc 0x79c00fa2
 #SYMVER drm_edid_dup 0xb212dc3e
 #SYMVER drm_edid_free 0x397c3d27
-#SYMVER drm_probe_ddc 0x27147541
-#SYMVER drm_get_edid 0x66e97481
-#SYMVER drm_edid_read_custom 0xb06120b8
-#SYMVER drm_edid_read_ddc 0x31cbca25
-#SYMVER drm_edid_read 0xff790739
+#SYMVER drm_probe_ddc 0xf6a27bcd
+#SYMVER drm_get_edid 0xdde03579
+#SYMVER drm_edid_read_custom 0x33247088
+#SYMVER drm_edid_read_ddc 0x9bfa5fcb
+#SYMVER drm_edid_read 0x82ad9c24
 #SYMVER drm_edid_get_product_id 0x38d55d21
 #SYMVER drm_edid_print_product_id 0xb2f44400
 #SYMVER drm_edid_get_panel_id 0xe75a9a81
-#SYMVER drm_edid_read_base_block 0x443e76da
-#SYMVER drm_get_edid_switcheroo 0x034f2ddc
-#SYMVER drm_edid_read_switcheroo 0x833eebb8
+#SYMVER drm_edid_read_base_block 0x2b99c8ab
+#SYMVER drm_get_edid_switcheroo 0x8ce2cb7f
+#SYMVER drm_edid_read_switcheroo 0x6a3f451b
 #SYMVER drm_edid_duplicate 0x5f7137ba
-#SYMVER drm_mode_find_dmt 0x5c30722f
+#SYMVER drm_mode_find_dmt 0xff8319ba
 #SYMVER drm_match_cea_mode 0x9b285573
-#SYMVER drm_display_mode_from_cea_vic 0x1f4b1bd0
+#SYMVER drm_display_mode_from_cea_vic 0xea3dc7ce
 #SYMVER drm_edid_match 0x05eb4392
 #SYMVER drm_edid_get_monitor_name 0x5e5128bf
 #SYMVER drm_edid_to_sad 0x4124e206
 #SYMVER drm_edid_to_speaker_allocation 0x47e22e1f
-#SYMVER drm_av_sync_delay 0xc4afc0da
+#SYMVER drm_av_sync_delay 0xbd77d582
 #SYMVER drm_detect_hdmi_monitor 0xa44eb44e
 #SYMVER drm_detect_monitor_audio 0xe4116245
 #SYMVER drm_default_rgb_quant_range 0x65702bd6
-#SYMVER drm_edid_connector_update 0xa00d563b
-#SYMVER drm_edid_connector_add_modes 0x5874f944
-#SYMVER drm_connector_update_edid_property 0x181a4587
-#SYMVER drm_add_edid_modes 0xd9f3fe4a
-#SYMVER drm_add_modes_noedid 0x9b0eecb2
-#SYMVER drm_hdmi_avi_infoframe_from_display_mode 0x529e8ce7
-#SYMVER drm_hdmi_avi_infoframe_quant_range 0xa6462f59
-#SYMVER drm_hdmi_vendor_infoframe_from_display_mode 0xfaf4dd7a
+#SYMVER drm_edid_connector_update 0x8dfe9b86
+#SYMVER drm_edid_connector_add_modes 0xc3653a2b
+#SYMVER drm_connector_update_edid_property 0x760e5d6a
+#SYMVER drm_add_edid_modes 0xdffc9867
+#SYMVER drm_add_modes_noedid 0x48185a71
+#SYMVER drm_hdmi_avi_infoframe_from_display_mode 0x8b591130
+#SYMVER drm_hdmi_avi_infoframe_quant_range 0xdf3c020a
+#SYMVER drm_hdmi_vendor_infoframe_from_display_mode 0x2f6a4491
 #SYMVER drm_edid_is_digital 0xc518d486

@@ -68,8 +68,8 @@ init_task.o: init/init_task.c include/linux/compiler-version.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \
@@ -201,12 +201,13 @@ init_task.o: init/init_task.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/io.h arch/arm64/include/asm/io.h include/linux/pgtable.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/io.h \
+ arch/arm64/include/asm/io.h include/linux/pgtable.h \
  arch/arm64/include/asm/pgtable.h arch/arm64/include/asm/proc-fns.h \
  arch/arm64/include/asm/mte.h arch/arm64/include/asm/tlbflush.h \
  include/linux/mmu_notifier.h include/linux/mmap_lock.h \
@@ -244,10 +245,9 @@ init_task.o: init/init_task.c include/linux/compiler-version.h \
  include/linux/memremap.h include/linux/ioport.h include/linux/huge_mm.h \
  include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
- include/linux/pid.h include/linux/capability.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/pid.h include/linux/capability.h \
  include/uapi/linux/capability.h include/linux/semaphore.h \
  include/linux/fcntl.h include/uapi/linux/fcntl.h \
  arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \

@@ -21,7 +21,7 @@ relay.o: kernel/relay.c include/linux/compiler-version.h \
  arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -75,14 +75,14 @@ relay.o: kernel/relay.c include/linux/compiler-version.h \
  include/asm-generic/bitops/le.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/gfp.h \
  include/linux/gfp_types.h include/linux/mmzone.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h arch/arm64/include/asm/current.h \
  arch/arm64/include/asm/thread_info.h arch/arm64/include/asm/memory.h \
@@ -195,7 +195,7 @@ relay.o: kernel/relay.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -203,8 +203,8 @@ relay.o: kernel/relay.c include/linux/compiler-version.h \
  arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
  include/asm-generic/topology.h include/linux/percpu-refcount.h \
  include/linux/hash.h include/linux/kasan.h include/linux/relay.h \
- include/linux/irq_work.h include/linux/rcuwait.h \
- include/linux/sched/signal.h include/linux/rculist.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ include/linux/rcuwait.h include/linux/sched/signal.h \
  include/linux/signal.h include/linux/sched/jobctl.h \
  include/linux/sched/task.h include/linux/uaccess.h \
  include/linux/fault-inject-usercopy.h include/linux/nospec.h \

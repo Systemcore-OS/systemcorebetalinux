@@ -1,4 +1,4 @@
-savedcmd_net/wireless/nl80211.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/wireless/.nl80211.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"nl80211"' -DKBUILD_MODNAME='"cfg80211"' -D__KBUILD_MODNAME=kmod_cfg80211 -c -o net/wireless/nl80211.o net/wireless/nl80211.c  
+savedcmd_net/wireless/nl80211.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/wireless/.nl80211.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"nl80211"' -DKBUILD_MODNAME='"cfg80211"' -D__KBUILD_MODNAME=kmod_cfg80211 -c -o net/wireless/nl80211.o net/wireless/nl80211.c  
 
 source_net/wireless/nl80211.o := net/wireless/nl80211.c
 
@@ -319,6 +319,7 @@ deps_net/wireless/nl80211.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/TRANSPARENT_HUGEPAGE) \
@@ -616,7 +617,6 @@ deps_net/wireless/nl80211.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -674,6 +674,7 @@ deps_net/wireless/nl80211.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -796,6 +797,8 @@ deps_net/wireless/nl80211.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -845,8 +848,6 @@ deps_net/wireless/nl80211.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -919,6 +920,7 @@ deps_net/wireless/nl80211.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -998,7 +1000,6 @@ deps_net/wireless/nl80211.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1177,7 +1178,6 @@ deps_net/wireless/nl80211.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1360,7 +1360,6 @@ deps_net/wireless/nl80211.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1630,46 +1629,46 @@ deps_net/wireless/nl80211.o := \
 net/wireless/nl80211.o: $(deps_net/wireless/nl80211.o)
 
 $(deps_net/wireless/nl80211.o):
-#SYMVER nl80211_send_chandef 0xb5a49328
-#SYMVER cfg80211_check_station_change 0x00d7602b
-#SYMVER __cfg80211_alloc_event_skb 0x2b419b65
-#SYMVER __cfg80211_send_event_skb 0x1a3908c4
-#SYMVER cfg80211_nan_match 0xc573730c
-#SYMVER cfg80211_nan_func_terminated 0x135a2e02
-#SYMVER __cfg80211_alloc_reply_skb 0x0c6250ef
-#SYMVER cfg80211_vendor_cmd_reply 0x847e57d1
-#SYMVER cfg80211_vendor_cmd_get_sender 0x4268dc52
-#SYMVER cfg80211_rx_unprot_mlme_mgmt 0x3f9bdb3f
-#SYMVER cfg80211_links_removed 0x058f7f92
-#SYMVER cfg80211_notify_new_peer_candidate 0x26e4c896
-#SYMVER cfg80211_assoc_comeback 0xa3dad2ba
-#SYMVER cfg80211_ready_on_channel 0x425f84fc
-#SYMVER cfg80211_remain_on_channel_expired 0x46d30406
-#SYMVER cfg80211_tx_mgmt_expired 0x7b851d3a
-#SYMVER cfg80211_new_sta 0x332a4352
-#SYMVER cfg80211_del_sta_sinfo 0x20032bf8
-#SYMVER cfg80211_conn_failed 0x87837fed
-#SYMVER cfg80211_rx_spurious_frame 0x2f20174f
-#SYMVER cfg80211_rx_unexpected_4addr_frame 0x4f3b5910
-#SYMVER cfg80211_control_port_tx_status 0x9e2b42f8
-#SYMVER cfg80211_mgmt_tx_status_ext 0x6a9000ab
-#SYMVER cfg80211_rx_control_port 0x2859885f
-#SYMVER cfg80211_cqm_rssi_notify 0x8bd2a0f0
-#SYMVER cfg80211_cqm_txe_notify 0x20cf95f4
-#SYMVER cfg80211_cqm_pktloss_notify 0x4d97ac5a
-#SYMVER cfg80211_cqm_beacon_loss_notify 0xde83f66f
-#SYMVER cfg80211_gtk_rekey_notify 0x61946caf
-#SYMVER cfg80211_pmksa_candidate_notify 0x2e45826e
-#SYMVER cfg80211_ch_switch_notify 0x2ecdf82d
-#SYMVER cfg80211_ch_switch_started_notify 0x0a63447b
-#SYMVER cfg80211_bss_color_notify 0x9d6fe2ed
-#SYMVER cfg80211_sta_opmode_change_notify 0x0b6ae497
-#SYMVER cfg80211_probe_status 0x2ac8c972
-#SYMVER cfg80211_report_obss_beacon_khz 0x13783a39
-#SYMVER cfg80211_report_wowlan_wakeup 0xe9b0a588
-#SYMVER cfg80211_tdls_oper_request 0x607f83da
-#SYMVER cfg80211_ft_event 0x9c9927f3
-#SYMVER cfg80211_crit_proto_stopped 0x43a20868
-#SYMVER cfg80211_external_auth_request 0xe1cbf639
-#SYMVER cfg80211_update_owe_info_event 0x276dd7c3
-#SYMVER cfg80211_schedule_channels_check 0xe7a2d79b
+#SYMVER nl80211_send_chandef 0xed1990b7
+#SYMVER cfg80211_check_station_change 0xbe11980f
+#SYMVER __cfg80211_alloc_event_skb 0x54565dc8
+#SYMVER __cfg80211_send_event_skb 0xc193eb96
+#SYMVER cfg80211_nan_match 0xa83aa552
+#SYMVER cfg80211_nan_func_terminated 0xfa96eddd
+#SYMVER __cfg80211_alloc_reply_skb 0x714094a0
+#SYMVER cfg80211_vendor_cmd_reply 0x18c39824
+#SYMVER cfg80211_vendor_cmd_get_sender 0xa232c56f
+#SYMVER cfg80211_rx_unprot_mlme_mgmt 0xbbad0a3c
+#SYMVER cfg80211_links_removed 0xea3e4d01
+#SYMVER cfg80211_notify_new_peer_candidate 0x487454dd
+#SYMVER cfg80211_assoc_comeback 0x31a263e4
+#SYMVER cfg80211_ready_on_channel 0x266bc3ac
+#SYMVER cfg80211_remain_on_channel_expired 0x110ba1ae
+#SYMVER cfg80211_tx_mgmt_expired 0x730496c2
+#SYMVER cfg80211_new_sta 0x2da597dd
+#SYMVER cfg80211_del_sta_sinfo 0xe757efcb
+#SYMVER cfg80211_conn_failed 0x6e91a91f
+#SYMVER cfg80211_rx_spurious_frame 0x313ae6ba
+#SYMVER cfg80211_rx_unexpected_4addr_frame 0xf16f9bf7
+#SYMVER cfg80211_control_port_tx_status 0x9405cb09
+#SYMVER cfg80211_mgmt_tx_status_ext 0x81dfab4a
+#SYMVER cfg80211_rx_control_port 0xfbf3e28d
+#SYMVER cfg80211_cqm_rssi_notify 0xd968a4f8
+#SYMVER cfg80211_cqm_txe_notify 0x024d8949
+#SYMVER cfg80211_cqm_pktloss_notify 0xfe60fb16
+#SYMVER cfg80211_cqm_beacon_loss_notify 0x59abe073
+#SYMVER cfg80211_gtk_rekey_notify 0xb55bd612
+#SYMVER cfg80211_pmksa_candidate_notify 0x579e6180
+#SYMVER cfg80211_ch_switch_notify 0xd46650d0
+#SYMVER cfg80211_ch_switch_started_notify 0x778db452
+#SYMVER cfg80211_bss_color_notify 0x0cfd010b
+#SYMVER cfg80211_sta_opmode_change_notify 0x43850aa2
+#SYMVER cfg80211_probe_status 0x4d4b1af5
+#SYMVER cfg80211_report_obss_beacon_khz 0x980e5b62
+#SYMVER cfg80211_report_wowlan_wakeup 0x0d739989
+#SYMVER cfg80211_tdls_oper_request 0x437c75ef
+#SYMVER cfg80211_ft_event 0xdcd13ce8
+#SYMVER cfg80211_crit_proto_stopped 0x9032eb15
+#SYMVER cfg80211_external_auth_request 0x87be70e2
+#SYMVER cfg80211_update_owe_info_event 0x357f7e20
+#SYMVER cfg80211_schedule_channels_check 0x5e273983

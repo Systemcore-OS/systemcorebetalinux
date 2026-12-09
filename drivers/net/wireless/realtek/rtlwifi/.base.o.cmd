@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/realtek/rtlwifi/base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtlwifi/.base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"base"' -DKBUILD_MODNAME='"rtlwifi"' -D__KBUILD_MODNAME=kmod_rtlwifi -c -o drivers/net/wireless/realtek/rtlwifi/base.o drivers/net/wireless/realtek/rtlwifi/base.c  
+savedcmd_drivers/net/wireless/realtek/rtlwifi/base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtlwifi/.base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"base"' -DKBUILD_MODNAME='"rtlwifi"' -D__KBUILD_MODNAME=kmod_rtlwifi -c -o drivers/net/wireless/realtek/rtlwifi/base.o drivers/net/wireless/realtek/rtlwifi/base.c  
 
 source_drivers/net/wireless/realtek/rtlwifi/base.o := drivers/net/wireless/realtek/rtlwifi/base.c
 
@@ -271,6 +271,7 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -410,7 +411,6 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -540,6 +540,7 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -745,6 +746,8 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -780,7 +783,6 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -815,8 +817,6 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -912,6 +912,7 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1131,7 +1132,6 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1358,7 +1358,6 @@ deps_drivers/net/wireless/realtek/rtlwifi/base.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1678,26 +1677,26 @@ drivers/net/wireless/realtek/rtlwifi/base.o: $(deps_drivers/net/wireless/realtek
 
 $(deps_drivers/net/wireless/realtek/rtlwifi/base.o):
 #SYMVER rtl_tid_to_ac 0x97e05663
-#SYMVER rtl_deinit_deferred_work 0x88f91fbe
-#SYMVER rtl_init_rfkill 0x95246079
-#SYMVER rtl_deinit_rfkill 0x99673f46
-#SYMVER rtl_init_core 0x45aa4f94
-#SYMVER rtl_deinit_core 0xdb2d426c
-#SYMVER rtl_init_rx_config 0x2d5f0032
-#SYMVER rtl_mrate_idx_to_arfr_id 0xc18f88f4
-#SYMVER rtlwifi_rate_mapping 0xa7114fdf
-#SYMVER rtl_get_tcb_desc 0xf971efb3
-#SYMVER rtl_tx_mgmt_proc 0x60ab1611
-#SYMVER rtl_action_proc 0x39f94867
-#SYMVER rtl_is_special_data 0x8edac45e
-#SYMVER rtl_tx_ackqueue 0x284eb6cf
-#SYMVER rtl_set_tx_report 0x012d7a01
-#SYMVER rtl_tx_report_handler 0xe6667abf
-#SYMVER rtl_get_hal_edca_param 0x664b2c9a
-#SYMVER rtl_rx_ampdu_apply 0x936318d1
-#SYMVER rtl_beacon_statistic 0xa086a58e
-#SYMVER rtl_collect_scan_list 0xbb0ba527
-#SYMVER rtl_c2hcmd_enqueue 0xba0399f3
-#SYMVER rtl_send_smps_action 0x3837ae90
-#SYMVER rtl_phy_scan_operation_backup 0x85f2e427
-#SYMVER rtl_recognize_peer 0x37eb9dda
+#SYMVER rtl_deinit_deferred_work 0x3874b147
+#SYMVER rtl_init_rfkill 0x9075046d
+#SYMVER rtl_deinit_rfkill 0x366ac41e
+#SYMVER rtl_init_core 0xeb1d63b2
+#SYMVER rtl_deinit_core 0xc872eb66
+#SYMVER rtl_init_rx_config 0x5b033529
+#SYMVER rtl_mrate_idx_to_arfr_id 0x8519dc49
+#SYMVER rtlwifi_rate_mapping 0xcdd95715
+#SYMVER rtl_get_tcb_desc 0x4b0fb351
+#SYMVER rtl_tx_mgmt_proc 0xfb5abf97
+#SYMVER rtl_action_proc 0xe2c2cf33
+#SYMVER rtl_is_special_data 0x61f959c3
+#SYMVER rtl_tx_ackqueue 0xff70f96a
+#SYMVER rtl_set_tx_report 0x67ebdcbd
+#SYMVER rtl_tx_report_handler 0x36da5a4b
+#SYMVER rtl_get_hal_edca_param 0x6829a179
+#SYMVER rtl_rx_ampdu_apply 0x3d261211
+#SYMVER rtl_beacon_statistic 0x65aac2e1
+#SYMVER rtl_collect_scan_list 0x0eb8f4e7
+#SYMVER rtl_c2hcmd_enqueue 0x8bdf5d45
+#SYMVER rtl_send_smps_action 0xe0db345b
+#SYMVER rtl_phy_scan_operation_backup 0xac051abe
+#SYMVER rtl_recognize_peer 0x7f9e5a51

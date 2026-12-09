@@ -1,4 +1,4 @@
-savedcmd_drivers/media/v4l2-core/v4l2-dev.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-dev.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_dev"' -DKBUILD_MODNAME='"videodev"' -D__KBUILD_MODNAME=kmod_videodev -c -o drivers/media/v4l2-core/v4l2-dev.o drivers/media/v4l2-core/v4l2-dev.c  
+savedcmd_drivers/media/v4l2-core/v4l2-dev.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-dev.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_dev"' -DKBUILD_MODNAME='"videodev"' -D__KBUILD_MODNAME=kmod_videodev -c -o drivers/media/v4l2-core/v4l2-dev.o drivers/media/v4l2-core/v4l2-dev.c  
 
 source_drivers/media/v4l2-core/v4l2-dev.o := drivers/media/v4l2-core/v4l2-dev.c
 
@@ -184,6 +184,7 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -193,7 +194,6 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -658,6 +658,7 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -878,6 +879,7 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1044,7 +1046,6 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1470,21 +1471,21 @@ deps_drivers/media/v4l2-core/v4l2-dev.o := \
 drivers/media/v4l2-core/v4l2-dev.o: $(deps_drivers/media/v4l2-core/v4l2-dev.o)
 
 $(deps_drivers/media/v4l2-core/v4l2-dev.o):
-#SYMVER video_device_alloc 0x5cb15d7e
-#SYMVER video_device_release 0x2d969e9e
-#SYMVER video_device_release_empty 0x6bced5aa
-#SYMVER video_devdata 0xb70e99d3
+#SYMVER video_device_alloc 0xfbdeb70e
+#SYMVER video_device_release 0x30c44111
+#SYMVER video_device_release_empty 0x30f20aa8
+#SYMVER video_devdata 0x9991ceb1
 #SYMVER v4l2_prio_init 0xb77b0159
 #SYMVER v4l2_prio_change 0x3bdd0f94
 #SYMVER v4l2_prio_open 0x2342f1ae
 #SYMVER v4l2_prio_close 0xcda04a5b
 #SYMVER v4l2_prio_max 0x8106095a
 #SYMVER v4l2_prio_check 0x16244fe5
-#SYMVER __video_register_device 0xf7cba464
-#SYMVER video_unregister_device 0xc7479369
-#SYMVER video_device_pipeline_start 0xdd047f71
-#SYMVER __video_device_pipeline_start 0x085913a8
-#SYMVER video_device_pipeline_stop 0xa99d0fcd
-#SYMVER __video_device_pipeline_stop 0xb06811fc
-#SYMVER video_device_pipeline_alloc_start 0xe76ae978
-#SYMVER video_device_pipeline 0xab380c06
+#SYMVER __video_register_device 0x669517b2
+#SYMVER video_unregister_device 0xf64b7ee2
+#SYMVER video_device_pipeline_start 0x8eec64c5
+#SYMVER __video_device_pipeline_start 0x87434ac6
+#SYMVER video_device_pipeline_stop 0xd6065778
+#SYMVER __video_device_pipeline_stop 0x06a2392f
+#SYMVER video_device_pipeline_alloc_start 0x33095e50
+#SYMVER video_device_pipeline 0x92578a5d

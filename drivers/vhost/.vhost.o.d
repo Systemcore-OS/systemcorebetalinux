@@ -32,8 +32,8 @@ vhost.o: drivers/vhost/vhost.c include/linux/compiler-version.h \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -207,33 +207,33 @@ vhost.o: drivers/vhost/vhost.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/pgalloc_tag.h include/linux/mmap_lock.h \
- include/linux/tracepoint-defs.h include/linux/range.h \
- include/linux/percpu-refcount.h include/linux/bit_spinlock.h \
- include/linux/shrinker.h include/linux/page_ext.h \
- include/linux/stacktrace.h include/linux/page_ref.h \
- include/linux/pgtable.h arch/arm64/include/asm/pgtable.h \
- arch/arm64/include/asm/proc-fns.h arch/arm64/include/asm/mte.h \
- arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
- include/linux/memremap.h include/linux/ioport.h include/linux/slab.h \
- include/linux/hash.h include/linux/huge_mm.h \
- include/linux/sched/coredump.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/pgalloc_tag.h \
+ include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
+ include/linux/range.h include/linux/percpu-refcount.h \
+ include/linux/bit_spinlock.h include/linux/shrinker.h \
+ include/linux/page_ext.h include/linux/stacktrace.h \
+ include/linux/page_ref.h include/linux/pgtable.h \
+ arch/arm64/include/asm/pgtable.h arch/arm64/include/asm/proc-fns.h \
+ arch/arm64/include/asm/mte.h arch/arm64/include/asm/tlbflush.h \
+ include/linux/mmu_notifier.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/asm-generic/pgtable_uffd.h include/linux/memremap.h \
+ include/linux/ioport.h include/linux/slab.h include/linux/hash.h \
+ include/linux/huge_mm.h include/linux/sched/coredump.h \
+ include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
- include/linux/xarray.h include/linux/kconfig.h include/linux/sched/mm.h \
- include/linux/sync_core.h include/linux/radix-tree.h include/linux/pid.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/xarray.h include/linux/kconfig.h \
+ include/linux/sched/mm.h include/linux/sync_core.h \
+ include/linux/radix-tree.h include/linux/pid.h \
  include/linux/capability.h include/uapi/linux/capability.h \
  include/linux/semaphore.h include/linux/migrate_mode.h \
  include/linux/percpu-rwsem.h include/linux/rcuwait.h \

@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_vblank.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_vblank.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_vblank"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_vblank.o drivers/gpu/drm/drm_vblank.c  
+savedcmd_drivers/gpu/drm/drm_vblank.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_vblank.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_vblank"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_vblank.o drivers/gpu/drm/drm_vblank.c  
 
 source_drivers/gpu/drm/drm_vblank.o := drivers/gpu/drm/drm_vblank.c
 
@@ -274,6 +274,7 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -409,7 +410,6 @@ deps_drivers/gpu/drm/drm_vblank.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -539,6 +539,7 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -750,6 +751,8 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -910,8 +913,6 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -974,6 +975,7 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1185,7 +1187,6 @@ deps_drivers/gpu/drm/drm_vblank.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1308,28 +1309,28 @@ deps_drivers/gpu/drm/drm_vblank.o := \
 drivers/gpu/drm/drm_vblank.o: $(deps_drivers/gpu/drm/drm_vblank.o)
 
 $(deps_drivers/gpu/drm/drm_vblank.o):
-#SYMVER drm_crtc_vblank_crtc 0xc7374fdb
-#SYMVER drm_crtc_accurate_vblank_count 0xf9b87dd1
-#SYMVER drm_vblank_init 0xd4cdcfb9
-#SYMVER drm_dev_has_vblank 0x8c66fb78
-#SYMVER drm_crtc_vblank_waitqueue 0x643c1ab7
-#SYMVER drm_calc_timestamping_constants 0xe89bac33
-#SYMVER drm_crtc_vblank_helper_get_vblank_timestamp_internal 0xdcca4abd
-#SYMVER drm_crtc_vblank_helper_get_vblank_timestamp 0xe55c0c29
-#SYMVER drm_crtc_vblank_count 0x7e9bd264
-#SYMVER drm_crtc_vblank_count_and_time 0xf36fcd35
-#SYMVER drm_crtc_next_vblank_start 0x1613a7d9
-#SYMVER drm_crtc_arm_vblank_event 0x9da147fd
-#SYMVER drm_crtc_send_vblank_event 0x150faf45
-#SYMVER drm_crtc_vblank_get 0xc7daab00
-#SYMVER drm_crtc_vblank_put 0x0b1148eb
-#SYMVER drm_wait_one_vblank 0x7fcb3059
-#SYMVER drm_crtc_wait_one_vblank 0x5549fcec
-#SYMVER drm_crtc_vblank_off 0x7db4ae6d
-#SYMVER drm_crtc_vblank_reset 0xc22322b8
-#SYMVER drm_crtc_set_max_vblank_count 0x2363d489
-#SYMVER drm_crtc_vblank_on_config 0xd8aa39d5
-#SYMVER drm_crtc_vblank_on 0xb9ec80af
-#SYMVER drm_crtc_vblank_restore 0x53537ea7
-#SYMVER drm_handle_vblank 0x4ea42e51
-#SYMVER drm_crtc_handle_vblank 0xf41685fd
+#SYMVER drm_crtc_vblank_crtc 0x4e186df4
+#SYMVER drm_crtc_accurate_vblank_count 0x9b65a1fc
+#SYMVER drm_vblank_init 0xa38eddd3
+#SYMVER drm_dev_has_vblank 0x35f49f17
+#SYMVER drm_crtc_vblank_waitqueue 0xe4064b9c
+#SYMVER drm_calc_timestamping_constants 0xc7ace084
+#SYMVER drm_crtc_vblank_helper_get_vblank_timestamp_internal 0xd787bd14
+#SYMVER drm_crtc_vblank_helper_get_vblank_timestamp 0xd9b7c94e
+#SYMVER drm_crtc_vblank_count 0x90708ecb
+#SYMVER drm_crtc_vblank_count_and_time 0x0ee97648
+#SYMVER drm_crtc_next_vblank_start 0xa10657b1
+#SYMVER drm_crtc_arm_vblank_event 0x5b0cf444
+#SYMVER drm_crtc_send_vblank_event 0xfdaff433
+#SYMVER drm_crtc_vblank_get 0x1c841403
+#SYMVER drm_crtc_vblank_put 0x24160221
+#SYMVER drm_wait_one_vblank 0xc0545bc0
+#SYMVER drm_crtc_wait_one_vblank 0x3229384c
+#SYMVER drm_crtc_vblank_off 0x04dc39ff
+#SYMVER drm_crtc_vblank_reset 0x716eaec7
+#SYMVER drm_crtc_set_max_vblank_count 0x74a09a86
+#SYMVER drm_crtc_vblank_on_config 0x8e485757
+#SYMVER drm_crtc_vblank_on 0x3ba6e202
+#SYMVER drm_crtc_vblank_restore 0x9ee1d15a
+#SYMVER drm_handle_vblank 0xd304ebe0
+#SYMVER drm_crtc_handle_vblank 0xa7cb6a3c

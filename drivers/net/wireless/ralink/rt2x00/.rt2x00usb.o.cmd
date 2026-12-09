@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ralink/rt2x00/.rt2x00usb.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"rt2x00usb"' -DKBUILD_MODNAME='"rt2x00usb"' -D__KBUILD_MODNAME=kmod_rt2x00usb -c -o drivers/net/wireless/ralink/rt2x00/rt2x00usb.o drivers/net/wireless/ralink/rt2x00/rt2x00usb.c  
+savedcmd_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ralink/rt2x00/.rt2x00usb.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"rt2x00usb"' -DKBUILD_MODNAME='"rt2x00usb"' -D__KBUILD_MODNAME=kmod_rt2x00usb -c -o drivers/net/wireless/ralink/rt2x00/rt2x00usb.o drivers/net/wireless/ralink/rt2x00/rt2x00usb.c  
 
 source_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := drivers/net/wireless/ralink/rt2x00/rt2x00usb.c
 
@@ -265,6 +265,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -318,7 +319,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1134,7 +1136,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1224,7 +1225,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1387,7 +1387,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1620,19 +1619,19 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o := \
 drivers/net/wireless/ralink/rt2x00/rt2x00usb.o: $(deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o)
 
 $(deps_drivers/net/wireless/ralink/rt2x00/rt2x00usb.o):
-#SYMVER rt2x00usb_vendor_request 0x1debafc6
-#SYMVER rt2x00usb_vendor_req_buff_lock 0xb78cbb2e
-#SYMVER rt2x00usb_vendor_request_buff 0x3bc57b62
-#SYMVER rt2x00usb_regbusy_read 0x49c80951
-#SYMVER rt2x00usb_register_read_async 0xf27e632c
-#SYMVER rt2x00usb_kick_queue 0x37ec2321
-#SYMVER rt2x00usb_flush_queue 0x553bab09
-#SYMVER rt2x00usb_watchdog 0xd1f3eddb
-#SYMVER rt2x00usb_disable_radio 0x70717b68
-#SYMVER rt2x00usb_clear_entry 0x042ddef4
-#SYMVER rt2x00usb_initialize 0xde5fca4d
-#SYMVER rt2x00usb_uninitialize 0xf1b93190
-#SYMVER rt2x00usb_probe 0x77166bbf
-#SYMVER rt2x00usb_disconnect 0x605d3ac5
-#SYMVER rt2x00usb_suspend 0x22202a53
-#SYMVER rt2x00usb_resume 0x248d6792
+#SYMVER rt2x00usb_vendor_request 0x2e227aba
+#SYMVER rt2x00usb_vendor_req_buff_lock 0xa5cad910
+#SYMVER rt2x00usb_vendor_request_buff 0x82c7d3b7
+#SYMVER rt2x00usb_regbusy_read 0xcf6fc533
+#SYMVER rt2x00usb_register_read_async 0x3441d390
+#SYMVER rt2x00usb_kick_queue 0x0095f0a5
+#SYMVER rt2x00usb_flush_queue 0xcac280ed
+#SYMVER rt2x00usb_watchdog 0xb55e0581
+#SYMVER rt2x00usb_disable_radio 0x13d6d17f
+#SYMVER rt2x00usb_clear_entry 0xb3f331f3
+#SYMVER rt2x00usb_initialize 0x76de88a2
+#SYMVER rt2x00usb_uninitialize 0xa01e3ff2
+#SYMVER rt2x00usb_probe 0xc99eb64c
+#SYMVER rt2x00usb_disconnect 0x6353ac6e
+#SYMVER rt2x00usb_suspend 0x1036da63
+#SYMVER rt2x00usb_resume 0x1c9cff23

@@ -36,7 +36,7 @@ f_mass_storage.o: drivers/usb/gadget/function/f_mass_storage.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -337,5 +337,5 @@ f_mass_storage.o: drivers/usb/gadget/function/f_mass_storage.c \
  drivers/usb/gadget/configfs.h \
  drivers/usb/gadget/function/storage_common.h include/linux/usb/storage.h \
  include/scsi/scsi.h include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- drivers/usb/gadget/function/f_mass_storage.h
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h drivers/usb/gadget/function/f_mass_storage.h

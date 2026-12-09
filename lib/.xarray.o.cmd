@@ -1,4 +1,4 @@
-savedcmd_lib/xarray.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.xarray.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/xarray"' -DKBUILD_BASENAME='"xarray"' -DKBUILD_MODNAME='"xarray"' -D__KBUILD_MODNAME=kmod_xarray -c -o lib/xarray.o lib/xarray.c  
+savedcmd_lib/xarray.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.xarray.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/xarray"' -DKBUILD_BASENAME='"xarray"' -DKBUILD_MODNAME='"xarray"' -D__KBUILD_MODNAME=kmod_xarray -c -o lib/xarray.o lib/xarray.c  
 
 source_lib/xarray.o := lib/xarray.c
 
@@ -516,6 +516,7 @@ deps_lib/xarray.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -643,7 +644,6 @@ deps_lib/xarray.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -697,6 +697,7 @@ deps_lib/xarray.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -748,6 +749,8 @@ deps_lib/xarray.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -785,41 +788,41 @@ deps_lib/xarray.o := \
 lib/xarray.o: $(deps_lib/xarray.o)
 
 $(deps_lib/xarray.o):
-#SYMVER xas_load 0x42e6b8b4
-#SYMVER xas_nomem 0x3764b224
-#SYMVER xas_create_range 0x368cfca2
-#SYMVER xas_store 0xe1dffec2
-#SYMVER xas_get_mark 0xc9bb649f
-#SYMVER xas_set_mark 0x6e9fbd52
-#SYMVER xas_clear_mark 0xcfa110e2
-#SYMVER xas_init_marks 0x7d633d8f
-#SYMVER xas_split_alloc 0x4d7fcf36
-#SYMVER xas_split 0xfbd5c9fa
-#SYMVER xas_pause 0xd275fa58
-#SYMVER __xas_prev 0xe7296349
-#SYMVER __xas_next 0x9776a656
-#SYMVER xas_find 0xf68dcb14
-#SYMVER xas_find_marked 0x0778818d
-#SYMVER xas_find_conflict 0x3feb6fcf
-#SYMVER xa_load 0x124a8091
-#SYMVER __xa_erase 0xff681208
-#SYMVER xa_erase 0x081e5544
-#SYMVER __xa_store 0xab9a0a1f
-#SYMVER xa_store 0x9834f10c
-#SYMVER __xa_cmpxchg 0xbf37f364
-#SYMVER __xa_insert 0x5f11ec3f
-#SYMVER xa_store_range 0xadec3e4f
-#SYMVER xas_get_order 0x7796112f
-#SYMVER xa_get_order 0xcb4765da
-#SYMVER __xa_alloc 0xc79de57f
-#SYMVER __xa_alloc_cyclic 0x392c68ae
-#SYMVER __xa_set_mark 0x41ab6dd4
-#SYMVER __xa_clear_mark 0xed7c0180
-#SYMVER xa_get_mark 0xadc9ac7c
-#SYMVER xa_set_mark 0x7ac00c58
-#SYMVER xa_clear_mark 0x40ffbc62
-#SYMVER xa_find 0x1736ed0a
-#SYMVER xa_find_after 0xe65a47da
-#SYMVER xa_extract 0x16261a5c
-#SYMVER xa_delete_node 0x9f7caacf
-#SYMVER xa_destroy 0xddf98d93
+#SYMVER xas_load 0x214434bb
+#SYMVER xas_nomem 0x06eb41be
+#SYMVER xas_create_range 0x98c0c511
+#SYMVER xas_store 0x95f1d837
+#SYMVER xas_get_mark 0x0b9fbe92
+#SYMVER xas_set_mark 0x9563b460
+#SYMVER xas_clear_mark 0x822abe58
+#SYMVER xas_init_marks 0x0cce957c
+#SYMVER xas_split_alloc 0x96f266e1
+#SYMVER xas_split 0xfac82404
+#SYMVER xas_pause 0xdd82579a
+#SYMVER __xas_prev 0x26feee2e
+#SYMVER __xas_next 0x87b3c77c
+#SYMVER xas_find 0xe8906638
+#SYMVER xas_find_marked 0xb96377fb
+#SYMVER xas_find_conflict 0xd319de1e
+#SYMVER xa_load 0x028cf277
+#SYMVER __xa_erase 0xfee1e8be
+#SYMVER xa_erase 0x3b3f727a
+#SYMVER __xa_store 0xefe3032e
+#SYMVER xa_store 0x5e4c9939
+#SYMVER __xa_cmpxchg 0x2573c337
+#SYMVER __xa_insert 0x1c960686
+#SYMVER xa_store_range 0x34090286
+#SYMVER xas_get_order 0x1f881962
+#SYMVER xa_get_order 0xe0dc8a1e
+#SYMVER __xa_alloc 0xf7ceb313
+#SYMVER __xa_alloc_cyclic 0x77f7e106
+#SYMVER __xa_set_mark 0x04670a8f
+#SYMVER __xa_clear_mark 0x7a7751b7
+#SYMVER xa_get_mark 0x4a4331aa
+#SYMVER xa_set_mark 0x18f7a464
+#SYMVER xa_clear_mark 0xf693e9ef
+#SYMVER xa_find 0x69e8911e
+#SYMVER xa_find_after 0xe2643588
+#SYMVER xa_extract 0xb7f0e294
+#SYMVER xa_delete_node 0x643921d9
+#SYMVER xa_destroy 0x28872e69

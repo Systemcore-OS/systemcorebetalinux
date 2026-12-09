@@ -1,4 +1,4 @@
-savedcmd_drivers/ata/libata-sff.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libata-sff.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"libata_sff"' -DKBUILD_MODNAME='"libata"' -D__KBUILD_MODNAME=kmod_libata -c -o drivers/ata/libata-sff.o drivers/ata/libata-sff.c  
+savedcmd_drivers/ata/libata-sff.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libata-sff.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"libata_sff"' -DKBUILD_MODNAME='"libata"' -D__KBUILD_MODNAME=kmod_libata -c -o drivers/ata/libata-sff.o drivers/ata/libata-sff.c  
 
 source_drivers/ata/libata-sff.o := drivers/ata/libata-sff.c
 
@@ -509,6 +509,7 @@ deps_drivers/ata/libata-sff.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -637,7 +638,6 @@ deps_drivers/ata/libata-sff.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -691,6 +691,7 @@ deps_drivers/ata/libata-sff.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -743,6 +744,8 @@ deps_drivers/ata/libata-sff.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -925,8 +928,6 @@ deps_drivers/ata/libata-sff.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -989,6 +990,7 @@ deps_drivers/ata/libata-sff.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1178,7 +1180,6 @@ deps_drivers/ata/libata-sff.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1327,6 +1328,9 @@ deps_drivers/ata/libata-sff.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/linux/acpi.h \
     $(wildcard include/config/ACPI_TABLE_LIB) \
@@ -1410,59 +1414,59 @@ deps_drivers/ata/libata-sff.o := \
 drivers/ata/libata-sff.o: $(deps_drivers/ata/libata-sff.o)
 
 $(deps_drivers/ata/libata-sff.o):
-#SYMVER ata_sff_port_ops 0x5f3827c6
-#SYMVER ata_sff_check_status 0xfb34f1a5
-#SYMVER ata_sff_pause 0x8ec07230
-#SYMVER ata_sff_dma_pause 0x2ad535d9
-#SYMVER ata_sff_wait_ready 0x85bc28fe
-#SYMVER ata_sff_dev_select 0x763c49dd
-#SYMVER ata_sff_irq_on 0x5a638d2e
-#SYMVER ata_sff_tf_load 0x757fbb5d
-#SYMVER ata_sff_tf_read 0xae18c064
-#SYMVER ata_sff_exec_command 0x882b06a8
-#SYMVER ata_sff_data_xfer 0x9b6f3ba3
-#SYMVER ata_sff_data_xfer32 0x2fa000c1
-#SYMVER ata_sff_hsm_move 0x39e4314f
+#SYMVER ata_sff_port_ops 0x86a4099a
+#SYMVER ata_sff_check_status 0xc31a217f
+#SYMVER ata_sff_pause 0x3d1e63cb
+#SYMVER ata_sff_dma_pause 0x56a3ace5
+#SYMVER ata_sff_wait_ready 0x846ac156
+#SYMVER ata_sff_dev_select 0xbaa9b184
+#SYMVER ata_sff_irq_on 0x8c8dabc7
+#SYMVER ata_sff_tf_load 0x92d3ae9f
+#SYMVER ata_sff_tf_read 0x299c0a2a
+#SYMVER ata_sff_exec_command 0xbf9e36dc
+#SYMVER ata_sff_data_xfer 0xfc13e1ec
+#SYMVER ata_sff_data_xfer32 0x610e7c0f
+#SYMVER ata_sff_hsm_move 0xb6afec1e
 #SYMVER ata_sff_queue_work 0xa6b06f65
 #SYMVER ata_sff_queue_delayed_work 0x4e17c613
-#SYMVER ata_sff_queue_pio_task 0x316918d3
-#SYMVER ata_sff_qc_issue 0xb0e849cb
-#SYMVER ata_sff_qc_fill_rtf 0x1663c622
-#SYMVER ata_sff_port_intr 0x608d008d
+#SYMVER ata_sff_queue_pio_task 0xaf53eb7b
+#SYMVER ata_sff_qc_issue 0x7fc520e5
+#SYMVER ata_sff_qc_fill_rtf 0x437dabe7
+#SYMVER ata_sff_port_intr 0x45fbb8b0
 #SYMVER ata_sff_interrupt 0x3a4f6a32
-#SYMVER ata_sff_lost_interrupt 0xbe9cd230
-#SYMVER ata_sff_freeze 0x6d8cf6f7
-#SYMVER ata_sff_thaw 0x22a3b2a3
-#SYMVER ata_sff_prereset 0x90514e4e
-#SYMVER ata_sff_dev_classify 0xd1405900
-#SYMVER ata_sff_wait_after_reset 0x92c078c7
-#SYMVER ata_sff_softreset 0x547179de
-#SYMVER sata_sff_hardreset 0x2a1e2820
-#SYMVER ata_sff_postreset 0x112824ea
-#SYMVER ata_sff_drain_fifo 0x84019067
-#SYMVER ata_sff_error_handler 0x76cc2610
+#SYMVER ata_sff_lost_interrupt 0xfc75d670
+#SYMVER ata_sff_freeze 0x759f8845
+#SYMVER ata_sff_thaw 0x78ad74f1
+#SYMVER ata_sff_prereset 0x57b83db8
+#SYMVER ata_sff_dev_classify 0x4f7ab4e3
+#SYMVER ata_sff_wait_after_reset 0xafd4b1d8
+#SYMVER ata_sff_softreset 0x60cffa72
+#SYMVER sata_sff_hardreset 0xd2d8cf6e
+#SYMVER ata_sff_postreset 0x1a809211
+#SYMVER ata_sff_drain_fifo 0x87ba04fc
+#SYMVER ata_sff_error_handler 0x8a77d2e4
 #SYMVER ata_sff_std_ports 0x73a48b4a
-#SYMVER ata_pci_sff_init_host 0x37eb778f
-#SYMVER ata_pci_sff_prepare_host 0x125f6ed1
-#SYMVER ata_pci_sff_activate_host 0xe1d416c5
-#SYMVER ata_pci_sff_init_one 0x7f02bb47
-#SYMVER ata_bmdma_port_ops 0x96d5a88d
-#SYMVER ata_bmdma32_port_ops 0x1eb49129
-#SYMVER ata_bmdma_qc_prep 0x2b1ce730
-#SYMVER ata_bmdma_dumb_qc_prep 0x2be9654f
-#SYMVER ata_bmdma_qc_issue 0x408d0b5d
-#SYMVER ata_bmdma_port_intr 0x22d439d1
+#SYMVER ata_pci_sff_init_host 0xdfb8a0c9
+#SYMVER ata_pci_sff_prepare_host 0x3f04fdda
+#SYMVER ata_pci_sff_activate_host 0x57ea29f7
+#SYMVER ata_pci_sff_init_one 0x30ad68c7
+#SYMVER ata_bmdma_port_ops 0x5c0d6e86
+#SYMVER ata_bmdma32_port_ops 0x8f47e5bf
+#SYMVER ata_bmdma_qc_prep 0x42387b5a
+#SYMVER ata_bmdma_dumb_qc_prep 0x6546d8c4
+#SYMVER ata_bmdma_qc_issue 0x42f428e7
+#SYMVER ata_bmdma_port_intr 0x5e8e89fa
 #SYMVER ata_bmdma_interrupt 0xe818b32b
-#SYMVER ata_bmdma_error_handler 0x124366a8
-#SYMVER ata_bmdma_post_internal_cmd 0xef07a882
-#SYMVER ata_bmdma_irq_clear 0x483a94d1
-#SYMVER ata_bmdma_setup 0xea997599
-#SYMVER ata_bmdma_start 0x3502a5cf
-#SYMVER ata_bmdma_stop 0xf48affe1
-#SYMVER ata_bmdma_status 0xde8c84ee
-#SYMVER ata_bmdma_port_start 0xca92a868
-#SYMVER ata_bmdma_port_start32 0xed70da89
-#SYMVER ata_pci_bmdma_clear_simplex 0xa2a72297
-#SYMVER ata_pci_bmdma_init 0x96ef26e1
-#SYMVER ata_pci_bmdma_prepare_host 0x4039fb95
-#SYMVER ata_pci_bmdma_init_one 0x426fdcbe
+#SYMVER ata_bmdma_error_handler 0xfd2598d0
+#SYMVER ata_bmdma_post_internal_cmd 0xc6ed85a5
+#SYMVER ata_bmdma_irq_clear 0x94404901
+#SYMVER ata_bmdma_setup 0xe6415ecb
+#SYMVER ata_bmdma_start 0x49902a4d
+#SYMVER ata_bmdma_stop 0x96221a25
+#SYMVER ata_bmdma_status 0x39b549f1
+#SYMVER ata_bmdma_port_start 0x881b52d9
+#SYMVER ata_bmdma_port_start32 0x26088663
+#SYMVER ata_pci_bmdma_clear_simplex 0x5e1c08f7
+#SYMVER ata_pci_bmdma_init 0x8266d7e8
+#SYMVER ata_pci_bmdma_prepare_host 0xbdd39839
+#SYMVER ata_pci_bmdma_init_one 0x8b687848

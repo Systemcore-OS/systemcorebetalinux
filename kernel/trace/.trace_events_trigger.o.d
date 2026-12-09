@@ -76,8 +76,8 @@ trace_events_trigger.o: kernel/trace/trace_events_trigger.c \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \
@@ -358,8 +358,9 @@ trace_events_trigger.o: kernel/trace/trace_events_trigger.c \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h \
  include/uapi/linux/hw_breakpoint.h include/linux/trace_seq.h \
  include/linux/seq_buf.h include/linux/trace_events.h \
  include/linux/glob.h kernel/trace/pid_list.h \

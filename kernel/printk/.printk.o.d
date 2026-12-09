@@ -3,7 +3,7 @@ printk.o: kernel/printk/printk.c include/linux/compiler-version.h \
  include/linux/compiler_types.h include/linux/compiler-context-analysis.h \
  include/linux/compiler_attributes.h include/linux/compiler-gcc.h \
  arch/arm64/include/asm/compiler.h include/linux/panic.h \
- include/linux/types.h include/uapi/linux/types.h \
+ include/linux/stdarg.h include/linux/types.h include/uapi/linux/types.h \
  arch/arm64/include/generated/uapi/asm/types.h \
  include/uapi/asm-generic/types.h include/asm-generic/int-ll64.h \
  include/uapi/asm-generic/int-ll64.h \
@@ -13,12 +13,12 @@ printk.o: kernel/printk/printk.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h include/linux/compiler_types.h \
  arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kernel.h \
- include/linux/stdarg.h include/linux/align.h include/linux/const.h \
- include/vdso/const.h include/uapi/linux/const.h \
- include/linux/array_size.h include/linux/compiler.h \
- arch/arm64/include/asm/rwonce.h include/asm-generic/rwonce.h \
- include/linux/kasan-checks.h include/linux/kcsan-checks.h \
- include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
+ include/linux/align.h include/linux/const.h include/vdso/const.h \
+ include/uapi/linux/const.h include/linux/array_size.h \
+ include/linux/compiler.h arch/arm64/include/asm/rwonce.h \
+ include/asm-generic/rwonce.h include/linux/kasan-checks.h \
+ include/linux/kcsan-checks.h include/linux/limits.h \
+ include/uapi/linux/limits.h include/vdso/limits.h \
  include/linux/linkage.h include/linux/stringify.h include/linux/export.h \
  arch/arm64/include/asm/linkage.h include/linux/container_of.h \
  include/linux/build_bug.h include/linux/bitops.h include/linux/bits.h \
@@ -192,7 +192,7 @@ printk.o: kernel/printk/printk.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -215,10 +215,9 @@ printk.o: kernel/printk/printk.c include/linux/compiler-version.h \
  include/linux/sched/coredump.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
- arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \
@@ -283,16 +282,17 @@ printk.o: kernel/printk/printk.c include/linux/compiler-version.h \
  include/linux/tty_port.h include/linux/kfifo.h \
  include/linux/tty_buffer.h include/uapi/linux/tty_flags.h \
  include/uapi/linux/tty.h include/linux/console.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/uapi/linux/vesa.h include/linux/nmi.h \
- arch/arm64/include/asm/irq.h include/asm-generic/irq.h \
- include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
- include/asm-generic/delay.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/file.h \
- include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/kallsyms.h include/linux/bpfptr.h include/linux/btf.h \
- include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/uapi/linux/vesa.h \
+ include/linux/nmi.h arch/arm64/include/asm/irq.h \
+ include/asm-generic/irq.h include/linux/delay.h \
+ arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/kallsyms.h \
+ include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
+ include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/static_call.h \
  include/linux/cpu.h include/linux/node.h include/linux/cpuhotplug.h \
  include/linux/cpuhplock.h include/linux/cpu_smt.h \

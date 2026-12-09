@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.mt76x02_util.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"mt76x02_util"' -DKBUILD_MODNAME='"mt76x02_lib"' -D__KBUILD_MODNAME=kmod_mt76x02_lib -c -o drivers/net/wireless/mediatek/mt76/mt76x02_util.o drivers/net/wireless/mediatek/mt76/mt76x02_util.c  
+savedcmd_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.mt76x02_util.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"mt76x02_util"' -DKBUILD_MODNAME='"mt76x02_lib"' -D__KBUILD_MODNAME=kmod_mt76x02_lib -c -o drivers/net/wireless/mediatek/mt76/mt76x02_util.o drivers/net/wireless/mediatek/mt76/mt76x02_util.c  
 
 source_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := drivers/net/wireless/mediatek/mt76/mt76x02_util.c
 
@@ -212,6 +212,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -271,6 +272,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -278,7 +280,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -319,7 +320,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -588,6 +588,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1031,7 +1033,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1164,7 +1165,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1411,7 +1411,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1646,21 +1645,21 @@ drivers/net/wireless/mediatek/mt76/mt76x02_util.o: $(deps_drivers/net/wireless/m
 
 $(deps_drivers/net/wireless/mediatek/mt76/mt76x02_util.o):
 #SYMVER mt76x02_rates 0x5bd84fd5
-#SYMVER mt76x02_init_device 0xdbca2eed
-#SYMVER mt76x02_configure_filter 0x4ee4504b
-#SYMVER mt76x02_sta_add 0x25b737ac
-#SYMVER mt76x02_sta_remove 0x4f405a09
-#SYMVER mt76x02_add_interface 0x1cfa9781
-#SYMVER mt76x02_remove_interface 0x6e0b7da3
-#SYMVER mt76x02_ampdu_action 0x596318e4
-#SYMVER mt76x02_set_key 0x55a5d9a5
-#SYMVER mt76x02_conf_tx 0x1334ac31
-#SYMVER mt76x02_set_tx_ackto 0x7815297e
-#SYMVER mt76x02_set_coverage_class 0x26965327
-#SYMVER mt76x02_set_rts_threshold 0x1ccac4d0
-#SYMVER mt76x02_sta_rate_tbl_update 0xec646238
-#SYMVER mt76x02_remove_hdr_pad 0xda66962c
-#SYMVER mt76x02_sw_scan_complete 0xeb8b3ef8
-#SYMVER mt76x02_sta_ps 0x12e41d55
-#SYMVER mt76x02_bss_info_changed 0x509fa510
-#SYMVER mt76x02_config_mac_addr_list 0x506c4ede
+#SYMVER mt76x02_init_device 0x9600de2c
+#SYMVER mt76x02_configure_filter 0x8b481c21
+#SYMVER mt76x02_sta_add 0x06975afc
+#SYMVER mt76x02_sta_remove 0x654ad617
+#SYMVER mt76x02_add_interface 0xde75f84d
+#SYMVER mt76x02_remove_interface 0x81c55429
+#SYMVER mt76x02_ampdu_action 0x5468f38c
+#SYMVER mt76x02_set_key 0xd513840f
+#SYMVER mt76x02_conf_tx 0x63e9320a
+#SYMVER mt76x02_set_tx_ackto 0x2d2cf0d9
+#SYMVER mt76x02_set_coverage_class 0x35d01e3b
+#SYMVER mt76x02_set_rts_threshold 0xbddce33b
+#SYMVER mt76x02_sta_rate_tbl_update 0x3107f3c6
+#SYMVER mt76x02_remove_hdr_pad 0x3ed2550e
+#SYMVER mt76x02_sw_scan_complete 0x942f3d98
+#SYMVER mt76x02_sta_ps 0x713332fc
+#SYMVER mt76x02_bss_info_changed 0xecce5d36
+#SYMVER mt76x02_config_mac_addr_list 0xee2b1d8c

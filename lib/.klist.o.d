@@ -26,7 +26,7 @@ klist.o: lib/klist.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
@@ -163,4 +163,34 @@ klist.o: lib/klist.c include/linux/compiler-version.h \
  include/linux/seqlock_types.h include/linux/kcsan.h include/linux/rv.h \
  include/linux/livepatch_sched.h include/linux/uidgid_types.h \
  arch/arm64/include/generated/asm/kmap_size.h \
- include/asm-generic/kmap_size.h include/linux/sched/ext.h
+ include/asm-generic/kmap_size.h include/linux/sched/ext.h \
+ include/linux/sched/task.h include/linux/rcupdate.h \
+ include/linux/context_tracking_irq.h include/linux/rcutree.h \
+ include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
+ include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
+ arch/arm64/include/asm/kernel-pgtable.h \
+ arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mmu.h \
+ arch/arm64/include/asm/mte.h include/linux/page-flags.h \
+ include/linux/mm_types.h include/linux/auxvec.h \
+ include/uapi/linux/auxvec.h arch/arm64/include/uapi/asm/auxvec.h \
+ include/linux/rbtree.h include/linux/maple_tree.h include/linux/rwsem.h \
+ include/linux/completion.h include/linux/swait.h include/linux/wait.h \
+ include/linux/uprobes.h arch/arm64/include/asm/uprobes.h \
+ arch/arm64/include/asm/debug-monitors.h arch/arm64/include/asm/esr.h \
+ arch/arm64/include/asm/probes.h include/linux/page-flags-layout.h \
+ include/generated/bounds.h include/linux/workqueue.h \
+ include/linux/timer.h include/linux/ktime.h include/linux/jiffies.h \
+ include/linux/math64.h include/vdso/math64.h include/linux/time.h \
+ include/linux/time64.h include/vdso/time64.h include/uapi/linux/time.h \
+ include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
+ arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
+ include/linux/percpu.h include/linux/alloc_tag.h include/linux/codetag.h \
+ include/clocksource/arm_arch_timer.h include/linux/timecounter.h \
+ include/asm-generic/timex.h include/vdso/time32.h include/vdso/time.h \
+ include/vdso/jiffies.h include/generated/timeconst.h \
+ include/vdso/ktime.h include/linux/timekeeping.h \
+ include/linux/clocksource_ids.h include/linux/debugobjects.h \
+ include/linux/workqueue_types.h include/linux/seqlock.h \
+ include/linux/mutex.h include/linux/debug_locks.h \
+ include/linux/percpu_counter.h arch/arm64/include/asm/extable.h \
+ include/asm-generic/access_ok.h

@@ -1,4 +1,4 @@
-savedcmd_block/blk-mq.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.blk-mq.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"block/blk-mq"' -DKBUILD_BASENAME='"blk_mq"' -DKBUILD_MODNAME='"blk_mq"' -D__KBUILD_MODNAME=kmod_blk_mq -c -o block/blk-mq.o block/blk-mq.c  
+savedcmd_block/blk-mq.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.blk-mq.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"block/blk-mq"' -DKBUILD_BASENAME='"blk_mq"' -DKBUILD_MODNAME='"blk_mq"' -D__KBUILD_MODNAME=kmod_blk_mq -c -o block/blk-mq.o block/blk-mq.c  
 
 source_block/blk-mq.o := block/blk-mq.c
 
@@ -266,6 +266,7 @@ deps_block/blk-mq.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -319,7 +320,6 @@ deps_block/blk-mq.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -588,6 +588,7 @@ deps_block/blk-mq.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_block/blk-mq.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_block/blk-mq.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_block/blk-mq.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1184,7 +1186,6 @@ deps_block/blk-mq.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1431,6 +1432,7 @@ deps_block/blk-mq.o := \
     $(wildcard include/config/RELAY) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
@@ -1478,61 +1480,61 @@ deps_block/blk-mq.o := \
 block/blk-mq.o: $(deps_block/blk-mq.o)
 
 $(deps_block/blk-mq.o):
-#SYMVER blk_freeze_queue_start 0x137e7322
-#SYMVER blk_mq_freeze_queue_wait 0x2cdb5aef
-#SYMVER blk_mq_freeze_queue_wait_timeout 0x27facd8a
-#SYMVER blk_mq_freeze_queue 0x73cacd71
-#SYMVER blk_mq_unfreeze_queue 0x193efde0
-#SYMVER blk_freeze_queue_start_non_owner 0x2c9be6d9
-#SYMVER blk_mq_unfreeze_queue_non_owner 0x73ab7e3b
-#SYMVER blk_mq_quiesce_queue_nowait 0xa1d6ea1a
-#SYMVER blk_mq_wait_quiesce_done 0xc4f28c35
-#SYMVER blk_mq_quiesce_queue 0x878a2cba
-#SYMVER blk_mq_unquiesce_queue 0x00e87b58
-#SYMVER blk_mq_quiesce_tagset 0x6809c855
-#SYMVER blk_mq_unquiesce_tagset 0xf14e1a0e
-#SYMVER blk_rq_init 0x54ba2316
-#SYMVER blk_mq_alloc_request 0xc16518f1
-#SYMVER blk_mq_alloc_request_hctx 0x40f7bb76
-#SYMVER blk_mq_free_request 0x933880e2
-#SYMVER blk_dump_rq_flags 0x8eea1b76
-#SYMVER blk_update_request 0x78cb9fd7
-#SYMVER __blk_mq_end_request 0xc42bbb49
-#SYMVER blk_mq_end_request 0xf471da2b
-#SYMVER blk_mq_end_request_batch 0xcf61af86
-#SYMVER blk_mq_complete_request_remote 0x13a161c9
-#SYMVER blk_mq_complete_request 0xb778e454
-#SYMVER blk_mq_start_request 0x7a2786be
-#SYMVER blk_execute_rq_nowait 0x784ac304
-#SYMVER blk_rq_is_poll 0x1a456aac
-#SYMVER blk_execute_rq 0x262ddb43
-#SYMVER blk_mq_requeue_request 0x21d66988
-#SYMVER blk_mq_kick_requeue_list 0x54b40f6d
-#SYMVER blk_mq_delay_kick_requeue_list 0x334d5ee4
-#SYMVER blk_mq_queue_inflight 0x6ec6d3fe
-#SYMVER blk_mq_flush_busy_ctxs 0x18ae57f6
-#SYMVER blk_mq_delay_run_hw_queue 0x87a0cfc2
-#SYMVER blk_mq_run_hw_queue 0x7c53458f
-#SYMVER blk_mq_run_hw_queues 0xef501638
-#SYMVER blk_mq_delay_run_hw_queues 0x047557b8
-#SYMVER blk_mq_stop_hw_queue 0x54c1aae5
-#SYMVER blk_mq_stop_hw_queues 0x7ee50d84
-#SYMVER blk_mq_start_hw_queue 0x91fd0620
-#SYMVER blk_mq_start_hw_queues 0x952e0717
-#SYMVER blk_mq_start_stopped_hw_queue 0x4fe14890
-#SYMVER blk_mq_start_stopped_hw_queues 0x626ba9c0
-#SYMVER blk_insert_cloned_request 0x46188d0c
-#SYMVER blk_rq_unprep_clone 0x5a011a27
-#SYMVER blk_rq_prep_clone 0x1990e14e
-#SYMVER blk_steal_bios 0xd800546b
-#SYMVER blk_mq_alloc_queue 0x031cee4e
-#SYMVER blk_mq_destroy_queue 0xb6676c8f
-#SYMVER __blk_mq_alloc_disk 0xa332b24f
-#SYMVER blk_mq_alloc_disk_for_queue 0xe9ce3265
-#SYMVER blk_mq_init_allocated_queue 0xa66381f7
-#SYMVER blk_mq_alloc_tag_set 0xa95b6e20
-#SYMVER blk_mq_alloc_sq_tag_set 0x412a49ad
-#SYMVER blk_mq_free_tag_set 0xfd2ba9ac
-#SYMVER blk_mq_update_nr_hw_queues 0x3bb14f26
-#SYMVER blk_rq_poll 0xc86688d2
-#SYMVER blk_mq_rq_cpu 0x382202f7
+#SYMVER blk_freeze_queue_start 0xcef7d3e0
+#SYMVER blk_mq_freeze_queue_wait 0xbf27fccd
+#SYMVER blk_mq_freeze_queue_wait_timeout 0x7fc52523
+#SYMVER blk_mq_freeze_queue 0xe4913c81
+#SYMVER blk_mq_unfreeze_queue 0xf6cbd191
+#SYMVER blk_freeze_queue_start_non_owner 0x859b6e29
+#SYMVER blk_mq_unfreeze_queue_non_owner 0xfb08050e
+#SYMVER blk_mq_quiesce_queue_nowait 0x402985ab
+#SYMVER blk_mq_wait_quiesce_done 0x91fdfdab
+#SYMVER blk_mq_quiesce_queue 0x0421e992
+#SYMVER blk_mq_unquiesce_queue 0x1984a31b
+#SYMVER blk_mq_quiesce_tagset 0xc462a516
+#SYMVER blk_mq_unquiesce_tagset 0xb82a333f
+#SYMVER blk_rq_init 0x0597914b
+#SYMVER blk_mq_alloc_request 0x7729835c
+#SYMVER blk_mq_alloc_request_hctx 0x26310b87
+#SYMVER blk_mq_free_request 0x6ae569a5
+#SYMVER blk_dump_rq_flags 0x55c89f97
+#SYMVER blk_update_request 0x199600c5
+#SYMVER __blk_mq_end_request 0x2fc03a0d
+#SYMVER blk_mq_end_request 0xd236ad90
+#SYMVER blk_mq_end_request_batch 0x44ebf2c6
+#SYMVER blk_mq_complete_request_remote 0x1f26b947
+#SYMVER blk_mq_complete_request 0x46ad8267
+#SYMVER blk_mq_start_request 0x4feb35d4
+#SYMVER blk_execute_rq_nowait 0x8a900d72
+#SYMVER blk_rq_is_poll 0x7ad7975a
+#SYMVER blk_execute_rq 0x588c2722
+#SYMVER blk_mq_requeue_request 0xe1951417
+#SYMVER blk_mq_kick_requeue_list 0x2f09feb3
+#SYMVER blk_mq_delay_kick_requeue_list 0xcbef046c
+#SYMVER blk_mq_queue_inflight 0xdb5bc684
+#SYMVER blk_mq_flush_busy_ctxs 0x2a7308a4
+#SYMVER blk_mq_delay_run_hw_queue 0xf025018c
+#SYMVER blk_mq_run_hw_queue 0x41b91be2
+#SYMVER blk_mq_run_hw_queues 0x7b60dd23
+#SYMVER blk_mq_delay_run_hw_queues 0xf7862034
+#SYMVER blk_mq_stop_hw_queue 0xb4b0ce4b
+#SYMVER blk_mq_stop_hw_queues 0x339bffba
+#SYMVER blk_mq_start_hw_queue 0xe8c31276
+#SYMVER blk_mq_start_hw_queues 0x6bafc077
+#SYMVER blk_mq_start_stopped_hw_queue 0xa0952a31
+#SYMVER blk_mq_start_stopped_hw_queues 0x645b727c
+#SYMVER blk_insert_cloned_request 0x0c8e400c
+#SYMVER blk_rq_unprep_clone 0xa70deb9e
+#SYMVER blk_rq_prep_clone 0x145dd0ca
+#SYMVER blk_steal_bios 0x7b536903
+#SYMVER blk_mq_alloc_queue 0xd07c7ffe
+#SYMVER blk_mq_destroy_queue 0xcaa9f29d
+#SYMVER __blk_mq_alloc_disk 0xbc48f842
+#SYMVER blk_mq_alloc_disk_for_queue 0x4f3d4580
+#SYMVER blk_mq_init_allocated_queue 0x73b42b8d
+#SYMVER blk_mq_alloc_tag_set 0x99ca2a4a
+#SYMVER blk_mq_alloc_sq_tag_set 0xb29f73e9
+#SYMVER blk_mq_free_tag_set 0x11fe2036
+#SYMVER blk_mq_update_nr_hw_queues 0xd50f3837
+#SYMVER blk_rq_poll 0x3d243da9
+#SYMVER blk_mq_rq_cpu 0x35029c58

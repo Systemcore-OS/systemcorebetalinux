@@ -1,4 +1,4 @@
-savedcmd_drivers/media/dvb-frontends/dib9000.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/dvb-frontends/.dib9000.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I./drivers/media/tuners/ -I./drivers/media/usb/dvb-usb-v2  -DMODULE  -DKBUILD_BASENAME='"dib9000"' -DKBUILD_MODNAME='"dib9000"' -D__KBUILD_MODNAME=kmod_dib9000 -c -o drivers/media/dvb-frontends/dib9000.o drivers/media/dvb-frontends/dib9000.c  
+savedcmd_drivers/media/dvb-frontends/dib9000.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/dvb-frontends/.dib9000.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I./drivers/media/tuners/ -I./drivers/media/usb/dvb-usb-v2  -DMODULE  -DKBUILD_BASENAME='"dib9000"' -DKBUILD_MODNAME='"dib9000"' -D__KBUILD_MODNAME=kmod_dib9000 -c -o drivers/media/dvb-frontends/dib9000.o drivers/media/dvb-frontends/dib9000.c  
 
 source_drivers/media/dvb-frontends/dib9000.o := drivers/media/dvb-frontends/dib9000.c
 
@@ -308,6 +308,7 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -363,7 +364,6 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -557,6 +557,7 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -684,7 +685,6 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -738,6 +738,7 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -788,6 +789,8 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -940,8 +943,6 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1002,6 +1003,7 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1261,7 +1263,6 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1456,16 +1457,16 @@ deps_drivers/media/dvb-frontends/dib9000.o := \
 drivers/media/dvb-frontends/dib9000.o: $(deps_drivers/media/dvb-frontends/dib9000.o)
 
 $(deps_drivers/media/dvb-frontends/dib9000.o):
-#SYMVER dib9000_fw_set_component_bus_speed 0xa035c2ab
-#SYMVER dib9000_get_tuner_interface 0x54079ef7
-#SYMVER dib9000_get_component_bus_interface 0x8ca8ecd7
-#SYMVER dib9000_get_i2c_master 0x91488fdb
-#SYMVER dib9000_set_i2c_adapter 0x47ef9f9b
-#SYMVER dib9000_set_gpio 0x6f0ad4f0
-#SYMVER dib9000_fw_pid_filter_ctrl 0x5ffbe64b
-#SYMVER dib9000_fw_pid_filter 0x02176ef6
-#SYMVER dib9000_firmware_post_pll_init 0xd7810d4d
-#SYMVER dib9000_i2c_enumeration 0xb60f8da7
-#SYMVER dib9000_set_slave_frontend 0x35cbde29
-#SYMVER dib9000_get_slave_frontend 0x31ceed5d
-#SYMVER dib9000_attach 0x74a686f5
+#SYMVER dib9000_fw_set_component_bus_speed 0x2864aa0d
+#SYMVER dib9000_get_tuner_interface 0xa9f8d9f6
+#SYMVER dib9000_get_component_bus_interface 0x95ce989e
+#SYMVER dib9000_get_i2c_master 0x18cbc253
+#SYMVER dib9000_set_i2c_adapter 0x2662e48f
+#SYMVER dib9000_set_gpio 0x46cc71ef
+#SYMVER dib9000_fw_pid_filter_ctrl 0xa5447e61
+#SYMVER dib9000_fw_pid_filter 0xa73c425f
+#SYMVER dib9000_firmware_post_pll_init 0xb74c2374
+#SYMVER dib9000_i2c_enumeration 0x630ef8ba
+#SYMVER dib9000_set_slave_frontend 0x44aecbe9
+#SYMVER dib9000_get_slave_frontend 0x7317b265
+#SYMVER dib9000_attach 0x522743e4

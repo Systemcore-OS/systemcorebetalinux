@@ -78,9 +78,10 @@ br_multicast.o: net/bridge/br_multicast.c \
  include/linux/wordpart.h include/linux/time.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
@@ -91,9 +92,9 @@ br_multicast.o: net/bridge/br_multicast.c \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h include/linux/find.h \
- include/linux/string.h include/linux/args.h include/uapi/linux/string.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h include/linux/find.h include/linux/string.h \
+ include/linux/args.h include/uapi/linux/string.h \
  arch/arm64/include/asm/string.h include/linux/bitmap-str.h \
  include/linux/cpumask_types.h include/linux/threads.h \
  include/linux/gfp_types.h include/linux/numa.h \

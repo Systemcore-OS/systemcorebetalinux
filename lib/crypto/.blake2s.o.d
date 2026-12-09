@@ -19,7 +19,7 @@ blake2s.o: lib/crypto/blake2s.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -89,10 +89,10 @@ blake2s.o: lib/crypto/blake2s.c include/linux/compiler-version.h \
  include/uapi/asm-generic/stat.h include/linux/time.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
@@ -101,9 +101,9 @@ blake2s.o: lib/crypto/blake2s.c include/linux/compiler-version.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/cpumask.h \
- include/linux/cleanup.h include/linux/bitmap.h include/linux/find.h \
- include/linux/bitmap-str.h include/linux/cpumask_types.h \
- include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/cpumask_types.h include/linux/threads.h \
+ include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/memory.h include/linux/sizes.h \
  arch/arm64/include/asm/page-def.h include/linux/mmdebug.h \
@@ -203,35 +203,35 @@ blake2s.o: lib/crypto/blake2s.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/sysctl.h include/uapi/linux/sysctl.h include/linux/elf.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/sysctl.h \
+ include/uapi/linux/sysctl.h include/linux/elf.h \
  arch/arm64/include/asm/elf.h arch/arm64/include/generated/asm/user.h \
  include/asm-generic/user.h include/uapi/linux/elf.h \
  include/uapi/linux/elf-em.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/xarray.h \
- include/linux/sched/mm.h include/linux/sync_core.h \
- include/linux/sched/coredump.h include/linux/radix-tree.h \
- include/linux/pid.h include/linux/capability.h \
- include/uapi/linux/capability.h include/linux/semaphore.h \
- include/linux/fcntl.h include/uapi/linux/fcntl.h \
- arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
- include/uapi/linux/openat2.h include/linux/migrate_mode.h \
- include/linux/percpu-rwsem.h include/linux/rcuwait.h \
- include/linux/sched/signal.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/sched/task.h \
- include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
- include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
- arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/bit_spinlock.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
+ include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
+ include/linux/xarray.h include/linux/sched/mm.h \
+ include/linux/sync_core.h include/linux/sched/coredump.h \
+ include/linux/radix-tree.h include/linux/pid.h \
+ include/linux/capability.h include/uapi/linux/capability.h \
+ include/linux/semaphore.h include/linux/fcntl.h \
+ include/uapi/linux/fcntl.h arch/arm64/include/uapi/asm/fcntl.h \
+ include/uapi/asm-generic/fcntl.h include/uapi/linux/openat2.h \
+ include/linux/migrate_mode.h include/linux/percpu-rwsem.h \
+ include/linux/rcuwait.h include/linux/sched/signal.h \
+ include/linux/signal.h include/linux/sched/jobctl.h \
+ include/linux/sched/task.h include/linux/uaccess.h \
+ include/linux/fault-inject-usercopy.h include/linux/nospec.h \
+ arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/extable.h include/asm-generic/access_ok.h \
  include/linux/cred.h include/linux/key.h include/linux/assoc_array.h \

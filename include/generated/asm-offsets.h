@@ -12,13 +12,13 @@
 #define TSK_TI_FLAGS 0 /* offsetof(struct task_struct, thread_info.flags) */
 #define TSK_TI_PREEMPT 8 /* offsetof(struct task_struct, thread_info.preempt_count) */
 #define TSK_STACK 32 /* offsetof(struct task_struct, stack) */
-#define TSK_STACK_CANARY 1456 /* offsetof(struct task_struct, stack_canary) */
+#define TSK_STACK_CANARY 1464 /* offsetof(struct task_struct, stack_canary) */
 
-#define THREAD_CPU_CONTEXT 2944 /* offsetof(struct task_struct, thread.cpu_context) */
-#define THREAD_SCTLR_USER 4592 /* offsetof(struct task_struct, thread.sctlr_user) */
-#define THREAD_KEYS_USER 4488 /* offsetof(struct task_struct, thread.keys_user) */
-#define THREAD_KEYS_KERNEL 4568 /* offsetof(struct task_struct, thread.keys_kernel) */
-#define THREAD_MTE_CTRL 4584 /* offsetof(struct task_struct, thread.mte_ctrl) */
+#define THREAD_CPU_CONTEXT 2960 /* offsetof(struct task_struct, thread.cpu_context) */
+#define THREAD_SCTLR_USER 4608 /* offsetof(struct task_struct, thread.sctlr_user) */
+#define THREAD_KEYS_USER 4504 /* offsetof(struct task_struct, thread.keys_user) */
+#define THREAD_KEYS_KERNEL 4584 /* offsetof(struct task_struct, thread.keys_kernel) */
+#define THREAD_MTE_CTRL 4600 /* offsetof(struct task_struct, thread.mte_ctrl) */
 
 #define S_X0 0 /* offsetof(struct pt_regs, regs[0]) */
 #define S_X2 16 /* offsetof(struct pt_regs, regs[2]) */
@@ -49,7 +49,7 @@
 #define COMPAT_SIGFRAME_REGS_OFFSET 32 /* offsetof(struct compat_sigframe, uc.uc_mcontext.arm_r0) */
 #define COMPAT_RT_SIGFRAME_REGS_OFFSET 160 /* offsetof(struct compat_rt_sigframe, sig.uc.uc_mcontext.arm_r0) */
 
-#define MM_CONTEXT_ID 1048 /* offsetof(struct mm_struct, context.id.counter) */
+#define MM_CONTEXT_ID 1056 /* offsetof(struct mm_struct, context.id.counter) */
 
 #define VMA_VM_MM 16 /* offsetof(struct vm_area_struct, vm_mm) */
 #define VMA_VM_FLAGS 32 /* offsetof(struct vm_area_struct, vm_flags) */
@@ -68,11 +68,11 @@
 #define FTR_OVR_VAL_OFFSET 0 /* offsetof(struct arm64_ftr_override, val) */
 #define FTR_OVR_MASK_OFFSET 8 /* offsetof(struct arm64_ftr_override, mask) */
 
-#define CPU_CTX_SP 112 /* offsetof(struct cpu_suspend_ctx, sp) */
+#define CPU_CTX_SP 128 /* offsetof(struct cpu_suspend_ctx, sp) */
 #define MPIDR_HASH_MASK 0 /* offsetof(struct mpidr_hash, mask) */
 #define MPIDR_HASH_SHIFTS 8 /* offsetof(struct mpidr_hash, shift_aff) */
 #define SLEEP_STACK_DATA_SYSTEM_REGS 0 /* offsetof(struct sleep_stack_data, system_regs) */
-#define SLEEP_STACK_DATA_CALLEE_REGS 128 /* offsetof(struct sleep_stack_data, callee_saved_regs) */
+#define SLEEP_STACK_DATA_CALLEE_REGS 144 /* offsetof(struct sleep_stack_data, callee_saved_regs) */
 #define ARM_SMCCC_RES_X0_OFFS 0 /* offsetof(struct arm_smccc_res, a0) */
 #define ARM_SMCCC_RES_X2_OFFS 16 /* offsetof(struct arm_smccc_res, a2) */
 #define ARM_SMCCC_QUIRK_ID_OFFS 0 /* offsetof(struct arm_smccc_quirk, id) */

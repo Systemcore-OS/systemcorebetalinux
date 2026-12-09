@@ -360,8 +360,9 @@ trace_printk.o: kernel/trace/trace_printk.c \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h \
  include/uapi/linux/hw_breakpoint.h include/linux/trace_seq.h \
  include/linux/seq_buf.h include/linux/trace_events.h \
  include/linux/glob.h kernel/trace/pid_list.h \

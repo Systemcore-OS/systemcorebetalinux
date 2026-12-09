@@ -1,4 +1,4 @@
-savedcmd_drivers/net/phy/phy-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_core"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy-core.o drivers/net/phy/phy-core.c  
+savedcmd_drivers/net/phy/phy-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_core"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy-core.o drivers/net/phy/phy-core.c  
 
 source_drivers/net/phy/phy-core.o := drivers/net/phy/phy-core.c
 
@@ -130,6 +130,7 @@ deps_drivers/net/phy/phy-core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -139,7 +140,6 @@ deps_drivers/net/phy/phy-core.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -604,6 +604,7 @@ deps_drivers/net/phy/phy-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -907,6 +908,7 @@ deps_drivers/net/phy/phy-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -969,7 +971,6 @@ deps_drivers/net/phy/phy-core.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1164,7 +1165,6 @@ deps_drivers/net/phy/phy-core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1462,29 +1462,29 @@ $(deps_drivers/net/phy/phy-core.o):
 #SYMVER phy_rate_matching_to_str 0x59edfeb8
 #SYMVER phy_interface_num_ports 0x75c2741b
 #SYMVER phy_lookup_setting 0x06209f49
-#SYMVER phy_set_max_speed 0x11895179
-#SYMVER phy_resolve_aneg_pause 0x4527f04c
-#SYMVER phy_resolve_aneg_linkmode 0xc8fb87f7
-#SYMVER phy_check_downshift 0x08204b3a
-#SYMVER __phy_read_mmd 0x0f90dc73
-#SYMVER phy_read_mmd 0xd46b514c
-#SYMVER __phy_write_mmd 0x867ab43d
-#SYMVER phy_write_mmd 0xb4ce3954
-#SYMVER __phy_package_read_mmd 0x01dd3665
-#SYMVER phy_package_read_mmd 0x01424ba2
-#SYMVER __phy_package_write_mmd 0xd9734a16
-#SYMVER phy_package_write_mmd 0x342345cd
-#SYMVER phy_modify_changed 0x244986ff
-#SYMVER __phy_modify 0xd8d436bd
-#SYMVER phy_modify 0x7f3865b3
-#SYMVER __phy_modify_mmd_changed 0xff4740ff
-#SYMVER phy_modify_mmd_changed 0x603a87ff
-#SYMVER __phy_modify_mmd 0x93d3d19f
-#SYMVER phy_modify_mmd 0x90b64151
-#SYMVER phy_save_page 0x04f4227a
-#SYMVER phy_select_page 0x206cc3a4
-#SYMVER phy_restore_page 0xe615c38c
-#SYMVER phy_read_paged 0xc251808f
-#SYMVER phy_write_paged 0xa9d42d5c
-#SYMVER phy_modify_paged_changed 0x6c45f032
-#SYMVER phy_modify_paged 0xcf818c0d
+#SYMVER phy_set_max_speed 0x778a3825
+#SYMVER phy_resolve_aneg_pause 0x78ef5dec
+#SYMVER phy_resolve_aneg_linkmode 0xc403fa31
+#SYMVER phy_check_downshift 0xdcb0bb05
+#SYMVER __phy_read_mmd 0xd61f74e1
+#SYMVER phy_read_mmd 0x0c2625d1
+#SYMVER __phy_write_mmd 0x0af83891
+#SYMVER phy_write_mmd 0x8091c59b
+#SYMVER __phy_package_read_mmd 0x4d110987
+#SYMVER phy_package_read_mmd 0xb5c9d8e8
+#SYMVER __phy_package_write_mmd 0x8f38d09d
+#SYMVER phy_package_write_mmd 0xd1f329cb
+#SYMVER phy_modify_changed 0x5b9f5b8b
+#SYMVER __phy_modify 0x3fddebe5
+#SYMVER phy_modify 0xca0ae1b3
+#SYMVER __phy_modify_mmd_changed 0xb0004550
+#SYMVER phy_modify_mmd_changed 0x0a7f438d
+#SYMVER __phy_modify_mmd 0x13cd5fa5
+#SYMVER phy_modify_mmd 0x0877494f
+#SYMVER phy_save_page 0x00868648
+#SYMVER phy_select_page 0xc44f1fb6
+#SYMVER phy_restore_page 0xd9bfb776
+#SYMVER phy_read_paged 0x6eb95195
+#SYMVER phy_write_paged 0x222dae40
+#SYMVER phy_modify_paged_changed 0x1493119c
+#SYMVER phy_modify_paged 0x2866a79d

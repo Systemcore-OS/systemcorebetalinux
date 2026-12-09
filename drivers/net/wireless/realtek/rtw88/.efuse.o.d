@@ -78,9 +78,10 @@ efuse.o: drivers/net/wireless/realtek/rtw88/efuse.c \
  include/linux/jiffies.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time.h include/linux/time64.h \
@@ -90,9 +91,8 @@ efuse.o: drivers/net/wireless/realtek/rtw88/efuse.c \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -195,11 +195,12 @@ efuse.o: drivers/net/wireless/realtek/rtw88/efuse.c \
  include/linux/percpu_counter.h arch/arm64/include/asm/mmu.h \
  arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
  include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
@@ -208,10 +209,10 @@ efuse.o: drivers/net/wireless/realtek/rtw88/efuse.c \
  include/linux/bvec.h include/linux/highmem.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
- include/linux/path.h include/linux/stat.h arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

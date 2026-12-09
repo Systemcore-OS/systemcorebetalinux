@@ -1,4 +1,4 @@
-savedcmd_drivers/vhost/vhost.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/vhost/.vhost.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"vhost"' -DKBUILD_MODNAME='"vhost"' -D__KBUILD_MODNAME=kmod_vhost -c -o drivers/vhost/vhost.o drivers/vhost/vhost.c  
+savedcmd_drivers/vhost/vhost.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/vhost/.vhost.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"vhost"' -DKBUILD_MODNAME='"vhost"' -D__KBUILD_MODNAME=kmod_vhost -c -o drivers/vhost/vhost.o drivers/vhost/vhost.c  
 
 source_drivers/vhost/vhost.o := drivers/vhost/vhost.c
 
@@ -163,6 +163,7 @@ deps_drivers/vhost/vhost.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -172,7 +173,6 @@ deps_drivers/vhost/vhost.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -582,6 +582,7 @@ deps_drivers/vhost/vhost.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -817,6 +818,8 @@ deps_drivers/vhost/vhost.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -911,8 +914,6 @@ deps_drivers/vhost/vhost.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -973,6 +974,7 @@ deps_drivers/vhost/vhost.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1015,7 +1017,6 @@ deps_drivers/vhost/vhost.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1332,47 +1333,48 @@ drivers/vhost/vhost.o: $(deps_drivers/vhost/vhost.o)
 
 $(deps_drivers/vhost/vhost.o):
 #SYMVER vhost_work_init 0xa909cfc5
-#SYMVER vhost_poll_init 0x88619300
-#SYMVER vhost_poll_start 0xade2ed65
-#SYMVER vhost_poll_stop 0xe09fea60
-#SYMVER vhost_vq_work_queue 0x0ccb25f2
-#SYMVER vhost_dev_flush 0x572d0cd7
-#SYMVER vhost_vq_has_work 0xb7668730
-#SYMVER vhost_poll_queue 0xcf70f29f
-#SYMVER vhost_vq_is_setup 0xdafbeac5
-#SYMVER vhost_exceeds_weight 0xf42e4e5d
-#SYMVER vhost_dev_init 0xd513c82b
-#SYMVER vhost_dev_check_owner 0x6ad30548
-#SYMVER vhost_dev_has_owner 0x69530357
-#SYMVER vhost_worker_ioctl 0xd7ab1e69
-#SYMVER vhost_dev_set_owner 0xb3d3c3c8
+#SYMVER vhost_poll_init 0x168b05a7
+#SYMVER vhost_poll_start 0x8cb2040f
+#SYMVER vhost_poll_stop 0xb813943a
+#SYMVER vhost_vq_work_queue 0xf116b31f
+#SYMVER vhost_dev_flush 0x1992c9e6
+#SYMVER vhost_vq_has_work 0xf208774e
+#SYMVER vhost_poll_queue 0x1e34d065
+#SYMVER vhost_vq_is_setup 0x106e7028
+#SYMVER vhost_exceeds_weight 0x1f53f536
+#SYMVER vhost_dev_init 0xf1b09578
+#SYMVER vhost_dev_check_owner 0x9cf21a7d
+#SYMVER vhost_dev_has_owner 0xb2d44d28
+#SYMVER vhost_worker_ioctl 0x27ac77ea
+#SYMVER vhost_dev_set_owner 0x0493fc6b
 #SYMVER vhost_dev_reset_owner_prepare 0xfd2b3e45
-#SYMVER vhost_dev_reset_owner 0x0b68d4fc
-#SYMVER vhost_dev_stop 0x88523c5b
-#SYMVER vhost_clear_msg 0xec12d5e6
-#SYMVER vhost_dev_cleanup 0x1dd32d16
-#SYMVER vhost_chr_write_iter 0x97d68440
-#SYMVER vhost_chr_poll 0xbea4cc60
-#SYMVER vhost_chr_read_iter 0x9c46ffc1
-#SYMVER vq_meta_prefetch 0x3d67484b
-#SYMVER vhost_log_access_ok 0xe2221fe5
-#SYMVER vhost_vq_access_ok 0x701fda0b
-#SYMVER vhost_vring_ioctl 0x58317894
-#SYMVER vhost_init_device_iotlb 0x4d03b01e
-#SYMVER vhost_dev_ioctl 0x0574741f
-#SYMVER vhost_log_write 0xdbfd777e
-#SYMVER vhost_vq_init_access 0xce5c1288
-#SYMVER vhost_get_vq_desc 0x16f817cc
-#SYMVER vhost_discard_vq_desc 0x39ab6ed9
-#SYMVER vhost_add_used 0xe551dfb4
-#SYMVER vhost_add_used_n 0x54b892c4
-#SYMVER vhost_signal 0x14c35a30
-#SYMVER vhost_add_used_and_signal 0x7449b860
-#SYMVER vhost_add_used_and_signal_n 0xc09bbdb6
-#SYMVER vhost_vq_avail_empty 0x7df546a0
-#SYMVER vhost_enable_notify 0xaaefe326
-#SYMVER vhost_disable_notify 0x0bf79d2e
-#SYMVER vhost_new_msg 0xf72830de
-#SYMVER vhost_enqueue_msg 0x62f6bd3d
-#SYMVER vhost_dequeue_msg 0x2f36e8b2
-#SYMVER vhost_set_backend_features 0x6769e4a0
+#SYMVER vhost_dev_reset_owner 0x783d4356
+#SYMVER vhost_dev_stop 0x942474b3
+#SYMVER vhost_clear_msg 0x52383de9
+#SYMVER vhost_dev_cleanup 0x2622d72b
+#SYMVER vhost_chr_write_iter 0x9ec61cdf
+#SYMVER vhost_chr_poll 0xe203c602
+#SYMVER vhost_chr_read_iter 0xd7d75c65
+#SYMVER vq_meta_prefetch 0xcff1bbc6
+#SYMVER vhost_log_access_ok 0xb9af95e3
+#SYMVER vhost_vq_access_ok 0x8b7356dc
+#SYMVER vhost_vring_ioctl 0xf9fdc7b5
+#SYMVER vhost_clear_device_iotlb 0xa01813e4
+#SYMVER vhost_init_device_iotlb 0x9f7e75c5
+#SYMVER vhost_dev_ioctl 0xecf314da
+#SYMVER vhost_log_write 0x4cbbacde
+#SYMVER vhost_vq_init_access 0xa6de7118
+#SYMVER vhost_get_vq_desc 0x8c1e37de
+#SYMVER vhost_discard_vq_desc 0x4da988be
+#SYMVER vhost_add_used 0xbb0b0c14
+#SYMVER vhost_add_used_n 0x9a793b39
+#SYMVER vhost_signal 0xc6574396
+#SYMVER vhost_add_used_and_signal 0xb2f90ef7
+#SYMVER vhost_add_used_and_signal_n 0x89b3addf
+#SYMVER vhost_vq_avail_empty 0x52a0f73f
+#SYMVER vhost_enable_notify 0x079e33fc
+#SYMVER vhost_disable_notify 0xc9da7ea4
+#SYMVER vhost_new_msg 0xe80a1f55
+#SYMVER vhost_enqueue_msg 0x6c05ba57
+#SYMVER vhost_dequeue_msg 0x0a65dafc
+#SYMVER vhost_set_backend_features 0xd252e0af

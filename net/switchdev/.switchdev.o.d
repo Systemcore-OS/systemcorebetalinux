@@ -136,11 +136,12 @@ switchdev.o: net/switchdev/switchdev.c include/linux/compiler-version.h \
  include/linux/spinlock_api_smp.h include/linux/spinlock_rt.h \
  include/linux/rwlock_rt.h include/linux/srcu.h include/linux/rcupdate.h \
  include/linux/context_tracking_irq.h include/linux/rcutree.h \
- include/linux/workqueue.h include/linux/timer.h include/linux/ktime.h \
- include/linux/jiffies.h include/linux/math64.h include/vdso/math64.h \
- include/linux/time.h include/linux/time64.h include/vdso/time64.h \
- include/uapi/linux/time.h include/uapi/linux/time_types.h \
- include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
+ include/linux/rculist.h include/linux/workqueue.h include/linux/timer.h \
+ include/linux/ktime.h include/linux/jiffies.h include/linux/math64.h \
+ include/vdso/math64.h include/linux/time.h include/linux/time64.h \
+ include/vdso/time64.h include/uapi/linux/time.h \
+ include/uapi/linux/time_types.h include/linux/time32.h \
+ include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  include/linux/percpu.h include/linux/alloc_tag.h include/linux/codetag.h \
  include/linux/sched.h include/uapi/linux/sched.h \
@@ -182,20 +183,19 @@ switchdev.o: net/switchdev/switchdev.c include/linux/compiler-version.h \
  include/linux/netdevice.h include/linux/delay.h \
  arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
  include/linux/prefetch.h arch/arm64/include/generated/asm/local.h \
- include/asm-generic/local.h include/linux/rculist.h \
- include/linux/dynamic_queue_limits.h include/net/net_namespace.h \
- include/linux/refcount.h include/linux/sysctl.h include/linux/rbtree.h \
- include/linux/uidgid.h include/linux/highuid.h \
- include/uapi/linux/sysctl.h include/net/flow.h include/linux/in6.h \
- include/uapi/linux/in6.h include/uapi/linux/libc-compat.h \
- include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
- include/uapi/linux/snmp.h include/linux/u64_stats_sync.h \
- include/linux/seqlock.h arch/arm64/include/generated/asm/local64.h \
- include/asm-generic/local64.h include/net/netns/unix.h \
- include/net/netns/packet.h include/net/netns/ipv4.h \
- include/net/inet_frag.h include/linux/rhashtable-types.h \
- include/net/dropreason-core.h include/linux/siphash.h \
- include/net/netns/ipv6.h include/net/dst_ops.h \
+ include/asm-generic/local.h include/linux/dynamic_queue_limits.h \
+ include/net/net_namespace.h include/linux/refcount.h \
+ include/linux/sysctl.h include/linux/rbtree.h include/linux/uidgid.h \
+ include/linux/highuid.h include/uapi/linux/sysctl.h include/net/flow.h \
+ include/linux/in6.h include/uapi/linux/in6.h \
+ include/uapi/linux/libc-compat.h include/net/netns/core.h \
+ include/net/netns/mib.h include/net/snmp.h include/uapi/linux/snmp.h \
+ include/linux/u64_stats_sync.h include/linux/seqlock.h \
+ arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
+ include/net/netns/unix.h include/net/netns/packet.h \
+ include/net/netns/ipv4.h include/net/inet_frag.h \
+ include/linux/rhashtable-types.h include/net/dropreason-core.h \
+ include/linux/siphash.h include/net/netns/ipv6.h include/net/dst_ops.h \
  include/linux/percpu_counter.h include/uapi/linux/icmpv6.h \
  include/net/netns/nexthop.h include/net/netns/ieee802154_6lowpan.h \
  include/net/netns/sctp.h include/net/netns/netfilter.h \

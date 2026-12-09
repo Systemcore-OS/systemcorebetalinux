@@ -86,17 +86,17 @@ nf_conntrack_reasm.o: net/ipv6/netfilter/nf_conntrack_reasm.c \
  arch/arm64/include/generated/uapi/asm/ioctl.h \
  include/asm-generic/ioctl.h include/uapi/asm-generic/ioctl.h \
  include/linux/irqnr.h include/uapi/linux/irqnr.h include/linux/prandom.h \
- include/linux/once.h include/linux/jump_label.h \
+ include/linux/once.h include/linux/jump_label.h include/linux/cleanup.h \
  arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
  include/linux/wait.h include/linux/spinlock.h include/linux/preempt.h \
- include/linux/cleanup.h arch/arm64/include/asm/preempt.h \
- include/linux/thread_info.h include/linux/restart_block.h \
- arch/arm64/include/asm/current.h arch/arm64/include/asm/thread_info.h \
- arch/arm64/include/asm/memory.h include/linux/sizes.h \
- arch/arm64/include/asm/page-def.h include/linux/mmdebug.h \
- arch/arm64/include/asm/boot.h arch/arm64/include/asm/sections.h \
- include/asm-generic/sections.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
+ include/linux/restart_block.h arch/arm64/include/asm/current.h \
+ arch/arm64/include/asm/thread_info.h arch/arm64/include/asm/memory.h \
+ include/linux/sizes.h arch/arm64/include/asm/page-def.h \
+ include/linux/mmdebug.h arch/arm64/include/asm/boot.h \
+ arch/arm64/include/asm/sections.h include/asm-generic/sections.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  include/asm-generic/memory_model.h include/linux/pfn.h \
  arch/arm64/include/asm/stack_pointer.h include/linux/irqflags.h \
@@ -259,20 +259,21 @@ nf_conntrack_reasm.o: net/ipv6/netfilter/nf_conntrack_reasm.c \
  include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
  include/linux/idr.h include/linux/kobject_ns.h include/linux/secretmem.h \
  include/linux/vmstat.h include/linux/vm_event_item.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/socket.h \
+ include/linux/sockptr.h include/linux/uio.h include/uapi/linux/uio.h \
+ include/uapi/linux/net.h include/linux/socket.h \
  arch/arm64/include/generated/uapi/asm/socket.h \
  include/uapi/asm-generic/socket.h \
  arch/arm64/include/generated/uapi/asm/sockios.h \
  include/uapi/asm-generic/sockios.h include/uapi/linux/sockios.h \
- include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
- include/linux/netdevice.h include/linux/delay.h \
- arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
- include/linux/prefetch.h arch/arm64/include/generated/asm/local.h \
- include/asm-generic/local.h include/linux/dynamic_queue_limits.h \
- include/net/net_namespace.h include/net/flow.h include/linux/in6.h \
- include/uapi/linux/in6.h include/uapi/linux/libc-compat.h \
- include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
- include/uapi/linux/snmp.h include/linux/u64_stats_sync.h \
+ include/uapi/linux/socket.h include/linux/netdevice.h \
+ include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
+ include/asm-generic/delay.h include/linux/prefetch.h \
+ arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
+ include/linux/dynamic_queue_limits.h include/net/net_namespace.h \
+ include/net/flow.h include/linux/in6.h include/uapi/linux/in6.h \
+ include/uapi/linux/libc-compat.h include/net/netns/core.h \
+ include/net/netns/mib.h include/net/snmp.h include/uapi/linux/snmp.h \
+ include/linux/u64_stats_sync.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  include/net/netns/unix.h include/net/netns/packet.h \
  include/net/netns/ipv4.h include/net/inet_frag.h \

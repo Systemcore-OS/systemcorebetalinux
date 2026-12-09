@@ -78,10 +78,10 @@ locking.o: fs/netfs/locking.c include/linux/compiler-version.h \
  include/linux/instrumentation.h include/linux/jiffies.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time.h include/linux/time64.h \
@@ -91,9 +91,8 @@ locking.o: fs/netfs/locking.c include/linux/compiler-version.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -312,10 +311,10 @@ locking.o: fs/netfs/locking.c include/linux/compiler-version.h \
  include/asm-generic/kprobes.h arch/arm64/include/asm/kgdb.h \
  include/asm-generic/cacheflush.h include/linux/kmsan.h \
  include/linux/dma-direction.h include/linux/highmem-internal.h \
- include/linux/hugetlb_inline.h fs/netfs/internal.h \
+ include/linux/hugetlb_inline.h include/linux/rolling_buffer.h \
+ include/linux/folio_queue.h include/linux/pagevec.h fs/netfs/internal.h \
  include/linux/seq_file.h include/linux/string_helpers.h \
  include/linux/ctype.h include/linux/string_choices.h \
- include/linux/folio_queue.h include/linux/pagevec.h \
  include/linux/fscache.h include/linux/writeback.h \
  include/linux/flex_proportions.h include/linux/backing-dev-defs.h \
  include/linux/blk_types.h include/linux/bvec.h include/linux/device.h \

@@ -27,7 +27,7 @@ trace_events.o: kernel/trace/trace_events.c \
  include/linux/ktime.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
@@ -74,10 +74,10 @@ trace_events.o: kernel/trace/trace_events.c \
  include/asm-generic/bitops/le.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/linux/math.h arch/arm64/include/generated/asm/div64.h \
@@ -92,9 +92,8 @@ trace_events.o: kernel/trace/trace_events.c \
  include/linux/hex.h include/linux/kstrtox.h include/linux/log2.h \
  include/linux/sprintf.h include/linux/static_call_types.h \
  include/linux/instruction_pointer.h include/linux/wordpart.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -359,11 +358,11 @@ trace_events.o: kernel/trace/trace_events.c \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- arch/arm64/include/asm/setup.h arch/arm64/include/uapi/asm/setup.h \
- kernel/trace/trace_output.h kernel/trace/trace.h \
- include/linux/clocksource.h include/linux/of.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h arch/arm64/include/asm/setup.h \
+ arch/arm64/include/uapi/asm/setup.h kernel/trace/trace_output.h \
+ kernel/trace/trace.h include/linux/clocksource.h include/linux/of.h \
  include/linux/mod_devicetable.h include/uapi/linux/mei.h \
  include/uapi/linux/mei_uuid.h include/linux/property.h \
  arch/arm64/include/asm/clocksource.h \

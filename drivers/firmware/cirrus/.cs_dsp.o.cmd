@@ -1,4 +1,4 @@
-savedcmd_drivers/firmware/cirrus/cs_dsp.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/firmware/cirrus/.cs_dsp.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"cs_dsp"' -DKBUILD_MODNAME='"cs_dsp"' -D__KBUILD_MODNAME=kmod_cs_dsp -c -o drivers/firmware/cirrus/cs_dsp.o drivers/firmware/cirrus/cs_dsp.c  
+savedcmd_drivers/firmware/cirrus/cs_dsp.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/firmware/cirrus/.cs_dsp.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"cs_dsp"' -DKBUILD_MODNAME='"cs_dsp"' -D__KBUILD_MODNAME=kmod_cs_dsp -c -o drivers/firmware/cirrus/cs_dsp.o drivers/firmware/cirrus/cs_dsp.c  
 
 source_drivers/firmware/cirrus/cs_dsp.o := drivers/firmware/cirrus/cs_dsp.c
 
@@ -182,6 +182,7 @@ deps_drivers/firmware/cirrus/cs_dsp.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -191,7 +192,6 @@ deps_drivers/firmware/cirrus/cs_dsp.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -656,6 +656,7 @@ deps_drivers/firmware/cirrus/cs_dsp.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -876,6 +877,7 @@ deps_drivers/firmware/cirrus/cs_dsp.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1080,36 +1082,36 @@ drivers/firmware/cirrus/cs_dsp.o: $(deps_drivers/firmware/cirrus/cs_dsp.o)
 
 $(deps_drivers/firmware/cirrus/cs_dsp.o):
 #SYMVER cs_dsp_mem_region_name 0x144d6986
-#SYMVER cs_dsp_init_debugfs 0x23528447
-#SYMVER cs_dsp_cleanup_debugfs 0xc670fc1e
-#SYMVER cs_dsp_coeff_write_acked_control 0x04aeb2aa
-#SYMVER cs_dsp_coeff_write_ctrl 0x14497952
-#SYMVER cs_dsp_coeff_lock_and_write_ctrl 0x402634cc
-#SYMVER cs_dsp_coeff_read_ctrl 0x7ab8b00c
-#SYMVER cs_dsp_coeff_lock_and_read_ctrl 0x32289a63
-#SYMVER cs_dsp_get_ctl 0x15c06a6b
-#SYMVER cs_dsp_find_alg_region 0x9fdb8272
-#SYMVER cs_dsp_adsp1_init 0xf7ed9f70
-#SYMVER cs_dsp_adsp1_power_up 0xb4a4690b
-#SYMVER cs_dsp_adsp1_power_down 0x17c50971
-#SYMVER cs_dsp_set_dspclk 0x1044cd67
-#SYMVER cs_dsp_power_up 0x82a4ddf6
-#SYMVER cs_dsp_power_down 0xf44253b0
-#SYMVER cs_dsp_run 0xb6a44678
-#SYMVER cs_dsp_stop 0x5b52274a
-#SYMVER cs_dsp_adsp2_init 0x1783044b
-#SYMVER cs_dsp_halo_init 0x8cf1d97e
-#SYMVER cs_dsp_remove 0x99f41035
-#SYMVER cs_dsp_read_raw_data_block 0xf0d21254
-#SYMVER cs_dsp_read_data_word 0x28b7a32d
-#SYMVER cs_dsp_write_data_word 0xc25e87cd
+#SYMVER cs_dsp_init_debugfs 0x93f666f4
+#SYMVER cs_dsp_cleanup_debugfs 0xa2057a56
+#SYMVER cs_dsp_coeff_write_acked_control 0x68106687
+#SYMVER cs_dsp_coeff_write_ctrl 0xb94a23d0
+#SYMVER cs_dsp_coeff_lock_and_write_ctrl 0xce2b64ad
+#SYMVER cs_dsp_coeff_read_ctrl 0x971ba6a7
+#SYMVER cs_dsp_coeff_lock_and_read_ctrl 0x0e4f1641
+#SYMVER cs_dsp_get_ctl 0x8e99abf5
+#SYMVER cs_dsp_find_alg_region 0xd067d390
+#SYMVER cs_dsp_adsp1_init 0xe2370d06
+#SYMVER cs_dsp_adsp1_power_up 0x3e3611e0
+#SYMVER cs_dsp_adsp1_power_down 0x31f65bc5
+#SYMVER cs_dsp_set_dspclk 0xf119541a
+#SYMVER cs_dsp_power_up 0xd7aa4588
+#SYMVER cs_dsp_power_down 0xf876e66e
+#SYMVER cs_dsp_run 0x61aa9c52
+#SYMVER cs_dsp_stop 0x92b38410
+#SYMVER cs_dsp_adsp2_init 0x108998b2
+#SYMVER cs_dsp_halo_init 0xea418547
+#SYMVER cs_dsp_remove 0x05b1985f
+#SYMVER cs_dsp_read_raw_data_block 0x9247b17a
+#SYMVER cs_dsp_read_data_word 0x85de3256
+#SYMVER cs_dsp_write_data_word 0xd976a0a1
 #SYMVER cs_dsp_remove_padding 0x4e5562f8
-#SYMVER cs_dsp_adsp2_bus_error 0x50a22378
-#SYMVER cs_dsp_halo_bus_error 0x806a5aee
-#SYMVER cs_dsp_halo_wdt_expire 0x59101a76
+#SYMVER cs_dsp_adsp2_bus_error 0x93d0ed52
+#SYMVER cs_dsp_halo_bus_error 0x1fd709a7
+#SYMVER cs_dsp_halo_wdt_expire 0x79f66854
 #SYMVER cs_dsp_chunk_write 0x6e0cce2d
 #SYMVER cs_dsp_chunk_flush 0x9e324cb0
 #SYMVER cs_dsp_chunk_read 0xb6c0d9e7
-#SYMVER cs_dsp_wseq_init 0x381cba67
-#SYMVER cs_dsp_wseq_write 0xc4612bce
-#SYMVER cs_dsp_wseq_multi_write 0x49b8eb70
+#SYMVER cs_dsp_wseq_init 0x7645bb75
+#SYMVER cs_dsp_wseq_write 0x5d678249
+#SYMVER cs_dsp_wseq_multi_write 0x1de500af

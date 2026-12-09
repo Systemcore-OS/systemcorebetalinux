@@ -1,4 +1,4 @@
-savedcmd_drivers/pci/access.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pci/.access.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/pci/access"' -DKBUILD_BASENAME='"access"' -DKBUILD_MODNAME='"access"' -D__KBUILD_MODNAME=kmod_access -c -o drivers/pci/access.o drivers/pci/access.c  
+savedcmd_drivers/pci/access.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pci/.access.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/pci/access"' -DKBUILD_BASENAME='"access"' -DKBUILD_MODNAME='"access"' -D__KBUILD_MODNAME=kmod_access -c -o drivers/pci/access.o drivers/pci/access.c  
 
 source_drivers/pci/access.o := drivers/pci/access.c
 
@@ -599,6 +599,7 @@ deps_drivers/pci/access.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -783,6 +784,8 @@ deps_drivers/pci/access.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -924,8 +927,6 @@ deps_drivers/pci/access.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -988,6 +989,7 @@ deps_drivers/pci/access.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1177,7 +1179,6 @@ deps_drivers/pci/access.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1201,37 +1202,37 @@ deps_drivers/pci/access.o := \
 drivers/pci/access.o: $(deps_drivers/pci/access.o)
 
 $(deps_drivers/pci/access.o):
-#SYMVER pci_bus_read_config_byte 0xd798eb5e
-#SYMVER pci_bus_read_config_word 0x4decb0b1
-#SYMVER pci_bus_read_config_dword 0xed488873
-#SYMVER pci_bus_write_config_byte 0xd0f20e68
-#SYMVER pci_bus_write_config_word 0x0ac26dc6
-#SYMVER pci_bus_write_config_dword 0xfb4e2023
-#SYMVER pci_generic_config_read 0xe018d79a
-#SYMVER pci_generic_config_write 0xe293b03e
-#SYMVER pci_generic_config_read32 0x264cc531
-#SYMVER pci_generic_config_write32 0x42e13c87
-#SYMVER pci_bus_set_ops 0xb40b9736
-#SYMVER pci_user_read_config_byte 0xfb133b8e
-#SYMVER pci_user_read_config_word 0xa45227c2
-#SYMVER pci_user_read_config_dword 0xf468dcd1
-#SYMVER pci_user_write_config_byte 0x24174791
-#SYMVER pci_user_write_config_word 0xa32356e6
-#SYMVER pci_user_write_config_dword 0x16786ff7
-#SYMVER pci_cfg_access_lock 0x168c083a
-#SYMVER pci_cfg_access_trylock 0x9b421b65
-#SYMVER pci_cfg_access_unlock 0xa788f448
-#SYMVER pcie_capability_read_word 0x8ce6c91b
-#SYMVER pcie_capability_read_dword 0x0b4f024f
-#SYMVER pcie_capability_write_word 0x4ea24255
-#SYMVER pcie_capability_write_dword 0x44fd0cd5
-#SYMVER pcie_capability_clear_and_set_word_unlocked 0x64b3fc1a
-#SYMVER pcie_capability_clear_and_set_word_locked 0x06dbf4fb
-#SYMVER pcie_capability_clear_and_set_dword 0x4f21747f
-#SYMVER pci_read_config_byte 0x166cb962
-#SYMVER pci_read_config_word 0x600a7b5d
-#SYMVER pci_read_config_dword 0xcca8f890
-#SYMVER pci_write_config_byte 0x728c8ce8
-#SYMVER pci_write_config_word 0x5839f3d6
-#SYMVER pci_write_config_dword 0x588eb7d0
-#SYMVER pci_clear_and_set_config_dword 0x83d51c24
+#SYMVER pci_bus_read_config_byte 0x19678338
+#SYMVER pci_bus_read_config_word 0x699eecf9
+#SYMVER pci_bus_read_config_dword 0x82b2f201
+#SYMVER pci_bus_write_config_byte 0xcdec7b11
+#SYMVER pci_bus_write_config_word 0x4ebd0266
+#SYMVER pci_bus_write_config_dword 0x39158533
+#SYMVER pci_generic_config_read 0xe36c431a
+#SYMVER pci_generic_config_write 0x17d07d02
+#SYMVER pci_generic_config_read32 0xaa25a2e1
+#SYMVER pci_generic_config_write32 0x1ca6c142
+#SYMVER pci_bus_set_ops 0xf1a0b79e
+#SYMVER pci_user_read_config_byte 0x3a70594b
+#SYMVER pci_user_read_config_word 0x57176be4
+#SYMVER pci_user_read_config_dword 0xc11a3ab7
+#SYMVER pci_user_write_config_byte 0xd675a9a8
+#SYMVER pci_user_write_config_word 0x7a4dbc65
+#SYMVER pci_user_write_config_dword 0x071921ee
+#SYMVER pci_cfg_access_lock 0xf4c78796
+#SYMVER pci_cfg_access_trylock 0x74cb88d4
+#SYMVER pci_cfg_access_unlock 0xa5030d80
+#SYMVER pcie_capability_read_word 0x4c3c74ee
+#SYMVER pcie_capability_read_dword 0x21d4f8b6
+#SYMVER pcie_capability_write_word 0xae477f74
+#SYMVER pcie_capability_write_dword 0x6d7d0bdf
+#SYMVER pcie_capability_clear_and_set_word_unlocked 0xcf931d10
+#SYMVER pcie_capability_clear_and_set_word_locked 0xa998f883
+#SYMVER pcie_capability_clear_and_set_dword 0xb4dd4b1a
+#SYMVER pci_read_config_byte 0xd2e129a3
+#SYMVER pci_read_config_word 0x1069a88d
+#SYMVER pci_read_config_dword 0xcabd9cd4
+#SYMVER pci_write_config_byte 0x9dd241cd
+#SYMVER pci_write_config_word 0x6e1b2ea9
+#SYMVER pci_write_config_dword 0xfc7e97c7
+#SYMVER pci_clear_and_set_config_dword 0x4f90e1f4

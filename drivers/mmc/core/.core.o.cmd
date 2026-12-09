@@ -1,4 +1,4 @@
-savedcmd_drivers/mmc/core/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mmc/core/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/mmc/core/mmc_core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"mmc_core"' -D__KBUILD_MODNAME=kmod_mmc_core -c -o drivers/mmc/core/core.o drivers/mmc/core/core.c  
+savedcmd_drivers/mmc/core/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mmc/core/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/mmc/core/mmc_core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"mmc_core"' -D__KBUILD_MODNAME=kmod_mmc_core -c -o drivers/mmc/core/core.o drivers/mmc/core/core.c  
 
 source_drivers/mmc/core/core.o := drivers/mmc/core/core.c
 
@@ -211,6 +211,7 @@ deps_drivers/mmc/core/core.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -270,6 +271,7 @@ deps_drivers/mmc/core/core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +279,6 @@ deps_drivers/mmc/core/core.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_drivers/mmc/core/core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_drivers/mmc/core/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/mmc/core/core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/mmc/core/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/mmc/core/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1142,7 +1144,6 @@ deps_drivers/mmc/core/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1409,6 +1410,7 @@ deps_drivers/mmc/core/core.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1475,33 +1477,33 @@ deps_drivers/mmc/core/core.o := \
 drivers/mmc/core/core.o: $(deps_drivers/mmc/core/core.o)
 
 $(deps_drivers/mmc/core/core.o):
-#SYMVER mmc_command_done 0x0daa26b9
-#SYMVER mmc_request_done 0x7be4b0a9
-#SYMVER mmc_start_request 0x60211f87
-#SYMVER mmc_wait_for_req_done 0xf4e4567f
-#SYMVER mmc_cqe_start_req 0xb85bcb91
-#SYMVER mmc_cqe_request_done 0x644d1eb8
-#SYMVER mmc_cqe_post_req 0xa08bd681
-#SYMVER mmc_cqe_recovery 0xcda0ef5e
-#SYMVER mmc_is_req_done 0x64d74ff3
-#SYMVER mmc_wait_for_req 0xcb671779
-#SYMVER mmc_wait_for_cmd 0x494ab55a
-#SYMVER mmc_set_data_timeout 0x9d1f0d94
-#SYMVER __mmc_claim_host 0xd56c8bc2
-#SYMVER mmc_release_host 0x79796a56
-#SYMVER mmc_get_card 0xb4f69838
-#SYMVER mmc_put_card 0xfc6fc7c9
-#SYMVER mmc_detect_change 0x9d49e45d
-#SYMVER mmc_erase 0x158ea94c
-#SYMVER mmc_can_erase 0x643e7a61
-#SYMVER mmc_can_trim 0x1530a454
-#SYMVER mmc_can_discard 0x6a974435
-#SYMVER mmc_can_secure_erase_trim 0xe56b315f
-#SYMVER mmc_erase_group_aligned 0x816a1320
-#SYMVER mmc_calc_max_discard 0x32ce42e8
-#SYMVER mmc_card_is_blockaddr 0x57064cfe
-#SYMVER mmc_set_blocklen 0x3defed25
-#SYMVER mmc_hw_reset 0xa27162eb
-#SYMVER mmc_sw_reset 0xe30d59d1
-#SYMVER mmc_detect_card_removed 0x64697c9c
-#SYMVER mmc_card_alternative_gpt_sector 0x762c8766
+#SYMVER mmc_command_done 0x27fc86d8
+#SYMVER mmc_request_done 0xdf668d77
+#SYMVER mmc_start_request 0xc6184247
+#SYMVER mmc_wait_for_req_done 0xe2982869
+#SYMVER mmc_cqe_start_req 0x8e1aae57
+#SYMVER mmc_cqe_request_done 0x3292fb32
+#SYMVER mmc_cqe_post_req 0xc15f2b76
+#SYMVER mmc_cqe_recovery 0xcff3047a
+#SYMVER mmc_is_req_done 0x9416583c
+#SYMVER mmc_wait_for_req 0x1283e25b
+#SYMVER mmc_wait_for_cmd 0xde87c8cf
+#SYMVER mmc_set_data_timeout 0x58ec359e
+#SYMVER __mmc_claim_host 0xe77c9a83
+#SYMVER mmc_release_host 0x78ce6ea7
+#SYMVER mmc_get_card 0xc903c238
+#SYMVER mmc_put_card 0x40f70628
+#SYMVER mmc_detect_change 0x4ac75486
+#SYMVER mmc_erase 0x6efc6b92
+#SYMVER mmc_can_erase 0xd9d2786c
+#SYMVER mmc_can_trim 0xa8b2871a
+#SYMVER mmc_can_discard 0x7a66ebe6
+#SYMVER mmc_can_secure_erase_trim 0x39af300b
+#SYMVER mmc_erase_group_aligned 0xe883e9f6
+#SYMVER mmc_calc_max_discard 0x7843fff7
+#SYMVER mmc_card_is_blockaddr 0x66f1b0c5
+#SYMVER mmc_set_blocklen 0x637d8ea2
+#SYMVER mmc_hw_reset 0xf7609493
+#SYMVER mmc_sw_reset 0x4aa73573
+#SYMVER mmc_detect_card_removed 0x77c3207b
+#SYMVER mmc_card_alternative_gpt_sector 0xe5841758

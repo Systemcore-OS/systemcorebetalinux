@@ -1,4 +1,4 @@
-savedcmd_drivers/mtd/mtdcore.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mtd/.mtdcore.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"mtdcore"' -DKBUILD_MODNAME='"mtd"' -D__KBUILD_MODNAME=kmod_mtd -c -o drivers/mtd/mtdcore.o drivers/mtd/mtdcore.c  
+savedcmd_drivers/mtd/mtdcore.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mtd/.mtdcore.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"mtdcore"' -DKBUILD_MODNAME='"mtd"' -D__KBUILD_MODNAME=kmod_mtd -c -o drivers/mtd/mtdcore.o drivers/mtd/mtdcore.c  
 
 source_drivers/mtd/mtdcore.o := drivers/mtd/mtdcore.c
 
@@ -216,6 +216,7 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -275,6 +276,7 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -282,7 +284,6 @@ deps_drivers/mtd/mtdcore.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -322,7 +323,6 @@ deps_drivers/mtd/mtdcore.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -591,6 +591,7 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -781,6 +782,8 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -830,8 +833,6 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -904,6 +905,7 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1043,7 +1045,6 @@ deps_drivers/mtd/mtdcore.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1336,52 +1337,52 @@ deps_drivers/mtd/mtdcore.o := \
 drivers/mtd/mtdcore.o: $(deps_drivers/mtd/mtdcore.o)
 
 $(deps_drivers/mtd/mtdcore.o):
-#SYMVER mtd_table_mutex 0x65c9a692
-#SYMVER __mtd_next_device 0xa0c2e892
+#SYMVER mtd_table_mutex 0xb4c06c78
+#SYMVER __mtd_next_device 0x7de48e6c
 #SYMVER mtd_check_expert_analysis_mode 0xb7075882
-#SYMVER mtd_wunit_to_pairing_info 0x9e1bcecd
-#SYMVER mtd_pairing_info_to_wunit 0x486debc7
-#SYMVER mtd_pairing_groups 0xe92e413c
-#SYMVER mtd_device_parse_register 0xd48bbe25
-#SYMVER mtd_device_unregister 0x5eadcad9
-#SYMVER register_mtd_user 0x9b2933d4
-#SYMVER unregister_mtd_user 0xe0a08ba1
-#SYMVER get_mtd_device 0x03a8280d
-#SYMVER __get_mtd_device 0x7cbd0514
-#SYMVER of_get_mtd_device_by_node 0xeacbd653
-#SYMVER get_mtd_device_nm 0x7dd951de
-#SYMVER put_mtd_device 0xa318aef3
-#SYMVER __put_mtd_device 0xcf4bb962
-#SYMVER mtd_erase 0x1a63097e
-#SYMVER mtd_point 0x158a2379
-#SYMVER mtd_unpoint 0xfe30b4b7
-#SYMVER mtd_get_unmapped_area 0xcf97f753
-#SYMVER mtd_read 0x18a81d43
-#SYMVER mtd_write 0x5d56eadf
-#SYMVER mtd_panic_write 0x5e937140
-#SYMVER mtd_read_oob 0x12700aff
-#SYMVER mtd_write_oob 0x2ec505ac
-#SYMVER mtd_ooblayout_ecc 0x09284b35
-#SYMVER mtd_ooblayout_free 0xffdab31e
-#SYMVER mtd_ooblayout_find_eccregion 0x522aa191
-#SYMVER mtd_ooblayout_get_eccbytes 0x32e9bae0
-#SYMVER mtd_ooblayout_set_eccbytes 0xa8e228b7
-#SYMVER mtd_ooblayout_get_databytes 0x5d868ac2
-#SYMVER mtd_ooblayout_set_databytes 0x8e8a2a81
-#SYMVER mtd_ooblayout_count_freebytes 0xfdbe051e
-#SYMVER mtd_ooblayout_count_eccbytes 0x3bb9ff96
-#SYMVER mtd_get_fact_prot_info 0x71a25010
-#SYMVER mtd_read_fact_prot_reg 0xd12dcd12
-#SYMVER mtd_get_user_prot_info 0x65d4865a
-#SYMVER mtd_read_user_prot_reg 0xa6a7c80e
-#SYMVER mtd_write_user_prot_reg 0xfdeb862b
-#SYMVER mtd_lock_user_prot_reg 0xac06c8a5
-#SYMVER mtd_erase_user_prot_reg 0xb6b9935f
-#SYMVER mtd_lock 0x75841253
-#SYMVER mtd_unlock 0x7919b3bb
-#SYMVER mtd_is_locked 0xbec3b1dc
-#SYMVER mtd_block_isreserved 0x40a5089e
-#SYMVER mtd_block_isbad 0x0b0326ca
-#SYMVER mtd_block_markbad 0x190f9901
-#SYMVER mtd_writev 0x2bb1df2d
-#SYMVER mtd_kmalloc_up_to 0x8707c828
+#SYMVER mtd_wunit_to_pairing_info 0xed112b3f
+#SYMVER mtd_pairing_info_to_wunit 0x9db81a01
+#SYMVER mtd_pairing_groups 0x948692a4
+#SYMVER mtd_device_parse_register 0x8b3fea43
+#SYMVER mtd_device_unregister 0x5b672670
+#SYMVER register_mtd_user 0x273b5824
+#SYMVER unregister_mtd_user 0x49989fa8
+#SYMVER get_mtd_device 0x4fd98f2b
+#SYMVER __get_mtd_device 0x8f3c50f7
+#SYMVER of_get_mtd_device_by_node 0x0aa33b4e
+#SYMVER get_mtd_device_nm 0x37a4e3bd
+#SYMVER put_mtd_device 0x54be6084
+#SYMVER __put_mtd_device 0x5d78a481
+#SYMVER mtd_erase 0x641f7fb0
+#SYMVER mtd_point 0x1835932a
+#SYMVER mtd_unpoint 0xb8719d97
+#SYMVER mtd_get_unmapped_area 0x1b08cdec
+#SYMVER mtd_read 0x5c9045d2
+#SYMVER mtd_write 0x66b9d6b7
+#SYMVER mtd_panic_write 0x467d1e44
+#SYMVER mtd_read_oob 0x38828cbc
+#SYMVER mtd_write_oob 0xc0b9d98e
+#SYMVER mtd_ooblayout_ecc 0x36e927af
+#SYMVER mtd_ooblayout_free 0x0b9df9f2
+#SYMVER mtd_ooblayout_find_eccregion 0x50f8b0ac
+#SYMVER mtd_ooblayout_get_eccbytes 0xe298389e
+#SYMVER mtd_ooblayout_set_eccbytes 0x760a494b
+#SYMVER mtd_ooblayout_get_databytes 0x1905e195
+#SYMVER mtd_ooblayout_set_databytes 0xc9b13a39
+#SYMVER mtd_ooblayout_count_freebytes 0x41c8037f
+#SYMVER mtd_ooblayout_count_eccbytes 0xe6aab99e
+#SYMVER mtd_get_fact_prot_info 0xcae6f1a6
+#SYMVER mtd_read_fact_prot_reg 0xd00e0598
+#SYMVER mtd_get_user_prot_info 0x9eafad8c
+#SYMVER mtd_read_user_prot_reg 0x4705066e
+#SYMVER mtd_write_user_prot_reg 0x0c34332f
+#SYMVER mtd_lock_user_prot_reg 0x2a9c0ef4
+#SYMVER mtd_erase_user_prot_reg 0x86622ab2
+#SYMVER mtd_lock 0xd9317f4d
+#SYMVER mtd_unlock 0x01c5274f
+#SYMVER mtd_is_locked 0xb9ce1613
+#SYMVER mtd_block_isreserved 0x6fd407b3
+#SYMVER mtd_block_isbad 0xa54d7323
+#SYMVER mtd_block_markbad 0x391b50b1
+#SYMVER mtd_writev 0x0eef5f50
+#SYMVER mtd_kmalloc_up_to 0xe17878ff

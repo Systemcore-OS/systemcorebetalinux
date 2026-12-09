@@ -1,4 +1,4 @@
-savedcmd_drivers/iio/industrialio-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iio/.industrialio-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"industrialio_core"' -DKBUILD_MODNAME='"industrialio"' -D__KBUILD_MODNAME=kmod_industrialio -c -o drivers/iio/industrialio-core.o drivers/iio/industrialio-core.c  
+savedcmd_drivers/iio/industrialio-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iio/.industrialio-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"industrialio_core"' -DKBUILD_MODNAME='"industrialio"' -D__KBUILD_MODNAME=kmod_industrialio -c -o drivers/iio/industrialio-core.o drivers/iio/industrialio-core.c  
 
 source_drivers/iio/industrialio-core.o := drivers/iio/industrialio-core.c
 
@@ -568,6 +568,7 @@ deps_drivers/iio/industrialio-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -753,6 +754,8 @@ deps_drivers/iio/industrialio-core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -897,8 +900,6 @@ deps_drivers/iio/industrialio-core.o := \
     $(wildcard include/config/BLOCK) \
   include/linux/wait_bit.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -961,6 +962,7 @@ deps_drivers/iio/industrialio-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1042,30 +1044,30 @@ deps_drivers/iio/industrialio-core.o := \
 drivers/iio/industrialio-core.o: $(deps_drivers/iio/industrialio-core.o)
 
 $(deps_drivers/iio/industrialio-core.o):
-#SYMVER iio_bus_type 0x0d769770
-#SYMVER iio_device_id 0xcf74cdec
-#SYMVER iio_buffer_enabled 0x80d4051c
-#SYMVER iio_get_debugfs_dentry 0x9df6debf
-#SYMVER iio_read_const_attr 0x6dc2a5fe
-#SYMVER iio_device_set_clock 0x4409c064
-#SYMVER iio_device_get_clock 0xe7bb6727
-#SYMVER iio_get_time_ns 0xea2eca8f
-#SYMVER iio_enum_available_read 0xa7fa103a
-#SYMVER iio_enum_read 0x8a973e24
-#SYMVER iio_enum_write 0xb37de3dc
-#SYMVER iio_show_mount_matrix 0x6fa0ff9c
-#SYMVER iio_read_mount_matrix 0x4bcef9a2
+#SYMVER iio_bus_type 0x8bdf6895
+#SYMVER iio_device_id 0xc0eadf36
+#SYMVER iio_buffer_enabled 0xb022e48e
+#SYMVER iio_get_debugfs_dentry 0x17371e00
+#SYMVER iio_read_const_attr 0xe8e638c7
+#SYMVER iio_device_set_clock 0x969f6c01
+#SYMVER iio_device_get_clock 0xece7af97
+#SYMVER iio_get_time_ns 0xa295ab10
+#SYMVER iio_enum_available_read 0x3795a4ee
+#SYMVER iio_enum_read 0xd19a4ca2
+#SYMVER iio_enum_write 0x5a360064
+#SYMVER iio_show_mount_matrix 0xc1620ffd
+#SYMVER iio_read_mount_matrix 0x1c4e1d53
 #SYMVER iio_format_value 0x4dce7dd4
 #SYMVER iio_str_to_fixpoint 0x26f6b499
-#SYMVER iio_device_alloc 0xde9f8082
-#SYMVER iio_device_free 0xe51336a4
-#SYMVER devm_iio_device_alloc 0x12ed8958
-#SYMVER iio_active_scan_mask_index 0x86e83f6e
-#SYMVER __iio_device_register 0x7ef75f9f
-#SYMVER iio_device_unregister 0x62434c1a
-#SYMVER __devm_iio_device_register 0x20dbbf30
-#SYMVER iio_device_claim_direct_mode 0x0dfe5f52
-#SYMVER iio_device_release_direct_mode 0xeba7c31c
-#SYMVER iio_device_claim_buffer_mode 0x08ba2fb2
-#SYMVER iio_device_release_buffer_mode 0xeee3b3fc
-#SYMVER iio_device_get_current_mode 0xf0940572
+#SYMVER iio_device_alloc 0xcd8189b4
+#SYMVER iio_device_free 0x298948a5
+#SYMVER devm_iio_device_alloc 0x36d3441c
+#SYMVER iio_active_scan_mask_index 0xe0c40fc4
+#SYMVER __iio_device_register 0x24b2dc76
+#SYMVER iio_device_unregister 0x93e2157c
+#SYMVER __devm_iio_device_register 0x8f724894
+#SYMVER iio_device_claim_direct_mode 0x5ca8bfde
+#SYMVER iio_device_release_direct_mode 0xdca36df6
+#SYMVER iio_device_claim_buffer_mode 0x4ae024c0
+#SYMVER iio_device_release_buffer_mode 0xcaebf6e8
+#SYMVER iio_device_get_current_mode 0xe1767e5d

@@ -79,7 +79,7 @@ pan.o: net/ieee802154/pan.c include/linux/compiler-version.h \
  include/uapi/linux/ioctl.h arch/arm64/include/generated/uapi/asm/ioctl.h \
  include/asm-generic/ioctl.h include/uapi/asm-generic/ioctl.h \
  include/linux/irqnr.h include/uapi/linux/irqnr.h include/linux/prandom.h \
- include/linux/once.h include/linux/jump_label.h \
+ include/linux/once.h include/linux/jump_label.h include/linux/cleanup.h \
  arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
  include/linux/netdevice.h include/linux/timer.h include/linux/ktime.h \
  include/linux/jiffies.h include/linux/cache.h \
@@ -96,8 +96,8 @@ pan.o: net/ieee802154/pan.c include/linux/compiler-version.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/cpumask.h \
- include/linux/cleanup.h include/linux/bitmap.h include/linux/errno.h \
- include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/bitmap.h include/linux/errno.h include/uapi/linux/errno.h \
+ arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \

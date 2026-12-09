@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/gadget/function/u_ether.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/function/.u_ether.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I./drivers/usb/gadget/ -I./drivers/usb/gadget/udc/  -DMODULE  -DKBUILD_BASENAME='"u_ether"' -DKBUILD_MODNAME='"u_ether"' -D__KBUILD_MODNAME=kmod_u_ether -c -o drivers/usb/gadget/function/u_ether.o drivers/usb/gadget/function/u_ether.c  
+savedcmd_drivers/usb/gadget/function/u_ether.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/function/.u_ether.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I./drivers/usb/gadget/ -I./drivers/usb/gadget/udc/  -DMODULE  -DKBUILD_BASENAME='"u_ether"' -DKBUILD_MODNAME='"u_ether"' -D__KBUILD_MODNAME=kmod_u_ether -c -o drivers/usb/gadget/function/u_ether.o drivers/usb/gadget/function/u_ether.c  
 
 source_drivers/usb/gadget/function/u_ether.o := drivers/usb/gadget/function/u_ether.c
 
@@ -264,6 +264,7 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -317,7 +318,6 @@ deps_drivers/usb/gadget/function/u_ether.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1027,7 +1029,6 @@ deps_drivers/usb/gadget/function/u_ether.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1203,7 +1204,6 @@ deps_drivers/usb/gadget/function/u_ether.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1355,7 +1355,6 @@ deps_drivers/usb/gadget/function/u_ether.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1577,24 +1576,24 @@ deps_drivers/usb/gadget/function/u_ether.o := \
 drivers/usb/gadget/function/u_ether.o: $(deps_drivers/usb/gadget/function/u_ether.o)
 
 $(deps_drivers/usb/gadget/function/u_ether.o):
-#SYMVER gether_setup_name 0x60acebaa
-#SYMVER gether_setup_name_default 0xfb72505a
-#SYMVER gether_register_netdev 0x5594fcf3
-#SYMVER gether_set_gadget 0xeaad52c8
-#SYMVER gether_attach_gadget 0x28fa459c
-#SYMVER gether_detach_gadget 0x32b690ce
-#SYMVER gether_set_dev_addr 0x0a039891
-#SYMVER gether_get_dev_addr 0xf03d5a43
-#SYMVER gether_set_host_addr 0x83bb5694
-#SYMVER gether_get_host_addr 0xe9c89265
-#SYMVER gether_get_host_addr_cdc 0x48370e2c
-#SYMVER gether_get_host_addr_u8 0xc0658b5e
-#SYMVER gether_set_qmult 0x1ba26fc6
-#SYMVER gether_get_qmult 0x9e0753dc
-#SYMVER gether_get_ifname 0x3fcd9827
-#SYMVER gether_set_ifname 0xce7304bc
-#SYMVER gether_suspend 0x6147c85a
-#SYMVER gether_resume 0x423cbc04
+#SYMVER gether_setup_name 0x44f5e9d8
+#SYMVER gether_setup_name_default 0x1df5914f
+#SYMVER gether_register_netdev 0x4ceb35db
+#SYMVER gether_set_gadget 0x41edee95
+#SYMVER gether_attach_gadget 0xdbbc0e9a
+#SYMVER gether_detach_gadget 0x95386cf5
+#SYMVER gether_set_dev_addr 0xe69f756a
+#SYMVER gether_get_dev_addr 0x11c8f58d
+#SYMVER gether_set_host_addr 0xee864266
+#SYMVER gether_get_host_addr 0xd24b2bf6
+#SYMVER gether_get_host_addr_cdc 0xde825339
+#SYMVER gether_get_host_addr_u8 0x5483f526
+#SYMVER gether_set_qmult 0x3b4b58fc
+#SYMVER gether_get_qmult 0x6fdf1840
+#SYMVER gether_get_ifname 0xf1c9dba4
+#SYMVER gether_set_ifname 0x23329120
+#SYMVER gether_suspend 0x58a04c38
+#SYMVER gether_resume 0x716ca6e4
 #SYMVER gether_cleanup 0x8878cfa6
-#SYMVER gether_connect 0x1b71c7a4
-#SYMVER gether_disconnect 0x348fdf0a
+#SYMVER gether_connect 0x2fd6a8d4
+#SYMVER gether_disconnect 0x2839d9dc

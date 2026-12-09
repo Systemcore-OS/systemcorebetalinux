@@ -1,0 +1,9 @@
+                 U _text
+0000000000000000 R kallsyms_num_syms
+0000000000000008 R kallsyms_names
+000000000008cc70 R kallsyms_markers
+000000000008cf38 R kallsyms_token_table
+000000000008d298 R kallsyms_token_index
+000000000008d498 R kallsyms_offsets
+00000000000b9590 R kallsyms_relative_base
+00000000000b9598 R kallsyms_seqs_of_names

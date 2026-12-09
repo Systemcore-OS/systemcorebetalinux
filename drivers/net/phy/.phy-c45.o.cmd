@@ -1,4 +1,4 @@
-savedcmd_drivers/net/phy/phy-c45.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy-c45.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_c45"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy-c45.o drivers/net/phy/phy-c45.c  
+savedcmd_drivers/net/phy/phy-c45.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy-c45.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_c45"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy-c45.o drivers/net/phy/phy-c45.c  
 
 source_drivers/net/phy/phy-c45.o := drivers/net/phy/phy-c45.c
 
@@ -572,6 +572,7 @@ deps_drivers/net/phy/phy-c45.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -901,6 +902,7 @@ deps_drivers/net/phy/phy-c45.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -963,7 +965,6 @@ deps_drivers/net/phy/phy-c45.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1158,7 +1159,6 @@ deps_drivers/net/phy/phy-c45.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1449,33 +1449,33 @@ deps_drivers/net/phy/phy-c45.o := \
 drivers/net/phy/phy-c45.o: $(deps_drivers/net/phy/phy-c45.o)
 
 $(deps_drivers/net/phy/phy-c45.o):
-#SYMVER genphy_c45_pma_resume 0x69fdc963
-#SYMVER genphy_c45_pma_suspend 0x3d5ea6ad
-#SYMVER genphy_c45_pma_baset1_setup_master_slave 0x72afe47b
-#SYMVER genphy_c45_pma_setup_forced 0x9fc8e86d
-#SYMVER genphy_c45_an_config_aneg 0x5a8f92ca
-#SYMVER genphy_c45_an_disable_aneg 0x2ce38fc4
-#SYMVER genphy_c45_restart_aneg 0x89662bcb
-#SYMVER genphy_c45_check_and_restart_aneg 0x4c1e02d5
-#SYMVER genphy_c45_aneg_done 0xe17dd000
-#SYMVER genphy_c45_read_link 0xd5197b11
-#SYMVER genphy_c45_read_lpa 0x8a2ac6a5
-#SYMVER genphy_c45_pma_baset1_read_master_slave 0xd0339b5f
-#SYMVER genphy_c45_read_pma 0x19cebb23
-#SYMVER genphy_c45_read_mdix 0xcf49a9bc
-#SYMVER genphy_c45_read_eee_abilities 0xc19bfa82
-#SYMVER genphy_c45_pma_baset1_read_abilities 0x1ebd1c98
-#SYMVER genphy_c45_pma_read_ext_abilities 0x5cd3d64d
-#SYMVER genphy_c45_pma_read_abilities 0x5bde8e1a
-#SYMVER genphy_c45_baset1_read_status 0x9e0b7a7f
-#SYMVER genphy_c45_read_status 0x3ef858ae
-#SYMVER genphy_c45_config_aneg 0xa62eb92b
-#SYMVER gen10g_config_aneg 0x0d369034
-#SYMVER genphy_c45_loopback 0xe5a6d552
-#SYMVER genphy_c45_fast_retrain 0x18386cf6
-#SYMVER genphy_c45_plca_get_cfg 0x8223a255
-#SYMVER genphy_c45_plca_set_cfg 0x9cbd3aa7
-#SYMVER genphy_c45_plca_get_status 0xa97530a6
-#SYMVER genphy_c45_eee_is_active 0xc43d9523
-#SYMVER genphy_c45_ethtool_get_eee 0x62f2bcda
-#SYMVER genphy_c45_ethtool_set_eee 0x99b24888
+#SYMVER genphy_c45_pma_resume 0xe5e9894b
+#SYMVER genphy_c45_pma_suspend 0x47827ff0
+#SYMVER genphy_c45_pma_baset1_setup_master_slave 0xc8dbda81
+#SYMVER genphy_c45_pma_setup_forced 0xdde3f35a
+#SYMVER genphy_c45_an_config_aneg 0x4ab742c0
+#SYMVER genphy_c45_an_disable_aneg 0x73555eff
+#SYMVER genphy_c45_restart_aneg 0x4a3f8c2e
+#SYMVER genphy_c45_check_and_restart_aneg 0x00c55439
+#SYMVER genphy_c45_aneg_done 0x23af7535
+#SYMVER genphy_c45_read_link 0xc2fdd39a
+#SYMVER genphy_c45_read_lpa 0x1da1646e
+#SYMVER genphy_c45_pma_baset1_read_master_slave 0x5fedb57d
+#SYMVER genphy_c45_read_pma 0x66451776
+#SYMVER genphy_c45_read_mdix 0xf8554fe8
+#SYMVER genphy_c45_read_eee_abilities 0xda0da859
+#SYMVER genphy_c45_pma_baset1_read_abilities 0x3f871309
+#SYMVER genphy_c45_pma_read_ext_abilities 0x90f0c205
+#SYMVER genphy_c45_pma_read_abilities 0x87be0153
+#SYMVER genphy_c45_baset1_read_status 0xbe61ddd3
+#SYMVER genphy_c45_read_status 0x5b4804d3
+#SYMVER genphy_c45_config_aneg 0x2352b56f
+#SYMVER gen10g_config_aneg 0xdea399d4
+#SYMVER genphy_c45_loopback 0x5f0277bc
+#SYMVER genphy_c45_fast_retrain 0x9637144f
+#SYMVER genphy_c45_plca_get_cfg 0xed2c545f
+#SYMVER genphy_c45_plca_set_cfg 0xd0fee18e
+#SYMVER genphy_c45_plca_get_status 0x64a098c0
+#SYMVER genphy_c45_eee_is_active 0x43cfcd02
+#SYMVER genphy_c45_ethtool_get_eee 0x0c95c7df
+#SYMVER genphy_c45_ethtool_set_eee 0x41ebc92b

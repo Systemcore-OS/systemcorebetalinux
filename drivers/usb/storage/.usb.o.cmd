@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/storage/usb.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/storage/.usb.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I ./drivers/scsi -DDEFAULT_SYMBOL_NAMESPACE='"USB_STORAGE"'    -DKBUILD_MODFILE='"drivers/usb/storage/usb-storage"' -DKBUILD_BASENAME='"usb"' -DKBUILD_MODNAME='"usb_storage"' -D__KBUILD_MODNAME=kmod_usb_storage -c -o drivers/usb/storage/usb.o drivers/usb/storage/usb.c  
+savedcmd_drivers/usb/storage/usb.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/storage/.usb.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I ./drivers/scsi -DDEFAULT_SYMBOL_NAMESPACE='"USB_STORAGE"'    -DKBUILD_MODFILE='"drivers/usb/storage/usb-storage"' -DKBUILD_BASENAME='"usb"' -DKBUILD_MODNAME='"usb_storage"' -D__KBUILD_MODNAME=kmod_usb_storage -c -o drivers/usb/storage/usb.o drivers/usb/storage/usb.c  
 
 source_drivers/usb/storage/usb.o := drivers/usb/storage/usb.c
 
@@ -272,6 +272,7 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -411,7 +412,6 @@ deps_drivers/usb/storage/usb.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -541,6 +541,7 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -779,6 +780,8 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -828,8 +831,6 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -903,6 +904,7 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -977,6 +979,9 @@ deps_drivers/usb/storage/usb.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/scsi/scsi_cmnd.h \
     $(wildcard include/config/SCSI_DMA) \
@@ -1107,7 +1112,6 @@ deps_drivers/usb/storage/usb.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1327,13 +1331,13 @@ deps_drivers/usb/storage/usb.o := \
 drivers/usb/storage/usb.o: $(deps_drivers/usb/storage/usb.o)
 
 $(deps_drivers/usb/storage/usb.o):
-#SYMVER usb_stor_suspend 0xd932ab38
-#SYMVER usb_stor_resume 0x9b3837d3
-#SYMVER usb_stor_reset_resume 0xaa981816
-#SYMVER usb_stor_pre_reset 0x6271f0c2
-#SYMVER usb_stor_post_reset 0x06dfd690
-#SYMVER fill_inquiry_response 0x296a7a8b
-#SYMVER usb_stor_adjust_quirks 0x70fc4030
-#SYMVER usb_stor_probe1 0x9e452113
-#SYMVER usb_stor_probe2 0xce49ac1b
-#SYMVER usb_stor_disconnect 0x8256be53
+#SYMVER usb_stor_suspend 0xd7a47a54
+#SYMVER usb_stor_resume 0xe05db259
+#SYMVER usb_stor_reset_resume 0xcf26cf04
+#SYMVER usb_stor_pre_reset 0x9169555b
+#SYMVER usb_stor_post_reset 0xb5275f17
+#SYMVER fill_inquiry_response 0x1cf97675
+#SYMVER usb_stor_adjust_quirks 0x682a0018
+#SYMVER usb_stor_probe1 0x9613c824
+#SYMVER usb_stor_probe2 0x7dc6e783
+#SYMVER usb_stor_disconnect 0x31cbfc3c

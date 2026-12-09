@@ -34,7 +34,7 @@ dma-buf.o: drivers/dma-buf/dma-buf.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -285,9 +285,9 @@ dma-buf.o: drivers/dma-buf/dma-buf.c include/linux/compiler-version.h \
  include/linux/seq_file.h include/linux/string_helpers.h \
  include/linux/ctype.h include/linux/string_choices.h \
  include/linux/sync_file.h include/linux/dma-fence-array.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/poll.h include/uapi/linux/poll.h \
- arch/arm64/include/generated/uapi/asm/poll.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/poll.h \
+ include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/linux/dma-resv.h include/linux/ww_mutex.h \
  include/linux/pseudo_fs.h include/linux/fs_context.h \

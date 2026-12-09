@@ -1,4 +1,4 @@
-savedcmd_lib/kobject.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.kobject.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/kobject"' -DKBUILD_BASENAME='"kobject"' -DKBUILD_MODNAME='"kobject"' -D__KBUILD_MODNAME=kmod_kobject -c -o lib/kobject.o lib/kobject.c  
+savedcmd_lib/kobject.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.kobject.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/kobject"' -DKBUILD_BASENAME='"kobject"' -DKBUILD_MODNAME='"kobject"' -D__KBUILD_MODNAME=kmod_kobject -c -o lib/kobject.o lib/kobject.c  
 
 source_lib/kobject.o := lib/kobject.c
 
@@ -565,6 +565,7 @@ deps_lib/kobject.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -750,6 +751,8 @@ deps_lib/kobject.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -809,22 +812,22 @@ deps_lib/kobject.o := \
 lib/kobject.o: $(deps_lib/kobject.o)
 
 $(deps_lib/kobject.o):
-#SYMVER kobject_get_path 0x4d4898b8
-#SYMVER kobject_set_name 0x7fbac8c5
-#SYMVER kobject_init 0x1c4b57ae
-#SYMVER kobject_add 0x57cb3fde
-#SYMVER kobject_init_and_add 0x24b26cd7
-#SYMVER kobject_rename 0xf1d43fd5
-#SYMVER kobject_move 0x1824fa72
-#SYMVER kobject_del 0x123d4751
-#SYMVER kobject_get 0xdd2da7af
-#SYMVER kobject_get_unless_zero 0x0c3ca5be
-#SYMVER kobject_put 0x91f151bf
-#SYMVER kobject_create_and_add 0x3b4bbe34
-#SYMVER kobj_sysfs_ops 0x8172f22a
-#SYMVER kset_register 0xcde1128b
-#SYMVER kset_unregister 0xf487c1e8
-#SYMVER kset_find_obj 0x27a645fc
-#SYMVER kset_create_and_add 0xb4cf19d8
+#SYMVER kobject_get_path 0xcd3023f1
+#SYMVER kobject_set_name 0xa9eee86e
+#SYMVER kobject_init 0x890a9978
+#SYMVER kobject_add 0xff414ace
+#SYMVER kobject_init_and_add 0x74743c6c
+#SYMVER kobject_rename 0x497464fa
+#SYMVER kobject_move 0x89d4ea03
+#SYMVER kobject_del 0xeccf528c
+#SYMVER kobject_get 0x37a1ce81
+#SYMVER kobject_get_unless_zero 0x060c94cb
+#SYMVER kobject_put 0x54d516fa
+#SYMVER kobject_create_and_add 0x79ee3936
+#SYMVER kobj_sysfs_ops 0x4b0fcbb0
+#SYMVER kset_register 0x032780c0
+#SYMVER kset_unregister 0x6ecec953
+#SYMVER kset_find_obj 0x08686150
+#SYMVER kset_create_and_add 0xac7b7e98
 #SYMVER kobj_ns_grab_current 0x2d2dd36f
 #SYMVER kobj_ns_drop 0xc7fa4aa9

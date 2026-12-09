@@ -35,8 +35,8 @@ drm_syncobj.o: drivers/gpu/drm/drm_syncobj.c \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -251,10 +251,10 @@ drm_syncobj.o: drivers/gpu/drm/drm_syncobj.c \
  include/linux/projid.h include/uapi/linux/quota.h \
  include/linux/sync_file.h include/linux/dma-fence.h \
  include/linux/dma-fence-array.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/uapi/drm/drm.h \
- include/uapi/drm/drm_mode.h include/uapi/drm/drm.h include/drm/drm_drv.h \
- include/linux/irqreturn.h include/video/nomodeset.h \
- include/drm/drm_device.h include/linux/idr.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/uapi/drm/drm.h include/uapi/drm/drm_mode.h \
+ include/uapi/drm/drm.h include/drm/drm_drv.h include/linux/irqreturn.h \
+ include/video/nomodeset.h include/drm/drm_device.h include/linux/idr.h \
  include/drm/drm_mode_config.h include/drm/drm_modeset_lock.h \
  include/linux/stackdepot.h include/linux/ww_mutex.h \
  include/drm/drm_file.h include/uapi/drm/drm.h include/drm/drm_prime.h \

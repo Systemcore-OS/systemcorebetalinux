@@ -62,10 +62,10 @@ user.o: kernel/user.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
@@ -99,10 +99,9 @@ user.o: kernel/user.c include/linux/compiler-version.h \
  include/asm-generic/div64.h include/linux/minmax.h \
  include/linux/sprintf.h include/linux/static_call_types.h \
  include/linux/instruction_pointer.h include/linux/wordpart.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/find.h include/linux/bitmap-str.h \
- include/linux/cpumask_types.h include/linux/threads.h \
- include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/find.h \
+ include/linux/bitmap-str.h include/linux/cpumask_types.h \
+ include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/pgtable-hwdef.h \
  arch/arm64/include/asm/pgtable-types.h \
@@ -193,7 +192,7 @@ user.o: kernel/user.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \

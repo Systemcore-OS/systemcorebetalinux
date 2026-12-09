@@ -63,10 +63,10 @@ scsi_lib.o: drivers/scsi/scsi_lib.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
@@ -100,10 +100,9 @@ scsi_lib.o: drivers/scsi/scsi_lib.c include/linux/compiler-version.h \
  include/asm-generic/div64.h include/linux/minmax.h \
  include/linux/sprintf.h include/linux/static_call_types.h \
  include/linux/instruction_pointer.h include/linux/wordpart.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/find.h include/linux/bitmap-str.h \
- include/linux/cpumask_types.h include/linux/threads.h \
- include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/find.h \
+ include/linux/bitmap-str.h include/linux/cpumask_types.h \
+ include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/pgtable-hwdef.h \
  arch/arm64/include/asm/pgtable-types.h \
@@ -335,10 +334,11 @@ scsi_lib.o: drivers/scsi/scsi_lib.c include/linux/compiler-version.h \
  include/linux/unaligned.h include/linux/unaligned/packed_struct.h \
  include/vdso/unaligned.h include/scsi/scsi.h include/scsi/scsi_common.h \
  include/uapi/linux/pr.h include/scsi/scsi_proto.h \
- include/scsi/scsi_status.h include/scsi/scsi_cmnd.h \
- include/linux/t10-pi.h include/scsi/scsi_device.h \
- include/scsi/scsi_dbg.h include/scsi/scsi_driver.h \
- include/scsi/scsi_eh.h include/scsi/scsi_host.h include/linux/seq_file.h \
+ include/scsi/scsi_sense.h include/scsi/scsi_status.h \
+ include/scsi/scsi_cmnd.h include/linux/t10-pi.h \
+ include/scsi/scsi_device.h include/scsi/scsi_dbg.h \
+ include/scsi/scsi_driver.h include/scsi/scsi_eh.h \
+ include/scsi/scsi_host.h include/linux/seq_file.h \
  include/linux/string_helpers.h include/linux/ctype.h \
  include/linux/string_choices.h include/scsi/scsi_transport.h \
  include/linux/transport_class.h include/linux/attribute_container.h \

@@ -22,7 +22,7 @@ memory.o: sound/core/memory.c include/linux/compiler-version.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  arch/arm64/include/asm/brk-imm.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/kern_levels.h include/linux/ratelimit_types.h \
  include/linux/bits.h include/vdso/bits.h include/uapi/linux/bits.h \
  include/linux/overflow.h include/linux/limits.h \
@@ -88,12 +88,12 @@ memory.o: sound/core/memory.c include/linux/compiler-version.h \
  include/linux/log2.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/mte-def.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- include/linux/page-flags.h include/linux/mm_types.h \
- include/linux/mm_types_task.h arch/arm64/include/asm/tlbbatch.h \
- include/linux/auxvec.h include/uapi/linux/auxvec.h \
- arch/arm64/include/uapi/asm/auxvec.h include/linux/kref.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h include/linux/page-flags.h \
+ include/linux/mm_types.h include/linux/mm_types_task.h \
+ arch/arm64/include/asm/tlbbatch.h include/linux/auxvec.h \
+ include/uapi/linux/auxvec.h arch/arm64/include/uapi/asm/auxvec.h \
+ include/linux/kref.h include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/asm/current.h \
@@ -195,11 +195,12 @@ memory.o: sound/core/memory.c include/linux/compiler-version.h \
  include/linux/percpu_counter.h arch/arm64/include/asm/mmu.h \
  arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
  include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
@@ -243,26 +244,25 @@ memory.o: sound/core/memory.c include/linux/compiler-version.h \
  include/uapi/linux/elf.h include/uapi/linux/elf-em.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
- include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
- include/linux/pid.h include/linux/capability.h \
- include/uapi/linux/capability.h include/linux/semaphore.h \
- include/linux/fcntl.h include/uapi/linux/fcntl.h \
- arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
- include/uapi/linux/openat2.h include/linux/migrate_mode.h \
- include/linux/percpu-rwsem.h include/linux/rcuwait.h \
- include/linux/sched/signal.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/sched/task.h \
- include/linux/cred.h include/linux/key.h include/linux/assoc_array.h \
- include/linux/sched/user.h include/linux/posix-timers.h \
- include/linux/alarmtimer.h include/linux/rcu_sync.h \
- include/linux/delayed_call.h include/linux/uuid.h include/linux/errseq.h \
- include/linux/ioprio.h include/linux/sched/rt.h \
- include/linux/iocontext.h include/uapi/linux/ioprio.h \
- include/linux/fs_types.h include/linux/mount.h \
- include/linux/mnt_idmapping.h include/linux/slab.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/shrinker.h include/linux/pid.h \
+ include/linux/capability.h include/uapi/linux/capability.h \
+ include/linux/semaphore.h include/linux/fcntl.h \
+ include/uapi/linux/fcntl.h arch/arm64/include/uapi/asm/fcntl.h \
+ include/uapi/asm-generic/fcntl.h include/uapi/linux/openat2.h \
+ include/linux/migrate_mode.h include/linux/percpu-rwsem.h \
+ include/linux/rcuwait.h include/linux/sched/signal.h \
+ include/linux/signal.h include/linux/sched/jobctl.h \
+ include/linux/sched/task.h include/linux/cred.h include/linux/key.h \
+ include/linux/assoc_array.h include/linux/sched/user.h \
+ include/linux/posix-timers.h include/linux/alarmtimer.h \
+ include/linux/rcu_sync.h include/linux/delayed_call.h \
+ include/linux/uuid.h include/linux/errseq.h include/linux/ioprio.h \
+ include/linux/sched/rt.h include/linux/iocontext.h \
+ include/uapi/linux/ioprio.h include/linux/fs_types.h \
+ include/linux/mount.h include/linux/mnt_idmapping.h include/linux/slab.h \
  include/linux/percpu-refcount.h include/linux/rw_hint.h \
  include/uapi/linux/fs.h include/linux/quota.h \
  include/uapi/linux/dqblk_xfs.h include/linux/dqblk_v1.h \

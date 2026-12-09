@@ -1,4 +1,4 @@
-savedcmd_net/vmw_vsock/af_vsock.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/vmw_vsock/.af_vsock.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"af_vsock"' -DKBUILD_MODNAME='"vsock"' -D__KBUILD_MODNAME=kmod_vsock -c -o net/vmw_vsock/af_vsock.o net/vmw_vsock/af_vsock.c  
+savedcmd_net/vmw_vsock/af_vsock.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/vmw_vsock/.af_vsock.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"af_vsock"' -DKBUILD_MODNAME='"vsock"' -D__KBUILD_MODNAME=kmod_vsock -c -o net/vmw_vsock/af_vsock.o net/vmw_vsock/af_vsock.c  
 
 source_net/vmw_vsock/af_vsock.o := net/vmw_vsock/af_vsock.c
 
@@ -184,6 +184,7 @@ deps_net/vmw_vsock/af_vsock.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -244,6 +245,7 @@ deps_net/vmw_vsock/af_vsock.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -253,7 +255,6 @@ deps_net/vmw_vsock/af_vsock.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -297,7 +298,6 @@ deps_net/vmw_vsock/af_vsock.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -571,6 +571,7 @@ deps_net/vmw_vsock/af_vsock.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -900,6 +901,7 @@ deps_net/vmw_vsock/af_vsock.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -967,7 +969,6 @@ deps_net/vmw_vsock/af_vsock.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1162,7 +1163,6 @@ deps_net/vmw_vsock/af_vsock.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1363,7 +1363,6 @@ deps_net/vmw_vsock/af_vsock.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1632,26 +1631,27 @@ net/vmw_vsock/af_vsock.o: $(deps_net/vmw_vsock/af_vsock.o)
 $(deps_net/vmw_vsock/af_vsock.o):
 #SYMVER vsock_bind_table 0x284e07d8
 #SYMVER vsock_connected_table 0x9bb6fd09
-#SYMVER vsock_table_lock 0xbdc30af2
-#SYMVER vsock_insert_connected 0xa80510bd
-#SYMVER vsock_remove_bound 0xce0fd253
-#SYMVER vsock_remove_connected 0xf136bc69
-#SYMVER vsock_find_bound_socket 0xd2d7340a
-#SYMVER vsock_find_connected_socket 0x5489886a
-#SYMVER vsock_remove_sock 0xe81acb14
-#SYMVER vsock_for_each_connected_socket 0xf133dc8a
-#SYMVER vsock_add_pending 0x91dc4025
-#SYMVER vsock_remove_pending 0x5d58e885
-#SYMVER vsock_enqueue_accept 0x2790c194
-#SYMVER vsock_assign_transport 0x6481f99c
+#SYMVER vsock_table_lock 0xb8d4221d
+#SYMVER vsock_insert_connected 0x3fc944f0
+#SYMVER vsock_remove_bound 0xd7ae148d
+#SYMVER vsock_remove_connected 0x3bfada42
+#SYMVER vsock_find_bound_socket 0xafbbe84d
+#SYMVER vsock_find_connected_socket 0x26f59a9a
+#SYMVER vsock_check_source 0x172ce47e
+#SYMVER vsock_remove_sock 0xbe4b4daf
+#SYMVER vsock_for_each_connected_socket 0x2e737e61
+#SYMVER vsock_add_pending 0xb2b0504d
+#SYMVER vsock_remove_pending 0x6f6450ce
+#SYMVER vsock_enqueue_accept 0x93022f4b
+#SYMVER vsock_assign_transport 0x62e1b41a
 #SYMVER vsock_find_cid 0x90aa8549
-#SYMVER vsock_create_connected 0x57e99eb2
-#SYMVER vsock_stream_has_data 0xad6a8df0
-#SYMVER vsock_connectible_has_data 0xfa30b2a8
-#SYMVER vsock_stream_has_space 0x021d0a49
-#SYMVER vsock_data_ready 0x32cedd97
-#SYMVER vsock_dgram_recvmsg 0xcfde04de
-#SYMVER vsock_connectible_recvmsg 0x260d3727
-#SYMVER vsock_core_get_transport 0xdabff658
-#SYMVER vsock_core_register 0xbdc2389e
-#SYMVER vsock_core_unregister 0x9b81518f
+#SYMVER vsock_create_connected 0x8f86b671
+#SYMVER vsock_stream_has_data 0x7a90128e
+#SYMVER vsock_connectible_has_data 0x50fe32f6
+#SYMVER vsock_stream_has_space 0x788e552c
+#SYMVER vsock_data_ready 0x9a49d855
+#SYMVER vsock_dgram_recvmsg 0x778f0dc1
+#SYMVER vsock_connectible_recvmsg 0xc6c11dd0
+#SYMVER vsock_core_get_transport 0xfe99a7ae
+#SYMVER vsock_core_register 0xc4ad7124
+#SYMVER vsock_core_unregister 0x9e7b05ac

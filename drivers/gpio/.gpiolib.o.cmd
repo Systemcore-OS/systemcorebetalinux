@@ -1,4 +1,4 @@
-savedcmd_drivers/gpio/gpiolib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpio/.gpiolib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/gpio/gpiolib"' -DKBUILD_BASENAME='"gpiolib"' -DKBUILD_MODNAME='"gpiolib"' -D__KBUILD_MODNAME=kmod_gpiolib -c -o drivers/gpio/gpiolib.o drivers/gpio/gpiolib.c  
+savedcmd_drivers/gpio/gpiolib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpio/.gpiolib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/gpio/gpiolib"' -DKBUILD_BASENAME='"gpiolib"' -DKBUILD_MODNAME='"gpiolib"' -D__KBUILD_MODNAME=kmod_gpiolib -c -o drivers/gpio/gpiolib.o drivers/gpio/gpiolib.c  
 
 source_drivers/gpio/gpiolib.o := drivers/gpio/gpiolib.c
 
@@ -191,6 +191,7 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -198,7 +199,6 @@ deps_drivers/gpio/gpiolib.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -283,6 +283,7 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -339,7 +340,6 @@ deps_drivers/gpio/gpiolib.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -559,6 +559,7 @@ deps_drivers/gpio/gpiolib.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -686,7 +687,6 @@ deps_drivers/gpio/gpiolib.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -740,6 +740,7 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -790,6 +791,8 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -942,8 +945,6 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1004,6 +1005,7 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1297,7 +1299,6 @@ deps_drivers/gpio/gpiolib.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1365,6 +1366,7 @@ deps_drivers/gpio/gpiolib.o := \
   arch/arm64/include/asm/ftrace.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1490,89 +1492,89 @@ deps_drivers/gpio/gpiolib.o := \
 drivers/gpio/gpiolib.o: $(deps_drivers/gpio/gpiolib.o)
 
 $(deps_drivers/gpio/gpiolib.o):
-#SYMVER gpio_to_desc 0x967705c7
-#SYMVER gpio_device_get_desc 0x44223e80
-#SYMVER desc_to_gpio 0xbdfffee9
-#SYMVER gpiod_to_chip 0x04a1231d
-#SYMVER gpiod_to_gpio_device 0x1e8ae979
-#SYMVER gpio_device_get_base 0xb3050df1
-#SYMVER gpio_device_get_label 0x2c862432
-#SYMVER gpio_device_get_chip 0xa9e2d953
-#SYMVER gpiod_get_direction 0x58be7524
-#SYMVER gpiochip_line_is_valid 0xbc28592c
-#SYMVER gpiochip_get_data 0x15f1cbc5
-#SYMVER gpiochip_get_ngpios 0xf7aa9a8a
-#SYMVER gpiochip_add_data_with_key 0xcd136d9d
-#SYMVER gpiochip_remove 0xa1e7e131
-#SYMVER gpio_device_find 0x3c0f9433
-#SYMVER gpio_device_find_by_label 0x803bbde7
-#SYMVER gpio_device_find_by_fwnode 0xfb6e5ad4
-#SYMVER gpio_device_get 0x16c5c1a1
-#SYMVER gpio_device_put 0x5d5ded14
-#SYMVER gpio_device_to_device 0xe14f0475
-#SYMVER gpiochip_populate_parent_fwspec_twocell 0x73cca68c
-#SYMVER gpiochip_populate_parent_fwspec_fourcell 0xf6270802
-#SYMVER gpiochip_irq_reqres 0xddb37883
-#SYMVER gpiochip_irq_relres 0x6090bb52
-#SYMVER gpiochip_irqchip_add_domain 0x7ee9bd67
-#SYMVER gpiochip_generic_request 0x05816452
-#SYMVER gpiochip_generic_free 0x0f635135
-#SYMVER gpiochip_generic_config 0x0dcdd9a3
-#SYMVER gpiochip_add_pingroup_range 0xaafc807d
-#SYMVER gpiochip_add_pin_range 0xeb52ee05
-#SYMVER gpiochip_remove_pin_ranges 0x9934b534
-#SYMVER gpiochip_dup_line_label 0x518d76b9
-#SYMVER gpiochip_request_own_desc 0xebaaa863
-#SYMVER gpiochip_free_own_desc 0x2999590e
-#SYMVER gpiod_direction_input 0x7ca443f9
-#SYMVER gpiod_direction_output_raw 0x8d30edcf
-#SYMVER gpiod_direction_output 0x2a05ff61
-#SYMVER gpiod_enable_hw_timestamp_ns 0xf407da59
-#SYMVER gpiod_disable_hw_timestamp_ns 0xdf5d97d2
-#SYMVER gpiod_set_config 0xf849f942
-#SYMVER gpiod_set_debounce 0x439d6cf6
-#SYMVER gpiod_is_active_low 0xa4d37720
-#SYMVER gpiod_toggle_active_low 0x53f06685
-#SYMVER gpiod_get_raw_value 0xca22f8c2
-#SYMVER gpiod_get_value 0xa75c7a0b
-#SYMVER gpiod_get_raw_array_value 0xc6047b6e
-#SYMVER gpiod_get_array_value 0x6297ac85
-#SYMVER gpiod_set_raw_value 0x7cd5220b
-#SYMVER gpiod_set_value 0x61224520
-#SYMVER gpiod_set_raw_array_value 0x55241138
-#SYMVER gpiod_set_array_value 0x0ce179d5
-#SYMVER gpiod_cansleep 0xd5739891
-#SYMVER gpiod_set_consumer_name 0xd732ea3d
-#SYMVER gpiod_to_irq 0x20a8c659
-#SYMVER gpiochip_lock_as_irq 0x98c1b922
-#SYMVER gpiochip_unlock_as_irq 0xb8afb2a2
-#SYMVER gpiochip_disable_irq 0xb4b8cb10
-#SYMVER gpiochip_enable_irq 0x9b4baf94
-#SYMVER gpiochip_line_is_irq 0x8e7cf29a
-#SYMVER gpiochip_reqres_irq 0x4dc39122
-#SYMVER gpiochip_relres_irq 0xe06bd2a9
-#SYMVER gpiochip_line_is_open_drain 0xf61647a4
-#SYMVER gpiochip_line_is_open_source 0x65e457e1
-#SYMVER gpiochip_line_is_persistent 0xa1986bbd
-#SYMVER gpiod_get_raw_value_cansleep 0x3c34c09b
-#SYMVER gpiod_get_value_cansleep 0x317340dd
-#SYMVER gpiod_get_raw_array_value_cansleep 0xa6ecf680
-#SYMVER gpiod_get_array_value_cansleep 0x4efaa9ea
-#SYMVER gpiod_set_raw_value_cansleep 0xfa8bed54
-#SYMVER gpiod_set_value_cansleep 0x3e904d9a
-#SYMVER gpiod_set_raw_array_value_cansleep 0xb2c02f7e
-#SYMVER gpiod_set_array_value_cansleep 0xcf131bdf
+#SYMVER gpio_to_desc 0x91c4974f
+#SYMVER gpio_device_get_desc 0x2c16644a
+#SYMVER desc_to_gpio 0x5fdee585
+#SYMVER gpiod_to_chip 0xc3e99b09
+#SYMVER gpiod_to_gpio_device 0xe8f2e86b
+#SYMVER gpio_device_get_base 0xdd58817f
+#SYMVER gpio_device_get_label 0x4614f649
+#SYMVER gpio_device_get_chip 0xe6d63f2a
+#SYMVER gpiod_get_direction 0x5030f743
+#SYMVER gpiochip_line_is_valid 0x5dd9b0a5
+#SYMVER gpiochip_get_data 0xd88f92c8
+#SYMVER gpiochip_get_ngpios 0x6aa186eb
+#SYMVER gpiochip_add_data_with_key 0x5822c6ae
+#SYMVER gpiochip_remove 0x24ecfa87
+#SYMVER gpio_device_find 0xec009664
+#SYMVER gpio_device_find_by_label 0x411cf432
+#SYMVER gpio_device_find_by_fwnode 0x405fb1fc
+#SYMVER gpio_device_get 0x2b05860e
+#SYMVER gpio_device_put 0x59f2c1e7
+#SYMVER gpio_device_to_device 0xd219a283
+#SYMVER gpiochip_populate_parent_fwspec_twocell 0xae6b2d28
+#SYMVER gpiochip_populate_parent_fwspec_fourcell 0x971af9a4
+#SYMVER gpiochip_irq_reqres 0x22066aa7
+#SYMVER gpiochip_irq_relres 0x4318c227
+#SYMVER gpiochip_irqchip_add_domain 0xae936d8c
+#SYMVER gpiochip_generic_request 0x56f9d974
+#SYMVER gpiochip_generic_free 0x3ebf43b0
+#SYMVER gpiochip_generic_config 0x754d9123
+#SYMVER gpiochip_add_pingroup_range 0xb63a65eb
+#SYMVER gpiochip_add_pin_range 0xd9f3ba7e
+#SYMVER gpiochip_remove_pin_ranges 0xb88843ec
+#SYMVER gpiochip_dup_line_label 0x93f4fb37
+#SYMVER gpiochip_request_own_desc 0x906b61f0
+#SYMVER gpiochip_free_own_desc 0x506b9cd4
+#SYMVER gpiod_direction_input 0x4b36b7fe
+#SYMVER gpiod_direction_output_raw 0xa279dac4
+#SYMVER gpiod_direction_output 0x5c754f6e
+#SYMVER gpiod_enable_hw_timestamp_ns 0x5f05326d
+#SYMVER gpiod_disable_hw_timestamp_ns 0x560db88d
+#SYMVER gpiod_set_config 0x4e1c0158
+#SYMVER gpiod_set_debounce 0xcef2f488
+#SYMVER gpiod_is_active_low 0x38f818bc
+#SYMVER gpiod_toggle_active_low 0x50c3977a
+#SYMVER gpiod_get_raw_value 0x3bbd2722
+#SYMVER gpiod_get_value 0xb59908dc
+#SYMVER gpiod_get_raw_array_value 0x1955a46d
+#SYMVER gpiod_get_array_value 0x2555ab5a
+#SYMVER gpiod_set_raw_value 0xe3ea0ecc
+#SYMVER gpiod_set_value 0x227b7c63
+#SYMVER gpiod_set_raw_array_value 0xa3b64e0d
+#SYMVER gpiod_set_array_value 0x6cbc708d
+#SYMVER gpiod_cansleep 0xb4a69d2e
+#SYMVER gpiod_set_consumer_name 0xa2430561
+#SYMVER gpiod_to_irq 0x0196803a
+#SYMVER gpiochip_lock_as_irq 0x95dc53f1
+#SYMVER gpiochip_unlock_as_irq 0x054cb02b
+#SYMVER gpiochip_disable_irq 0xb183bbee
+#SYMVER gpiochip_enable_irq 0x83f857b5
+#SYMVER gpiochip_line_is_irq 0x72669efe
+#SYMVER gpiochip_reqres_irq 0xc0595697
+#SYMVER gpiochip_relres_irq 0x60b8de7f
+#SYMVER gpiochip_line_is_open_drain 0x34fee726
+#SYMVER gpiochip_line_is_open_source 0x05c4b38f
+#SYMVER gpiochip_line_is_persistent 0x24143889
+#SYMVER gpiod_get_raw_value_cansleep 0x3859309c
+#SYMVER gpiod_get_value_cansleep 0x59733049
+#SYMVER gpiod_get_raw_array_value_cansleep 0x559e4033
+#SYMVER gpiod_get_array_value_cansleep 0xb5563852
+#SYMVER gpiod_set_raw_value_cansleep 0x76c61721
+#SYMVER gpiod_set_value_cansleep 0x30a57c68
+#SYMVER gpiod_set_raw_array_value_cansleep 0x92f474a7
+#SYMVER gpiod_set_array_value_cansleep 0x2028c688
 #SYMVER gpiod_add_lookup_table 0x38aa1397
 #SYMVER gpiod_remove_lookup_table 0xff81487d
 #SYMVER gpiod_add_hogs 0x1fe6e504
 #SYMVER gpiod_remove_hogs 0x36898d6f
-#SYMVER fwnode_gpiod_get_index 0xda2f3543
-#SYMVER gpiod_count 0x2c531c58
-#SYMVER gpiod_get 0xd5603a37
-#SYMVER gpiod_get_optional 0xefac4cfb
-#SYMVER gpiod_get_index 0x3c1ef460
-#SYMVER gpiod_get_index_optional 0x4f462a7d
-#SYMVER gpiod_get_array 0xdf5ab67e
-#SYMVER gpiod_get_array_optional 0x3481b048
-#SYMVER gpiod_put 0xe80c1ddb
-#SYMVER gpiod_put_array 0xaa8db208
+#SYMVER fwnode_gpiod_get_index 0xfacadc35
+#SYMVER gpiod_count 0xd7138e4e
+#SYMVER gpiod_get 0x25600939
+#SYMVER gpiod_get_optional 0x39bedaee
+#SYMVER gpiod_get_index 0xdd413cfd
+#SYMVER gpiod_get_index_optional 0xd55a82ef
+#SYMVER gpiod_get_array 0xca8bea50
+#SYMVER gpiod_get_array_optional 0x22949429
+#SYMVER gpiod_put 0x61557533
+#SYMVER gpiod_put_array 0x05830ccb

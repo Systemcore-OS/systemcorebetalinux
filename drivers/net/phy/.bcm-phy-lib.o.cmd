@@ -1,4 +1,4 @@
-savedcmd_drivers/net/phy/bcm-phy-lib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.bcm-phy-lib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/phy/bcm-phy-lib"' -DKBUILD_BASENAME='"bcm_phy_lib"' -DKBUILD_MODNAME='"bcm_phy_lib"' -D__KBUILD_MODNAME=kmod_bcm_phy_lib -c -o drivers/net/phy/bcm-phy-lib.o drivers/net/phy/bcm-phy-lib.c  
+savedcmd_drivers/net/phy/bcm-phy-lib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.bcm-phy-lib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/phy/bcm-phy-lib"' -DKBUILD_BASENAME='"bcm_phy_lib"' -DKBUILD_MODNAME='"bcm_phy_lib"' -D__KBUILD_MODNAME=kmod_bcm_phy_lib -c -o drivers/net/phy/bcm-phy-lib.o drivers/net/phy/bcm-phy-lib.c  
 
 source_drivers/net/phy/bcm-phy-lib.o := drivers/net/phy/bcm-phy-lib.c
 
@@ -132,6 +132,7 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -141,7 +142,6 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -606,6 +606,7 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -909,6 +910,7 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -971,7 +973,6 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1166,7 +1167,6 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1494,7 +1494,6 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
   include/net/net_namespace.h \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1588,45 +1587,45 @@ deps_drivers/net/phy/bcm-phy-lib.o := \
 drivers/net/phy/bcm-phy-lib.o: $(deps_drivers/net/phy/bcm-phy-lib.o)
 
 $(deps_drivers/net/phy/bcm-phy-lib.o):
-#SYMVER __bcm_phy_write_exp 0xb3dbce14
-#SYMVER bcm_phy_write_exp 0x3a1c3884
-#SYMVER __bcm_phy_read_exp 0xc29d17bc
-#SYMVER bcm_phy_read_exp 0x1f1802f4
-#SYMVER __bcm_phy_modify_exp 0xfbded1a9
-#SYMVER bcm_phy_modify_exp 0x1cb990eb
-#SYMVER bcm54xx_auxctl_read 0x4bbb0c97
-#SYMVER bcm54xx_auxctl_write 0xddfa1181
-#SYMVER bcm_phy_write_misc 0x5b0269ab
-#SYMVER bcm_phy_read_misc 0x8a209c19
-#SYMVER bcm_phy_ack_intr 0x203417d3
-#SYMVER bcm_phy_config_intr 0x9df7c762
-#SYMVER bcm_phy_handle_interrupt 0x6bfdf019
-#SYMVER bcm_phy_read_shadow 0x1292574f
-#SYMVER bcm_phy_write_shadow 0x21e36e22
-#SYMVER __bcm_phy_read_rdb 0x8840c85b
-#SYMVER bcm_phy_read_rdb 0x55c5dd13
-#SYMVER __bcm_phy_write_rdb 0x1a0c64f4
-#SYMVER bcm_phy_write_rdb 0x93cb9264
-#SYMVER __bcm_phy_modify_rdb 0xba27aad3
-#SYMVER bcm_phy_modify_rdb 0x5d40eb91
-#SYMVER bcm_phy_enable_apd 0xaef0ff94
-#SYMVER bcm_phy_set_eee 0xd4e77a82
-#SYMVER bcm_phy_downshift_get 0xee832856
-#SYMVER bcm_phy_downshift_set 0xf85ac31a
-#SYMVER bcm_phy_get_sset_count 0xd0dedf23
-#SYMVER bcm_phy_get_strings 0x47bb1540
-#SYMVER bcm_phy_get_stats 0x387cf200
-#SYMVER bcm_phy_r_rc_cal_reset 0x8b2c5019
-#SYMVER bcm_phy_28nm_a0b0_afe_config_init 0x5c4b1e37
-#SYMVER bcm_phy_enable_jumbo 0x166b5726
-#SYMVER bcm_phy_cable_test_start 0x820307fd
-#SYMVER bcm_phy_cable_test_get_status 0x900431e0
-#SYMVER bcm_phy_cable_test_start_rdb 0xa585a8ef
-#SYMVER bcm_phy_cable_test_get_status_rdb 0x78074ac0
-#SYMVER bcm_phy_set_wol 0xc650f258
-#SYMVER bcm_phy_get_wol 0xa6fd02db
+#SYMVER __bcm_phy_write_exp 0xc161368f
+#SYMVER bcm_phy_write_exp 0xf28d5a1c
+#SYMVER __bcm_phy_read_exp 0x7b8dc19d
+#SYMVER bcm_phy_read_exp 0xd6b6e932
+#SYMVER __bcm_phy_modify_exp 0xea0d6ba7
+#SYMVER bcm_phy_modify_exp 0x44a1b5b6
+#SYMVER bcm54xx_auxctl_read 0xce031688
+#SYMVER bcm54xx_auxctl_write 0xf5f2a83a
+#SYMVER bcm_phy_write_misc 0x8a13a5d7
+#SYMVER bcm_phy_read_misc 0x9e408067
+#SYMVER bcm_phy_ack_intr 0xc0147b78
+#SYMVER bcm_phy_config_intr 0x77b82d84
+#SYMVER bcm_phy_handle_interrupt 0x38f84c77
+#SYMVER bcm_phy_read_shadow 0x4afb2480
+#SYMVER bcm_phy_write_shadow 0x4c797810
+#SYMVER __bcm_phy_read_rdb 0x3bee6254
+#SYMVER bcm_phy_read_rdb 0x96d54afb
+#SYMVER __bcm_phy_write_rdb 0x99084998
+#SYMVER bcm_phy_write_rdb 0xaae4250b
+#SYMVER __bcm_phy_modify_rdb 0xabdde91b
+#SYMVER bcm_phy_modify_rdb 0x0571370a
+#SYMVER bcm_phy_enable_apd 0x1829a82f
+#SYMVER bcm_phy_set_eee 0xbc777f97
+#SYMVER bcm_phy_downshift_get 0x4f85633b
+#SYMVER bcm_phy_downshift_set 0x83df5850
+#SYMVER bcm_phy_get_sset_count 0x4002636c
+#SYMVER bcm_phy_get_strings 0x970a655b
+#SYMVER bcm_phy_get_stats 0x2e2806b3
+#SYMVER bcm_phy_r_rc_cal_reset 0x3a6e3014
+#SYMVER bcm_phy_28nm_a0b0_afe_config_init 0xff9c5175
+#SYMVER bcm_phy_enable_jumbo 0x85f90b4f
+#SYMVER bcm_phy_cable_test_start 0x88e532d2
+#SYMVER bcm_phy_cable_test_get_status 0x4a1dab6e
+#SYMVER bcm_phy_cable_test_start_rdb 0xd9e0f95f
+#SYMVER bcm_phy_cable_test_get_status_rdb 0xcca39ff8
+#SYMVER bcm_phy_set_wol 0xc17416ce
+#SYMVER bcm_phy_get_wol 0x8eec7f17
 #SYMVER bcm_phy_wol_isr 0xa0f0ddfd
-#SYMVER bcm_phy_led_brightness_set 0x38a7b7a3
-#SYMVER bcm_setup_lre_master_slave 0x61e171d1
-#SYMVER bcm_config_lre_aneg 0x33466fba
-#SYMVER bcm_config_lre_advert 0x13b0c029
+#SYMVER bcm_phy_led_brightness_set 0x43c14257
+#SYMVER bcm_setup_lre_master_slave 0x7b17d35d
+#SYMVER bcm_config_lre_aneg 0x319e9626
+#SYMVER bcm_config_lre_advert 0x724a65d7

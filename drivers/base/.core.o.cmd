@@ -1,4 +1,4 @@
-savedcmd_drivers/base/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/base/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/base/core.o drivers/base/core.c  
+savedcmd_drivers/base/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/base/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/base/core.o drivers/base/core.c  
 
 source_drivers/base/core.o := drivers/base/core.c
 
@@ -189,6 +189,7 @@ deps_drivers/base/core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -196,7 +197,6 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -280,6 +280,7 @@ deps_drivers/base/core.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -336,7 +337,6 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -556,6 +556,7 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -683,7 +684,6 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -737,6 +737,7 @@ deps_drivers/base/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -787,6 +788,8 @@ deps_drivers/base/core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -936,8 +939,6 @@ deps_drivers/base/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -998,6 +999,7 @@ deps_drivers/base/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1243,7 +1245,6 @@ deps_drivers/base/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1427,7 +1428,6 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1526,7 +1526,6 @@ deps_drivers/base/core.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1650,71 +1649,71 @@ deps_drivers/base/core.o := \
 drivers/base/core.o: $(deps_drivers/base/core.o)
 
 $(deps_drivers/base/core.o):
-#SYMVER fw_devlink_purge_absent_suppliers 0xde0fc308
+#SYMVER fw_devlink_purge_absent_suppliers 0x8ce4a423
 #SYMVER device_link_wait_removal 0x29a1491b
-#SYMVER device_link_add 0xb1061bc1
-#SYMVER device_link_del 0x4ec53d2d
-#SYMVER device_link_remove 0x552a0f3f
-#SYMVER dev_driver_string 0x2c6a25db
-#SYMVER device_store_ulong 0xf4a9884c
-#SYMVER device_show_ulong 0x30008e83
-#SYMVER device_store_int 0xd47e736a
-#SYMVER device_show_int 0xe77cd6ee
-#SYMVER device_store_bool 0xc5e6e186
-#SYMVER device_show_bool 0x55cf88b2
-#SYMVER device_show_string 0x58a8fa42
-#SYMVER device_add_groups 0xd0a01d50
-#SYMVER device_remove_groups 0x40ed1c66
-#SYMVER devm_device_add_group 0x7e71a9bb
-#SYMVER device_create_file 0x66e58c91
-#SYMVER device_remove_file 0x99ae6abf
-#SYMVER device_remove_file_self 0xb16f7a08
-#SYMVER device_create_bin_file 0x485f03a3
-#SYMVER device_remove_bin_file 0xc9d572a6
-#SYMVER device_initialize 0x040e7a1a
-#SYMVER dev_set_name 0x34362629
-#SYMVER device_add 0xa1292cf0
-#SYMVER device_register 0x01552717
-#SYMVER get_device 0x5ece85ea
-#SYMVER put_device 0x9d2deaa6
-#SYMVER kill_device 0xfbf3cb40
-#SYMVER device_del 0x3a1c6005
-#SYMVER device_unregister 0x169930f6
-#SYMVER device_for_each_child 0xc0cd7996
-#SYMVER device_for_each_child_reverse 0x7fb0cab6
-#SYMVER device_for_each_child_reverse_from 0xf5390250
-#SYMVER device_find_child 0xeb68a4b7
-#SYMVER device_find_child_by_name 0x06e70fe3
-#SYMVER device_find_any_child 0xa23f1868
-#SYMVER __root_device_register 0xc8774281
-#SYMVER root_device_unregister 0x66a0afa5
-#SYMVER device_create 0x741886ce
-#SYMVER device_create_with_groups 0x55dce445
-#SYMVER device_destroy 0x3dd988d6
-#SYMVER device_rename 0xb3d74b0b
-#SYMVER device_move 0xdb44f278
-#SYMVER device_change_owner 0xa8bd2c5a
-#SYMVER dev_vprintk_emit 0x7ee7c768
-#SYMVER dev_printk_emit 0x74b18659
-#SYMVER _dev_printk 0x534b6c0b
-#SYMVER _dev_emerg 0xcd792822
-#SYMVER _dev_alert 0x5a2d38f8
-#SYMVER _dev_crit 0x8eb6128a
-#SYMVER _dev_err 0x4f32a302
-#SYMVER _dev_warn 0x6f27d827
-#SYMVER _dev_notice 0x4c36bc3b
-#SYMVER _dev_info 0xee72a004
-#SYMVER dev_err_probe 0xa5539460
-#SYMVER dev_warn_probe 0x896e309d
-#SYMVER set_primary_fwnode 0x4d1ebad2
-#SYMVER set_secondary_fwnode 0x12e3d2f4
-#SYMVER device_set_of_node_from_dev 0x1ee55581
-#SYMVER device_set_node 0x55b3c27e
-#SYMVER get_dev_from_fwnode 0xe5a0112a
-#SYMVER device_match_name 0x110e71a6
-#SYMVER device_match_of_node 0x8d487f22
-#SYMVER device_match_fwnode 0xcf7758fd
-#SYMVER device_match_devt 0x8873d30f
-#SYMVER device_match_acpi_dev 0xd7a0ab05
-#SYMVER device_match_acpi_handle 0x6ea03129
-#SYMVER device_match_any 0xc3d045ed
+#SYMVER device_link_add 0x93715970
+#SYMVER device_link_del 0xd23da916
+#SYMVER device_link_remove 0x98cba9e3
+#SYMVER dev_driver_string 0xff9a6960
+#SYMVER device_store_ulong 0xf1e2f620
+#SYMVER device_show_ulong 0x43e5984d
+#SYMVER device_store_int 0xd2562850
+#SYMVER device_show_int 0xcb0b62a2
+#SYMVER device_store_bool 0x71e4cd9a
+#SYMVER device_show_bool 0x9a603e01
+#SYMVER device_show_string 0x1fa371cd
+#SYMVER device_add_groups 0xf6d468c9
+#SYMVER device_remove_groups 0x30452816
+#SYMVER devm_device_add_group 0x1a3f38ad
+#SYMVER device_create_file 0x0ce27815
+#SYMVER device_remove_file 0xfa34dad2
+#SYMVER device_remove_file_self 0xec46dd73
+#SYMVER device_create_bin_file 0x0c931a7e
+#SYMVER device_remove_bin_file 0x078109dd
+#SYMVER device_initialize 0xb5eb9bb0
+#SYMVER dev_set_name 0xff492981
+#SYMVER device_add 0x85e7a5af
+#SYMVER device_register 0x815023cf
+#SYMVER get_device 0x800b70ca
+#SYMVER put_device 0xc71a791e
+#SYMVER kill_device 0x037cfad6
+#SYMVER device_del 0x26394808
+#SYMVER device_unregister 0x9c6944c8
+#SYMVER device_for_each_child 0x620ad720
+#SYMVER device_for_each_child_reverse 0x24186f31
+#SYMVER device_for_each_child_reverse_from 0x1c57a2dc
+#SYMVER device_find_child 0xd2ea1703
+#SYMVER device_find_child_by_name 0xb47405ea
+#SYMVER device_find_any_child 0x3301f24b
+#SYMVER __root_device_register 0x34800e3c
+#SYMVER root_device_unregister 0x9159eac6
+#SYMVER device_create 0x555d89e1
+#SYMVER device_create_with_groups 0x9682f7b1
+#SYMVER device_destroy 0x6ad38512
+#SYMVER device_rename 0xe87ecaf7
+#SYMVER device_move 0xc738807b
+#SYMVER device_change_owner 0xb95bf677
+#SYMVER dev_vprintk_emit 0xf7d0932d
+#SYMVER dev_printk_emit 0xc5aaac22
+#SYMVER _dev_printk 0xa648f643
+#SYMVER _dev_emerg 0xda3339df
+#SYMVER _dev_alert 0x865af73c
+#SYMVER _dev_crit 0x1c76f9cc
+#SYMVER _dev_err 0x1a3ed696
+#SYMVER _dev_warn 0xfdd51782
+#SYMVER _dev_notice 0x4a702dba
+#SYMVER _dev_info 0x1fbc80f9
+#SYMVER dev_err_probe 0x89964948
+#SYMVER dev_warn_probe 0xa88145a6
+#SYMVER set_primary_fwnode 0xfac52826
+#SYMVER set_secondary_fwnode 0x72e9c22f
+#SYMVER device_set_of_node_from_dev 0xd44f5075
+#SYMVER device_set_node 0x19ec1ebc
+#SYMVER get_dev_from_fwnode 0x9cac9663
+#SYMVER device_match_name 0x252e321a
+#SYMVER device_match_of_node 0x7e0bfec3
+#SYMVER device_match_fwnode 0xaddb5f92
+#SYMVER device_match_devt 0x49c760be
+#SYMVER device_match_acpi_dev 0xb02aef72
+#SYMVER device_match_acpi_handle 0x401805d7
+#SYMVER device_match_any 0xde1c0c10

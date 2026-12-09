@@ -1,4 +1,4 @@
-savedcmd_mm/filemap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.filemap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"mm/filemap"' -DKBUILD_BASENAME='"filemap"' -DKBUILD_MODNAME='"filemap"' -D__KBUILD_MODNAME=kmod_filemap -c -o mm/filemap.o mm/filemap.c  
+savedcmd_mm/filemap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.filemap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"mm/filemap"' -DKBUILD_BASENAME='"filemap"' -DKBUILD_MODNAME='"filemap"' -D__KBUILD_MODNAME=kmod_filemap -c -o mm/filemap.o mm/filemap.c  
 
 source_mm/filemap.o := mm/filemap.c
 
@@ -187,6 +187,7 @@ deps_mm/filemap.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -196,7 +197,6 @@ deps_mm/filemap.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -659,6 +659,7 @@ deps_mm/filemap.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -878,6 +879,7 @@ deps_mm/filemap.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1001,7 +1003,6 @@ deps_mm/filemap.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1356,6 +1357,7 @@ deps_mm/filemap.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1473,60 +1475,60 @@ deps_mm/filemap.o := \
 mm/filemap.o: $(deps_mm/filemap.o)
 
 $(deps_mm/filemap.o):
-#SYMVER filemap_check_errors 0xfc07b098
-#SYMVER filemap_fdatawrite_wbc 0x2f92ee66
-#SYMVER filemap_fdatawrite 0x9d23d389
-#SYMVER filemap_fdatawrite_range 0x4425b349
-#SYMVER filemap_flush 0xb85e6d4c
-#SYMVER filemap_range_has_page 0x41a200c1
-#SYMVER filemap_fdatawait_range 0xe2c2fa4c
-#SYMVER filemap_fdatawait_range_keep_errors 0xdfb88460
-#SYMVER file_fdatawait_range 0x041d7ff8
-#SYMVER filemap_fdatawait_keep_errors 0xbde470a7
-#SYMVER filemap_range_has_writeback 0xff383cb6
-#SYMVER filemap_write_and_wait_range 0x0de0f5e8
-#SYMVER __filemap_set_wb_err 0x7e3c4f33
-#SYMVER file_check_and_advance_wb_err 0x0c2212de
-#SYMVER file_write_and_wait_range 0x795d92fc
-#SYMVER replace_page_cache_folio 0x41c60220
-#SYMVER filemap_add_folio 0x2f2a057e
-#SYMVER filemap_alloc_folio_noprof 0x41734332
-#SYMVER filemap_invalidate_lock_two 0xaa266c15
-#SYMVER filemap_invalidate_unlock_two 0x3a2a4d21
-#SYMVER folio_wait_bit 0x361cea31
-#SYMVER folio_wait_bit_killable 0x522f6c98
-#SYMVER folio_add_wait_queue 0x8f233217
-#SYMVER folio_unlock 0xa9def8cc
-#SYMVER folio_end_read 0x1fac8895
-#SYMVER folio_end_private_2 0xe36533a6
-#SYMVER folio_wait_private_2 0x7360752a
-#SYMVER folio_wait_private_2_killable 0x0dc6287a
-#SYMVER folio_end_writeback 0x30d57611
-#SYMVER __folio_lock 0x9777983d
-#SYMVER __folio_lock_killable 0x9466d142
-#SYMVER page_cache_next_miss 0xaed200ee
-#SYMVER page_cache_prev_miss 0x72e285c1
-#SYMVER __filemap_get_folio 0x95bb63fa
-#SYMVER filemap_get_folios 0x9e331ab1
-#SYMVER filemap_get_folios_contig 0x4130a4db
-#SYMVER filemap_get_folios_tag 0x96bef3b1
-#SYMVER filemap_read 0x0f28e0bb
-#SYMVER kiocb_write_and_wait 0xad1b7f7a
-#SYMVER kiocb_invalidate_pages 0xd0222241
-#SYMVER generic_file_read_iter 0xda8071ee
-#SYMVER filemap_splice_read 0x95baf9d0
-#SYMVER filemap_fault 0xe66ddded
-#SYMVER filemap_map_pages 0xadbb7201
-#SYMVER filemap_page_mkwrite 0x63358af8
-#SYMVER generic_file_mmap 0xf9197384
-#SYMVER generic_file_readonly_mmap 0xebd0efcc
-#SYMVER read_cache_folio 0xf6db1c9f
-#SYMVER mapping_read_folio_gfp 0xb0995733
-#SYMVER read_cache_page 0x262a447a
-#SYMVER read_cache_page_gfp 0xb4b88588
-#SYMVER generic_file_direct_write 0xbb659ba1
-#SYMVER generic_perform_write 0x4735be1e
-#SYMVER __generic_file_write_iter 0xa7089fe0
-#SYMVER generic_file_write_iter 0x94975c8c
-#SYMVER filemap_release_folio 0x0b09d649
-#SYMVER filemap_invalidate_inode 0x33417f1c
+#SYMVER filemap_check_errors 0xad3a55ad
+#SYMVER filemap_fdatawrite_wbc 0x7677119e
+#SYMVER filemap_fdatawrite 0x0e91afad
+#SYMVER filemap_fdatawrite_range 0xe79bfcf5
+#SYMVER filemap_flush 0xd0b9ce3b
+#SYMVER filemap_range_has_page 0xbd59ad6e
+#SYMVER filemap_fdatawait_range 0xc9324b91
+#SYMVER filemap_fdatawait_range_keep_errors 0x97a03a09
+#SYMVER file_fdatawait_range 0x8db2dc52
+#SYMVER filemap_fdatawait_keep_errors 0xbdb01052
+#SYMVER filemap_range_has_writeback 0x374752a5
+#SYMVER filemap_write_and_wait_range 0x032f01e2
+#SYMVER __filemap_set_wb_err 0x21965025
+#SYMVER file_check_and_advance_wb_err 0x7db521fe
+#SYMVER file_write_and_wait_range 0x91aaeab0
+#SYMVER replace_page_cache_folio 0x125b1051
+#SYMVER filemap_add_folio 0xeaefb04d
+#SYMVER filemap_alloc_folio_noprof 0x65a61dad
+#SYMVER filemap_invalidate_lock_two 0x950e65c1
+#SYMVER filemap_invalidate_unlock_two 0xd697a88f
+#SYMVER folio_wait_bit 0xca760007
+#SYMVER folio_wait_bit_killable 0xc0dd8335
+#SYMVER folio_add_wait_queue 0x10b0a924
+#SYMVER folio_unlock 0xbe45690a
+#SYMVER folio_end_read 0x03a7b883
+#SYMVER folio_end_private_2 0x182f0eb9
+#SYMVER folio_wait_private_2 0x7d47cce0
+#SYMVER folio_wait_private_2_killable 0xf69bc247
+#SYMVER folio_end_writeback 0x94fd6efd
+#SYMVER __folio_lock 0x1a4148d8
+#SYMVER __folio_lock_killable 0x22ec2fed
+#SYMVER page_cache_next_miss 0x7a18275a
+#SYMVER page_cache_prev_miss 0xd3687eda
+#SYMVER __filemap_get_folio 0x70e9059b
+#SYMVER filemap_get_folios 0x84896279
+#SYMVER filemap_get_folios_contig 0x8ce79a2e
+#SYMVER filemap_get_folios_tag 0x603dc75a
+#SYMVER filemap_read 0xaffb4f58
+#SYMVER kiocb_write_and_wait 0xefc17c6b
+#SYMVER kiocb_invalidate_pages 0x6b6a222e
+#SYMVER generic_file_read_iter 0x44b2afff
+#SYMVER filemap_splice_read 0x532d5b57
+#SYMVER filemap_fault 0x8ad0eb22
+#SYMVER filemap_map_pages 0x5cd413d2
+#SYMVER filemap_page_mkwrite 0x2763be1b
+#SYMVER generic_file_mmap 0xcd729d80
+#SYMVER generic_file_readonly_mmap 0x52d93bb8
+#SYMVER read_cache_folio 0x2892654f
+#SYMVER mapping_read_folio_gfp 0xbc7af7a6
+#SYMVER read_cache_page 0x670f625d
+#SYMVER read_cache_page_gfp 0x443bd1b5
+#SYMVER generic_file_direct_write 0xb6490b8b
+#SYMVER generic_perform_write 0x3bd8d461
+#SYMVER __generic_file_write_iter 0x298a20b4
+#SYMVER generic_file_write_iter 0x48d7fddd
+#SYMVER filemap_release_folio 0xdd89dc5b
+#SYMVER filemap_invalidate_inode 0xbfb2d23b

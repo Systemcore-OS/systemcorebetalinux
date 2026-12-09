@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/core/hub.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/core/.hub.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/usb/core/usbcore"' -DKBUILD_BASENAME='"hub"' -DKBUILD_MODNAME='"usbcore"' -D__KBUILD_MODNAME=kmod_usbcore -c -o drivers/usb/core/hub.o drivers/usb/core/hub.c  
+savedcmd_drivers/usb/core/hub.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/core/.hub.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/usb/core/usbcore"' -DKBUILD_BASENAME='"hub"' -DKBUILD_MODNAME='"usbcore"' -D__KBUILD_MODNAME=kmod_usbcore -c -o drivers/usb/core/hub.o drivers/usb/core/hub.c  
 
 source_drivers/usb/core/hub.o := drivers/usb/core/hub.c
 
@@ -276,6 +276,7 @@ deps_drivers/usb/core/hub.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -329,7 +330,6 @@ deps_drivers/usb/core/hub.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/string.h \
@@ -593,6 +593,7 @@ deps_drivers/usb/core/hub.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -783,6 +784,8 @@ deps_drivers/usb/core/hub.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -832,8 +835,6 @@ deps_drivers/usb/core/hub.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -907,6 +908,7 @@ deps_drivers/usb/core/hub.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1272,7 +1274,6 @@ deps_drivers/usb/core/hub.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1429,21 +1430,21 @@ deps_drivers/usb/core/hub.o := \
 drivers/usb/core/hub.o: $(deps_drivers/usb/core/hub.o)
 
 $(deps_drivers/usb/core/hub.o):
-#SYMVER ehci_cf_port_reset_rwsem 0x4551d62b
-#SYMVER usb_wakeup_notification 0xed54eb6d
-#SYMVER usb_hub_clear_tt_buffer 0x925d8fd1
-#SYMVER usb_hub_claim_port 0xeaf6620f
-#SYMVER usb_hub_release_port 0xc52e64ca
-#SYMVER usb_set_device_state 0x719407de
-#SYMVER usb_disable_ltm 0x80ed835c
-#SYMVER usb_enable_ltm 0x331a6f71
-#SYMVER usb_wakeup_enabled_descendants 0xbf7c6ec7
-#SYMVER usb_root_hub_lost_power 0x008351f1
-#SYMVER usb_disable_lpm 0x1a427457
-#SYMVER usb_unlocked_disable_lpm 0x6c1cc4ca
-#SYMVER usb_enable_lpm 0xa9b5987a
-#SYMVER usb_unlocked_enable_lpm 0xd7d2550d
-#SYMVER usb_ep0_reinit 0x067de113
-#SYMVER usb_reset_device 0xcf3886c0
-#SYMVER usb_queue_reset_device 0xd1e5a614
-#SYMVER usb_hub_find_child 0x28b30f91
+#SYMVER ehci_cf_port_reset_rwsem 0xf354dde9
+#SYMVER usb_wakeup_notification 0x90a4ed54
+#SYMVER usb_hub_clear_tt_buffer 0x70834ce7
+#SYMVER usb_hub_claim_port 0x2d26e0a7
+#SYMVER usb_hub_release_port 0xa308f056
+#SYMVER usb_set_device_state 0xadf50b1d
+#SYMVER usb_disable_ltm 0x257429c4
+#SYMVER usb_enable_ltm 0xebecfc15
+#SYMVER usb_wakeup_enabled_descendants 0xb4f1553c
+#SYMVER usb_root_hub_lost_power 0x28c6abf7
+#SYMVER usb_disable_lpm 0x49c7e78c
+#SYMVER usb_unlocked_disable_lpm 0x8c0b67d5
+#SYMVER usb_enable_lpm 0x875f325d
+#SYMVER usb_unlocked_enable_lpm 0xed3164c0
+#SYMVER usb_ep0_reinit 0xfb3de9d5
+#SYMVER usb_reset_device 0xeda45237
+#SYMVER usb_queue_reset_device 0xcdc17030
+#SYMVER usb_hub_find_child 0x78c2a894

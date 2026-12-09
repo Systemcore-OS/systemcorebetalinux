@@ -81,9 +81,10 @@ dst.o: net/core/dst.c include/linux/compiler-version.h \
  include/linux/jiffies.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time.h include/linux/time64.h \
@@ -93,12 +94,11 @@ dst.o: net/core/dst.c include/linux/compiler-version.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/find.h include/linux/string.h include/linux/args.h \
- include/linux/err.h include/uapi/linux/string.h \
- arch/arm64/include/asm/string.h include/linux/bitmap-str.h \
- include/linux/cpumask_types.h include/linux/threads.h \
- include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/find.h \
+ include/linux/string.h include/linux/args.h include/linux/err.h \
+ include/uapi/linux/string.h arch/arm64/include/asm/string.h \
+ include/linux/bitmap-str.h include/linux/cpumask_types.h \
+ include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/memory.h include/linux/sizes.h \
  arch/arm64/include/asm/page-def.h include/linux/mmdebug.h \
@@ -192,32 +192,32 @@ dst.o: net/core/dst.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/pgalloc_tag.h include/linux/mmap_lock.h \
- include/linux/tracepoint-defs.h include/linux/range.h \
- include/linux/percpu-refcount.h include/linux/bit_spinlock.h \
- include/linux/shrinker.h include/linux/page_ext.h \
- include/linux/stacktrace.h include/linux/page_ref.h \
- include/linux/pgtable.h arch/arm64/include/asm/pgtable.h \
- arch/arm64/include/asm/proc-fns.h arch/arm64/include/asm/mte.h \
- arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
- include/linux/kasan.h include/linux/memremap.h include/linux/ioport.h \
- include/linux/slab.h include/linux/hash.h include/linux/huge_mm.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/pgalloc_tag.h \
+ include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
+ include/linux/range.h include/linux/percpu-refcount.h \
+ include/linux/bit_spinlock.h include/linux/shrinker.h \
+ include/linux/page_ext.h include/linux/stacktrace.h \
+ include/linux/page_ref.h include/linux/pgtable.h \
+ arch/arm64/include/asm/pgtable.h arch/arm64/include/asm/proc-fns.h \
+ arch/arm64/include/asm/mte.h arch/arm64/include/asm/tlbflush.h \
+ include/linux/mmu_notifier.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/asm-generic/pgtable_uffd.h include/linux/kasan.h \
+ include/linux/memremap.h include/linux/ioport.h include/linux/slab.h \
+ include/linux/hash.h include/linux/huge_mm.h \
  include/linux/sched/coredump.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
- arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

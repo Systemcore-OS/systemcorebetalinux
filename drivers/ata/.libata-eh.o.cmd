@@ -1,4 +1,4 @@
-savedcmd_drivers/ata/libata-eh.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libata-eh.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"libata_eh"' -DKBUILD_MODNAME='"libata"' -D__KBUILD_MODNAME=kmod_libata -c -o drivers/ata/libata-eh.o drivers/ata/libata-eh.c  
+savedcmd_drivers/ata/libata-eh.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/ata/.libata-eh.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"libata_eh"' -DKBUILD_MODNAME='"libata"' -D__KBUILD_MODNAME=kmod_libata -c -o drivers/ata/libata-eh.o drivers/ata/libata-eh.c  
 
 source_drivers/ata/libata-eh.o := drivers/ata/libata-eh.c
 
@@ -671,6 +671,7 @@ deps_drivers/ata/libata-eh.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -890,6 +891,7 @@ deps_drivers/ata/libata-eh.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1110,7 +1112,6 @@ deps_drivers/ata/libata-eh.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1304,6 +1305,9 @@ deps_drivers/ata/libata-eh.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/scsi/scsi_host.h \
     $(wildcard include/config/SCSI_PROC_FS) \
@@ -1418,21 +1422,21 @@ deps_drivers/ata/libata-eh.o := \
 drivers/ata/libata-eh.o: $(deps_drivers/ata/libata-eh.o)
 
 $(deps_drivers/ata/libata-eh.o):
-#SYMVER __ata_ehi_push_desc 0xf85f7380
-#SYMVER ata_ehi_push_desc 0x28756127
-#SYMVER ata_ehi_clear_desc 0x712140df
-#SYMVER ata_port_desc 0x3236d5e1
-#SYMVER ata_port_pbar_desc 0xe30e60cd
-#SYMVER ata_scsi_cmd_error_handler 0x30b92087
-#SYMVER ata_scsi_port_error_handler 0x9d2fa710
-#SYMVER ata_port_wait_eh 0xeeebf39f
-#SYMVER ata_std_sched_eh 0xa8432222
-#SYMVER ata_std_end_eh 0xbbd99aab
-#SYMVER ata_port_schedule_eh 0x6e5ad438
-#SYMVER ata_link_abort 0x232de739
-#SYMVER ata_port_abort 0x100830e8
-#SYMVER ata_port_freeze 0xa525a735
-#SYMVER ata_eh_freeze_port 0xaa4e8c20
-#SYMVER ata_dev_disable 0xc7f9ed3a
+#SYMVER __ata_ehi_push_desc 0x2931d478
+#SYMVER ata_ehi_push_desc 0xddc7885c
+#SYMVER ata_ehi_clear_desc 0x81132ec1
+#SYMVER ata_port_desc 0xdbe218b3
+#SYMVER ata_port_pbar_desc 0x09047b96
+#SYMVER ata_scsi_cmd_error_handler 0x34ee8e44
+#SYMVER ata_scsi_port_error_handler 0xf05c6a7c
+#SYMVER ata_port_wait_eh 0x965b5bd8
+#SYMVER ata_std_sched_eh 0xf0af2c49
+#SYMVER ata_std_end_eh 0xf1b3366c
+#SYMVER ata_port_schedule_eh 0x5d6e6648
+#SYMVER ata_link_abort 0x4d9404d7
+#SYMVER ata_port_abort 0xc7fcc779
+#SYMVER ata_port_freeze 0xfbd5ffae
+#SYMVER ata_eh_freeze_port 0xde523059
+#SYMVER ata_dev_disable 0x72bd166f
 #SYMVER ata_get_cmd_name 0xbd06f3a9
-#SYMVER ata_std_error_handler 0xd45f750e
+#SYMVER ata_std_error_handler 0x69435990

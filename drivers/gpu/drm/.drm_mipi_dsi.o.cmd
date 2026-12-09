@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_mipi_dsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_mipi_dsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare    -DKBUILD_MODFILE='"drivers/gpu/drm/drm_mipi_dsi"' -DKBUILD_BASENAME='"drm_mipi_dsi"' -DKBUILD_MODNAME='"drm_mipi_dsi"' -D__KBUILD_MODNAME=kmod_drm_mipi_dsi -c -o drivers/gpu/drm/drm_mipi_dsi.o drivers/gpu/drm/drm_mipi_dsi.c  
+savedcmd_drivers/gpu/drm/drm_mipi_dsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_mipi_dsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare    -DKBUILD_MODFILE='"drivers/gpu/drm/drm_mipi_dsi"' -DKBUILD_BASENAME='"drm_mipi_dsi"' -DKBUILD_MODNAME='"drm_mipi_dsi"' -D__KBUILD_MODNAME=kmod_drm_mipi_dsi -c -o drivers/gpu/drm/drm_mipi_dsi.o drivers/gpu/drm/drm_mipi_dsi.c  
 
 source_drivers/gpu/drm/drm_mipi_dsi.o := drivers/gpu/drm/drm_mipi_dsi.c
 
@@ -309,6 +309,7 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -429,7 +430,6 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -559,6 +559,7 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -773,6 +774,8 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -958,6 +959,7 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1038,66 +1040,66 @@ deps_drivers/gpu/drm/drm_mipi_dsi.o := \
 drivers/gpu/drm/drm_mipi_dsi.o: $(deps_drivers/gpu/drm/drm_mipi_dsi.o)
 
 $(deps_drivers/gpu/drm/drm_mipi_dsi.o):
-#SYMVER of_find_mipi_dsi_device_by_node 0xe53b0c91
-#SYMVER mipi_dsi_device_register_full 0xcd61154c
-#SYMVER mipi_dsi_device_unregister 0x10a9071d
-#SYMVER devm_mipi_dsi_device_register_full 0x3ef01527
-#SYMVER of_find_mipi_dsi_host_by_node 0x6581b838
-#SYMVER mipi_dsi_host_register 0xfacf3677
-#SYMVER mipi_dsi_host_unregister 0x44f326db
-#SYMVER mipi_dsi_attach 0x9f04f1f2
-#SYMVER mipi_dsi_detach 0xc0bfd838
-#SYMVER devm_mipi_dsi_attach 0x415cbaa0
+#SYMVER of_find_mipi_dsi_device_by_node 0x84fc04bc
+#SYMVER mipi_dsi_device_register_full 0xb840cf7e
+#SYMVER mipi_dsi_device_unregister 0xeb6a8400
+#SYMVER devm_mipi_dsi_device_register_full 0x87eca6b2
+#SYMVER of_find_mipi_dsi_host_by_node 0x35c6b7b4
+#SYMVER mipi_dsi_host_register 0x31b03ba9
+#SYMVER mipi_dsi_host_unregister 0xa1656974
+#SYMVER mipi_dsi_attach 0xe0ff1ab6
+#SYMVER mipi_dsi_detach 0x85fd2a58
+#SYMVER devm_mipi_dsi_attach 0x37d9b627
 #SYMVER mipi_dsi_packet_format_is_short 0x238b099f
 #SYMVER mipi_dsi_packet_format_is_long 0xadbeed61
 #SYMVER mipi_dsi_create_packet 0x23daa989
-#SYMVER mipi_dsi_shutdown_peripheral 0xbc97d280
-#SYMVER mipi_dsi_turn_on_peripheral 0xf936527a
-#SYMVER mipi_dsi_set_maximum_return_packet_size 0xb4a1a65e
-#SYMVER mipi_dsi_compression_mode_ext 0x4dd0bd0e
-#SYMVER mipi_dsi_compression_mode 0x7713a2d5
-#SYMVER mipi_dsi_picture_parameter_set 0x321591a8
-#SYMVER mipi_dsi_generic_write 0xb06f7cd3
-#SYMVER mipi_dsi_generic_write_chatty 0x4b371c77
-#SYMVER mipi_dsi_generic_write_multi 0xa0d171c2
-#SYMVER mipi_dsi_generic_read 0xa36880f3
-#SYMVER mipi_dsi_dcs_write_buffer 0x92ff576c
-#SYMVER mipi_dsi_dcs_write_buffer_chatty 0x523d5bb4
-#SYMVER mipi_dsi_dcs_write_buffer_multi 0xca2e42e1
-#SYMVER mipi_dsi_dcs_write 0xf1d6cc8c
-#SYMVER mipi_dsi_dcs_read 0x09a32289
-#SYMVER mipi_dsi_dcs_nop 0xa46fa2a8
-#SYMVER mipi_dsi_dcs_soft_reset 0x55645730
-#SYMVER mipi_dsi_dcs_get_power_mode 0x4f610502
-#SYMVER mipi_dsi_dcs_get_pixel_format 0x469438bd
-#SYMVER mipi_dsi_dcs_enter_sleep_mode 0x15387cfb
-#SYMVER mipi_dsi_dcs_exit_sleep_mode 0x7dd68b8b
-#SYMVER mipi_dsi_dcs_set_display_off 0x5adfd21f
-#SYMVER mipi_dsi_dcs_set_display_on 0x32811a6d
-#SYMVER mipi_dsi_dcs_set_column_address 0x0b08cea5
-#SYMVER mipi_dsi_dcs_set_page_address 0xca116ab7
-#SYMVER mipi_dsi_dcs_set_tear_off 0x12f11329
-#SYMVER mipi_dsi_dcs_set_tear_on 0x71ad72b0
-#SYMVER mipi_dsi_dcs_set_pixel_format 0x56057292
-#SYMVER mipi_dsi_dcs_set_tear_scanline 0x48c2e428
-#SYMVER mipi_dsi_dcs_set_display_brightness 0xa364aa74
-#SYMVER mipi_dsi_dcs_get_display_brightness 0xd53cb9a4
-#SYMVER mipi_dsi_dcs_set_display_brightness_large 0xd09af2f3
-#SYMVER mipi_dsi_dcs_get_display_brightness_large 0x97f344d1
-#SYMVER mipi_dsi_picture_parameter_set_multi 0xdbac5177
-#SYMVER mipi_dsi_compression_mode_ext_multi 0x9bf3ded6
-#SYMVER mipi_dsi_dcs_nop_multi 0xe072c809
-#SYMVER mipi_dsi_dcs_enter_sleep_mode_multi 0x0ed3147f
-#SYMVER mipi_dsi_dcs_exit_sleep_mode_multi 0xd7137199
-#SYMVER mipi_dsi_dcs_set_display_off_multi 0xbbee7afb
-#SYMVER mipi_dsi_dcs_set_display_on_multi 0x34104aee
-#SYMVER mipi_dsi_dcs_set_tear_on_multi 0x93a69022
-#SYMVER mipi_dsi_turn_on_peripheral_multi 0xf96be497
-#SYMVER mipi_dsi_dcs_soft_reset_multi 0x01fe5857
-#SYMVER mipi_dsi_dcs_set_display_brightness_multi 0x4359c888
-#SYMVER mipi_dsi_dcs_set_pixel_format_multi 0x4b9890fc
-#SYMVER mipi_dsi_dcs_set_column_address_multi 0xfa3f8ee8
-#SYMVER mipi_dsi_dcs_set_page_address_multi 0xb9b555f6
-#SYMVER mipi_dsi_dcs_set_tear_scanline_multi 0x33dfd9d3
-#SYMVER mipi_dsi_driver_register_full 0x37ad5a90
-#SYMVER mipi_dsi_driver_unregister 0x68e45f99
+#SYMVER mipi_dsi_shutdown_peripheral 0x03b22314
+#SYMVER mipi_dsi_turn_on_peripheral 0xd5936f96
+#SYMVER mipi_dsi_set_maximum_return_packet_size 0x6513d9e4
+#SYMVER mipi_dsi_compression_mode_ext 0xb48a7876
+#SYMVER mipi_dsi_compression_mode 0xa2eecc2a
+#SYMVER mipi_dsi_picture_parameter_set 0xeed0fb44
+#SYMVER mipi_dsi_generic_write 0x245dd505
+#SYMVER mipi_dsi_generic_write_chatty 0x1d1998fc
+#SYMVER mipi_dsi_generic_write_multi 0x1740ddc2
+#SYMVER mipi_dsi_generic_read 0x7cdb9dc7
+#SYMVER mipi_dsi_dcs_write_buffer 0x7f5eae65
+#SYMVER mipi_dsi_dcs_write_buffer_chatty 0x93b78eb2
+#SYMVER mipi_dsi_dcs_write_buffer_multi 0x8d200131
+#SYMVER mipi_dsi_dcs_write 0x56a86e46
+#SYMVER mipi_dsi_dcs_read 0xf24c1553
+#SYMVER mipi_dsi_dcs_nop 0xbe150abd
+#SYMVER mipi_dsi_dcs_soft_reset 0x819b3585
+#SYMVER mipi_dsi_dcs_get_power_mode 0x45563823
+#SYMVER mipi_dsi_dcs_get_pixel_format 0xd69f541e
+#SYMVER mipi_dsi_dcs_enter_sleep_mode 0xb102c33b
+#SYMVER mipi_dsi_dcs_exit_sleep_mode 0x998ca790
+#SYMVER mipi_dsi_dcs_set_display_off 0xb38b1588
+#SYMVER mipi_dsi_dcs_set_display_on 0x1a97b9f2
+#SYMVER mipi_dsi_dcs_set_column_address 0xfa2a7bdf
+#SYMVER mipi_dsi_dcs_set_page_address 0x30390d3e
+#SYMVER mipi_dsi_dcs_set_tear_off 0x33797bef
+#SYMVER mipi_dsi_dcs_set_tear_on 0x5d532b11
+#SYMVER mipi_dsi_dcs_set_pixel_format 0x12202e07
+#SYMVER mipi_dsi_dcs_set_tear_scanline 0xc742fcf0
+#SYMVER mipi_dsi_dcs_set_display_brightness 0x0a9568d4
+#SYMVER mipi_dsi_dcs_get_display_brightness 0x467366fe
+#SYMVER mipi_dsi_dcs_set_display_brightness_large 0x0b3d40d3
+#SYMVER mipi_dsi_dcs_get_display_brightness_large 0xefbcbada
+#SYMVER mipi_dsi_picture_parameter_set_multi 0x857e1631
+#SYMVER mipi_dsi_compression_mode_ext_multi 0x24f0017b
+#SYMVER mipi_dsi_dcs_nop_multi 0x33be6885
+#SYMVER mipi_dsi_dcs_enter_sleep_mode_multi 0x8768bf29
+#SYMVER mipi_dsi_dcs_exit_sleep_mode_multi 0x347481bc
+#SYMVER mipi_dsi_dcs_set_display_off_multi 0x41be2a79
+#SYMVER mipi_dsi_dcs_set_display_on_multi 0xbd8a36f6
+#SYMVER mipi_dsi_dcs_set_tear_on_multi 0x887c2333
+#SYMVER mipi_dsi_turn_on_peripheral_multi 0x3c191ef6
+#SYMVER mipi_dsi_dcs_soft_reset_multi 0xe0716b50
+#SYMVER mipi_dsi_dcs_set_display_brightness_multi 0x3da0e6f2
+#SYMVER mipi_dsi_dcs_set_pixel_format_multi 0x0fea7edf
+#SYMVER mipi_dsi_dcs_set_column_address_multi 0xe275f896
+#SYMVER mipi_dsi_dcs_set_page_address_multi 0xaecdf169
+#SYMVER mipi_dsi_dcs_set_tear_scanline_multi 0x22c44083
+#SYMVER mipi_dsi_driver_register_full 0x938aff51
+#SYMVER mipi_dsi_driver_unregister 0x28d95a83

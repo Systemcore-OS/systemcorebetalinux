@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_atomic_state_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_atomic_state_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_atomic_state_helper"' -DKBUILD_MODNAME='"drm_kms_helper"' -D__KBUILD_MODNAME=kmod_drm_kms_helper -c -o drivers/gpu/drm/drm_atomic_state_helper.o drivers/gpu/drm/drm_atomic_state_helper.c  
+savedcmd_drivers/gpu/drm/drm_atomic_state_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_atomic_state_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_atomic_state_helper"' -DKBUILD_MODNAME='"drm_kms_helper"' -D__KBUILD_MODNAME=kmod_drm_kms_helper -c -o drivers/gpu/drm/drm_atomic_state_helper.o drivers/gpu/drm/drm_atomic_state_helper.c  
 
 source_drivers/gpu/drm/drm_atomic_state_helper.o := drivers/gpu/drm/drm_atomic_state_helper.c
 
@@ -126,6 +126,7 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -135,7 +136,6 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -513,6 +513,7 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -641,7 +642,6 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -695,6 +695,7 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -747,6 +748,8 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -907,8 +910,6 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -971,6 +972,7 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1185,7 +1187,6 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1290,33 +1291,33 @@ deps_drivers/gpu/drm/drm_atomic_state_helper.o := \
 drivers/gpu/drm/drm_atomic_state_helper.o: $(deps_drivers/gpu/drm/drm_atomic_state_helper.o)
 
 $(deps_drivers/gpu/drm/drm_atomic_state_helper.o):
-#SYMVER __drm_atomic_helper_crtc_state_reset 0x5804913f
-#SYMVER __drm_atomic_helper_crtc_reset 0x9d0dd594
-#SYMVER drm_atomic_helper_crtc_reset 0x8e174ed4
-#SYMVER __drm_atomic_helper_crtc_duplicate_state 0x34500d1e
-#SYMVER drm_atomic_helper_crtc_duplicate_state 0xb936141f
-#SYMVER __drm_atomic_helper_crtc_destroy_state 0xc46b98ec
-#SYMVER drm_atomic_helper_crtc_destroy_state 0x4d7c34e5
-#SYMVER __drm_atomic_helper_plane_state_reset 0x7118bfe4
-#SYMVER __drm_atomic_helper_plane_reset 0x1d86578f
-#SYMVER drm_atomic_helper_plane_reset 0xa37e5b65
-#SYMVER __drm_atomic_helper_plane_duplicate_state 0x311088fe
-#SYMVER drm_atomic_helper_plane_duplicate_state 0x0f36c395
-#SYMVER __drm_atomic_helper_plane_destroy_state 0x489b621c
-#SYMVER drm_atomic_helper_plane_destroy_state 0xf4421cf5
-#SYMVER __drm_atomic_helper_connector_state_reset 0xd13f8fb9
-#SYMVER __drm_atomic_helper_connector_reset 0x65c69f44
-#SYMVER drm_atomic_helper_connector_reset 0x166109f0
-#SYMVER drm_atomic_helper_connector_tv_margins_reset 0xa8da1d98
-#SYMVER drm_atomic_helper_connector_tv_reset 0xcabbbd1e
-#SYMVER drm_atomic_helper_connector_tv_check 0x2f281429
-#SYMVER __drm_atomic_helper_connector_duplicate_state 0x42c57952
-#SYMVER drm_atomic_helper_connector_duplicate_state 0xd6421db8
-#SYMVER __drm_atomic_helper_connector_destroy_state 0x6ceffc00
-#SYMVER drm_atomic_helper_connector_destroy_state 0xf8654b7d
-#SYMVER __drm_atomic_helper_private_obj_duplicate_state 0xaf56ad1a
-#SYMVER __drm_atomic_helper_bridge_duplicate_state 0xef56e7cc
-#SYMVER drm_atomic_helper_bridge_duplicate_state 0x5a66c3b1
-#SYMVER drm_atomic_helper_bridge_destroy_state 0xf0744e7e
-#SYMVER __drm_atomic_helper_bridge_reset 0xf43a6646
-#SYMVER drm_atomic_helper_bridge_reset 0xcc4d7593
+#SYMVER __drm_atomic_helper_crtc_state_reset 0x3177ad23
+#SYMVER __drm_atomic_helper_crtc_reset 0x2eb129ca
+#SYMVER drm_atomic_helper_crtc_reset 0x4788a980
+#SYMVER __drm_atomic_helper_crtc_duplicate_state 0xaa37e853
+#SYMVER drm_atomic_helper_crtc_duplicate_state 0xa077c898
+#SYMVER __drm_atomic_helper_crtc_destroy_state 0x227633de
+#SYMVER drm_atomic_helper_crtc_destroy_state 0x39fe4315
+#SYMVER __drm_atomic_helper_plane_state_reset 0x0aa565dd
+#SYMVER __drm_atomic_helper_plane_reset 0xa6213a4e
+#SYMVER drm_atomic_helper_plane_reset 0xef7e7ef4
+#SYMVER __drm_atomic_helper_plane_duplicate_state 0xf94acde3
+#SYMVER drm_atomic_helper_plane_duplicate_state 0x36e2a78b
+#SYMVER __drm_atomic_helper_plane_destroy_state 0xfae7b0f7
+#SYMVER drm_atomic_helper_plane_destroy_state 0xab9f0b76
+#SYMVER __drm_atomic_helper_connector_state_reset 0x45c1a5ff
+#SYMVER __drm_atomic_helper_connector_reset 0x93c6c16b
+#SYMVER drm_atomic_helper_connector_reset 0x7afde0b0
+#SYMVER drm_atomic_helper_connector_tv_margins_reset 0x3e2aa962
+#SYMVER drm_atomic_helper_connector_tv_reset 0x2356c8f8
+#SYMVER drm_atomic_helper_connector_tv_check 0x441a2077
+#SYMVER __drm_atomic_helper_connector_duplicate_state 0xd6e3a6dc
+#SYMVER drm_atomic_helper_connector_duplicate_state 0xbcb2bb42
+#SYMVER __drm_atomic_helper_connector_destroy_state 0x7a9850c2
+#SYMVER drm_atomic_helper_connector_destroy_state 0xe650e89a
+#SYMVER __drm_atomic_helper_private_obj_duplicate_state 0x057eb699
+#SYMVER __drm_atomic_helper_bridge_duplicate_state 0x26dfbfbd
+#SYMVER drm_atomic_helper_bridge_duplicate_state 0xf0d68726
+#SYMVER drm_atomic_helper_bridge_destroy_state 0x14354797
+#SYMVER __drm_atomic_helper_bridge_reset 0x3cc430ff
+#SYMVER drm_atomic_helper_bridge_reset 0x346d98fd

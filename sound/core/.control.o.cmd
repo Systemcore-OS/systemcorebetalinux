@@ -1,4 +1,4 @@
-savedcmd_sound/core/control.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/core/.control.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"control"' -DKBUILD_MODNAME='"snd"' -D__KBUILD_MODNAME=kmod_snd -c -o sound/core/control.o sound/core/control.c  
+savedcmd_sound/core/control.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/core/.control.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"control"' -DKBUILD_MODNAME='"snd"' -D__KBUILD_MODNAME=kmod_snd -c -o sound/core/control.o sound/core/control.c  
 
 source_sound/core/control.o := sound/core/control.c
 
@@ -568,6 +568,7 @@ deps_sound/core/control.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -781,6 +782,8 @@ deps_sound/core/control.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -957,8 +960,6 @@ deps_sound/core/control.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1016,6 +1017,7 @@ deps_sound/core/control.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1103,7 +1105,6 @@ deps_sound/core/control.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1215,27 +1216,27 @@ deps_sound/core/control.o := \
 sound/core/control.o: $(deps_sound/core/control.o)
 
 $(deps_sound/core/control.o):
-#SYMVER snd_ctl_notify 0xa1721a61
-#SYMVER snd_ctl_notify_one 0xfcfa615b
-#SYMVER snd_ctl_new1 0x1b1913ac
-#SYMVER snd_ctl_free_one 0x775330c6
-#SYMVER snd_ctl_add 0xea7191b1
-#SYMVER snd_ctl_replace 0x0c2d693c
-#SYMVER snd_ctl_remove 0x76cfb551
-#SYMVER snd_ctl_remove_id 0x9a0e5627
-#SYMVER snd_ctl_activate_id 0xc3e25bd4
-#SYMVER snd_ctl_rename_id 0x4964bb04
-#SYMVER snd_ctl_rename 0xdf33bedd
-#SYMVER snd_ctl_find_numid 0x66dab36e
-#SYMVER snd_ctl_find_id 0x2a072e5c
-#SYMVER snd_ctl_register_ioctl 0x29e77848
-#SYMVER snd_ctl_register_ioctl_compat 0xe561c405
-#SYMVER snd_ctl_unregister_ioctl 0xe98e8854
-#SYMVER snd_ctl_unregister_ioctl_compat 0xb2e2d09c
-#SYMVER snd_ctl_get_preferred_subdevice 0x593cfddd
+#SYMVER snd_ctl_notify 0x535936ff
+#SYMVER snd_ctl_notify_one 0x742adbf2
+#SYMVER snd_ctl_new1 0x542d8abb
+#SYMVER snd_ctl_free_one 0x38519b48
+#SYMVER snd_ctl_add 0xc494e3e6
+#SYMVER snd_ctl_replace 0x3d125019
+#SYMVER snd_ctl_remove 0x52fd9015
+#SYMVER snd_ctl_remove_id 0x7905ffd7
+#SYMVER snd_ctl_activate_id 0xa5b93411
+#SYMVER snd_ctl_rename_id 0x77771b15
+#SYMVER snd_ctl_rename 0x13940c5d
+#SYMVER snd_ctl_find_numid 0x0d62d5aa
+#SYMVER snd_ctl_find_id 0xf4c8d735
+#SYMVER snd_ctl_register_ioctl 0x4509d11a
+#SYMVER snd_ctl_register_ioctl_compat 0x69c8b650
+#SYMVER snd_ctl_unregister_ioctl 0x1a871bb4
+#SYMVER snd_ctl_unregister_ioctl_compat 0x539732b6
+#SYMVER snd_ctl_get_preferred_subdevice 0xc4ee54c9
 #SYMVER snd_ctl_request_layer 0xfaf598c6
-#SYMVER snd_ctl_register_layer 0x71cf4d75
-#SYMVER snd_ctl_disconnect_layer 0x82f3692e
-#SYMVER snd_ctl_boolean_mono_info 0xa92b1fd1
-#SYMVER snd_ctl_boolean_stereo_info 0x0b5e530c
+#SYMVER snd_ctl_register_layer 0x5b59af56
+#SYMVER snd_ctl_disconnect_layer 0xef2e21c8
+#SYMVER snd_ctl_boolean_mono_info 0x412e1426
+#SYMVER snd_ctl_boolean_stereo_info 0x108a72f1
 #SYMVER snd_ctl_enum_info 0xcc6a729f

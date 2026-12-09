@@ -22,7 +22,7 @@ strncpy_from_user.o: lib/strncpy_from_user.c \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  arch/arm64/include/asm/brk-imm.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/ratelimit_types.h \
  include/linux/bits.h include/linux/const.h include/vdso/const.h \
@@ -88,12 +88,13 @@ strncpy_from_user.o: lib/strncpy_from_user.c \
  include/uapi/linux/sched.h arch/arm64/include/asm/processor.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/mte-def.h include/linux/string.h \
- include/linux/args.h include/linux/array_size.h include/linux/err.h \
- include/uapi/linux/string.h arch/arm64/include/asm/string.h \
- include/vdso/processor.h arch/arm64/include/asm/vdso/processor.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/mte-def.h \
+ include/linux/string.h include/linux/args.h include/linux/array_size.h \
+ include/linux/err.h include/uapi/linux/string.h \
+ arch/arm64/include/asm/string.h include/vdso/processor.h \
+ arch/arm64/include/asm/vdso/processor.h \
  arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/hwcap.h \
  arch/arm64/include/uapi/asm/hwcap.h include/linux/log2.h \
  include/linux/kernel.h include/linux/align.h \
@@ -101,8 +102,8 @@ strncpy_from_user.o: lib/strncpy_from_user.c \
  include/linux/math.h arch/arm64/include/generated/asm/div64.h \
  include/asm-generic/div64.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/find.h include/linux/bitmap-str.h \
  include/linux/cpumask_types.h include/linux/threads.h \
  include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
@@ -199,7 +200,7 @@ strncpy_from_user.o: lib/strncpy_from_user.c \
  include/linux/nodemask.h include/linux/pageblock-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -221,10 +222,9 @@ strncpy_from_user.o: lib/strncpy_from_user.c \
  include/linux/sched/coredump.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
- arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

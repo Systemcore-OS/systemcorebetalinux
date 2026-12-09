@@ -16,7 +16,7 @@ bno055.o: drivers/iio/imu/bno055/bno055.c \
  include/uapi/linux/posix_types.h include/linux/stddef.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
- arch/arm64/include/uapi/asm/byteorder.h \
+ include/linux/typecheck.h arch/arm64/include/uapi/asm/byteorder.h \
  include/linux/byteorder/little_endian.h \
  include/uapi/linux/byteorder/little_endian.h include/linux/swab.h \
  include/uapi/linux/swab.h arch/arm64/include/generated/uapi/asm/swab.h \
@@ -26,8 +26,7 @@ bno055.o: drivers/iio/imu/bno055/bno055.c \
  include/linux/bits.h include/vdso/bits.h include/uapi/linux/bits.h \
  include/linux/overflow.h include/linux/limits.h \
  include/uapi/linux/limits.h include/vdso/limits.h \
- include/linux/typecheck.h include/uapi/linux/kernel.h \
- include/uapi/linux/sysinfo.h \
+ include/uapi/linux/kernel.h include/uapi/linux/sysinfo.h \
  include/asm-generic/bitops/generic-non-atomic.h \
  arch/arm64/include/asm/barrier.h \
  arch/arm64/include/asm/alternative-macros.h \
@@ -140,11 +139,12 @@ bno055.o: drivers/iio/imu/bno055/bno055.c \
  include/linux/spinlock_api_smp.h include/linux/spinlock_rt.h \
  include/linux/rwlock_rt.h include/linux/srcu.h include/linux/rcupdate.h \
  include/linux/context_tracking_irq.h include/linux/rcutree.h \
- include/linux/workqueue.h include/linux/timer.h include/linux/ktime.h \
- include/linux/jiffies.h include/linux/math64.h include/vdso/math64.h \
- include/linux/time.h include/linux/time64.h include/vdso/time64.h \
- include/uapi/linux/time.h include/uapi/linux/time_types.h \
- include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
+ include/linux/rculist.h include/linux/workqueue.h include/linux/timer.h \
+ include/linux/ktime.h include/linux/jiffies.h include/linux/math64.h \
+ include/vdso/math64.h include/linux/time.h include/linux/time64.h \
+ include/vdso/time64.h include/uapi/linux/time.h \
+ include/uapi/linux/time_types.h include/linux/time32.h \
+ include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  include/linux/percpu.h include/linux/alloc_tag.h include/linux/codetag.h \
  include/linux/sched.h include/uapi/linux/sched.h \
@@ -185,12 +185,12 @@ bno055.o: drivers/iio/imu/bno055/bno055.c \
  include/linux/completion.h include/linux/swait.h include/linux/wait.h \
  include/linux/debugfs.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/seqlock.h \
- include/linux/lockref.h include/generated/bounds.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/stat.h arch/arm64/include/asm/stat.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/bit_spinlock.h \
+ include/linux/seqlock.h include/linux/lockref.h \
+ include/generated/bounds.h include/linux/stringhash.h \
+ include/linux/hash.h include/linux/path.h include/linux/stat.h \
+ arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

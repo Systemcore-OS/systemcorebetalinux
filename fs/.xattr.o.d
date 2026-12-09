@@ -34,7 +34,7 @@ xattr.o: fs/xattr.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -359,12 +359,13 @@ xattr.o: fs/xattr.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/fsnotify.h include/linux/fsnotify_backend.h \
- include/linux/audit.h include/linux/audit_arch.h \
- include/uapi/linux/audit.h include/uapi/linux/netfilter/nf_tables.h \
- include/uapi/linux/fanotify.h arch/arm64/include/asm/syscall.h \
- include/linux/vmalloc.h arch/arm64/include/asm/vmalloc.h \
- include/linux/posix_acl_xattr.h include/uapi/linux/posix_acl_xattr.h \
- include/linux/posix_acl.h include/uapi/linux/posix_acl.h fs/internal.h
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/fsnotify.h \
+ include/linux/fsnotify_backend.h include/linux/audit.h \
+ include/linux/audit_arch.h include/uapi/linux/audit.h \
+ include/uapi/linux/netfilter/nf_tables.h include/uapi/linux/fanotify.h \
+ arch/arm64/include/asm/syscall.h include/linux/vmalloc.h \
+ arch/arm64/include/asm/vmalloc.h include/linux/posix_acl_xattr.h \
+ include/uapi/linux/posix_acl_xattr.h include/linux/posix_acl.h \
+ include/uapi/linux/posix_acl.h fs/internal.h

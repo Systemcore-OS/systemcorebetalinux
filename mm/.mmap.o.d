@@ -76,14 +76,14 @@ mmap.o: mm/mmap.c include/linux/compiler-version.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/gfp.h \
  include/linux/gfp_types.h include/linux/mmzone.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
@@ -192,7 +192,7 @@ mmap.o: mm/mmap.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -202,10 +202,10 @@ mmap.o: mm/mmap.c include/linux/compiler-version.h \
  include/linux/hash.h include/linux/kasan.h include/linux/backing-dev.h \
  include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
- include/linux/stat.h arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
+ arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \
@@ -364,13 +364,14 @@ mmap.o: mm/mmap.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/hugetlb.h include/linux/profile.h include/linux/rmap.h \
- include/linux/audit.h include/linux/audit_arch.h \
- include/uapi/linux/audit.h include/uapi/linux/netfilter/nf_tables.h \
- include/uapi/linux/fanotify.h arch/arm64/include/asm/syscall.h \
- include/linux/khugepaged.h include/linux/memory.h include/linux/pkeys.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/hugetlb.h \
+ include/linux/profile.h include/linux/rmap.h include/linux/audit.h \
+ include/linux/audit_arch.h include/uapi/linux/audit.h \
+ include/uapi/linux/netfilter/nf_tables.h include/uapi/linux/fanotify.h \
+ arch/arm64/include/asm/syscall.h include/linux/khugepaged.h \
+ include/linux/memory.h include/linux/pkeys.h \
  arch/arm64/include/asm/pkeys.h include/linux/oom.h \
  include/uapi/linux/oom.h include/linux/ksm.h include/linux/memfd.h \
  arch/arm64/include/asm/tlb.h include/asm-generic/tlb.h \

@@ -315,20 +315,20 @@ stats.o: fs/netfs/stats.c include/linux/compiler-version.h \
  include/asm-generic/kprobes.h arch/arm64/include/asm/kgdb.h \
  include/asm-generic/cacheflush.h include/linux/kmsan.h \
  include/linux/dma-direction.h include/linux/highmem-internal.h \
- include/linux/hugetlb_inline.h include/linux/fscache.h \
- include/linux/writeback.h include/linux/flex_proportions.h \
- include/linux/backing-dev-defs.h include/linux/blk_types.h \
- include/linux/bvec.h include/linux/device.h include/linux/dev_printk.h \
- include/linux/energy_model.h include/linux/sched/cpufreq.h \
- include/linux/sched/topology.h include/linux/sched/idle.h \
- include/linux/sched/sd_flags.h include/linux/klist.h include/linux/pm.h \
- include/linux/device/bus.h include/linux/device/class.h \
- include/linux/device/devres.h include/linux/device/driver.h \
- arch/arm64/include/asm/device.h include/linux/pm_wakeup.h \
- include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/user_namespace.h \
- include/linux/kernel_stat.h include/linux/cgroup-defs.h \
- include/linux/u64_stats_sync.h \
+ include/linux/hugetlb_inline.h include/linux/rolling_buffer.h \
+ include/linux/fscache.h include/linux/writeback.h \
+ include/linux/flex_proportions.h include/linux/backing-dev-defs.h \
+ include/linux/blk_types.h include/linux/bvec.h include/linux/device.h \
+ include/linux/dev_printk.h include/linux/energy_model.h \
+ include/linux/sched/cpufreq.h include/linux/sched/topology.h \
+ include/linux/sched/idle.h include/linux/sched/sd_flags.h \
+ include/linux/klist.h include/linux/pm.h include/linux/device/bus.h \
+ include/linux/device/class.h include/linux/device/devres.h \
+ include/linux/device/driver.h arch/arm64/include/asm/device.h \
+ include/linux/pm_wakeup.h include/linux/cgroup.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/user_namespace.h include/linux/kernel_stat.h \
+ include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
  include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \

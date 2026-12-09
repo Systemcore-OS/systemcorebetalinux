@@ -1,4 +1,4 @@
-savedcmd_drivers/mmc/host/sdhci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mmc/host/.sdhci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/mmc/host/sdhci"' -DKBUILD_BASENAME='"sdhci"' -DKBUILD_MODNAME='"sdhci"' -D__KBUILD_MODNAME=kmod_sdhci -c -o drivers/mmc/host/sdhci.o drivers/mmc/host/sdhci.c  
+savedcmd_drivers/mmc/host/sdhci.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/mmc/host/.sdhci.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/mmc/host/sdhci"' -DKBUILD_BASENAME='"sdhci"' -DKBUILD_MODNAME='"sdhci"' -D__KBUILD_MODNAME=kmod_sdhci -c -o drivers/mmc/host/sdhci.o drivers/mmc/host/sdhci.c  
 
 source_drivers/mmc/host/sdhci.o := drivers/mmc/host/sdhci.c
 
@@ -73,6 +73,7 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/kcsan-checks.h \
     $(wildcard include/config/KCSAN_WEAK_MEMORY) \
     $(wildcard include/config/KCSAN_IGNORE_ATOMICS) \
+  include/linux/typecheck.h \
   arch/arm64/include/uapi/asm/byteorder.h \
   include/linux/byteorder/little_endian.h \
   include/uapi/linux/byteorder/little_endian.h \
@@ -201,7 +202,6 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/limits.h \
   include/uapi/linux/limits.h \
   include/vdso/limits.h \
-  include/linux/typecheck.h \
   include/asm-generic/bitops/generic-non-atomic.h \
   arch/arm64/include/asm/barrier.h \
     $(wildcard include/config/ARM64_PSEUDO_NMI) \
@@ -277,6 +277,7 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -412,7 +413,6 @@ deps_drivers/mmc/host/sdhci.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -542,6 +542,7 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -785,6 +786,8 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -906,8 +909,6 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -970,6 +971,7 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1101,7 +1103,6 @@ deps_drivers/mmc/host/sdhci.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1387,47 +1388,47 @@ deps_drivers/mmc/host/sdhci.o := \
 drivers/mmc/host/sdhci.o: $(deps_drivers/mmc/host/sdhci.o)
 
 $(deps_drivers/mmc/host/sdhci.o):
-#SYMVER sdhci_dumpregs 0xcd95deac
-#SYMVER sdhci_enable_v4_mode 0xf27499bb
-#SYMVER sdhci_reset 0x95239cd5
-#SYMVER sdhci_adma_write_desc 0xfcce4ccf
-#SYMVER sdhci_set_data_timeout_irq 0x27526d2f
-#SYMVER __sdhci_set_timeout 0xe16665c5
-#SYMVER sdhci_switch_external_dma 0xc3e518c3
-#SYMVER sdhci_calc_clk 0x7281a670
-#SYMVER sdhci_enable_clk 0x03fa2afc
-#SYMVER sdhci_set_clock 0xa359ff8c
-#SYMVER sdhci_set_power_noreg 0x966d5321
-#SYMVER sdhci_set_power 0x9f1f5676
-#SYMVER sdhci_set_power_and_bus_voltage 0xd6532d6e
-#SYMVER sdhci_request 0xfca00e40
-#SYMVER sdhci_request_atomic 0xe849b745
-#SYMVER sdhci_set_bus_width 0xe2d51b69
-#SYMVER sdhci_set_uhs_signaling 0x54b9c021
-#SYMVER sdhci_set_ios 0xbd85f321
-#SYMVER sdhci_get_cd_nogpio 0xa5699820
-#SYMVER sdhci_get_ro 0xa2a7cdb2
-#SYMVER sdhci_enable_sdio_irq 0x8bb44a52
-#SYMVER sdhci_start_signal_voltage_switch 0xe7c0c3ef
-#SYMVER sdhci_start_tuning 0x444a0c18
-#SYMVER sdhci_end_tuning 0x477fdcb5
-#SYMVER sdhci_reset_tuning 0xb417d5e9
-#SYMVER sdhci_abort_tuning 0x316c655a
-#SYMVER sdhci_send_tuning 0x9a0f818b
-#SYMVER __sdhci_execute_tuning 0x002913b5
-#SYMVER sdhci_execute_tuning 0xa90ce620
-#SYMVER sdhci_suspend_host 0x8e5cb386
-#SYMVER sdhci_resume_host 0x143f89d1
-#SYMVER sdhci_runtime_suspend_host 0x97d9f243
-#SYMVER sdhci_runtime_resume_host 0xfbb320c3
-#SYMVER sdhci_cqe_enable 0x473c2a0e
-#SYMVER sdhci_cqe_disable 0x30b95f5f
-#SYMVER sdhci_cqe_irq 0x783156a3
-#SYMVER sdhci_alloc_host 0x777d644a
-#SYMVER __sdhci_read_caps 0xdd139380
-#SYMVER sdhci_setup_host 0x20a3c4aa
-#SYMVER sdhci_cleanup_host 0xad540cc3
-#SYMVER __sdhci_add_host 0x3f29e49b
-#SYMVER sdhci_add_host 0xc4a30f65
-#SYMVER sdhci_remove_host 0x5bf8c3d7
-#SYMVER sdhci_free_host 0xa8cc033d
+#SYMVER sdhci_dumpregs 0xd1492e20
+#SYMVER sdhci_enable_v4_mode 0x3b07fa30
+#SYMVER sdhci_reset 0x8c36deda
+#SYMVER sdhci_adma_write_desc 0x8026f9cb
+#SYMVER sdhci_set_data_timeout_irq 0x59ee037f
+#SYMVER __sdhci_set_timeout 0x39339e00
+#SYMVER sdhci_switch_external_dma 0x9e171b37
+#SYMVER sdhci_calc_clk 0x1c3e2025
+#SYMVER sdhci_enable_clk 0x2ebd6bd7
+#SYMVER sdhci_set_clock 0x0f94fb4e
+#SYMVER sdhci_set_power_noreg 0xee30a5f2
+#SYMVER sdhci_set_power 0x03819d65
+#SYMVER sdhci_set_power_and_bus_voltage 0x92e86f26
+#SYMVER sdhci_request 0x3b8c0ff2
+#SYMVER sdhci_request_atomic 0xebf9994f
+#SYMVER sdhci_set_bus_width 0xc33c6159
+#SYMVER sdhci_set_uhs_signaling 0xbdec3edf
+#SYMVER sdhci_set_ios 0xce305cd4
+#SYMVER sdhci_get_cd_nogpio 0x571c01e5
+#SYMVER sdhci_get_ro 0x3ab5fc33
+#SYMVER sdhci_enable_sdio_irq 0xc30357ff
+#SYMVER sdhci_start_signal_voltage_switch 0x17af3c7b
+#SYMVER sdhci_start_tuning 0xef2108a7
+#SYMVER sdhci_end_tuning 0xa97f956a
+#SYMVER sdhci_reset_tuning 0x1435e6f4
+#SYMVER sdhci_abort_tuning 0x3fd86210
+#SYMVER sdhci_send_tuning 0xe426a815
+#SYMVER __sdhci_execute_tuning 0x226ad6e2
+#SYMVER sdhci_execute_tuning 0x2eb160f8
+#SYMVER sdhci_suspend_host 0xfa12b5b7
+#SYMVER sdhci_resume_host 0x5bc90330
+#SYMVER sdhci_runtime_suspend_host 0x2ba67a13
+#SYMVER sdhci_runtime_resume_host 0x8a688e45
+#SYMVER sdhci_cqe_enable 0xa828d7a7
+#SYMVER sdhci_cqe_disable 0x27369eef
+#SYMVER sdhci_cqe_irq 0xb733976b
+#SYMVER sdhci_alloc_host 0xca2f302d
+#SYMVER __sdhci_read_caps 0x7a24b54b
+#SYMVER sdhci_setup_host 0xe36670e3
+#SYMVER sdhci_cleanup_host 0x89b53415
+#SYMVER __sdhci_add_host 0xdedddf85
+#SYMVER sdhci_add_host 0xb3094e9c
+#SYMVER sdhci_remove_host 0x457cf803
+#SYMVER sdhci_free_host 0x19d7e166

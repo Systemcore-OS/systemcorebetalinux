@@ -1,4 +1,4 @@
-savedcmd_drivers/of/base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/of/.base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/of/base"' -DKBUILD_BASENAME='"base"' -DKBUILD_MODNAME='"base"' -D__KBUILD_MODNAME=kmod_base -c -o drivers/of/base.o drivers/of/base.c  
+savedcmd_drivers/of/base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/of/.base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/of/base"' -DKBUILD_BASENAME='"base"' -DKBUILD_MODNAME='"base"' -D__KBUILD_MODNAME=kmod_base -c -o drivers/of/base.o drivers/of/base.c  
 
 source_drivers/of/base.o := drivers/of/base.c
 
@@ -144,6 +144,7 @@ deps_drivers/of/base.o := \
   include/vdso/limits.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   include/linux/smp_types.h \
   include/linux/llist.h \
     $(wildcard include/config/ARCH_HAVE_NMI_SAFE_CMPXCHG) \
@@ -253,6 +254,7 @@ deps_drivers/of/base.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -261,7 +263,6 @@ deps_drivers/of/base.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/uapi/linux/param.h \
@@ -583,6 +584,7 @@ deps_drivers/of/base.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -764,6 +766,7 @@ deps_drivers/of/base.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1057,45 +1060,45 @@ deps_drivers/of/base.o := \
 drivers/of/base.o: $(deps_drivers/of/base.o)
 
 $(deps_drivers/of/base.o):
-#SYMVER of_root 0xeed2a7ce
-#SYMVER of_chosen 0xab288617
-#SYMVER of_node_name_eq 0x4d2bd330
-#SYMVER of_node_name_prefix 0x8f6f49cb
-#SYMVER of_n_addr_cells 0x16659013
-#SYMVER of_n_size_cells 0xd1043d00
-#SYMVER of_find_property 0xe9025c63
-#SYMVER of_find_all_nodes 0x512f5e54
-#SYMVER of_get_property 0x9128e8ee
-#SYMVER of_device_is_compatible 0xcabc789b
-#SYMVER of_device_compatible_match 0x31f9e98c
+#SYMVER of_root 0xaa160903
+#SYMVER of_chosen 0xe412e53f
+#SYMVER of_node_name_eq 0x149af3db
+#SYMVER of_node_name_prefix 0x122b7021
+#SYMVER of_n_addr_cells 0x6503f3ad
+#SYMVER of_n_size_cells 0x29622b63
+#SYMVER of_find_property 0xdd613fab
+#SYMVER of_find_all_nodes 0xc572f74a
+#SYMVER of_get_property 0xf0920ddc
+#SYMVER of_device_is_compatible 0xa57ed71b
+#SYMVER of_device_compatible_match 0x753582c4
 #SYMVER of_machine_compatible_match 0xe2fdcc90
-#SYMVER of_device_is_available 0x6669dc8a
-#SYMVER of_device_is_big_endian 0xbe569af8
-#SYMVER of_get_parent 0x913e5d46
-#SYMVER of_get_next_parent 0x9d4782f0
-#SYMVER of_get_next_child 0xe9013ca3
-#SYMVER of_get_next_available_child 0xc71bc00b
-#SYMVER of_get_next_reserved_child 0xd47bd103
-#SYMVER of_get_next_cpu_node 0xfc7e2d2c
-#SYMVER of_get_compatible_child 0x81c046b6
-#SYMVER of_get_child_by_name 0x7a2396f5
-#SYMVER of_find_node_opts_by_path 0x14805aed
-#SYMVER of_find_node_by_name 0x81ccb9d2
-#SYMVER of_find_node_by_type 0x02a3b82b
-#SYMVER of_find_compatible_node 0xb1755b72
-#SYMVER of_find_node_with_property 0x20c50e0e
-#SYMVER of_match_node 0xabd098d6
-#SYMVER of_find_matching_node_and_match 0x986db377
-#SYMVER of_alias_from_compatible 0x3c0ad6e7
-#SYMVER of_find_node_by_phandle 0xcbfbec33
-#SYMVER of_phandle_iterator_init 0xe7d2f5b2
-#SYMVER of_phandle_iterator_next 0xd2d3cd9b
-#SYMVER __of_parse_phandle_with_args 0xc2435f4b
-#SYMVER of_parse_phandle_with_args_map 0xe04410a0
-#SYMVER of_count_phandle_with_args 0x0b2d5f1a
-#SYMVER of_add_property 0xb9fe49d5
-#SYMVER of_remove_property 0x076f73e9
-#SYMVER of_alias_get_id 0x45772678
+#SYMVER of_device_is_available 0x02f8da2d
+#SYMVER of_device_is_big_endian 0x794e4e78
+#SYMVER of_get_parent 0xea75ed88
+#SYMVER of_get_next_parent 0x67dce23a
+#SYMVER of_get_next_child 0x53b43f27
+#SYMVER of_get_next_available_child 0x0b6b9d98
+#SYMVER of_get_next_reserved_child 0xa851d7b7
+#SYMVER of_get_next_cpu_node 0x80d9892b
+#SYMVER of_get_compatible_child 0x049874ee
+#SYMVER of_get_child_by_name 0x0f1e239e
+#SYMVER of_find_node_opts_by_path 0x5ab669fa
+#SYMVER of_find_node_by_name 0x02510a26
+#SYMVER of_find_node_by_type 0x813e0bdf
+#SYMVER of_find_compatible_node 0xe150cea7
+#SYMVER of_find_node_with_property 0x55f8bb65
+#SYMVER of_match_node 0x07385e77
+#SYMVER of_find_matching_node_and_match 0x31f35e0e
+#SYMVER of_alias_from_compatible 0x931fb6ec
+#SYMVER of_find_node_by_phandle 0xd6a8a106
+#SYMVER of_phandle_iterator_init 0x72067724
+#SYMVER of_phandle_iterator_next 0xfdfe3187
+#SYMVER __of_parse_phandle_with_args 0xe7575c03
+#SYMVER of_parse_phandle_with_args_map 0x90b825f7
+#SYMVER of_count_phandle_with_args 0xb11a661a
+#SYMVER of_add_property 0x3fe2495e
+#SYMVER of_remove_property 0x9a883167
+#SYMVER of_alias_get_id 0xad26cf18
 #SYMVER of_alias_get_highest_id 0x0321cdbf
-#SYMVER of_console_check 0xa027a525
-#SYMVER of_map_id 0x829642c7
+#SYMVER of_console_check 0xb6a434b3
+#SYMVER of_map_id 0xf2e12681

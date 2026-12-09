@@ -25,6 +25,17 @@
 #ifndef __sctp_ulpqueue_h__
 #define __sctp_ulpqueue_h__
 
+/* A message in reasm whose FIRST_FRAG has arrived, and how far its fragments
+ * are contiguous from there.
+ */
+struct sctp_ulpq_reasm_run {
+	struct sk_buff *first;	/* The FIRST_FRAG. */
+	struct sk_buff *last;	/* The last fragment contiguous with it. */
+	size_t len;		/* Bytes from first through last. */
+};
+
+#define SCTP_ULPQ_REASM_RUNS 16
+
 /* A structure to carry information to the ULP (e.g. Sockets API) */
 struct sctp_ulpq {
 	char pd_mode;
@@ -32,6 +43,20 @@ struct sctp_ulpq {
 	struct sk_buff_head reasm;
 	struct sk_buff_head reasm_uo;
 	struct sk_buff_head lobby;
+	/* The runs of every message in reasm that has its FIRST_FRAG, in TSN
+	 * order, so a new fragment is only matched against these instead of
+	 * rescanning the whole queue for a complete message.  Only meaningful
+	 * while reasm_runs_valid; anything other than storing a fragment and
+	 * retrieving a complete message clears that, and the next retrieval
+	 * rebuilds the runs with one scan.
+	 */
+	struct sctp_ulpq_reasm_run reasm_runs[SCTP_ULPQ_REASM_RUNS];
+	u8 reasm_nruns;
+	bool reasm_runs_valid;
+	/* More messages than reasm_runs can hold were queued, so retrieval
+	 * scans instead until a message is delivered or reasm changes.
+	 */
+	bool reasm_runs_overflow;
 };
 
 /* Prototypes. */

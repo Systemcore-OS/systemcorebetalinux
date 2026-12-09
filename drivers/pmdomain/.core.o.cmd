@@ -1,4 +1,4 @@
-savedcmd_drivers/pmdomain/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pmdomain/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/pmdomain/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/pmdomain/core.o drivers/pmdomain/core.c  
+savedcmd_drivers/pmdomain/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pmdomain/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/pmdomain/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/pmdomain/core.o drivers/pmdomain/core.c  
 
 source_drivers/pmdomain/core.o := drivers/pmdomain/core.c
 
@@ -276,6 +276,7 @@ deps_drivers/pmdomain/core.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -412,7 +413,6 @@ deps_drivers/pmdomain/core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -542,6 +542,7 @@ deps_drivers/pmdomain/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -750,6 +751,8 @@ deps_drivers/pmdomain/core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -952,8 +955,6 @@ deps_drivers/pmdomain/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1014,6 +1015,7 @@ deps_drivers/pmdomain/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1228,7 +1230,6 @@ deps_drivers/pmdomain/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1356,28 +1357,28 @@ deps_drivers/pmdomain/core.o := \
 drivers/pmdomain/core.o: $(deps_drivers/pmdomain/core.o)
 
 $(deps_drivers/pmdomain/core.o):
-#SYMVER dev_pm_genpd_set_performance_state 0xd08a6516
-#SYMVER dev_pm_genpd_set_next_wakeup 0x5045e3a8
-#SYMVER dev_pm_genpd_get_next_hrtimer 0xa4b0725c
-#SYMVER dev_pm_genpd_synced_poweroff 0x4192abfe
-#SYMVER dev_pm_genpd_set_hwmode 0x11374f7d
-#SYMVER dev_pm_genpd_get_hwmode 0x9440b304
-#SYMVER dev_pm_genpd_rpm_always_on 0x5ab0d38b
-#SYMVER pm_genpd_add_device 0x6f4476b6
-#SYMVER pm_genpd_remove_device 0x81a22940
-#SYMVER dev_pm_genpd_add_notifier 0xf794ff1b
-#SYMVER dev_pm_genpd_remove_notifier 0x385bade4
-#SYMVER pm_genpd_add_subdomain 0x0e65c774
-#SYMVER pm_genpd_remove_subdomain 0x2d6bcb55
-#SYMVER pm_genpd_init 0xc51ba7ca
-#SYMVER pm_genpd_remove 0xe9e632a2
-#SYMVER of_genpd_add_provider_simple 0xcaa84bc9
-#SYMVER of_genpd_add_provider_onecell 0x8e579897
-#SYMVER of_genpd_del_provider 0x18528695
-#SYMVER of_genpd_add_device 0xc4457392
-#SYMVER of_genpd_add_subdomain 0xff71c17e
-#SYMVER of_genpd_remove_subdomain 0x6e3e9427
-#SYMVER of_genpd_remove_last 0x99cc5fd4
-#SYMVER genpd_dev_pm_attach 0x4d3af546
-#SYMVER genpd_dev_pm_attach_by_id 0xe55269f7
-#SYMVER of_genpd_parse_idle_states 0xafca1c5b
+#SYMVER dev_pm_genpd_set_performance_state 0xf8e298ed
+#SYMVER dev_pm_genpd_set_next_wakeup 0xd60c8ae8
+#SYMVER dev_pm_genpd_get_next_hrtimer 0xea2a1d7d
+#SYMVER dev_pm_genpd_synced_poweroff 0xcafb075d
+#SYMVER dev_pm_genpd_set_hwmode 0xa3af80f4
+#SYMVER dev_pm_genpd_get_hwmode 0xca012908
+#SYMVER dev_pm_genpd_rpm_always_on 0x991ae1f9
+#SYMVER pm_genpd_add_device 0x09e1fbd7
+#SYMVER pm_genpd_remove_device 0x4fbf9ade
+#SYMVER dev_pm_genpd_add_notifier 0xdc4812d9
+#SYMVER dev_pm_genpd_remove_notifier 0xcf7278a8
+#SYMVER pm_genpd_add_subdomain 0x331f5fed
+#SYMVER pm_genpd_remove_subdomain 0xe6b37fa4
+#SYMVER pm_genpd_init 0x09ef9134
+#SYMVER pm_genpd_remove 0x03360b84
+#SYMVER of_genpd_add_provider_simple 0xfe770614
+#SYMVER of_genpd_add_provider_onecell 0x7b9784ba
+#SYMVER of_genpd_del_provider 0xace48149
+#SYMVER of_genpd_add_device 0x72b60509
+#SYMVER of_genpd_add_subdomain 0xd4ffd113
+#SYMVER of_genpd_remove_subdomain 0xff4c0bbb
+#SYMVER of_genpd_remove_last 0x3828da24
+#SYMVER genpd_dev_pm_attach 0x3192a0b4
+#SYMVER genpd_dev_pm_attach_by_id 0xe0e2877e
+#SYMVER of_genpd_parse_idle_states 0xcdaf41d8

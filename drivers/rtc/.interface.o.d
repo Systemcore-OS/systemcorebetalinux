@@ -3,6 +3,9 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  include/linux/compiler_types.h include/linux/compiler-context-analysis.h \
  include/linux/compiler_attributes.h include/linux/compiler-gcc.h \
  arch/arm64/include/asm/compiler.h include/linux/rtc.h \
+ include/linux/cleanup.h include/linux/compiler.h \
+ include/linux/compiler_types.h arch/arm64/include/asm/rwonce.h \
+ include/asm-generic/rwonce.h include/linux/kasan-checks.h \
  include/linux/types.h include/uapi/linux/types.h \
  arch/arm64/include/generated/uapi/asm/types.h \
  include/uapi/asm-generic/types.h include/asm-generic/int-ll64.h \
@@ -10,14 +13,11 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  arch/arm64/include/uapi/asm/bitsperlong.h \
  include/asm-generic/bitsperlong.h include/uapi/asm-generic/bitsperlong.h \
  include/uapi/linux/posix_types.h include/linux/stddef.h \
- include/uapi/linux/stddef.h include/linux/compiler_types.h \
- arch/arm64/include/uapi/asm/posix_types.h \
- include/uapi/asm-generic/posix_types.h include/linux/interrupt.h \
- include/linux/kernel.h include/linux/stdarg.h include/linux/align.h \
- include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
- include/linux/array_size.h include/linux/compiler.h \
- arch/arm64/include/asm/rwonce.h include/asm-generic/rwonce.h \
- include/linux/kasan-checks.h include/linux/kcsan-checks.h \
+ include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
+ include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
+ include/linux/interrupt.h include/linux/kernel.h include/linux/stdarg.h \
+ include/linux/align.h include/linux/const.h include/vdso/const.h \
+ include/uapi/linux/const.h include/linux/array_size.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
  include/linux/linkage.h include/linux/stringify.h include/linux/export.h \
  arch/arm64/include/asm/linkage.h include/linux/container_of.h \
@@ -72,8 +72,7 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  include/asm-generic/qrwlock_types.h include/linux/lockdep_types.h \
  include/linux/once_lite.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cleanup.h \
- include/linux/irqreturn.h include/linux/irqnr.h \
+ include/linux/wordpart.h include/linux/irqreturn.h include/linux/irqnr.h \
  include/uapi/linux/irqnr.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/percpu.h \
  include/linux/alloc_tag.h include/linux/bug.h \
@@ -200,7 +199,7 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -249,20 +248,20 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  include/uapi/linux/elf.h include/uapi/linux/elf-em.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/pid.h \
- include/linux/capability.h include/uapi/linux/capability.h \
- include/linux/semaphore.h include/linux/fcntl.h \
- include/uapi/linux/fcntl.h arch/arm64/include/uapi/asm/fcntl.h \
- include/uapi/asm-generic/fcntl.h include/uapi/linux/openat2.h \
- include/linux/migrate_mode.h include/linux/percpu-rwsem.h \
- include/linux/rcuwait.h include/linux/sched/signal.h \
- include/linux/signal.h include/linux/sched/jobctl.h \
- include/linux/sched/task.h include/linux/uaccess.h \
- include/linux/fault-inject-usercopy.h include/linux/nospec.h \
- arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
+ include/linux/shrinker.h include/linux/pid.h include/linux/capability.h \
+ include/uapi/linux/capability.h include/linux/semaphore.h \
+ include/linux/fcntl.h include/uapi/linux/fcntl.h \
+ arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
+ include/uapi/linux/openat2.h include/linux/migrate_mode.h \
+ include/linux/percpu-rwsem.h include/linux/rcuwait.h \
+ include/linux/sched/signal.h include/linux/signal.h \
+ include/linux/sched/jobctl.h include/linux/sched/task.h \
+ include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
+ include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
+ arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/extable.h \
  include/asm-generic/access_ok.h include/linux/cred.h include/linux/key.h \
  include/linux/assoc_array.h include/linux/sched/user.h \
@@ -330,19 +329,20 @@ interface.o: drivers/rtc/interface.c include/linux/compiler-version.h \
  include/uapi/linux/if.h include/uapi/linux/libc-compat.h \
  include/uapi/linux/hdlc/ioctl.h include/uapi/linux/aio_abi.h \
  arch/arm64/include/asm/syscall_wrapper.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/user_namespace.h \
- include/linux/kernel_stat.h include/linux/cgroup-defs.h \
- include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
- include/linux/psi_types.h include/linux/kthread.h \
- include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
- include/linux/security.h include/linux/kernel_read_file.h \
- include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
- include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
- include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
- include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/user_namespace.h include/linux/kernel_stat.h \
+ include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
+ include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
+ include/linux/kthread.h include/linux/cgroup_subsys.h \
+ include/linux/cgroup_refcnt.h include/linux/security.h \
+ include/linux/kernel_read_file.h include/linux/file.h \
+ include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
+ include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
+ include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
+ include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/memcontrol.h \
  include/linux/page_counter.h include/linux/vmpressure.h \
  include/linux/eventfd.h include/uapi/linux/eventfd.h \

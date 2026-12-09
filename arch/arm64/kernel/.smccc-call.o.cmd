@@ -159,6 +159,7 @@ deps_arch/arm64/kernel/smccc-call.o := \
   arch/arm64/include/asm/thread_info.h \
     $(wildcard include/config/SHADOW_CALL_STACK) \
   include/linux/arm-smccc.h \
+    $(wildcard include/config/HAVE_ARM_SMCCC_DISCOVERY) \
     $(wildcard include/config/HAVE_ARM_SMCCC) \
     $(wildcard include/config/ARM) \
   include/linux/args.h \

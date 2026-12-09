@@ -1,4 +1,4 @@
-savedcmd_drivers/base/regmap/regmap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/regmap/.regmap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Idrivers/base/regmap    -DKBUILD_MODFILE='"drivers/base/regmap/regmap"' -DKBUILD_BASENAME='"regmap"' -DKBUILD_MODNAME='"regmap"' -D__KBUILD_MODNAME=kmod_regmap -c -o drivers/base/regmap/regmap.o drivers/base/regmap/regmap.c  
+savedcmd_drivers/base/regmap/regmap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/regmap/.regmap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Idrivers/base/regmap    -DKBUILD_MODFILE='"drivers/base/regmap/regmap"' -DKBUILD_BASENAME='"regmap"' -DKBUILD_MODNAME='"regmap"' -D__KBUILD_MODNAME=kmod_regmap -c -o drivers/base/regmap/regmap.o drivers/base/regmap/regmap.c  
 
 source_drivers/base/regmap/regmap.o := drivers/base/regmap/regmap.c
 
@@ -309,6 +309,7 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -429,7 +430,6 @@ deps_drivers/base/regmap/regmap.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -559,6 +559,7 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -773,6 +774,8 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -958,6 +959,7 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1140,7 +1142,6 @@ deps_drivers/base/regmap/regmap.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1285,6 +1286,7 @@ deps_drivers/base/regmap/regmap.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1412,52 +1414,52 @@ drivers/base/regmap/regmap.o: $(deps_drivers/base/regmap/regmap.o)
 
 $(deps_drivers/base/regmap/regmap.o):
 #SYMVER regmap_reg_in_ranges 0x0465a073
-#SYMVER regmap_check_range_table 0x0d57f259
-#SYMVER regmap_attach_dev 0x90e1f589
-#SYMVER regmap_get_val_endian 0x287de746
-#SYMVER __regmap_init 0xa5652a53
-#SYMVER __devm_regmap_init 0x1ee2a77e
-#SYMVER devm_regmap_field_alloc 0x4f9d65c7
-#SYMVER regmap_field_bulk_alloc 0xb6a2ae52
-#SYMVER devm_regmap_field_bulk_alloc 0x1f8d801b
-#SYMVER regmap_field_bulk_free 0x267f1a66
-#SYMVER devm_regmap_field_bulk_free 0x2208311c
-#SYMVER devm_regmap_field_free 0x2131a57e
-#SYMVER regmap_field_alloc 0x6fd8091d
-#SYMVER regmap_field_free 0xd0a45bca
-#SYMVER regmap_reinit_cache 0x41b55497
-#SYMVER regmap_exit 0x1c852c1d
-#SYMVER dev_get_regmap 0xc99f1a95
-#SYMVER regmap_get_device 0xa0f16f84
-#SYMVER regmap_can_raw_write 0xcbfe0542
-#SYMVER regmap_get_raw_read_max 0xeeecec8c
-#SYMVER regmap_get_raw_write_max 0x050d3c2f
-#SYMVER regmap_write 0x9dac2765
-#SYMVER regmap_write_async 0xbf881b5f
-#SYMVER regmap_raw_write 0x5c326dfc
-#SYMVER regmap_noinc_write 0xc88d1f5f
-#SYMVER regmap_field_update_bits_base 0x1ad5778d
-#SYMVER regmap_field_test_bits 0x031823f2
-#SYMVER regmap_fields_update_bits_base 0x0d5c6bef
-#SYMVER regmap_bulk_write 0xe0c6f927
-#SYMVER regmap_multi_reg_write 0xd02e9130
-#SYMVER regmap_multi_reg_write_bypassed 0x6aae7ade
-#SYMVER regmap_raw_write_async 0xf34adff1
-#SYMVER regmap_read 0xbb60062d
-#SYMVER regmap_read_bypassed 0xf5aad057
-#SYMVER regmap_raw_read 0xe570fe74
-#SYMVER regmap_noinc_read 0x46505284
-#SYMVER regmap_field_read 0x28831c9c
-#SYMVER regmap_fields_read 0x3a04bce2
-#SYMVER regmap_bulk_read 0x8c3bf894
-#SYMVER regmap_multi_reg_read 0xbf5874be
-#SYMVER regmap_update_bits_base 0x97f6633e
-#SYMVER regmap_test_bits 0x5b32cbb7
-#SYMVER regmap_async_complete_cb 0x74f1ec7f
-#SYMVER regmap_async_complete 0x7089bea8
-#SYMVER regmap_register_patch 0x6588e4a0
-#SYMVER regmap_get_val_bytes 0xbddf0b32
-#SYMVER regmap_get_max_register 0xa126fad4
-#SYMVER regmap_get_reg_stride 0x2d5f5961
-#SYMVER regmap_might_sleep 0xcb1fc034
-#SYMVER regmap_parse_val 0xdb06b049
+#SYMVER regmap_check_range_table 0x293781d3
+#SYMVER regmap_attach_dev 0x06416a2b
+#SYMVER regmap_get_val_endian 0xf095b793
+#SYMVER __regmap_init 0x6215278c
+#SYMVER __devm_regmap_init 0x3767bef2
+#SYMVER devm_regmap_field_alloc 0x66fb5c62
+#SYMVER regmap_field_bulk_alloc 0xb21d6419
+#SYMVER devm_regmap_field_bulk_alloc 0x09e275ae
+#SYMVER regmap_field_bulk_free 0x105e23dc
+#SYMVER devm_regmap_field_bulk_free 0x98f307ab
+#SYMVER devm_regmap_field_free 0x3f86fb9c
+#SYMVER regmap_field_alloc 0x24e57d1f
+#SYMVER regmap_field_free 0xcfa030bf
+#SYMVER regmap_reinit_cache 0xd41d0d95
+#SYMVER regmap_exit 0x5315c6d0
+#SYMVER dev_get_regmap 0x915b7fa1
+#SYMVER regmap_get_device 0x0714014f
+#SYMVER regmap_can_raw_write 0x70751df2
+#SYMVER regmap_get_raw_read_max 0x1b7ba386
+#SYMVER regmap_get_raw_write_max 0x38746cce
+#SYMVER regmap_write 0xfee9750d
+#SYMVER regmap_write_async 0xba9be66f
+#SYMVER regmap_raw_write 0xac67d734
+#SYMVER regmap_noinc_write 0xb86d26fb
+#SYMVER regmap_field_update_bits_base 0xc3d65551
+#SYMVER regmap_field_test_bits 0x532a4534
+#SYMVER regmap_fields_update_bits_base 0x8ac089ea
+#SYMVER regmap_bulk_write 0x4eae0f91
+#SYMVER regmap_multi_reg_write 0xb0b748d2
+#SYMVER regmap_multi_reg_write_bypassed 0xffa661e6
+#SYMVER regmap_raw_write_async 0xe5891360
+#SYMVER regmap_read 0x4bcc675a
+#SYMVER regmap_read_bypassed 0x12afed4b
+#SYMVER regmap_raw_read 0x5eb92bbd
+#SYMVER regmap_noinc_read 0xaa6fb2e6
+#SYMVER regmap_field_read 0xbd4d7e31
+#SYMVER regmap_fields_read 0xad23fce5
+#SYMVER regmap_bulk_read 0xc1463181
+#SYMVER regmap_multi_reg_read 0x0b811657
+#SYMVER regmap_update_bits_base 0xc6fbf4f5
+#SYMVER regmap_test_bits 0x50e3ba44
+#SYMVER regmap_async_complete_cb 0x76813cf5
+#SYMVER regmap_async_complete 0x5f13f082
+#SYMVER regmap_register_patch 0x78475aa5
+#SYMVER regmap_get_val_bytes 0xe166e111
+#SYMVER regmap_get_max_register 0xc932c161
+#SYMVER regmap_get_reg_stride 0x0bb8c9c8
+#SYMVER regmap_might_sleep 0xbfea5ac0
+#SYMVER regmap_parse_val 0xdc8bca9a

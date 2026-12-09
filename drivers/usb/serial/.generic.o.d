@@ -72,13 +72,12 @@ generic.o: drivers/usb/serial/generic.c include/linux/compiler-version.h \
  include/linux/once_lite.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
  include/linux/wordpart.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/list.h include/linux/poison.h \
- include/linux/rcupdate.h include/linux/irqflags.h \
- include/linux/irqflags_types.h include/linux/cleanup.h \
- arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
- arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h include/linux/rculist.h include/linux/list.h \
+ include/linux/poison.h include/linux/rcupdate.h include/linux/irqflags.h \
+ include/linux/irqflags_types.h arch/arm64/include/asm/irqflags.h \
+ arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \

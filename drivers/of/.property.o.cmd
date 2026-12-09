@@ -1,4 +1,4 @@
-savedcmd_drivers/of/property.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/of/.property.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/of/property"' -DKBUILD_BASENAME='"property"' -DKBUILD_MODNAME='"property"' -D__KBUILD_MODNAME=kmod_property -c -o drivers/of/property.o drivers/of/property.c  
+savedcmd_drivers/of/property.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/of/.property.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/of/property"' -DKBUILD_BASENAME='"property"' -DKBUILD_MODNAME='"property"' -D__KBUILD_MODNAME=kmod_property -c -o drivers/of/property.o drivers/of/property.c  
 
 source_drivers/of/property.o := drivers/of/property.c
 
@@ -577,6 +577,7 @@ deps_drivers/of/property.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -762,6 +763,8 @@ deps_drivers/of/property.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -930,8 +933,6 @@ deps_drivers/of/property.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -992,6 +993,7 @@ deps_drivers/of/property.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1079,31 +1081,31 @@ deps_drivers/of/property.o := \
 drivers/of/property.o: $(deps_drivers/of/property.o)
 
 $(deps_drivers/of/property.o):
-#SYMVER of_graph_is_present 0x1ebeb2e0
-#SYMVER of_property_count_elems_of_size 0xbe981cbb
-#SYMVER of_property_read_u32_index 0x61825b3c
-#SYMVER of_property_read_u64_index 0x5e12120b
-#SYMVER of_property_read_variable_u8_array 0x636f2d5e
-#SYMVER of_property_read_variable_u16_array 0xc6648470
-#SYMVER of_property_read_variable_u32_array 0xe8711955
-#SYMVER of_property_read_u64 0xeaac58ae
-#SYMVER of_property_read_variable_u64_array 0xcb1bdfc4
-#SYMVER of_property_read_string 0xc08740de
-#SYMVER of_property_match_string 0x667e5861
-#SYMVER of_property_read_string_helper 0xd4581b9e
-#SYMVER of_prop_next_u32 0x7af7662e
-#SYMVER of_prop_next_string 0xb3b4b108
-#SYMVER of_graph_parse_endpoint 0xb044004d
-#SYMVER of_graph_get_port_by_id 0xbb803a6f
-#SYMVER of_graph_get_next_port 0xd9095285
-#SYMVER of_graph_get_next_port_endpoint 0x8da39a47
-#SYMVER of_graph_get_next_endpoint 0x3161dc6c
-#SYMVER of_graph_get_endpoint_by_regs 0x8a7b2381
-#SYMVER of_graph_get_remote_endpoint 0x3a46bdf4
-#SYMVER of_graph_get_port_parent 0x16ee2417
-#SYMVER of_graph_get_remote_port_parent 0x8d4bf046
-#SYMVER of_graph_get_remote_port 0xfb325610
-#SYMVER of_graph_get_endpoint_count 0xffe91d55
-#SYMVER of_graph_get_port_count 0xd01b109c
-#SYMVER of_graph_get_remote_node 0x3f7e30fa
+#SYMVER of_graph_is_present 0x14f48299
+#SYMVER of_property_count_elems_of_size 0xfc17b049
+#SYMVER of_property_read_u32_index 0xfa1d88d5
+#SYMVER of_property_read_u64_index 0xb4e3ef86
+#SYMVER of_property_read_variable_u8_array 0xea594619
+#SYMVER of_property_read_variable_u16_array 0xcb2f4a48
+#SYMVER of_property_read_variable_u32_array 0xfa9f0f50
+#SYMVER of_property_read_u64 0xaef84734
+#SYMVER of_property_read_variable_u64_array 0x0ebdd932
+#SYMVER of_property_read_string 0x542cfbb6
+#SYMVER of_property_match_string 0xbfa9b60b
+#SYMVER of_property_read_string_helper 0x1a64f8fd
+#SYMVER of_prop_next_u32 0x63ef7230
+#SYMVER of_prop_next_string 0xa8851e17
+#SYMVER of_graph_parse_endpoint 0x0487f7b9
+#SYMVER of_graph_get_port_by_id 0xc661c5f8
+#SYMVER of_graph_get_next_port 0x62d6b57d
+#SYMVER of_graph_get_next_port_endpoint 0x041e47a7
+#SYMVER of_graph_get_next_endpoint 0x840d97d5
+#SYMVER of_graph_get_endpoint_by_regs 0xc2a1fc70
+#SYMVER of_graph_get_remote_endpoint 0xb5d4fd29
+#SYMVER of_graph_get_port_parent 0xe722e579
+#SYMVER of_graph_get_remote_port_parent 0xe662ebc7
+#SYMVER of_graph_get_remote_port 0x9524b108
+#SYMVER of_graph_get_endpoint_count 0x7e21842e
+#SYMVER of_graph_get_port_count 0xdaf45785
+#SYMVER of_graph_get_remote_node 0x8575b645
 #SYMVER of_fwnode_ops 0x49e34039

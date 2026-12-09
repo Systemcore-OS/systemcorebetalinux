@@ -1,4 +1,4 @@
-savedcmd_drivers/opp/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/opp/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/opp/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/opp/core.o drivers/opp/core.c  
+savedcmd_drivers/opp/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/opp/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/opp/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/opp/core.o drivers/opp/core.c  
 
 source_drivers/opp/core.o := drivers/opp/core.c
 
@@ -489,6 +489,8 @@ deps_drivers/opp/core.o := \
   include/linux/context_tracking_irq.h \
     $(wildcard include/config/CONTEXT_TRACKING_IDLE) \
   include/linux/rcutree.h \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/workqueue.h \
     $(wildcard include/config/DEBUG_OBJECTS_WORK) \
     $(wildcard include/config/FREEZER) \
@@ -632,6 +634,7 @@ deps_drivers/opp/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -898,8 +901,6 @@ deps_drivers/opp/core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -962,6 +963,7 @@ deps_drivers/opp/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1219,7 +1221,6 @@ deps_drivers/opp/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1342,46 +1343,46 @@ deps_drivers/opp/core.o := \
 drivers/opp/core.o: $(deps_drivers/opp/core.o)
 
 $(deps_drivers/opp/core.o):
-#SYMVER dev_pm_opp_get_voltage 0x2819b32e
-#SYMVER dev_pm_opp_get_supplies 0xa377979b
-#SYMVER dev_pm_opp_get_power 0x4b5176e9
-#SYMVER dev_pm_opp_get_freq_indexed 0x02243977
-#SYMVER dev_pm_opp_get_level 0x48b52fb1
-#SYMVER dev_pm_opp_get_required_pstate 0x5b3f3afa
-#SYMVER dev_pm_opp_is_turbo 0x5883c2dc
-#SYMVER dev_pm_opp_get_max_clock_latency 0xb68ef6a4
-#SYMVER dev_pm_opp_get_max_volt_latency 0x48133f19
-#SYMVER dev_pm_opp_get_max_transition_latency 0x3fca5bed
-#SYMVER dev_pm_opp_get_suspend_opp_freq 0x3dfd68fa
-#SYMVER dev_pm_opp_get_opp_count 0xd627f22e
-#SYMVER dev_pm_opp_find_freq_exact 0x942a8064
-#SYMVER dev_pm_opp_find_freq_exact_indexed 0x47625999
-#SYMVER dev_pm_opp_find_freq_ceil 0x8921da58
-#SYMVER dev_pm_opp_find_freq_ceil_indexed 0xe6f7e0d8
-#SYMVER dev_pm_opp_find_freq_floor 0x770f1a27
-#SYMVER dev_pm_opp_find_freq_floor_indexed 0x6d5e175b
-#SYMVER dev_pm_opp_find_level_exact 0x92a6e45d
-#SYMVER dev_pm_opp_find_level_ceil 0x370686d5
-#SYMVER dev_pm_opp_find_level_floor 0x516ef66a
-#SYMVER dev_pm_opp_find_bw_ceil 0x76be5f3d
-#SYMVER dev_pm_opp_find_bw_floor 0x279e058a
-#SYMVER dev_pm_opp_config_clks_simple 0x9f64e0b2
-#SYMVER dev_pm_opp_set_rate 0x62985cd8
-#SYMVER dev_pm_opp_set_opp 0x29fd4ff8
-#SYMVER dev_pm_opp_get_opp_table 0x2051b5ec
-#SYMVER dev_pm_opp_put_opp_table 0x2958f4c8
-#SYMVER dev_pm_opp_put 0x16d73c24
-#SYMVER dev_pm_opp_remove 0xbb7c18e5
-#SYMVER dev_pm_opp_remove_all_dynamic 0x5463d4c0
-#SYMVER dev_pm_opp_set_config 0xa6fd9b32
+#SYMVER dev_pm_opp_get_voltage 0x71f90094
+#SYMVER dev_pm_opp_get_supplies 0xb044b5bb
+#SYMVER dev_pm_opp_get_power 0xd37b9c10
+#SYMVER dev_pm_opp_get_freq_indexed 0x5996f654
+#SYMVER dev_pm_opp_get_level 0xd7c5fc66
+#SYMVER dev_pm_opp_get_required_pstate 0x57fb109a
+#SYMVER dev_pm_opp_is_turbo 0xdc2d7053
+#SYMVER dev_pm_opp_get_max_clock_latency 0x1d8eb8cf
+#SYMVER dev_pm_opp_get_max_volt_latency 0xc9853830
+#SYMVER dev_pm_opp_get_max_transition_latency 0x64e90754
+#SYMVER dev_pm_opp_get_suspend_opp_freq 0xb9e3bf63
+#SYMVER dev_pm_opp_get_opp_count 0x3aa15a23
+#SYMVER dev_pm_opp_find_freq_exact 0x2836255b
+#SYMVER dev_pm_opp_find_freq_exact_indexed 0xe8983813
+#SYMVER dev_pm_opp_find_freq_ceil 0x3e74dd36
+#SYMVER dev_pm_opp_find_freq_ceil_indexed 0x0eaa7a35
+#SYMVER dev_pm_opp_find_freq_floor 0xddb2037f
+#SYMVER dev_pm_opp_find_freq_floor_indexed 0xb30dd404
+#SYMVER dev_pm_opp_find_level_exact 0x7afdb123
+#SYMVER dev_pm_opp_find_level_ceil 0x805381bb
+#SYMVER dev_pm_opp_find_level_floor 0xfbd3ef32
+#SYMVER dev_pm_opp_find_bw_ceil 0x60b78a1c
+#SYMVER dev_pm_opp_find_bw_floor 0x6be11c01
+#SYMVER dev_pm_opp_config_clks_simple 0xbd8d5364
+#SYMVER dev_pm_opp_set_rate 0xc7600d9f
+#SYMVER dev_pm_opp_set_opp 0xc804bab4
+#SYMVER dev_pm_opp_get_opp_table 0x3d70adf7
+#SYMVER dev_pm_opp_put_opp_table 0x982c5699
+#SYMVER dev_pm_opp_put 0xdeaa7ad8
+#SYMVER dev_pm_opp_remove 0x4dc73f10
+#SYMVER dev_pm_opp_remove_all_dynamic 0x08cd1d9e
+#SYMVER dev_pm_opp_set_config 0x18b20105
 #SYMVER dev_pm_opp_clear_config 0x32295715
-#SYMVER devm_pm_opp_set_config 0xfe690b13
-#SYMVER dev_pm_opp_xlate_required_opp 0x918fc179
-#SYMVER dev_pm_opp_add_dynamic 0x467ae2e1
-#SYMVER dev_pm_opp_adjust_voltage 0x4d845a2f
-#SYMVER dev_pm_opp_sync_regulators 0xf37d29ca
-#SYMVER dev_pm_opp_enable 0xcb232708
-#SYMVER dev_pm_opp_disable 0x121855be
-#SYMVER dev_pm_opp_register_notifier 0x846546ef
-#SYMVER dev_pm_opp_unregister_notifier 0x822e2c4e
-#SYMVER dev_pm_opp_remove_table 0x820a43f3
+#SYMVER devm_pm_opp_set_config 0x9aa9f8b6
+#SYMVER dev_pm_opp_xlate_required_opp 0xb6565e6d
+#SYMVER dev_pm_opp_add_dynamic 0x0afa68f9
+#SYMVER dev_pm_opp_adjust_voltage 0xad146db8
+#SYMVER dev_pm_opp_sync_regulators 0x7b645648
+#SYMVER dev_pm_opp_enable 0x8782982c
+#SYMVER dev_pm_opp_disable 0xdda39566
+#SYMVER dev_pm_opp_register_notifier 0x5c45f16e
+#SYMVER dev_pm_opp_unregister_notifier 0x9c539c9e
+#SYMVER dev_pm_opp_remove_table 0x317b3be8

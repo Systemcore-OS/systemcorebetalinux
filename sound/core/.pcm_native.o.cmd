@@ -1,4 +1,4 @@
-savedcmd_sound/core/pcm_native.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/core/.pcm_native.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Isound/core  -DMODULE  -DKBUILD_BASENAME='"pcm_native"' -DKBUILD_MODNAME='"snd_pcm"' -D__KBUILD_MODNAME=kmod_snd_pcm -c -o sound/core/pcm_native.o sound/core/pcm_native.c  
+savedcmd_sound/core/pcm_native.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/core/.pcm_native.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Isound/core  -DMODULE  -DKBUILD_BASENAME='"pcm_native"' -DKBUILD_MODNAME='"snd_pcm"' -D__KBUILD_MODNAME=kmod_snd_pcm -c -o sound/core/pcm_native.o sound/core/pcm_native.c  
 
 source_sound/core/pcm_native.o := sound/core/pcm_native.c
 
@@ -7,7 +7,6 @@ deps_sound/core/pcm_native.o := \
     $(wildcard include/config/SND_SUPPORT_OLD_API) \
     $(wildcard include/config/PREEMPT_RT) \
     $(wildcard include/config/SND_PCM_TIMER) \
-    $(wildcard include/config/SND_PCM_OSS) \
     $(wildcard include/config/PM) \
     $(wildcard include/config/X86) \
     $(wildcard include/config/PPC) \
@@ -192,6 +191,7 @@ deps_sound/core/pcm_native.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -252,6 +252,7 @@ deps_sound/core/pcm_native.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -261,7 +262,6 @@ deps_sound/core/pcm_native.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -305,7 +305,6 @@ deps_sound/core/pcm_native.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -579,6 +578,7 @@ deps_sound/core/pcm_native.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -908,6 +908,7 @@ deps_sound/core/pcm_native.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1036,7 +1037,6 @@ deps_sound/core/pcm_native.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1189,6 +1189,7 @@ deps_sound/core/pcm_native.o := \
   include/linux/ctype.h \
   include/linux/string_choices.h \
   include/sound/pcm.h \
+    $(wildcard include/config/SND_PCM_OSS) \
     $(wildcard include/config/SND_VERBOSE_PROCFS) \
     $(wildcard include/config/SND_PCM_XRUN_DEBUG) \
   include/sound/memalloc.h \
@@ -1249,20 +1250,20 @@ deps_sound/core/pcm_native.o := \
 sound/core/pcm_native.o: $(deps_sound/core/pcm_native.o)
 
 $(deps_sound/core/pcm_native.o):
-#SYMVER snd_pcm_stream_lock 0xcec675ba
-#SYMVER snd_pcm_stream_unlock 0xb377384d
-#SYMVER snd_pcm_stream_lock_irq 0x9f4f1f41
-#SYMVER snd_pcm_stream_unlock_irq 0x2fd6bdb4
-#SYMVER _snd_pcm_stream_lock_irqsave 0xf4ea9293
-#SYMVER _snd_pcm_stream_lock_irqsave_nested 0x4c5ed21b
-#SYMVER snd_pcm_stream_unlock_irqrestore 0xff3168d1
-#SYMVER snd_pcm_hw_refine 0xe391a9df
-#SYMVER snd_pcm_runtime_buffer_set_silence 0x7325e1c2
-#SYMVER snd_pcm_stop 0x21050215
-#SYMVER snd_pcm_stop_xrun 0x0b86313a
-#SYMVER snd_pcm_suspend_all 0x3410455f
-#SYMVER snd_pcm_release_substream 0x1e08b8c4
-#SYMVER snd_pcm_open_substream 0x5613f9a7
-#SYMVER snd_pcm_kernel_ioctl 0xe55e5b29
-#SYMVER snd_pcm_lib_default_mmap 0x7d3220d9
-#SYMVER snd_pcm_mmap_data 0x383c00f8
+#SYMVER snd_pcm_stream_lock 0xe57574fd
+#SYMVER snd_pcm_stream_unlock 0x03fa5aea
+#SYMVER snd_pcm_stream_lock_irq 0x170463d5
+#SYMVER snd_pcm_stream_unlock_irq 0x1d6ba4d0
+#SYMVER _snd_pcm_stream_lock_irqsave 0xc269c317
+#SYMVER _snd_pcm_stream_lock_irqsave_nested 0x2f75187f
+#SYMVER snd_pcm_stream_unlock_irqrestore 0xa3ec9638
+#SYMVER snd_pcm_hw_refine 0x20acd911
+#SYMVER snd_pcm_runtime_buffer_set_silence 0x1c120916
+#SYMVER snd_pcm_stop 0xcc7c2420
+#SYMVER snd_pcm_stop_xrun 0x9e1d8532
+#SYMVER snd_pcm_suspend_all 0x130052c7
+#SYMVER snd_pcm_release_substream 0x08f72fd3
+#SYMVER snd_pcm_open_substream 0x8480a2e8
+#SYMVER snd_pcm_kernel_ioctl 0x8a8c8c6f
+#SYMVER snd_pcm_lib_default_mmap 0xc176a6a7
+#SYMVER snd_pcm_mmap_data 0x6e13ae5d

@@ -77,10 +77,10 @@ nft_meta.o: net/netfilter/nft_meta.c include/linux/compiler-version.h \
  include/linux/highuid.h include/linux/skbuff.h include/linux/time.h \
  include/linux/cache.h arch/arm64/include/asm/cache.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
@@ -91,9 +91,8 @@ nft_meta.o: net/netfilter/nft_meta.c include/linux/compiler-version.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -414,8 +413,18 @@ nft_meta.o: net/netfilter/nft_meta.c include/linux/compiler-version.h \
  include/uapi/linux/in_route.h include/net/arp.h include/linux/if_arp.h \
  include/uapi/linux/if_arp.h include/net/ndisc.h include/net/ipv6_stubs.h \
  include/linux/icmpv6.h include/uapi/linux/route.h include/net/lwtunnel.h \
- include/uapi/linux/lwtunnel.h include/net/netfilter/nf_tables.h \
- include/linux/unaligned.h include/vdso/unaligned.h \
+ include/uapi/linux/lwtunnel.h include/net/dst_metadata.h \
+ include/net/ip_tunnels.h include/linux/if_tunnel.h \
+ include/uapi/linux/if_tunnel.h include/net/dsfield.h \
+ include/net/gro_cells.h include/net/inet_ecn.h include/linux/if_vlan.h \
+ include/linux/etherdevice.h include/linux/crc32.h include/linux/bitrev.h \
+ arch/arm64/include/asm/bitrev.h include/linux/unaligned.h \
+ include/vdso/unaligned.h include/uapi/linux/if_vlan.h \
+ include/net/netns/generic.h include/net/dst_cache.h \
+ include/net/ip6_fib.h include/linux/ipv6_route.h \
+ include/uapi/linux/ipv6_route.h include/net/ip6_route.h \
+ include/net/addrconf.h include/net/nexthop.h include/net/macsec.h \
+ include/uapi/linux/if_macsec.h include/net/netfilter/nf_tables.h \
  include/linux/netfilter/nfnetlink.h \
  include/uapi/linux/netfilter/nfnetlink.h \
  include/uapi/linux/netfilter/nfnetlink_compat.h \
@@ -428,9 +437,6 @@ nft_meta.o: net/netfilter/nft_meta.c include/linux/compiler-version.h \
  include/uapi/linux/if_pppol2tp.h include/linux/l2tp.h \
  include/uapi/linux/l2tp.h include/linux/ppp_defs.h \
  include/linux/crc-ccitt.h include/uapi/linux/ppp_defs.h \
- include/net/netns/generic.h include/net/netfilter/nf_tables_core.h \
- include/net/netfilter/nft_meta.h \
+ include/net/netfilter/nf_tables_core.h include/net/netfilter/nft_meta.h \
  include/net/netfilter/nf_tables_offload.h \
- include/uapi/linux/netfilter_bridge.h include/linux/if_vlan.h \
- include/linux/etherdevice.h include/linux/crc32.h include/linux/bitrev.h \
- arch/arm64/include/asm/bitrev.h include/uapi/linux/if_vlan.h
+ include/uapi/linux/netfilter_bridge.h

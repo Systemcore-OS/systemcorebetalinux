@@ -1,4 +1,4 @@
-savedcmd_fs/dcache.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.dcache.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/dcache"' -DKBUILD_BASENAME='"dcache"' -DKBUILD_MODNAME='"dcache"' -D__KBUILD_MODNAME=kmod_dcache -c -o fs/dcache.o fs/dcache.c  
+savedcmd_fs/dcache.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.dcache.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/dcache"' -DKBUILD_BASENAME='"dcache"' -DKBUILD_MODNAME='"dcache"' -D__KBUILD_MODNAME=kmod_dcache -c -o fs/dcache.o fs/dcache.c  
 
 source_fs/dcache.o := fs/dcache.c
 
@@ -290,6 +290,7 @@ deps_fs/dcache.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -412,7 +413,6 @@ deps_fs/dcache.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -542,6 +542,7 @@ deps_fs/dcache.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_fs/dcache.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -875,8 +878,6 @@ deps_fs/dcache.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -956,6 +957,7 @@ deps_fs/dcache.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -997,7 +999,6 @@ deps_fs/dcache.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1365,6 +1366,7 @@ deps_fs/dcache.o := \
     $(wildcard include/config/MEMTEST) \
   arch/arm64/include/generated/asm/dma.h \
   include/asm-generic/dma.h \
+  include/linux/quotaops.h \
   fs/internal.h \
   fs/mount.h \
   include/linux/poll.h \
@@ -1380,46 +1382,46 @@ fs/dcache.o: $(deps_fs/dcache.o)
 
 $(deps_fs/dcache.o):
 #SYMVER sysctl_vfs_cache_pressure 0x82d79b51
-#SYMVER rename_lock 0x5782aceb
+#SYMVER rename_lock 0xfc127a79
 #SYMVER empty_name 0x4bef1c67
 #SYMVER slash_name 0x92b9b180
 #SYMVER dotdot_name 0xafc08054
-#SYMVER take_dentry_name_snapshot 0xb29468dd
+#SYMVER take_dentry_name_snapshot 0xb04d5adc
 #SYMVER release_dentry_name_snapshot 0x62ede055
-#SYMVER __d_drop 0x6b71d2fe
-#SYMVER d_drop 0x3153b133
-#SYMVER d_mark_dontcache 0xf72a4876
-#SYMVER dput 0xb494e1e0
-#SYMVER dget_parent 0x1545f592
-#SYMVER d_find_any_alias 0xad5eb513
-#SYMVER d_find_alias 0xa685cad4
-#SYMVER d_prune_aliases 0x9d87119f
-#SYMVER shrink_dcache_sb 0x8f0aa7da
-#SYMVER path_has_submounts 0xcbb58ee9
-#SYMVER shrink_dcache_parent 0xb7ff755f
-#SYMVER d_invalidate 0x698f345b
-#SYMVER d_alloc 0x85923c96
-#SYMVER d_alloc_anon 0x1ce10dbc
-#SYMVER d_alloc_name 0x88ce032e
-#SYMVER d_set_d_op 0x7087c228
-#SYMVER d_instantiate 0xb34f11e2
-#SYMVER d_instantiate_new 0x7d5f0aa7
-#SYMVER d_make_root 0x07c3039b
-#SYMVER d_obtain_alias 0x9a71c1b0
-#SYMVER d_obtain_root 0x1e87260a
-#SYMVER d_add_ci 0x6775b453
-#SYMVER d_same_name 0x74eeb44b
-#SYMVER d_lookup 0x866b5f52
-#SYMVER d_hash_and_lookup 0xf073177c
-#SYMVER d_delete 0xe14b599e
-#SYMVER d_rehash 0x45f2a22e
-#SYMVER d_alloc_parallel 0xb78d2719
-#SYMVER __d_lookup_unhash_wake 0x166c76ea
-#SYMVER d_add 0xece54b09
-#SYMVER d_move 0x7c16458e
-#SYMVER d_splice_alias 0x95022950
-#SYMVER is_subdir 0x2ff9cba1
-#SYMVER d_mark_tmpfile 0xe58a37ad
-#SYMVER d_tmpfile 0x9c525fc4
-#SYMVER d_parent_ino 0x1fd29ead
+#SYMVER __d_drop 0x0968ffd1
+#SYMVER d_drop 0xb34238a5
+#SYMVER d_mark_dontcache 0x4570fbdd
+#SYMVER dput 0xab1cbcb6
+#SYMVER dget_parent 0x43c3f8ae
+#SYMVER d_find_any_alias 0xf0aaaa55
+#SYMVER d_find_alias 0xf003c7e8
+#SYMVER d_prune_aliases 0xe5b6a54c
+#SYMVER shrink_dcache_sb 0x1394d245
+#SYMVER path_has_submounts 0xb290506b
+#SYMVER shrink_dcache_parent 0x5f50b521
+#SYMVER d_invalidate 0x331e84e0
+#SYMVER d_alloc 0x5b3fb676
+#SYMVER d_alloc_anon 0x37cab53e
+#SYMVER d_alloc_name 0xf024abf1
+#SYMVER d_set_d_op 0xf99dc033
+#SYMVER d_instantiate 0x34594ad2
+#SYMVER d_instantiate_new 0x6364d03b
+#SYMVER d_make_root 0x320a1cae
+#SYMVER d_obtain_alias 0x97339274
+#SYMVER d_obtain_root 0x31bedc80
+#SYMVER d_add_ci 0x3acdc16a
+#SYMVER d_same_name 0xb65298bb
+#SYMVER d_lookup 0x74dc5b76
+#SYMVER d_hash_and_lookup 0xb06cf565
+#SYMVER d_delete 0x9c976729
+#SYMVER d_rehash 0xc6d1e09d
+#SYMVER d_alloc_parallel 0xd5e7a7b9
+#SYMVER __d_lookup_unhash_wake 0x58b50ce5
+#SYMVER d_add 0xbd4b7cb3
+#SYMVER d_move 0x2e701eca
+#SYMVER d_splice_alias 0xc6116e2f
+#SYMVER is_subdir 0x3fca8397
+#SYMVER d_mark_tmpfile 0xdf3c7109
+#SYMVER d_tmpfile 0x09738101
+#SYMVER d_parent_ino 0xd35274d3
 #SYMVER names_cachep 0x3096be16

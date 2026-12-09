@@ -1,4 +1,4 @@
-savedcmd_drivers/net/usb/usbnet.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/usb/.usbnet.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/usb/usbnet"' -DKBUILD_BASENAME='"usbnet"' -DKBUILD_MODNAME='"usbnet"' -D__KBUILD_MODNAME=kmod_usbnet -c -o drivers/net/usb/usbnet.o drivers/net/usb/usbnet.c  
+savedcmd_drivers/net/usb/usbnet.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/usb/.usbnet.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/usb/usbnet"' -DKBUILD_BASENAME='"usbnet"' -DKBUILD_MODNAME='"usbnet"' -D__KBUILD_MODNAME=kmod_usbnet -c -o drivers/net/usb/usbnet.o drivers/net/usb/usbnet.c  
 
 source_drivers/net/usb/usbnet.o := drivers/net/usb/usbnet.c
 
@@ -211,6 +211,7 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -270,6 +271,7 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +279,6 @@ deps_drivers/net/usb/usbnet.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_drivers/net/usb/usbnet.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1026,7 +1028,6 @@ deps_drivers/net/usb/usbnet.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1138,7 +1139,6 @@ deps_drivers/net/usb/usbnet.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1310,7 +1310,6 @@ deps_drivers/net/usb/usbnet.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1571,40 +1570,40 @@ deps_drivers/net/usb/usbnet.o := \
 drivers/net/usb/usbnet.o: $(deps_drivers/net/usb/usbnet.o)
 
 $(deps_drivers/net/usb/usbnet.o):
-#SYMVER usbnet_get_endpoints 0x4398cad2
-#SYMVER usbnet_get_ethernet_addr 0x1dcc4d07
-#SYMVER usbnet_status_start 0xcb06ae66
-#SYMVER usbnet_status_stop 0x0cd6c6a3
-#SYMVER usbnet_skb_return 0xb6e12950
-#SYMVER usbnet_update_max_qlen 0x71a91795
-#SYMVER usbnet_change_mtu 0x6138e6b4
-#SYMVER usbnet_defer_kevent 0xf9829059
-#SYMVER usbnet_pause_rx 0x8a5ffac2
-#SYMVER usbnet_resume_rx 0xa0e7b867
-#SYMVER usbnet_purge_paused_rxq 0xc2eae9b3
-#SYMVER usbnet_unlink_rx_urbs 0x947a5940
-#SYMVER usbnet_stop 0xfefc5e9e
-#SYMVER usbnet_open 0xf8340cc5
-#SYMVER usbnet_get_link_ksettings_mii 0xd9619433
-#SYMVER usbnet_get_link_ksettings_internal 0xd4141e22
-#SYMVER usbnet_set_link_ksettings_mii 0xc2b7ac2b
-#SYMVER usbnet_get_link 0xa85b4a9d
-#SYMVER usbnet_nway_reset 0x1e528d8c
-#SYMVER usbnet_get_drvinfo 0xd6f433ab
-#SYMVER usbnet_get_msglevel 0x311d66f7
-#SYMVER usbnet_set_msglevel 0x12b778e7
-#SYMVER usbnet_set_rx_mode 0xd51a86b6
-#SYMVER usbnet_tx_timeout 0x621cda24
-#SYMVER usbnet_start_xmit 0x45da5d74
-#SYMVER usbnet_disconnect 0x749a702a
-#SYMVER usbnet_probe 0x341373b0
-#SYMVER usbnet_suspend 0xdb4d536f
-#SYMVER usbnet_resume 0x4e34d502
-#SYMVER usbnet_device_suggests_idle 0x6eee2f86
-#SYMVER usbnet_manage_power 0x3405ba73
-#SYMVER usbnet_link_change 0x48634017
-#SYMVER usbnet_read_cmd 0xa7ea1fde
-#SYMVER usbnet_write_cmd 0x155381b9
-#SYMVER usbnet_read_cmd_nopm 0x6ad06df2
-#SYMVER usbnet_write_cmd_nopm 0x39d615fa
-#SYMVER usbnet_write_cmd_async 0xa34277d4
+#SYMVER usbnet_get_endpoints 0xb14b80fa
+#SYMVER usbnet_get_ethernet_addr 0x270f29e9
+#SYMVER usbnet_status_start 0x763f3db7
+#SYMVER usbnet_status_stop 0x8ca8edc7
+#SYMVER usbnet_skb_return 0x9ea4feb3
+#SYMVER usbnet_update_max_qlen 0xe2f16770
+#SYMVER usbnet_change_mtu 0x5efbe999
+#SYMVER usbnet_defer_kevent 0x1b4e66b0
+#SYMVER usbnet_pause_rx 0xd6447afe
+#SYMVER usbnet_resume_rx 0x74fb8cad
+#SYMVER usbnet_purge_paused_rxq 0x2a85b8c2
+#SYMVER usbnet_unlink_rx_urbs 0xb58676cd
+#SYMVER usbnet_stop 0xf273e49f
+#SYMVER usbnet_open 0xcd6af4a7
+#SYMVER usbnet_get_link_ksettings_mii 0x55e3f9ab
+#SYMVER usbnet_get_link_ksettings_internal 0x29e10aaa
+#SYMVER usbnet_set_link_ksettings_mii 0x44c878f8
+#SYMVER usbnet_get_link 0x906e267f
+#SYMVER usbnet_nway_reset 0x7725a1dd
+#SYMVER usbnet_get_drvinfo 0xada071d2
+#SYMVER usbnet_get_msglevel 0xaa501730
+#SYMVER usbnet_set_msglevel 0x189a5872
+#SYMVER usbnet_set_rx_mode 0x37ff4cb6
+#SYMVER usbnet_tx_timeout 0x478c2b91
+#SYMVER usbnet_start_xmit 0x0f88d5b9
+#SYMVER usbnet_disconnect 0x1a2db2fc
+#SYMVER usbnet_probe 0xb98e2fda
+#SYMVER usbnet_suspend 0x6ad426aa
+#SYMVER usbnet_resume 0x6d5ad5d8
+#SYMVER usbnet_device_suggests_idle 0xd55db374
+#SYMVER usbnet_manage_power 0x156f6666
+#SYMVER usbnet_link_change 0x7b768d02
+#SYMVER usbnet_read_cmd 0xf947495d
+#SYMVER usbnet_write_cmd 0x9037e90a
+#SYMVER usbnet_read_cmd_nopm 0x005e1971
+#SYMVER usbnet_write_cmd_nopm 0x4af73979
+#SYMVER usbnet_write_cmd_async 0xfe1fa7d9

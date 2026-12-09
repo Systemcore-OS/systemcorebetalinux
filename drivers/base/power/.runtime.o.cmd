@@ -1,4 +1,4 @@
-savedcmd_drivers/base/power/runtime.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/power/.runtime.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/base/power/runtime"' -DKBUILD_BASENAME='"runtime"' -DKBUILD_MODNAME='"runtime"' -D__KBUILD_MODNAME=kmod_runtime -c -o drivers/base/power/runtime.o drivers/base/power/runtime.c  
+savedcmd_drivers/base/power/runtime.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/power/.runtime.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/base/power/runtime"' -DKBUILD_BASENAME='"runtime"' -DKBUILD_MODNAME='"runtime"' -D__KBUILD_MODNAME=kmod_runtime -c -o drivers/base/power/runtime.o drivers/base/power/runtime.c  
 
 source_drivers/base/power/runtime.o := drivers/base/power/runtime.c
 
@@ -326,6 +326,7 @@ deps_drivers/base/power/runtime.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -412,7 +413,6 @@ deps_drivers/base/power/runtime.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -542,6 +542,7 @@ deps_drivers/base/power/runtime.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -743,6 +744,8 @@ deps_drivers/base/power/runtime.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -895,8 +898,6 @@ deps_drivers/base/power/runtime.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -959,6 +960,7 @@ deps_drivers/base/power/runtime.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1041,27 +1043,27 @@ deps_drivers/base/power/runtime.o := \
 drivers/base/power/runtime.o: $(deps_drivers/base/power/runtime.o)
 
 $(deps_drivers/base/power/runtime.o):
-#SYMVER pm_runtime_suspended_time 0x70298838
-#SYMVER pm_runtime_autosuspend_expiration 0x659af938
-#SYMVER pm_runtime_set_memalloc_noio 0x6f372d5e
-#SYMVER pm_schedule_suspend 0x1af076f6
-#SYMVER __pm_runtime_idle 0x7353a1dc
-#SYMVER __pm_runtime_suspend 0x0f076917
-#SYMVER __pm_runtime_resume 0xeeeebe54
-#SYMVER pm_runtime_get_if_active 0xb87c17f4
-#SYMVER pm_runtime_get_if_in_use 0xecf4699e
-#SYMVER __pm_runtime_set_status 0x48f72adf
-#SYMVER pm_runtime_barrier 0xe9e647b8
-#SYMVER __pm_runtime_disable 0x176640fa
-#SYMVER pm_runtime_enable 0x4f43354b
-#SYMVER devm_pm_runtime_set_active_enabled 0xb627cfcf
-#SYMVER devm_pm_runtime_enable 0x3052886b
-#SYMVER devm_pm_runtime_get_noresume 0xa4cc0576
-#SYMVER pm_runtime_forbid 0xcfe11968
-#SYMVER pm_runtime_allow 0x1e1acba7
-#SYMVER pm_runtime_no_callbacks 0xdeb11c6f
-#SYMVER pm_runtime_irq_safe 0x739f3496
-#SYMVER pm_runtime_set_autosuspend_delay 0x1a489c7e
-#SYMVER __pm_runtime_use_autosuspend 0xf7794594
-#SYMVER pm_runtime_force_suspend 0xc2cf583d
-#SYMVER pm_runtime_force_resume 0x10150492
+#SYMVER pm_runtime_suspended_time 0xae9de1e9
+#SYMVER pm_runtime_autosuspend_expiration 0x996e7362
+#SYMVER pm_runtime_set_memalloc_noio 0x643e5ea8
+#SYMVER pm_schedule_suspend 0x6f01d35b
+#SYMVER __pm_runtime_idle 0x344bad33
+#SYMVER __pm_runtime_suspend 0x404e8fd1
+#SYMVER __pm_runtime_resume 0xd5560874
+#SYMVER pm_runtime_get_if_active 0xba653346
+#SYMVER pm_runtime_get_if_in_use 0xa3d8d0bd
+#SYMVER __pm_runtime_set_status 0xbcec8af6
+#SYMVER pm_runtime_barrier 0xebf5bbc0
+#SYMVER __pm_runtime_disable 0xf4d704a3
+#SYMVER pm_runtime_enable 0x1e665153
+#SYMVER devm_pm_runtime_set_active_enabled 0x4d0d74d5
+#SYMVER devm_pm_runtime_enable 0x1946ffa0
+#SYMVER devm_pm_runtime_get_noresume 0x29e51954
+#SYMVER pm_runtime_forbid 0x959d67ec
+#SYMVER pm_runtime_allow 0x1a29d272
+#SYMVER pm_runtime_no_callbacks 0x13fd8c4a
+#SYMVER pm_runtime_irq_safe 0xb5f2b419
+#SYMVER pm_runtime_set_autosuspend_delay 0xe74e0bce
+#SYMVER __pm_runtime_use_autosuspend 0x46789000
+#SYMVER pm_runtime_force_suspend 0x7d490513
+#SYMVER pm_runtime_force_resume 0x7af23bc0

@@ -1,4 +1,4 @@
-savedcmd_drivers/base/property.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/.property.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/base/property"' -DKBUILD_BASENAME='"property"' -DKBUILD_MODNAME='"property"' -D__KBUILD_MODNAME=kmod_property -c -o drivers/base/property.o drivers/base/property.c  
+savedcmd_drivers/base/property.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/base/.property.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/base/property"' -DKBUILD_BASENAME='"property"' -DKBUILD_MODNAME='"property"' -D__KBUILD_MODNAME=kmod_property -c -o drivers/base/property.o drivers/base/property.c  
 
 source_drivers/base/property.o := drivers/base/property.c
 
@@ -309,6 +309,7 @@ deps_drivers/base/property.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -429,7 +430,6 @@ deps_drivers/base/property.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -559,6 +559,7 @@ deps_drivers/base/property.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -773,6 +774,8 @@ deps_drivers/base/property.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_drivers/base/property.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -958,6 +959,7 @@ deps_drivers/base/property.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1074,7 +1076,6 @@ deps_drivers/base/property.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1250,7 +1251,6 @@ deps_drivers/base/property.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1456,56 +1456,56 @@ deps_drivers/base/property.o := \
 drivers/base/property.o: $(deps_drivers/base/property.o)
 
 $(deps_drivers/base/property.o):
-#SYMVER __dev_fwnode 0x70730f9b
-#SYMVER __dev_fwnode_const 0x540bd6dd
-#SYMVER device_property_present 0x0befda8a
-#SYMVER fwnode_property_present 0xfc75e2ba
-#SYMVER device_property_read_u8_array 0xf0cad2d2
-#SYMVER device_property_read_u16_array 0x869e76f6
-#SYMVER device_property_read_u32_array 0xb1b4d4d6
-#SYMVER device_property_read_u64_array 0x5e4ab67c
-#SYMVER device_property_read_string_array 0x6630c7fb
-#SYMVER device_property_read_string 0xc6be32e3
-#SYMVER device_property_match_string 0xf6bfd032
-#SYMVER fwnode_property_read_u8_array 0x85e52c2a
-#SYMVER fwnode_property_read_u16_array 0x01506a8c
-#SYMVER fwnode_property_read_u32_array 0xc05f14a1
-#SYMVER fwnode_property_read_u64_array 0xaedd91a1
-#SYMVER fwnode_property_read_string_array 0x6bcb0309
-#SYMVER fwnode_property_read_string 0x1016753d
-#SYMVER fwnode_property_match_string 0x0b46e3b6
-#SYMVER fwnode_property_match_property_string 0x07592cc3
-#SYMVER fwnode_property_get_reference_args 0x34f706f5
-#SYMVER fwnode_find_reference 0xc595eddc
-#SYMVER fwnode_get_name 0x00286e0f
-#SYMVER fwnode_name_eq 0xa621e183
-#SYMVER fwnode_get_parent 0xb4e2a802
-#SYMVER fwnode_get_next_parent 0xfdbe8cda
-#SYMVER fwnode_count_parents 0x363c834e
-#SYMVER fwnode_get_nth_parent 0xd89be74e
-#SYMVER fwnode_get_next_child_node 0x57e4cf77
-#SYMVER fwnode_get_next_available_child_node 0x34e1481c
-#SYMVER device_get_next_child_node 0x80e800f6
-#SYMVER fwnode_get_named_child_node 0xc58e734c
-#SYMVER device_get_named_child_node 0x1465f5e5
-#SYMVER fwnode_handle_get 0xba244bb5
-#SYMVER fwnode_device_is_available 0x4b709786
-#SYMVER device_get_child_node_count 0xb96b8964
-#SYMVER device_dma_supported 0xcb1fd17b
-#SYMVER device_get_dma_attr 0x0459e60f
-#SYMVER fwnode_get_phy_mode 0xfb063514
-#SYMVER device_get_phy_mode 0xc703a8e1
-#SYMVER fwnode_iomap 0x883d8655
-#SYMVER fwnode_irq_get 0xacf2ad9d
-#SYMVER fwnode_irq_get_byname 0xc049b658
-#SYMVER fwnode_graph_get_next_endpoint 0x722e1496
-#SYMVER fwnode_graph_get_port_parent 0xcfaa2e8b
-#SYMVER fwnode_graph_get_remote_port_parent 0x2dec7242
-#SYMVER fwnode_graph_get_remote_port 0xf04ef97f
-#SYMVER fwnode_graph_get_remote_endpoint 0xa6179de2
-#SYMVER fwnode_graph_get_endpoint_by_id 0x6b3d897a
-#SYMVER fwnode_graph_get_endpoint_count 0x1b368170
-#SYMVER fwnode_graph_parse_endpoint 0x9304ff56
-#SYMVER device_get_match_data 0xf928ead9
-#SYMVER fwnode_connection_find_match 0xaad683f6
-#SYMVER fwnode_connection_find_matches 0xb1496e73
+#SYMVER __dev_fwnode 0x19c0b498
+#SYMVER __dev_fwnode_const 0x5aa983bb
+#SYMVER device_property_present 0xa04a9982
+#SYMVER fwnode_property_present 0x5ade6a52
+#SYMVER device_property_read_u8_array 0xd541c771
+#SYMVER device_property_read_u16_array 0x47378ebf
+#SYMVER device_property_read_u32_array 0x2b9305c5
+#SYMVER device_property_read_u64_array 0x60369f3a
+#SYMVER device_property_read_string_array 0xc75a11d3
+#SYMVER device_property_read_string 0x2e9cbf91
+#SYMVER device_property_match_string 0x70788e07
+#SYMVER fwnode_property_read_u8_array 0xdbf705d5
+#SYMVER fwnode_property_read_u16_array 0x52936e22
+#SYMVER fwnode_property_read_u32_array 0x26407458
+#SYMVER fwnode_property_read_u64_array 0x4d24dcb4
+#SYMVER fwnode_property_read_string_array 0x999e8666
+#SYMVER fwnode_property_read_string 0x9aa453b0
+#SYMVER fwnode_property_match_string 0xe4a4d689
+#SYMVER fwnode_property_match_property_string 0xaed69826
+#SYMVER fwnode_property_get_reference_args 0x89e082d4
+#SYMVER fwnode_find_reference 0xc8929caa
+#SYMVER fwnode_get_name 0xe379bb88
+#SYMVER fwnode_name_eq 0x872ff5da
+#SYMVER fwnode_get_parent 0xd8f14f7c
+#SYMVER fwnode_get_next_parent 0xe8cc1f8e
+#SYMVER fwnode_count_parents 0xcb944a92
+#SYMVER fwnode_get_nth_parent 0x584b3b29
+#SYMVER fwnode_get_next_child_node 0x5ae3be01
+#SYMVER fwnode_get_next_available_child_node 0x437c028c
+#SYMVER device_get_next_child_node 0x71ff8ef1
+#SYMVER fwnode_get_named_child_node 0xa54503b1
+#SYMVER device_get_named_child_node 0xe5fff5e2
+#SYMVER fwnode_handle_get 0x24116747
+#SYMVER fwnode_device_is_available 0xc1ddcd08
+#SYMVER device_get_child_node_count 0x08260210
+#SYMVER device_dma_supported 0x820b0967
+#SYMVER device_get_dma_attr 0xa6aa9047
+#SYMVER fwnode_get_phy_mode 0x162d3f2f
+#SYMVER device_get_phy_mode 0x5b7369c2
+#SYMVER fwnode_iomap 0x6be24c03
+#SYMVER fwnode_irq_get 0xc664490e
+#SYMVER fwnode_irq_get_byname 0xb04cb0ed
+#SYMVER fwnode_graph_get_next_endpoint 0x58b903cb
+#SYMVER fwnode_graph_get_port_parent 0xa4c98a36
+#SYMVER fwnode_graph_get_remote_port_parent 0xdc767245
+#SYMVER fwnode_graph_get_remote_port 0x9b2d5dc2
+#SYMVER fwnode_graph_get_remote_endpoint 0x03ce7ead
+#SYMVER fwnode_graph_get_endpoint_by_id 0xae883efb
+#SYMVER fwnode_graph_get_endpoint_count 0x872fe055
+#SYMVER fwnode_graph_parse_endpoint 0x9307651b
+#SYMVER device_get_match_data 0x68d53dff
+#SYMVER fwnode_connection_find_match 0x2def5258
+#SYMVER fwnode_connection_find_matches 0xa478d0a7

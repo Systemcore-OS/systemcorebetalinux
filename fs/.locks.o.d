@@ -35,7 +35,7 @@ locks.o: fs/locks.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
@@ -356,11 +356,12 @@ locks.o: fs/locks.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/hashtable.h include/trace/events/filelock.h \
- include/trace/define_trace.h include/trace/trace_events.h \
- include/trace/stages/init.h include/trace/stages/stage1_struct_define.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/hashtable.h \
+ include/trace/events/filelock.h include/trace/define_trace.h \
+ include/trace/trace_events.h include/trace/stages/init.h \
+ include/trace/stages/stage1_struct_define.h \
  include/trace/stages/stage2_data_offsets.h \
  include/trace/stages/stage3_trace_output.h \
  include/trace/stages/stage4_event_fields.h \

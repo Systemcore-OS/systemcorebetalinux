@@ -328,8 +328,9 @@ libata-transport.o: drivers/ata/libata-transport.c \
  include/linux/string_choices.h include/linux/blk-mq.h \
  include/linux/scatterlist.h include/linux/prefetch.h include/scsi/scsi.h \
  include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- include/scsi/scsi_device.h include/linux/libata.h include/linux/delay.h \
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h include/scsi/scsi_device.h \
+ include/linux/libata.h include/linux/delay.h \
  arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
  include/linux/dma-mapping.h include/linux/ata.h include/linux/acpi.h \
  include/linux/resource_ext.h include/linux/mod_devicetable.h \

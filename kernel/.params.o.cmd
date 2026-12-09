@@ -1,4 +1,4 @@
-savedcmd_kernel/params.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/.params.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"kernel/params"' -DKBUILD_BASENAME='"params"' -DKBUILD_MODNAME='"params"' -D__KBUILD_MODNAME=kmod_params -c -o kernel/params.o kernel/params.c  
+savedcmd_kernel/params.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/.params.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"kernel/params"' -DKBUILD_BASENAME='"params"' -DKBUILD_MODNAME='"params"' -D__KBUILD_MODNAME=kmod_params -c -o kernel/params.o kernel/params.c  
 
 source_kernel/params.o := kernel/params.c
 
@@ -311,6 +311,7 @@ deps_kernel/params.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -431,7 +432,6 @@ deps_kernel/params.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -561,6 +561,7 @@ deps_kernel/params.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -774,6 +775,8 @@ deps_kernel/params.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -895,8 +898,6 @@ deps_kernel/params.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -959,6 +960,7 @@ deps_kernel/params.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1088,7 +1090,6 @@ deps_kernel/params.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1351,51 +1352,51 @@ deps_kernel/params.o := \
 kernel/params.o: $(deps_kernel/params.o)
 
 $(deps_kernel/params.o):
-#SYMVER param_set_byte 0xf3591cd9
-#SYMVER param_get_byte 0xbd17db5f
-#SYMVER param_ops_byte 0x1ddd5ab8
-#SYMVER param_set_short 0xb53a32f6
-#SYMVER param_get_short 0xcaf079a6
-#SYMVER param_ops_short 0xf967bb96
-#SYMVER param_set_ushort 0x2e6617f7
-#SYMVER param_get_ushort 0x47412942
-#SYMVER param_ops_ushort 0x3031ee5d
-#SYMVER param_set_int 0xaa8a352d
-#SYMVER param_get_int 0x3631d314
-#SYMVER param_ops_int 0xadfe2bfd
-#SYMVER param_set_uint 0x95f9318f
-#SYMVER param_get_uint 0x0df4c562
-#SYMVER param_ops_uint 0xdd6c4303
-#SYMVER param_set_long 0x50a901cb
-#SYMVER param_get_long 0xe3d462c5
-#SYMVER param_ops_long 0xf418a8be
-#SYMVER param_set_ulong 0x684eb00b
-#SYMVER param_get_ulong 0x5a8973da
-#SYMVER param_ops_ulong 0xae6de5cd
-#SYMVER param_set_ullong 0x30366b8a
-#SYMVER param_get_ullong 0xeeca007c
-#SYMVER param_ops_ullong 0x43e2e355
-#SYMVER param_set_hexint 0x57b6713a
-#SYMVER param_get_hexint 0xec8b4237
-#SYMVER param_ops_hexint 0xb300609f
-#SYMVER param_set_uint_minmax 0xff39fdb9
-#SYMVER param_set_charp 0x44a6f87e
-#SYMVER param_get_charp 0x28bf39d7
+#SYMVER param_set_byte 0x6471d27e
+#SYMVER param_get_byte 0xdfced6f0
+#SYMVER param_ops_byte 0x3f1460f8
+#SYMVER param_set_short 0x65340d83
+#SYMVER param_get_short 0xab931014
+#SYMVER param_ops_short 0x8f99333c
+#SYMVER param_set_ushort 0x4f304e65
+#SYMVER param_get_ushort 0x86d3b67e
+#SYMVER param_ops_ushort 0x06445a23
+#SYMVER param_set_int 0x32756fbc
+#SYMVER param_get_int 0x0381e5e1
+#SYMVER param_ops_int 0x66d2d24b
+#SYMVER param_set_uint 0x315660ec
+#SYMVER param_get_uint 0xf8fe76c8
+#SYMVER param_ops_uint 0xffa57943
+#SYMVER param_set_long 0x1efc23e5
+#SYMVER param_get_long 0x69cdfe02
+#SYMVER param_ops_long 0xd6d192fe
+#SYMVER param_set_ulong 0x7594511e
+#SYMVER param_get_ulong 0x2b8419fd
+#SYMVER param_ops_ulong 0xd8936d67
+#SYMVER param_set_ullong 0x1bd8be3d
+#SYMVER param_get_ullong 0x6c1da0aa
+#SYMVER param_ops_ullong 0x7597572b
+#SYMVER param_set_hexint 0x34d62745
+#SYMVER param_get_hexint 0x5dbc496b
+#SYMVER param_ops_hexint 0x8575d4e1
+#SYMVER param_set_uint_minmax 0x077baf64
+#SYMVER param_set_charp 0xb5eee2a9
+#SYMVER param_get_charp 0x68cd2377
 #SYMVER param_free_charp 0x27479d14
-#SYMVER param_ops_charp 0x7e020b3a
-#SYMVER param_set_bool 0xf70f34f8
-#SYMVER param_get_bool 0x05a900e9
-#SYMVER param_ops_bool 0xa91ea523
-#SYMVER param_set_bool_enable_only 0xfba7cdf9
-#SYMVER param_ops_bool_enable_only 0x61804971
-#SYMVER param_set_invbool 0xfe81be85
-#SYMVER param_get_invbool 0x777007a9
-#SYMVER param_ops_invbool 0xfe1b6e08
-#SYMVER param_set_bint 0xe4ecf239
-#SYMVER param_ops_bint 0x0fac0891
-#SYMVER param_array_ops 0x03f1786b
-#SYMVER param_set_copystring 0xfa20994c
-#SYMVER param_get_string 0xc33c1d76
-#SYMVER param_ops_string 0x350c20a6
-#SYMVER kernel_param_lock 0x3aee322c
-#SYMVER kernel_param_unlock 0x695cfd31
+#SYMVER param_ops_charp 0x08fc8390
+#SYMVER param_set_bool 0xadba6693
+#SYMVER param_get_bool 0x28a310f6
+#SYMVER param_ops_bool 0x8bd79f63
+#SYMVER param_set_bool_enable_only 0x4cff0c38
+#SYMVER param_ops_bool_enable_only 0xb38b6257
+#SYMVER param_set_invbool 0xdf2f5f57
+#SYMVER param_get_invbool 0xc8e6120e
+#SYMVER param_ops_invbool 0x49904787
+#SYMVER param_set_bint 0x56587a48
+#SYMVER param_ops_bint 0x2d6532d1
+#SYMVER param_array_ops 0x750ff0c1
+#SYMVER param_set_copystring 0xa9cca413
+#SYMVER param_get_string 0xf8e6be18
+#SYMVER param_ops_string 0x037994d8
+#SYMVER kernel_param_lock 0x527a00fc
+#SYMVER kernel_param_unlock 0xd2284ec6

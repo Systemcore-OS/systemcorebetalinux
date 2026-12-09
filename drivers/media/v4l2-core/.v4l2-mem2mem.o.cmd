@@ -1,4 +1,4 @@
-savedcmd_drivers/media/v4l2-core/v4l2-mem2mem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-mem2mem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_mem2mem"' -DKBUILD_MODNAME='"v4l2_mem2mem"' -D__KBUILD_MODNAME=kmod_v4l2_mem2mem -c -o drivers/media/v4l2-core/v4l2-mem2mem.o drivers/media/v4l2-core/v4l2-mem2mem.c  
+savedcmd_drivers/media/v4l2-core/v4l2-mem2mem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/v4l2-core/.v4l2-mem2mem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -I./drivers/media/dvb-frontends -I./drivers/media/tuners  -DMODULE  -DKBUILD_BASENAME='"v4l2_mem2mem"' -DKBUILD_MODNAME='"v4l2_mem2mem"' -D__KBUILD_MODNAME=kmod_v4l2_mem2mem -c -o drivers/media/v4l2-core/v4l2-mem2mem.o drivers/media/v4l2-core/v4l2-mem2mem.c  
 
 source_drivers/media/v4l2-core/v4l2-mem2mem.o := drivers/media/v4l2-core/v4l2-mem2mem.c
 
@@ -212,6 +212,7 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -271,6 +272,7 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -278,7 +280,6 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1178,7 +1180,6 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1478,58 +1479,60 @@ deps_drivers/media/v4l2-core/v4l2-mem2mem.o := \
 drivers/media/v4l2-core/v4l2-mem2mem.o: $(deps_drivers/media/v4l2-core/v4l2-mem2mem.o)
 
 $(deps_drivers/media/v4l2-core/v4l2-mem2mem.o):
-#SYMVER v4l2_m2m_get_vq 0x0332402b
-#SYMVER v4l2_m2m_next_buf 0x0fb6acad
-#SYMVER v4l2_m2m_last_buf 0xa381e5ee
-#SYMVER v4l2_m2m_buf_remove 0x8a294037
-#SYMVER v4l2_m2m_buf_remove_by_buf 0x90cedc02
-#SYMVER v4l2_m2m_buf_remove_by_idx 0xadad2b74
+#SYMVER v4l2_m2m_get_vq 0xb0b51a33
+#SYMVER v4l2_m2m_next_buf 0xe46e8d45
+#SYMVER v4l2_m2m_last_buf 0x4859c406
+#SYMVER v4l2_m2m_buf_remove 0x50e7c255
+#SYMVER v4l2_m2m_buf_remove_by_buf 0x15078f28
+#SYMVER v4l2_m2m_buf_remove_by_idx 0xe9e47075
 #SYMVER v4l2_m2m_get_curr_priv 0x459e133f
-#SYMVER v4l2_m2m_try_schedule 0xa0bfa64d
-#SYMVER v4l2_m2m_job_finish 0xdfd0c602
-#SYMVER v4l2_m2m_buf_done_and_job_finish 0xba8bb11b
+#SYMVER v4l2_m2m_try_schedule 0x7b623199
+#SYMVER v4l2_m2m_job_finish 0xc36b2527
+#SYMVER v4l2_m2m_buf_done_and_job_finish 0x5f6ac606
 #SYMVER v4l2_m2m_suspend 0xf626dd03
 #SYMVER v4l2_m2m_resume 0x5352d022
-#SYMVER v4l2_m2m_reqbufs 0x9f9dfefa
-#SYMVER v4l2_m2m_querybuf 0x7335e79c
-#SYMVER v4l2_m2m_last_buffer_done 0x74072565
-#SYMVER v4l2_m2m_update_start_streaming_state 0x5493746b
-#SYMVER v4l2_m2m_update_stop_streaming_state 0x4e428509
-#SYMVER v4l2_m2m_qbuf 0xb81cc559
-#SYMVER v4l2_m2m_dqbuf 0xf0298e79
-#SYMVER v4l2_m2m_prepare_buf 0x9dd55e56
-#SYMVER v4l2_m2m_create_bufs 0x804eabcf
-#SYMVER v4l2_m2m_expbuf 0xb416cd96
-#SYMVER v4l2_m2m_streamon 0xee0ff7c4
-#SYMVER v4l2_m2m_streamoff 0xc9941b52
-#SYMVER v4l2_m2m_poll 0x92411c89
-#SYMVER v4l2_m2m_mmap 0x1fe8d096
+#SYMVER v4l2_m2m_reqbufs 0xaf8a6011
+#SYMVER v4l2_m2m_querybuf 0x082bbf37
+#SYMVER v4l2_m2m_last_buffer_done 0xe29e1828
+#SYMVER v4l2_m2m_update_start_streaming_state 0x2b8aebde
+#SYMVER v4l2_m2m_update_stop_streaming_state 0xae691900
+#SYMVER v4l2_m2m_qbuf 0xc12c0552
+#SYMVER v4l2_m2m_dqbuf 0xdf7665e5
+#SYMVER v4l2_m2m_prepare_buf 0x01d632cc
+#SYMVER v4l2_m2m_create_bufs 0x97d8c64f
+#SYMVER v4l2_m2m_expbuf 0x556404f0
+#SYMVER v4l2_m2m_streamon 0x3ecd497b
+#SYMVER v4l2_m2m_streamoff 0x2b331c00
+#SYMVER v4l2_m2m_poll 0x729e24ab
+#SYMVER v4l2_m2m_mmap 0xb6df0568
 #SYMVER v4l2_m2m_unregister_media_controller 0xf13ff84d
-#SYMVER v4l2_m2m_register_media_controller 0x762a2403
+#SYMVER v4l2_m2m_register_media_controller 0x8a5e2d9c
 #SYMVER v4l2_m2m_init 0x730f2eae
 #SYMVER v4l2_m2m_release 0xc6fca5ad
-#SYMVER v4l2_m2m_ctx_init 0xf28d1cd5
-#SYMVER v4l2_m2m_ctx_release 0x12662091
-#SYMVER v4l2_m2m_buf_queue 0x90150167
-#SYMVER v4l2_m2m_buf_copy_metadata 0xa9fb76df
-#SYMVER v4l2_m2m_request_queue 0x73924514
-#SYMVER v4l2_m2m_ioctl_reqbufs 0x910497b3
-#SYMVER v4l2_m2m_ioctl_create_bufs 0x4e71f19c
-#SYMVER v4l2_m2m_ioctl_remove_bufs 0x1e33ef45
-#SYMVER v4l2_m2m_ioctl_querybuf 0x7629c6d4
-#SYMVER v4l2_m2m_ioctl_qbuf 0x091c3b1b
-#SYMVER v4l2_m2m_ioctl_dqbuf 0x1f6a9ffa
-#SYMVER v4l2_m2m_ioctl_prepare_buf 0xecd02633
-#SYMVER v4l2_m2m_ioctl_expbuf 0x642b4bf6
-#SYMVER v4l2_m2m_ioctl_streamon 0x395ef936
-#SYMVER v4l2_m2m_ioctl_streamoff 0x3d8913df
-#SYMVER v4l2_m2m_ioctl_try_encoder_cmd 0xba952b3b
-#SYMVER v4l2_m2m_ioctl_try_decoder_cmd 0x0ba5c524
-#SYMVER v4l2_m2m_encoder_cmd 0xedb02cc4
-#SYMVER v4l2_m2m_decoder_cmd 0x9bf5f78c
-#SYMVER v4l2_m2m_ioctl_encoder_cmd 0xea12de26
-#SYMVER v4l2_m2m_ioctl_decoder_cmd 0xf912fd5f
-#SYMVER v4l2_m2m_ioctl_stateless_try_decoder_cmd 0x9e2ba61a
-#SYMVER v4l2_m2m_ioctl_stateless_decoder_cmd 0x74a4d8ca
-#SYMVER v4l2_m2m_fop_mmap 0x9582ce74
-#SYMVER v4l2_m2m_fop_poll 0x74d648c0
+#SYMVER v4l2_m2m_get 0x9d0db436
+#SYMVER v4l2_m2m_put 0x05847748
+#SYMVER v4l2_m2m_ctx_init 0xa2e6cc27
+#SYMVER v4l2_m2m_ctx_release 0x53a59448
+#SYMVER v4l2_m2m_buf_queue 0xc25d92f3
+#SYMVER v4l2_m2m_buf_copy_metadata 0x8c71ed03
+#SYMVER v4l2_m2m_request_queue 0x8c17f29d
+#SYMVER v4l2_m2m_ioctl_reqbufs 0xb536e46f
+#SYMVER v4l2_m2m_ioctl_create_bufs 0x726125c2
+#SYMVER v4l2_m2m_ioctl_remove_bufs 0x57f0472c
+#SYMVER v4l2_m2m_ioctl_querybuf 0x7e269063
+#SYMVER v4l2_m2m_ioctl_qbuf 0x6f31dadb
+#SYMVER v4l2_m2m_ioctl_dqbuf 0xa7e0da76
+#SYMVER v4l2_m2m_ioctl_prepare_buf 0xdaa68597
+#SYMVER v4l2_m2m_ioctl_expbuf 0xb5027b1b
+#SYMVER v4l2_m2m_ioctl_streamon 0x8d9e2746
+#SYMVER v4l2_m2m_ioctl_streamoff 0x8721037a
+#SYMVER v4l2_m2m_ioctl_try_encoder_cmd 0x0fdc3965
+#SYMVER v4l2_m2m_ioctl_try_decoder_cmd 0x30904e2a
+#SYMVER v4l2_m2m_encoder_cmd 0x2ba0170b
+#SYMVER v4l2_m2m_decoder_cmd 0x98c0e9ae
+#SYMVER v4l2_m2m_ioctl_encoder_cmd 0xa750b728
+#SYMVER v4l2_m2m_ioctl_decoder_cmd 0xc82b67f3
+#SYMVER v4l2_m2m_ioctl_stateless_try_decoder_cmd 0x7d343b11
+#SYMVER v4l2_m2m_ioctl_stateless_decoder_cmd 0xf56b76dc
+#SYMVER v4l2_m2m_fop_mmap 0xcb6cba86
+#SYMVER v4l2_m2m_fop_poll 0x35b21ac1

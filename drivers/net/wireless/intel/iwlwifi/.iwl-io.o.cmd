@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/intel/iwlwifi/iwl-io.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/intel/iwlwifi/.iwl-io.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Idrivers/net/wireless/intel/iwlwifi  -DMODULE  -DKBUILD_BASENAME='"iwl_io"' -DKBUILD_MODNAME='"iwlwifi"' -D__KBUILD_MODNAME=kmod_iwlwifi -c -o drivers/net/wireless/intel/iwlwifi/iwl-io.o drivers/net/wireless/intel/iwlwifi/iwl-io.c  
+savedcmd_drivers/net/wireless/intel/iwlwifi/iwl-io.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/intel/iwlwifi/.iwl-io.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Idrivers/net/wireless/intel/iwlwifi  -DMODULE  -DKBUILD_BASENAME='"iwl_io"' -DKBUILD_MODNAME='"iwlwifi"' -D__KBUILD_MODNAME=kmod_iwlwifi -c -o drivers/net/wireless/intel/iwlwifi/iwl-io.o drivers/net/wireless/intel/iwlwifi/iwl-io.c  
 
 source_drivers/net/wireless/intel/iwlwifi/iwl-io.o := drivers/net/wireless/intel/iwlwifi/iwl-io.c
 
@@ -274,6 +274,7 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -410,7 +411,6 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -540,6 +540,7 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -898,8 +901,6 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -962,6 +963,7 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1034,7 +1036,6 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1211,7 +1212,6 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1363,7 +1363,6 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1655,22 +1654,22 @@ deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o := \
 drivers/net/wireless/intel/iwlwifi/iwl-io.o: $(deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o)
 
 $(deps_drivers/net/wireless/intel/iwlwifi/iwl-io.o):
-#SYMVER iwl_write8 0x2c46bbac
-#SYMVER iwl_write32 0x68f0f0ab
-#SYMVER iwl_write64 0x961a968b
-#SYMVER iwl_read32 0x1b33eda8
-#SYMVER iwl_poll_bit 0x2b52faa2
-#SYMVER iwl_read_direct32 0x646548dd
-#SYMVER iwl_write_direct32 0xdb39a34b
-#SYMVER iwl_write_direct64 0x25d3c56b
-#SYMVER iwl_poll_direct_bit 0x67d52a16
-#SYMVER iwl_read_prph_no_grab 0xe56e3689
-#SYMVER iwl_write_prph_no_grab 0x6e5aa529
-#SYMVER iwl_write_prph64_no_grab 0xcb67a8d2
-#SYMVER iwl_read_prph 0xf682c22d
-#SYMVER iwl_write_prph_delay 0x9e4808b3
-#SYMVER iwl_set_bits_prph 0x391f0007
-#SYMVER iwl_set_bits_mask_prph 0x26a2fb2a
-#SYMVER iwl_clear_bits_prph 0x1d1b8ca1
-#SYMVER iwl_force_nmi 0x15b43efd
-#SYMVER iwl_finish_nic_init 0xa882dff2
+#SYMVER iwl_write8 0x825826d7
+#SYMVER iwl_write32 0xf8763b63
+#SYMVER iwl_write64 0xce132ee1
+#SYMVER iwl_read32 0x4bc47ff9
+#SYMVER iwl_poll_bit 0xeb24f2bf
+#SYMVER iwl_read_direct32 0x8b9ff577
+#SYMVER iwl_write_direct32 0xeb20cafd
+#SYMVER iwl_write_direct64 0xdd45df7f
+#SYMVER iwl_poll_direct_bit 0x5453e21a
+#SYMVER iwl_read_prph_no_grab 0x3b25ddce
+#SYMVER iwl_write_prph_no_grab 0x88ddd2eb
+#SYMVER iwl_write_prph64_no_grab 0xfe6a3a90
+#SYMVER iwl_read_prph 0x08ebf793
+#SYMVER iwl_write_prph_delay 0x90a64130
+#SYMVER iwl_set_bits_prph 0xc516d10f
+#SYMVER iwl_set_bits_mask_prph 0xc6f8ff8f
+#SYMVER iwl_clear_bits_prph 0x79d0f506
+#SYMVER iwl_force_nmi 0x2090d087
+#SYMVER iwl_finish_nic_init 0x2b20c23e

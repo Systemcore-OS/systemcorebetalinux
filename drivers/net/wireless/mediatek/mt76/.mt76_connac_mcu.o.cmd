@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.mt76_connac_mcu.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"mt76_connac_mcu"' -DKBUILD_MODNAME='"mt76_connac_lib"' -D__KBUILD_MODNAME=kmod_mt76_connac_lib -c -o drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.c  
+savedcmd_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/mediatek/mt76/.mt76_connac_mcu.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"mt76_connac_mcu"' -DKBUILD_MODNAME='"mt76_connac_lib"' -D__KBUILD_MODNAME=kmod_mt76_connac_lib -c -o drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.c  
 
 source_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.c
 
@@ -171,6 +171,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -180,7 +181,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -510,6 +510,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -638,7 +639,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -692,6 +692,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -744,6 +745,8 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -833,7 +836,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -868,8 +870,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -963,6 +963,7 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1135,7 +1136,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1415,7 +1415,6 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1644,70 +1643,70 @@ deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o := \
 drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o: $(deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o)
 
 $(deps_drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.o):
-#SYMVER mt76_connac_mcu_start_firmware 0x5d4f63ec
-#SYMVER mt76_connac_mcu_patch_sem_ctrl 0x6c878fd4
-#SYMVER mt76_connac_mcu_start_patch 0x68cd6584
-#SYMVER mt76_connac_mcu_init_download 0xb60d1ddb
-#SYMVER mt76_connac_mcu_set_channel_domain 0xaba18cd7
-#SYMVER mt76_connac_mcu_set_mac_enable 0xb49d53d5
-#SYMVER mt76_connac_mcu_set_vif_ps 0xccad80cc
-#SYMVER mt76_connac_mcu_set_rts_thresh 0xbc105663
+#SYMVER mt76_connac_mcu_start_firmware 0xbe074740
+#SYMVER mt76_connac_mcu_patch_sem_ctrl 0x51459a30
+#SYMVER mt76_connac_mcu_start_patch 0x811ce81b
+#SYMVER mt76_connac_mcu_init_download 0x08440b3b
+#SYMVER mt76_connac_mcu_set_channel_domain 0x4236a6dd
+#SYMVER mt76_connac_mcu_set_mac_enable 0x73e6ab83
+#SYMVER mt76_connac_mcu_set_vif_ps 0x48d442f7
+#SYMVER mt76_connac_mcu_set_rts_thresh 0x3934b64e
 #SYMVER mt76_connac_mcu_beacon_loss_iter 0x55b64098
-#SYMVER mt76_connac_mcu_add_nested_tlv 0x6ae98b2b
-#SYMVER __mt76_connac_mcu_alloc_sta_req 0x9dec1201
-#SYMVER mt76_connac_mcu_alloc_wtbl_req 0xaf880252
-#SYMVER mt76_connac_mcu_bss_omac_tlv 0xb488d935
-#SYMVER mt76_connac_mcu_sta_basic_tlv 0x131563a2
-#SYMVER mt76_connac_mcu_sta_uapsd 0xb90f9aba
-#SYMVER mt76_connac_mcu_wtbl_hdr_trans_tlv 0x020116ef
-#SYMVER mt76_connac_mcu_sta_update_hdr_trans 0x8be00d7f
-#SYMVER mt76_connac_mcu_wtbl_update_hdr_trans 0x71bb9d48
-#SYMVER mt76_connac_mcu_wtbl_generic_tlv 0x85526b46
-#SYMVER mt76_connac_mcu_sta_he_tlv_v2 0x69dda031
-#SYMVER mt76_connac_get_phy_mode_v2 0x147a84f1
-#SYMVER mt76_connac_mcu_sta_tlv 0x8ae3293b
-#SYMVER mt76_connac_mcu_wtbl_smps_tlv 0xfb59dd65
-#SYMVER mt76_connac_mcu_wtbl_ht_tlv 0x0ab25f79
-#SYMVER mt76_connac_mcu_sta_cmd 0x6f60e851
-#SYMVER mt76_connac_mcu_wtbl_ba_tlv 0xa53037df
-#SYMVER mt76_connac_mcu_uni_add_dev 0x1e396d19
-#SYMVER mt76_connac_mcu_sta_ba_tlv 0xffef82df
-#SYMVER mt76_connac_mcu_sta_wed_update 0x0c661a20
-#SYMVER mt76_connac_mcu_sta_ba 0x6b04fa88
-#SYMVER mt76_connac_get_phy_mode 0x6485386e
-#SYMVER mt76_connac_get_phy_mode_ext 0x5b61150e
-#SYMVER mt76_connac_get_he_phy_cap 0x76ed1936
-#SYMVER mt76_connac_get_eht_phy_cap 0xc3145536
-#SYMVER mt76_connac_mcu_uni_set_chctx 0x6420aac3
-#SYMVER mt76_connac_mcu_uni_add_bss 0x0c08397e
-#SYMVER mt76_connac_mcu_hw_scan 0x158e35f4
-#SYMVER mt76_connac_mcu_cancel_hw_scan 0xe1932d8c
-#SYMVER mt76_connac_mcu_sched_scan_req 0xcb7d7032
-#SYMVER mt76_connac_mcu_sched_scan_enable 0x55f4b98b
-#SYMVER mt76_connac_mcu_chip_config 0xa38dc333
-#SYMVER mt76_connac_mcu_set_deep_sleep 0xcc8196cb
-#SYMVER mt76_connac_sta_state_dp 0x17b5eaf5
-#SYMVER mt76_connac_mcu_coredump_event 0xcee58d4b
-#SYMVER mt76_connac_get_ch_power 0x24451e45
-#SYMVER mt76_connac_mcu_set_rate_txpower 0xda3afb8e
-#SYMVER mt76_connac_mcu_update_arp_filter 0x6c1b9d78
-#SYMVER mt76_connac_mcu_set_p2p_oppps 0x911c41d1
+#SYMVER mt76_connac_mcu_add_nested_tlv 0x6ece099d
+#SYMVER __mt76_connac_mcu_alloc_sta_req 0xff422d84
+#SYMVER mt76_connac_mcu_alloc_wtbl_req 0xc2efef84
+#SYMVER mt76_connac_mcu_bss_omac_tlv 0xf4d573b6
+#SYMVER mt76_connac_mcu_sta_basic_tlv 0x5baa122b
+#SYMVER mt76_connac_mcu_sta_uapsd 0xaaaa89f4
+#SYMVER mt76_connac_mcu_wtbl_hdr_trans_tlv 0xe7f83475
+#SYMVER mt76_connac_mcu_sta_update_hdr_trans 0xf103d826
+#SYMVER mt76_connac_mcu_wtbl_update_hdr_trans 0x0a3aa972
+#SYMVER mt76_connac_mcu_wtbl_generic_tlv 0xc2641ce7
+#SYMVER mt76_connac_mcu_sta_he_tlv_v2 0x96c239ba
+#SYMVER mt76_connac_get_phy_mode_v2 0x2c32fb78
+#SYMVER mt76_connac_mcu_sta_tlv 0x0e21b5fa
+#SYMVER mt76_connac_mcu_wtbl_smps_tlv 0x28b477ac
+#SYMVER mt76_connac_mcu_wtbl_ht_tlv 0x77ba5bd0
+#SYMVER mt76_connac_mcu_sta_cmd 0x209405ef
+#SYMVER mt76_connac_mcu_wtbl_ba_tlv 0x7030988a
+#SYMVER mt76_connac_mcu_uni_add_dev 0x0d01a0b6
+#SYMVER mt76_connac_mcu_sta_ba_tlv 0x26cf33bd
+#SYMVER mt76_connac_mcu_sta_wed_update 0x847b33e3
+#SYMVER mt76_connac_mcu_sta_ba 0x6d5d2ea2
+#SYMVER mt76_connac_get_phy_mode 0x4492956d
+#SYMVER mt76_connac_get_phy_mode_ext 0x92c5ec26
+#SYMVER mt76_connac_get_he_phy_cap 0x354a7a4f
+#SYMVER mt76_connac_get_eht_phy_cap 0xe05f9e40
+#SYMVER mt76_connac_mcu_uni_set_chctx 0x33aa0b73
+#SYMVER mt76_connac_mcu_uni_add_bss 0x148b6914
+#SYMVER mt76_connac_mcu_hw_scan 0x3883ed0e
+#SYMVER mt76_connac_mcu_cancel_hw_scan 0x857484e8
+#SYMVER mt76_connac_mcu_sched_scan_req 0x4921dcd8
+#SYMVER mt76_connac_mcu_sched_scan_enable 0x9bcc863c
+#SYMVER mt76_connac_mcu_chip_config 0xf464e176
+#SYMVER mt76_connac_mcu_set_deep_sleep 0x5d5868ac
+#SYMVER mt76_connac_sta_state_dp 0xd1c53cf8
+#SYMVER mt76_connac_mcu_coredump_event 0xebea1a69
+#SYMVER mt76_connac_get_ch_power 0x36eb4ae9
+#SYMVER mt76_connac_mcu_set_rate_txpower 0xee9a702e
+#SYMVER mt76_connac_mcu_update_arp_filter 0x98899fdb
+#SYMVER mt76_connac_mcu_set_p2p_oppps 0x5021da39
 #SYMVER mt76_connac_wowlan_support 0x908ca40c
-#SYMVER mt76_connac_mcu_update_gtk_rekey 0x9af5ee9b
-#SYMVER mt76_connac_mcu_set_gtk_rekey 0xae49f0d2
-#SYMVER mt76_connac_mcu_set_suspend_mode 0x819835f0
-#SYMVER mt76_connac_mcu_set_wow_ctrl 0xda38787f
-#SYMVER mt76_connac_mcu_set_hif_suspend 0x8035a086
+#SYMVER mt76_connac_mcu_update_gtk_rekey 0x0eacc9e0
+#SYMVER mt76_connac_mcu_set_gtk_rekey 0x76c51890
+#SYMVER mt76_connac_mcu_set_suspend_mode 0x708c3667
+#SYMVER mt76_connac_mcu_set_wow_ctrl 0x2605fca4
+#SYMVER mt76_connac_mcu_set_hif_suspend 0x8215ec43
 #SYMVER mt76_connac_mcu_set_suspend_iter 0xeea4feec
-#SYMVER mt76_connac_mcu_reg_rr 0xf439feba
-#SYMVER mt76_connac_mcu_reg_wr 0xc260f7ea
-#SYMVER mt76_connac_mcu_add_key 0x937c56bb
-#SYMVER mt76_connac_mcu_bss_ext_tlv 0xdeed153a
-#SYMVER mt76_connac_mcu_bss_basic_tlv 0x7d62e26f
-#SYMVER mt76_connac_mcu_set_pm 0x1e5ff30a
-#SYMVER mt76_connac_mcu_restart 0x3adba6e2
-#SYMVER mt76_connac_mcu_del_wtbl_all 0xa5772731
-#SYMVER mt76_connac_mcu_rdd_cmd 0x9a9bbaa0
-#SYMVER mt76_connac2_load_ram 0xb00cf79e
-#SYMVER mt76_connac2_load_patch 0x07bd6a76
-#SYMVER mt76_connac2_mcu_fill_message 0x3d51d007
+#SYMVER mt76_connac_mcu_reg_rr 0x35b250fd
+#SYMVER mt76_connac_mcu_reg_wr 0x1e292ee4
+#SYMVER mt76_connac_mcu_add_key 0x6c25dfa2
+#SYMVER mt76_connac_mcu_bss_ext_tlv 0xb9e4c509
+#SYMVER mt76_connac_mcu_bss_basic_tlv 0x36338e7e
+#SYMVER mt76_connac_mcu_set_pm 0xa9f3595b
+#SYMVER mt76_connac_mcu_restart 0x7833b358
+#SYMVER mt76_connac_mcu_del_wtbl_all 0x25f4b606
+#SYMVER mt76_connac_mcu_rdd_cmd 0xd4b54396
+#SYMVER mt76_connac2_load_ram 0xe5a0cb31
+#SYMVER mt76_connac2_load_patch 0x4c342209
+#SYMVER mt76_connac2_mcu_fill_message 0xa87763f0

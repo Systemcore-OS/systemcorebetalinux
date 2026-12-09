@@ -1,4 +1,4 @@
-savedcmd_net/9p/client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/9p/.client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"client"' -DKBUILD_MODNAME='"9pnet"' -D__KBUILD_MODNAME=kmod_9pnet -c -o net/9p/client.o net/9p/client.c  
+savedcmd_net/9p/client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/9p/.client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"client"' -DKBUILD_MODNAME='"9pnet"' -D__KBUILD_MODNAME=kmod_9pnet -c -o net/9p/client.o net/9p/client.c  
 
 source_net/9p/client.o := net/9p/client.c
 
@@ -210,6 +210,7 @@ deps_net/9p/client.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -269,6 +270,7 @@ deps_net/9p/client.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -276,7 +278,6 @@ deps_net/9p/client.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -317,7 +318,6 @@ deps_net/9p/client.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_net/9p/client.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_net/9p/client.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_net/9p/client.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_net/9p/client.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1046,7 +1048,6 @@ deps_net/9p/client.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1203,24 +1204,49 @@ deps_net/9p/client.o := \
   include/linux/dma-direction.h \
   include/linux/highmem-internal.h \
   include/linux/hugetlb_inline.h \
+  include/linux/rolling_buffer.h \
+  include/linux/folio_queue.h \
+  include/linux/pagevec.h \
   include/net/9p/9p.h \
     $(wildcard include/config/NET_9P_DEBUG) \
-  include/linux/parser.h \
   include/linux/seq_file.h \
   include/linux/string_helpers.h \
   include/linux/ctype.h \
   include/linux/string_choices.h \
-  include/net/9p/client.h \
-  include/linux/utsname.h \
-    $(wildcard include/config/UTS_NS) \
-    $(wildcard include/config/PROC_SYSCTL) \
-  include/uapi/linux/utsname.h \
-  include/net/9p/transport.h \
-  net/9p/protocol.h \
-  include/trace/events/9p.h \
-  include/linux/tracepoint.h \
-    $(wildcard include/config/HAVE_SYSCALL_TRACEPOINTS) \
-    $(wildcard include/config/ARCH_WANTS_NO_INSTR) \
+  include/linux/fs_context.h \
+  include/linux/security.h \
+    $(wildcard include/config/SECURITY_NETWORK) \
+    $(wildcard include/config/SECURITY_INFINIBAND) \
+    $(wildcard include/config/SECURITY_NETWORK_XFRM) \
+    $(wildcard include/config/SECURITY_PATH) \
+    $(wildcard include/config/SECURITYFS) \
+  include/linux/kernel_read_file.h \
+  include/linux/file.h \
+  include/linux/sockptr.h \
+  include/linux/bpf.h \
+    $(wildcard include/config/CGROUP_BPF) \
+    $(wildcard include/config/FINEIBT) \
+    $(wildcard include/config/BPF_LSM) \
+    $(wildcard include/config/BPF_JIT_ALWAYS_ON) \
+    $(wildcard include/config/INET) \
+  include/uapi/linux/bpf.h \
+    $(wildcard include/config/BPF_LIRC_MODE2) \
+    $(wildcard include/config/EFFICIENT_UNALIGNED_ACCESS) \
+    $(wildcard include/config/CGROUP_NET_CLASSID) \
+    $(wildcard include/config/IP_ROUTE_CLASSID) \
+    $(wildcard include/config/BPF_KPROBE_OVERRIDE) \
+    $(wildcard include/config/XFRM) \
+    $(wildcard include/config/SOCK_CGROUP_DATA) \
+    $(wildcard include/config/IPV6) \
+  include/uapi/linux/bpf_common.h \
+  include/uapi/linux/filter.h \
+  include/linux/bpfptr.h \
+  include/linux/btf.h \
+  include/linux/bsearch.h \
+  include/linux/btf_ids.h \
+  include/uapi/linux/btf.h \
+  include/linux/rcupdate_trace.h \
+    $(wildcard include/config/TASKS_TRACE_RCU_READ_MB) \
   include/linux/static_call.h \
   include/linux/cpu.h \
     $(wildcard include/config/GENERIC_CPU_DEVICES) \
@@ -1278,43 +1304,11 @@ deps_net/9p/client.o := \
   include/linux/cpuhplock.h \
   include/linux/cpu_smt.h \
     $(wildcard include/config/HOTPLUG_SMT) \
-  include/trace/define_trace.h \
-  include/trace/trace_events.h \
-  include/linux/trace_events.h \
-    $(wildcard include/config/DYNAMIC_EVENTS) \
-    $(wildcard include/config/HIST_TRIGGERS) \
-    $(wildcard include/config/KPROBE_EVENTS) \
-    $(wildcard include/config/UPROBE_EVENTS) \
-  include/linux/ring_buffer.h \
-    $(wildcard include/config/RING_BUFFER_ALLOW_SWAP) \
-    $(wildcard include/config/RING_BUFFER) \
-  include/uapi/linux/trace_mmap.h \
-  include/linux/trace_seq.h \
-  include/linux/seq_buf.h \
-  include/linux/perf_event.h \
-    $(wildcard include/config/CGROUP_PERF) \
-    $(wildcard include/config/GUEST_PERF_EVENTS) \
-  include/uapi/linux/perf_event.h \
-  include/uapi/linux/bpf_perf_event.h \
-  arch/arm64/include/uapi/asm/bpf_perf_event.h \
-  arch/arm64/include/asm/perf_event.h \
-  arch/arm64/include/generated/asm/local64.h \
-  include/asm-generic/local64.h \
-  arch/arm64/include/generated/asm/local.h \
-  include/asm-generic/local.h \
-  include/linux/irq_work.h \
-    $(wildcard include/config/IRQ_WORK) \
-  arch/arm64/include/asm/irq_work.h \
-  include/linux/jump_label_ratelimit.h \
-  include/linux/perf_regs.h \
-    $(wildcard include/config/HAVE_PERF_REGS) \
-  arch/arm64/include/uapi/asm/perf_regs.h \
+  include/linux/memcontrol.h \
   include/linux/cgroup.h \
     $(wildcard include/config/DEBUG_CGROUP_REF) \
     $(wildcard include/config/CGROUP_CPUACCT) \
-    $(wildcard include/config/SOCK_CGROUP_DATA) \
     $(wildcard include/config/CGROUP_DATA) \
-    $(wildcard include/config/CGROUP_BPF) \
   include/uapi/linux/cgroupstats.h \
   include/uapi/linux/taskstats.h \
   include/linux/user_namespace.h \
@@ -1324,52 +1318,25 @@ deps_net/9p/client.o := \
     $(wildcard include/config/PERSISTENT_KEYRINGS) \
   include/linux/kernel_stat.h \
   include/linux/cgroup-defs.h \
-    $(wildcard include/config/CGROUP_NET_CLASSID) \
     $(wildcard include/config/CGROUP_NET_PRIO) \
   include/linux/u64_stats_sync.h \
+  arch/arm64/include/generated/asm/local64.h \
+  include/asm-generic/local64.h \
+  arch/arm64/include/generated/asm/local.h \
+  include/asm-generic/local.h \
   include/linux/bpf-cgroup-defs.h \
-    $(wildcard include/config/BPF_LSM) \
   include/linux/psi_types.h \
   include/linux/kthread.h \
   include/linux/cgroup_subsys.h \
     $(wildcard include/config/CGROUP_DEVICE) \
     $(wildcard include/config/CGROUP_FREEZER) \
+    $(wildcard include/config/CGROUP_PERF) \
     $(wildcard include/config/CGROUP_HUGETLB) \
     $(wildcard include/config/CGROUP_PIDS) \
     $(wildcard include/config/CGROUP_RDMA) \
     $(wildcard include/config/CGROUP_MISC) \
     $(wildcard include/config/CGROUP_DEBUG) \
   include/linux/cgroup_refcnt.h \
-  include/linux/security.h \
-    $(wildcard include/config/SECURITY_NETWORK) \
-    $(wildcard include/config/SECURITY_INFINIBAND) \
-    $(wildcard include/config/SECURITY_NETWORK_XFRM) \
-    $(wildcard include/config/SECURITY_PATH) \
-    $(wildcard include/config/SECURITYFS) \
-  include/linux/kernel_read_file.h \
-  include/linux/file.h \
-  include/linux/sockptr.h \
-  include/linux/bpf.h \
-    $(wildcard include/config/FINEIBT) \
-    $(wildcard include/config/BPF_JIT_ALWAYS_ON) \
-    $(wildcard include/config/INET) \
-  include/uapi/linux/bpf.h \
-    $(wildcard include/config/BPF_LIRC_MODE2) \
-    $(wildcard include/config/EFFICIENT_UNALIGNED_ACCESS) \
-    $(wildcard include/config/IP_ROUTE_CLASSID) \
-    $(wildcard include/config/BPF_KPROBE_OVERRIDE) \
-    $(wildcard include/config/XFRM) \
-    $(wildcard include/config/IPV6) \
-  include/uapi/linux/bpf_common.h \
-  include/uapi/linux/filter.h \
-  include/linux/bpfptr.h \
-  include/linux/btf.h \
-  include/linux/bsearch.h \
-  include/linux/btf_ids.h \
-  include/uapi/linux/btf.h \
-  include/linux/rcupdate_trace.h \
-    $(wildcard include/config/TASKS_TRACE_RCU_READ_MB) \
-  include/linux/memcontrol.h \
   include/linux/page_counter.h \
   include/linux/vmpressure.h \
   include/linux/eventfd.h \
@@ -1384,7 +1351,6 @@ deps_net/9p/client.o := \
     $(wildcard include/config/BLK_INLINE_ENCRYPTION) \
     $(wildcard include/config/BLK_DEV_INTEGRITY) \
   include/linux/bvec.h \
-  include/linux/pagevec.h \
   include/linux/bio.h \
     $(wildcard include/config/BLK_DEV_ZONED) \
   include/linux/mempool.h \
@@ -1396,6 +1362,45 @@ deps_net/9p/client.o := \
     $(wildcard include/config/NETFILTER_BPF_LINK) \
     $(wildcard include/config/XDP_SOCKETS) \
   include/uapi/linux/lsm.h \
+  include/net/9p/client.h \
+    $(wildcard include/config/9P_FSCACHE) \
+  include/linux/utsname.h \
+    $(wildcard include/config/UTS_NS) \
+    $(wildcard include/config/PROC_SYSCTL) \
+  include/uapi/linux/utsname.h \
+  include/net/9p/transport.h \
+  net/9p/protocol.h \
+  include/trace/events/9p.h \
+  include/linux/tracepoint.h \
+    $(wildcard include/config/HAVE_SYSCALL_TRACEPOINTS) \
+    $(wildcard include/config/ARCH_WANTS_NO_INSTR) \
+  include/trace/define_trace.h \
+  include/trace/trace_events.h \
+  include/linux/trace_events.h \
+    $(wildcard include/config/DYNAMIC_EVENTS) \
+    $(wildcard include/config/HIST_TRIGGERS) \
+    $(wildcard include/config/KPROBE_EVENTS) \
+    $(wildcard include/config/UPROBE_EVENTS) \
+  include/linux/ring_buffer.h \
+    $(wildcard include/config/RING_BUFFER_ALLOW_SWAP) \
+    $(wildcard include/config/RING_BUFFER) \
+  include/uapi/linux/trace_mmap.h \
+  include/linux/trace_seq.h \
+  include/linux/seq_buf.h \
+  include/linux/perf_event.h \
+    $(wildcard include/config/GUEST_PERF_EVENTS) \
+  include/uapi/linux/perf_event.h \
+  include/uapi/linux/bpf_perf_event.h \
+  arch/arm64/include/uapi/asm/bpf_perf_event.h \
+  arch/arm64/include/asm/perf_event.h \
+  include/linux/irq_work.h \
+    $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
+  arch/arm64/include/asm/irq_work.h \
+  include/linux/jump_label_ratelimit.h \
+  include/linux/perf_regs.h \
+    $(wildcard include/config/HAVE_PERF_REGS) \
+  arch/arm64/include/uapi/asm/perf_regs.h \
   include/trace/stages/init.h \
   include/trace/stages/stage1_struct_define.h \
   include/trace/stages/stage2_data_offsets.h \
@@ -1410,50 +1415,50 @@ deps_net/9p/client.o := \
 net/9p/client.o: $(deps_net/9p/client.o)
 
 $(deps_net/9p/client.o):
-#SYMVER p9_is_proto_dotl 0x48c543d4
-#SYMVER p9_is_proto_dotu 0xe234b74c
-#SYMVER p9_show_client_options 0xe77b05f0
+#SYMVER p9_is_proto_dotl 0xb8198ee0
+#SYMVER p9_is_proto_dotu 0x9344d0e4
+#SYMVER p9_show_client_options 0x99150ed7
 #SYMVER p9_fcall_fini 0x4ba99359
-#SYMVER p9_tag_lookup 0xeb7c26ae
-#SYMVER p9_req_put 0xc0c24b12
-#SYMVER p9_client_cb 0xfbd9ae0e
+#SYMVER p9_tag_lookup 0xbc4615d7
+#SYMVER p9_req_put 0x91ec59e2
+#SYMVER p9_client_cb 0x8cbf0b53
 #SYMVER p9_parse_header 0x761cad64
 #SYMVER __tracepoint_9p_fid_ref 0xee437897
-#SYMVER __traceiter_9p_fid_ref 0x3cab5c6c
+#SYMVER __traceiter_9p_fid_ref 0xddf6750c
 #SYMVER __SCK__tp_func_9p_fid_ref 0xb55ae777
-#SYMVER do_trace_9p_fid_get 0x3d65a719
-#SYMVER do_trace_9p_fid_put 0xc3032819
-#SYMVER p9_client_create 0xf97a9f1f
-#SYMVER p9_client_destroy 0xb140ab7a
-#SYMVER p9_client_disconnect 0xc43903c2
-#SYMVER p9_client_begin_disconnect 0xd6e33086
-#SYMVER p9_client_attach 0x0374d043
-#SYMVER p9_client_walk 0xa54d0772
-#SYMVER p9_client_open 0x59d5d9fb
-#SYMVER p9_client_create_dotl 0xe366fb9f
-#SYMVER p9_client_fcreate 0xc4b9f28b
-#SYMVER p9_client_symlink 0x83c88099
-#SYMVER p9_client_link 0x2fe65c13
-#SYMVER p9_client_fsync 0x9d0d1b1d
-#SYMVER p9_client_clunk 0x1a2d4daa
-#SYMVER p9_client_remove 0x2b77110b
-#SYMVER p9_client_unlinkat 0xe39325dd
-#SYMVER p9_client_read 0xda3b224a
-#SYMVER p9_client_read_once 0x1bb32fb5
-#SYMVER p9_client_write 0x63570ed2
-#SYMVER p9_client_write_subreq 0x002615f5
-#SYMVER p9_client_stat 0x94a19567
-#SYMVER p9_client_getattr_dotl 0xccd6934b
-#SYMVER p9_client_wstat 0xc62b2ae0
-#SYMVER p9_client_setattr 0x39a5c9bd
-#SYMVER p9_client_statfs 0x5bcd1d6f
-#SYMVER p9_client_rename 0xc33b3ceb
-#SYMVER p9_client_renameat 0x23303cf8
-#SYMVER p9_client_xattrwalk 0x87437940
-#SYMVER p9_client_xattrcreate 0x30b46da1
-#SYMVER p9_client_readdir 0x87c8a648
-#SYMVER p9_client_mknod_dotl 0x5cd7232a
-#SYMVER p9_client_mkdir_dotl 0x2319ff67
-#SYMVER p9_client_lock_dotl 0x4777cab8
-#SYMVER p9_client_getlock_dotl 0xb717ad57
-#SYMVER p9_client_readlink 0x9ef3f662
+#SYMVER do_trace_9p_fid_get 0x113c4a5b
+#SYMVER do_trace_9p_fid_put 0x9ff1ea21
+#SYMVER p9_client_create 0x8cf6b9f4
+#SYMVER p9_client_destroy 0x1c0359ad
+#SYMVER p9_client_disconnect 0xf4efdad2
+#SYMVER p9_client_begin_disconnect 0x5a6a3008
+#SYMVER p9_client_attach 0x04bc3733
+#SYMVER p9_client_walk 0x006e6e76
+#SYMVER p9_client_open 0x963f208b
+#SYMVER p9_client_create_dotl 0x8cc74aa9
+#SYMVER p9_client_fcreate 0x2ecef9e6
+#SYMVER p9_client_symlink 0xab5993a3
+#SYMVER p9_client_link 0x696c0e33
+#SYMVER p9_client_fsync 0x0ec1b5e9
+#SYMVER p9_client_clunk 0x04ab8151
+#SYMVER p9_client_remove 0x09222f40
+#SYMVER p9_client_unlinkat 0xf2113ef7
+#SYMVER p9_client_read 0x88d1c6f2
+#SYMVER p9_client_read_once 0x68c95c99
+#SYMVER p9_client_write 0xea4d381e
+#SYMVER p9_client_write_subreq 0x9f9b52b4
+#SYMVER p9_client_stat 0x1854d873
+#SYMVER p9_client_getattr_dotl 0x11582b1e
+#SYMVER p9_client_wstat 0xc8d125ee
+#SYMVER p9_client_setattr 0xb2073924
+#SYMVER p9_client_statfs 0x75e4efa3
+#SYMVER p9_client_rename 0xcce0af73
+#SYMVER p9_client_renameat 0x6eb9d082
+#SYMVER p9_client_xattrwalk 0xbdfc93ce
+#SYMVER p9_client_xattrcreate 0x61f5e441
+#SYMVER p9_client_readdir 0xa780e2c6
+#SYMVER p9_client_mknod_dotl 0x91e0c3b5
+#SYMVER p9_client_mkdir_dotl 0x1be7a8f7
+#SYMVER p9_client_lock_dotl 0x57bfd91b
+#SYMVER p9_client_getlock_dotl 0xf0c3039b
+#SYMVER p9_client_readlink 0x866478ff

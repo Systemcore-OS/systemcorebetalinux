@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/realtek/rtw88/phy.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw88/.phy.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"phy"' -DKBUILD_MODNAME='"rtw88_core"' -D__KBUILD_MODNAME=kmod_rtw88_core -c -o drivers/net/wireless/realtek/rtw88/phy.o drivers/net/wireless/realtek/rtw88/phy.c  
+savedcmd_drivers/net/wireless/realtek/rtw88/phy.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/realtek/rtw88/.phy.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"phy"' -DKBUILD_MODNAME='"rtw88_core"' -D__KBUILD_MODNAME=kmod_rtw88_core -c -o drivers/net/wireless/realtek/rtw88/phy.o drivers/net/wireless/realtek/rtw88/phy.c  
 
 source_drivers/net/wireless/realtek/rtw88/phy.o := drivers/net/wireless/realtek/rtw88/phy.c
 
@@ -95,6 +95,7 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -104,7 +105,6 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -261,7 +261,7 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
+    $(wildcard include/config/NET_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -288,6 +288,7 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -332,7 +333,6 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -607,7 +607,7 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
   arch/arm64/include/asm/tlbbatch.h \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
-    $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -915,6 +915,7 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1134,7 +1135,6 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1361,7 +1361,6 @@ deps_drivers/net/wireless/realtek/rtw88/phy.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1607,28 +1606,28 @@ drivers/net/wireless/realtek/rtw88/phy.o: $(deps_drivers/net/wireless/realtek/rt
 $(deps_drivers/net/wireless/realtek/rtw88/phy.o):
 #SYMVER rtw_rate_section 0x58210e60
 #SYMVER rtw_rate_size 0x519c8ba9
-#SYMVER rtw_phy_set_edcca_th 0x79fb924d
-#SYMVER rtw_phy_init 0x697ec8a1
-#SYMVER rtw_phy_parsing_cfo 0xfaa14860
+#SYMVER rtw_phy_set_edcca_th 0x6642a55d
+#SYMVER rtw_phy_init 0x5b2dbf7f
+#SYMVER rtw_phy_parsing_cfo 0xd64a850d
 #SYMVER rtw_phy_rf_power_2_rssi 0x440b7589
-#SYMVER rtw_phy_read_rf 0xcf522f7f
-#SYMVER rtw_phy_read_rf_sipi 0x4f626e0b
-#SYMVER rtw_phy_write_rf_reg_sipi 0xb90f05bd
-#SYMVER rtw_phy_write_rf_reg_mix 0x182cab7f
-#SYMVER rtw_parse_tbl_phy_cond 0x10f20ad9
-#SYMVER rtw_parse_tbl_bb_pg 0xc7d659d2
-#SYMVER rtw_parse_tbl_txpwr_lmt 0x1f6db123
-#SYMVER rtw_phy_cfg_mac 0xa8af12c6
-#SYMVER rtw_phy_cfg_agc 0x71857a0f
-#SYMVER rtw_phy_cfg_bb 0x26a03277
-#SYMVER rtw_phy_cfg_rf 0xb5dd633a
-#SYMVER rtw_phy_load_tables 0x12cab08e
-#SYMVER rtw_phy_get_tx_power_index 0x7f0b7460
-#SYMVER rtw_phy_set_tx_power_level 0x9d2846ad
-#SYMVER rtw_phy_config_swing_table 0x8eb8d5a6
-#SYMVER rtw_phy_pwrtrack_avg 0xa5106668
-#SYMVER rtw_phy_pwrtrack_thermal_changed 0xf4e2e08e
-#SYMVER rtw_phy_pwrtrack_get_delta 0x3aa8c574
-#SYMVER rtw_phy_pwrtrack_get_pwridx 0x822509eb
-#SYMVER rtw_phy_pwrtrack_need_lck 0x02d930c7
-#SYMVER rtw_phy_pwrtrack_need_iqk 0x99ac0d6c
+#SYMVER rtw_phy_read_rf 0xb47fdf76
+#SYMVER rtw_phy_read_rf_sipi 0x5867cd8f
+#SYMVER rtw_phy_write_rf_reg_sipi 0x2198bf1d
+#SYMVER rtw_phy_write_rf_reg_mix 0x012eda49
+#SYMVER rtw_parse_tbl_phy_cond 0x7d9eefab
+#SYMVER rtw_parse_tbl_bb_pg 0x77f60131
+#SYMVER rtw_parse_tbl_txpwr_lmt 0xf64adc26
+#SYMVER rtw_phy_cfg_mac 0x1ab66a4c
+#SYMVER rtw_phy_cfg_agc 0xe5bba8d9
+#SYMVER rtw_phy_cfg_bb 0x9fd069e9
+#SYMVER rtw_phy_cfg_rf 0xc2885b09
+#SYMVER rtw_phy_load_tables 0xc9371852
+#SYMVER rtw_phy_get_tx_power_index 0x232f8b52
+#SYMVER rtw_phy_set_tx_power_level 0xe6b16445
+#SYMVER rtw_phy_config_swing_table 0xf602c5b8
+#SYMVER rtw_phy_pwrtrack_avg 0xf0d525bf
+#SYMVER rtw_phy_pwrtrack_thermal_changed 0x370626f5
+#SYMVER rtw_phy_pwrtrack_get_delta 0x6f1de30e
+#SYMVER rtw_phy_pwrtrack_get_pwridx 0x4fe8f60c
+#SYMVER rtw_phy_pwrtrack_need_lck 0x3f33ddc2
+#SYMVER rtw_phy_pwrtrack_need_iqk 0xcfd8a49f

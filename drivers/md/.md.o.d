@@ -76,9 +76,10 @@ md.o: drivers/md/md.c include/linux/compiler-version.h \
  arch/arm64/include/asm/processor.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/err.h \
@@ -98,9 +99,9 @@ md.o: drivers/md/md.c include/linux/compiler-version.h \
  include/vdso/processor.h arch/arm64/include/asm/vdso/processor.h \
  arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/hwcap.h \
  arch/arm64/include/uapi/asm/hwcap.h include/linux/cpumask.h \
- include/linux/cleanup.h include/linux/bitmap.h include/linux/find.h \
- include/linux/bitmap-str.h include/linux/cpumask_types.h \
- include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/cpumask_types.h include/linux/threads.h \
+ include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/pgtable-hwdef.h \
  arch/arm64/include/asm/pgtable-types.h \
@@ -191,14 +192,14 @@ md.o: drivers/md/md.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/sync_core.h include/linux/sched/coredump.h \
- include/linux/sched/signal.h include/linux/rculist.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/sync_core.h \
+ include/linux/sched/coredump.h include/linux/sched/signal.h \
  include/linux/signal.h include/linux/sched/jobctl.h \
  include/linux/sched/task.h include/linux/uaccess.h \
  include/linux/fault-inject-usercopy.h include/linux/nospec.h \
@@ -345,10 +346,11 @@ md.o: drivers/md/md.c include/linux/compiler-version.h \
  include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
  include/trace/events/block.h include/linux/blktrace_api.h \
  include/linux/relay.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/uapi/linux/blktrace_api.h \
- include/linux/buffer_head.h include/linux/pagemap.h \
- include/linux/hugetlb_inline.h include/linux/tracepoint.h \
- include/linux/static_call.h include/linux/cpu.h include/linux/node.h \
- include/linux/cpuhotplug.h include/linux/cpuhplock.h \
- include/linux/cpu_smt.h include/trace/define_trace.h \
- drivers/md/md-cluster.h drivers/md/md-bitmap.h
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/uapi/linux/blktrace_api.h include/linux/buffer_head.h \
+ include/linux/pagemap.h include/linux/hugetlb_inline.h \
+ include/linux/tracepoint.h include/linux/static_call.h \
+ include/linux/cpu.h include/linux/node.h include/linux/cpuhotplug.h \
+ include/linux/cpuhplock.h include/linux/cpu_smt.h \
+ include/trace/define_trace.h drivers/md/md-cluster.h \
+ drivers/md/md-bitmap.h

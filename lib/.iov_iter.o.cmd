@@ -1,4 +1,4 @@
-savedcmd_lib/iov_iter.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.iov_iter.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/iov_iter"' -DKBUILD_BASENAME='"iov_iter"' -DKBUILD_MODNAME='"iov_iter"' -D__KBUILD_MODNAME=kmod_iov_iter -c -o lib/iov_iter.o lib/iov_iter.c  
+savedcmd_lib/iov_iter.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.iov_iter.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/iov_iter"' -DKBUILD_BASENAME='"iov_iter"' -DKBUILD_MODNAME='"iov_iter"' -D__KBUILD_MODNAME=kmod_iov_iter -c -o lib/iov_iter.o lib/iov_iter.c  
 
 source_lib/iov_iter.o := lib/iov_iter.c
 
@@ -185,6 +185,7 @@ deps_lib/iov_iter.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -194,7 +195,6 @@ deps_lib/iov_iter.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -658,6 +658,7 @@ deps_lib/iov_iter.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -876,6 +877,7 @@ deps_lib/iov_iter.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1097,7 +1099,6 @@ deps_lib/iov_iter.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1217,32 +1218,32 @@ deps_lib/iov_iter.o := \
 lib/iov_iter.o: $(deps_lib/iov_iter.o)
 
 $(deps_lib/iov_iter.o):
-#SYMVER fault_in_iov_iter_readable 0xa3a78b73
-#SYMVER fault_in_iov_iter_writeable 0xab6482d3
-#SYMVER iov_iter_init 0x60c3b2cb
-#SYMVER _copy_to_iter 0xd30568f0
-#SYMVER _copy_from_iter 0xd2371007
-#SYMVER _copy_from_iter_nocache 0x23fea545
-#SYMVER copy_page_to_iter 0x894bb60a
-#SYMVER copy_page_to_iter_nofault 0x91ec96a8
-#SYMVER copy_page_from_iter 0xc8a5e224
-#SYMVER iov_iter_zero 0x9b61caef
-#SYMVER copy_page_from_iter_atomic 0xbad7cb05
-#SYMVER iov_iter_advance 0x78659bce
-#SYMVER iov_iter_revert 0xd15e2e39
-#SYMVER iov_iter_single_seg_count 0x14ef6b1e
-#SYMVER iov_iter_kvec 0x3040f43e
-#SYMVER iov_iter_bvec 0x267703c6
-#SYMVER iov_iter_folio_queue 0x3d443acf
-#SYMVER iov_iter_xarray 0x513b6179
-#SYMVER iov_iter_discard 0xc242f014
-#SYMVER iov_iter_is_aligned 0xee8abaea
-#SYMVER iov_iter_alignment 0xa69cbf7e
-#SYMVER iov_iter_gap_alignment 0xb6cbd381
-#SYMVER iov_iter_get_pages2 0xad3007a6
-#SYMVER iov_iter_get_pages_alloc2 0x5cbb85a1
-#SYMVER iov_iter_npages 0xa3ef67c3
-#SYMVER dup_iter 0xc7d316b7
-#SYMVER import_iovec 0x32fb707d
-#SYMVER import_ubuf 0xf4473e1b
-#SYMVER iov_iter_extract_pages 0x7ebcb347
+#SYMVER fault_in_iov_iter_readable 0x88661db1
+#SYMVER fault_in_iov_iter_writeable 0x0baa38c0
+#SYMVER iov_iter_init 0x8d99ea78
+#SYMVER _copy_to_iter 0xbefd80ce
+#SYMVER _copy_from_iter 0x37ceee1f
+#SYMVER _copy_from_iter_nocache 0x40a29b14
+#SYMVER copy_page_to_iter 0x563052f1
+#SYMVER copy_page_to_iter_nofault 0xb168f8dc
+#SYMVER copy_page_from_iter 0xbec9bf10
+#SYMVER iov_iter_zero 0x6a6e979a
+#SYMVER copy_page_from_iter_atomic 0x48925dce
+#SYMVER iov_iter_advance 0x8c676aec
+#SYMVER iov_iter_revert 0x4e3808b7
+#SYMVER iov_iter_single_seg_count 0x19f88c0c
+#SYMVER iov_iter_kvec 0xf26276bc
+#SYMVER iov_iter_bvec 0x671b315c
+#SYMVER iov_iter_folio_queue 0x0e9c2b37
+#SYMVER iov_iter_xarray 0xc45db0bd
+#SYMVER iov_iter_discard 0x35162b78
+#SYMVER iov_iter_is_aligned 0xf1417168
+#SYMVER iov_iter_alignment 0x28d616c7
+#SYMVER iov_iter_gap_alignment 0x7eb67757
+#SYMVER iov_iter_get_pages2 0xa316a6c0
+#SYMVER iov_iter_get_pages_alloc2 0x9e8be0aa
+#SYMVER iov_iter_npages 0xe94c548c
+#SYMVER dup_iter 0x602c256d
+#SYMVER import_iovec 0xec06ae37
+#SYMVER import_ubuf 0x21762870
+#SYMVER iov_iter_extract_pages 0x4d0e6a16

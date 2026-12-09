@@ -64,10 +64,10 @@ drm_framebuffer.o: drivers/gpu/drm/drm_framebuffer.c \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
@@ -100,8 +100,8 @@ drm_framebuffer.o: drivers/gpu/drm/drm_framebuffer.c \
  include/linux/math.h arch/arm64/include/generated/asm/div64.h \
  include/asm-generic/div64.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/find.h include/linux/bitmap-str.h \
  include/linux/cpumask_types.h include/linux/threads.h \
  include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
@@ -200,18 +200,19 @@ drm_framebuffer.o: drivers/gpu/drm/drm_framebuffer.c \
  include/linux/pageblock-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/ww_mutex.h include/drm/drm_mode_object.h \
- include/drm/drm_lease.h include/drm/drm_modes.h include/linux/hdmi.h \
- include/linux/device.h include/linux/dev_printk.h \
- include/linux/ratelimit.h include/linux/energy_model.h \
- include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
- include/linux/idr.h include/linux/radix-tree.h include/linux/xarray.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/ww_mutex.h \
+ include/drm/drm_mode_object.h include/drm/drm_lease.h \
+ include/drm/drm_modes.h include/linux/hdmi.h include/linux/device.h \
+ include/linux/dev_printk.h include/linux/ratelimit.h \
+ include/linux/energy_model.h include/linux/kobject.h \
+ include/linux/sysfs.h include/linux/kernfs.h include/linux/idr.h \
+ include/linux/radix-tree.h include/linux/xarray.h \
  include/linux/kconfig.h include/linux/sched/mm.h \
  include/linux/sync_core.h include/linux/sched/coredump.h \
  include/linux/uidgid.h include/linux/highuid.h \
@@ -235,26 +236,25 @@ drm_framebuffer.o: drivers/gpu/drm/drm_framebuffer.c \
  include/uapi/linux/elf.h include/uapi/linux/elf-em.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/bit_spinlock.h \
- include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
- include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
- include/linux/pid.h include/linux/capability.h \
- include/uapi/linux/capability.h include/linux/semaphore.h \
- include/linux/fcntl.h include/uapi/linux/fcntl.h \
- arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \
- include/uapi/linux/openat2.h include/linux/migrate_mode.h \
- include/linux/percpu-rwsem.h include/linux/rcuwait.h \
- include/linux/sched/signal.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/sched/task.h \
- include/linux/cred.h include/linux/key.h include/linux/assoc_array.h \
- include/linux/sched/user.h include/linux/posix-timers.h \
- include/linux/alarmtimer.h include/linux/rcu_sync.h \
- include/linux/delayed_call.h include/linux/uuid.h include/linux/errseq.h \
- include/linux/ioprio.h include/linux/sched/rt.h \
- include/linux/iocontext.h include/uapi/linux/ioprio.h \
- include/linux/fs_types.h include/linux/mount.h \
- include/linux/mnt_idmapping.h include/linux/slab.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/lockref.h \
+ include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/shrinker.h include/linux/pid.h \
+ include/linux/capability.h include/uapi/linux/capability.h \
+ include/linux/semaphore.h include/linux/fcntl.h \
+ include/uapi/linux/fcntl.h arch/arm64/include/uapi/asm/fcntl.h \
+ include/uapi/asm-generic/fcntl.h include/uapi/linux/openat2.h \
+ include/linux/migrate_mode.h include/linux/percpu-rwsem.h \
+ include/linux/rcuwait.h include/linux/sched/signal.h \
+ include/linux/signal.h include/linux/sched/jobctl.h \
+ include/linux/sched/task.h include/linux/cred.h include/linux/key.h \
+ include/linux/assoc_array.h include/linux/sched/user.h \
+ include/linux/posix-timers.h include/linux/alarmtimer.h \
+ include/linux/rcu_sync.h include/linux/delayed_call.h \
+ include/linux/uuid.h include/linux/errseq.h include/linux/ioprio.h \
+ include/linux/sched/rt.h include/linux/iocontext.h \
+ include/uapi/linux/ioprio.h include/linux/fs_types.h \
+ include/linux/mount.h include/linux/mnt_idmapping.h include/linux/slab.h \
  include/linux/percpu-refcount.h include/linux/rw_hint.h \
  include/uapi/linux/fs.h include/linux/quota.h \
  include/uapi/linux/dqblk_xfs.h include/linux/dqblk_v1.h \

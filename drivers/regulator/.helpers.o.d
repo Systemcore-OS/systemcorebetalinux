@@ -64,9 +64,10 @@ helpers.o: drivers/regulator/helpers.c include/linux/compiler-version.h \
  arch/arm64/include/asm/processor.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
+ arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
@@ -98,8 +99,8 @@ helpers.o: drivers/regulator/helpers.c include/linux/compiler-version.h \
  include/linux/container_of.h include/linux/hex.h include/linux/kstrtox.h \
  include/linux/minmax.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/find.h include/linux/bitmap-str.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/find.h include/linux/bitmap-str.h \
  include/linux/cpumask_types.h include/linux/threads.h \
  include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
@@ -195,11 +196,11 @@ helpers.o: drivers/regulator/helpers.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h arch/arm64/include/asm/tlbflush.h \
  include/linux/mmu_notifier.h include/linux/mmap_lock.h \
  include/linux/tracepoint-defs.h include/linux/srcu.h \
- include/linux/rcu_segcblist.h include/linux/srcutree.h \
- include/linux/rcu_node_tree.h include/linux/interval_tree.h \
- arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
- arch/arm64/include/asm/por.h include/linux/page_table_check.h \
- include/asm-generic/pgtable_uffd.h \
+ include/linux/rculist.h include/linux/rcu_segcblist.h \
+ include/linux/srcutree.h include/linux/rcu_node_tree.h \
+ include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
+ include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
+ include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
@@ -211,9 +212,8 @@ helpers.o: drivers/regulator/helpers.c include/linux/compiler-version.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
  arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
  include/linux/memcontrol.h include/linux/cgroup.h \
- include/linux/rculist.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \

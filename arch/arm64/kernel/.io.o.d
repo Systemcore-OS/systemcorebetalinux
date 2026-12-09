@@ -22,7 +22,7 @@ io.o: arch/arm64/kernel/io.c include/linux/compiler-version.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  arch/arm64/include/asm/brk-imm.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/kern_levels.h include/linux/ratelimit_types.h \
  include/linux/bits.h include/vdso/bits.h include/uapi/linux/bits.h \
  include/linux/overflow.h include/linux/limits.h \
@@ -88,12 +88,12 @@ io.o: arch/arm64/kernel/io.c include/linux/compiler-version.h \
  include/linux/log2.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/mte-def.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- include/linux/page-flags.h include/linux/mm_types.h \
- include/linux/mm_types_task.h arch/arm64/include/asm/tlbbatch.h \
- include/linux/auxvec.h include/uapi/linux/auxvec.h \
- arch/arm64/include/uapi/asm/auxvec.h include/linux/kref.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h include/linux/page-flags.h \
+ include/linux/mm_types.h include/linux/mm_types_task.h \
+ arch/arm64/include/asm/tlbbatch.h include/linux/auxvec.h \
+ include/uapi/linux/auxvec.h arch/arm64/include/uapi/asm/auxvec.h \
+ include/linux/kref.h include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/asm/current.h \
@@ -195,11 +195,12 @@ io.o: arch/arm64/kernel/io.c include/linux/compiler-version.h \
  include/linux/percpu_counter.h arch/arm64/include/asm/mmu.h \
  arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
  include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \

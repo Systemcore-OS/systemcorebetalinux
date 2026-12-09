@@ -18,7 +18,7 @@ dma-fence.o: drivers/dma-buf/dma-fence.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -72,14 +72,14 @@ dma-fence.o: drivers/dma-buf/dma-fence.c include/linux/compiler-version.h \
  include/asm-generic/bitops/le.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/gfp.h \
  include/linux/gfp_types.h include/linux/mmzone.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
  include/linux/restart_block.h include/linux/errno.h \
  include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
@@ -194,7 +194,7 @@ dma-fence.o: drivers/dma-buf/dma-fence.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -202,11 +202,11 @@ dma-fence.o: drivers/dma-buf/dma-fence.c include/linux/compiler-version.h \
  arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
  include/asm-generic/topology.h include/linux/percpu-refcount.h \
  include/linux/hash.h include/linux/kasan.h include/linux/dma-fence.h \
- include/linux/sched/signal.h include/linux/rculist.h \
- include/linux/signal.h include/linux/sched/jobctl.h \
- include/linux/sched/task.h include/linux/uaccess.h \
- include/linux/fault-inject-usercopy.h include/linux/nospec.h \
- arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/sched/signal.h include/linux/signal.h \
+ include/linux/sched/jobctl.h include/linux/sched/task.h \
+ include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
+ include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
+ arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/extable.h include/asm-generic/access_ok.h \
  include/linux/cred.h include/linux/capability.h \
@@ -329,19 +329,20 @@ dma-fence.o: drivers/dma-buf/dma-fence.c include/linux/compiler-version.h \
  include/uapi/linux/if.h include/uapi/linux/libc-compat.h \
  include/uapi/linux/hdlc/ioctl.h include/uapi/linux/aio_abi.h \
  arch/arm64/include/asm/syscall_wrapper.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
- include/uapi/linux/taskstats.h include/linux/user_namespace.h \
- include/linux/kernel_stat.h include/linux/cgroup-defs.h \
- include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
- include/linux/psi_types.h include/linux/kthread.h \
- include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
- include/linux/security.h include/linux/kernel_read_file.h \
- include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
- include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
- include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
- include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
+ include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
+ include/linux/user_namespace.h include/linux/kernel_stat.h \
+ include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
+ include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
+ include/linux/kthread.h include/linux/cgroup_subsys.h \
+ include/linux/cgroup_refcnt.h include/linux/security.h \
+ include/linux/kernel_read_file.h include/linux/file.h \
+ include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
+ include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
+ include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
+ include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/memcontrol.h \
  include/linux/page_counter.h include/linux/vmpressure.h \
  include/linux/eventfd.h include/uapi/linux/eventfd.h \

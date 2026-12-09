@@ -33,7 +33,7 @@ read_collect.o: fs/netfs/read_collect.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -317,7 +317,8 @@ read_collect.o: fs/netfs/read_collect.c include/linux/compiler-version.h \
  fs/netfs/internal.h include/linux/seq_file.h \
  include/linux/string_helpers.h include/linux/ctype.h \
  include/linux/string_choices.h include/linux/folio_queue.h \
- include/linux/pagevec.h include/linux/netfs.h include/linux/fscache.h \
+ include/linux/pagevec.h include/linux/netfs.h \
+ include/linux/rolling_buffer.h include/linux/fscache.h \
  include/linux/writeback.h include/linux/flex_proportions.h \
  include/linux/backing-dev-defs.h include/linux/blk_types.h \
  include/linux/bvec.h include/linux/device.h include/linux/dev_printk.h \

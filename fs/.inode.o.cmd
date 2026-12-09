@@ -1,4 +1,4 @@
-savedcmd_fs/inode.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.inode.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/inode"' -DKBUILD_BASENAME='"inode"' -DKBUILD_MODNAME='"inode"' -D__KBUILD_MODNAME=kmod_inode -c -o fs/inode.o fs/inode.c  
+savedcmd_fs/inode.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.inode.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/inode"' -DKBUILD_BASENAME='"inode"' -DKBUILD_MODNAME='"inode"' -D__KBUILD_MODNAME=kmod_inode -c -o fs/inode.o fs/inode.c  
 
 source_fs/inode.o := fs/inode.c
 
@@ -180,6 +180,7 @@ deps_fs/inode.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -189,7 +190,6 @@ deps_fs/inode.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -654,6 +654,7 @@ deps_fs/inode.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -873,6 +874,7 @@ deps_fs/inode.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -999,7 +1001,6 @@ deps_fs/inode.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1386,66 +1387,66 @@ deps_fs/inode.o := \
 fs/inode.o: $(deps_fs/inode.o)
 
 $(deps_fs/inode.o):
-#SYMVER empty_aops 0x755b356a
-#SYMVER inode_init_always_gfp 0x2fdc42ad
-#SYMVER free_inode_nonrcu 0x0f088b88
-#SYMVER __destroy_inode 0xb1a4e61b
-#SYMVER drop_nlink 0x6b8641c6
-#SYMVER clear_nlink 0xeb8eec4e
-#SYMVER set_nlink 0x2ebcc7cd
-#SYMVER inc_nlink 0x91bf33a1
-#SYMVER address_space_init_once 0x4acf4d72
-#SYMVER inode_init_once 0xd6530d0b
-#SYMVER ihold 0xcd618506
-#SYMVER inode_bit_waitqueue 0x11c36b71
-#SYMVER inode_sb_list_add 0x456ca2ca
-#SYMVER __insert_inode_hash 0x051b903a
-#SYMVER __remove_inode_hash 0x5b2dfa44
-#SYMVER clear_inode 0x1ea78589
-#SYMVER evict_inodes 0x66e15c58
+#SYMVER empty_aops 0xcfae901d
+#SYMVER inode_init_always_gfp 0xb63ecf74
+#SYMVER free_inode_nonrcu 0xa49869b4
+#SYMVER __destroy_inode 0xff0eaaae
+#SYMVER drop_nlink 0xc12c43b0
+#SYMVER clear_nlink 0x0c57f444
+#SYMVER set_nlink 0x67be22e7
+#SYMVER inc_nlink 0xb5c6b949
+#SYMVER address_space_init_once 0xb1aff51c
+#SYMVER inode_init_once 0x9962d9ae
+#SYMVER ihold 0x4925ea62
+#SYMVER inode_bit_waitqueue 0x9c808061
+#SYMVER inode_sb_list_add 0xde8ebf2b
+#SYMVER __insert_inode_hash 0x21bb5a86
+#SYMVER __remove_inode_hash 0x9d2e2119
+#SYMVER clear_inode 0x775210d6
+#SYMVER evict_inodes 0xf53db930
 #SYMVER get_next_ino 0xe953b21f
-#SYMVER new_inode 0x99cd29fb
-#SYMVER unlock_new_inode 0xccc6e255
-#SYMVER discard_new_inode 0x814a7b4a
-#SYMVER lock_two_nondirectories 0x9acd30fb
-#SYMVER unlock_two_nondirectories 0x8c263f31
-#SYMVER inode_insert5 0xf154614a
-#SYMVER iget5_locked 0xecb78d8e
-#SYMVER iget5_locked_rcu 0x314ff7f8
-#SYMVER iget_locked 0x6879cb47
-#SYMVER iunique 0xf0e06565
-#SYMVER igrab 0xcec50f49
-#SYMVER ilookup5_nowait 0x5bfba19f
-#SYMVER ilookup5 0xfa000ce8
-#SYMVER ilookup 0x91fcee3b
-#SYMVER find_inode_nowait 0x275b2a5f
-#SYMVER find_inode_rcu 0x4b5c4d69
-#SYMVER find_inode_by_ino_rcu 0x4cae010d
-#SYMVER insert_inode_locked 0x1ed785ea
-#SYMVER insert_inode_locked4 0x4eee0df3
-#SYMVER generic_delete_inode 0x8fc2a069
-#SYMVER iput 0x4a3839a6
-#SYMVER bmap 0x52b495d8
-#SYMVER inode_update_timestamps 0x94b70cc5
-#SYMVER generic_update_time 0x114dcbfa
-#SYMVER inode_update_time 0x8f42dd0c
-#SYMVER touch_atime 0x74e79788
-#SYMVER file_remove_privs_flags 0x04a47fc9
-#SYMVER file_remove_privs 0xa24835f8
-#SYMVER file_update_time 0xa4d7f22a
-#SYMVER file_modified 0xaffe5c52
-#SYMVER kiocb_modified 0x71cdbb28
-#SYMVER inode_needs_sync 0xa4df6295
-#SYMVER init_special_inode 0x14435e67
-#SYMVER inode_init_owner 0x85a564bb
-#SYMVER inode_owner_or_capable 0x1fdb501a
-#SYMVER inode_dio_finished 0x3f07a49a
-#SYMVER inode_dio_wait 0xbe09b8ad
-#SYMVER inode_dio_wait_interruptible 0x95aebc13
-#SYMVER inode_set_flags 0x83c4e3a5
-#SYMVER inode_nohighmem 0xc056dccd
-#SYMVER timestamp_truncate 0xc6124624
-#SYMVER current_time 0xf07cf59d
-#SYMVER inode_set_ctime_current 0x04725e9d
-#SYMVER in_group_or_capable 0xcb63a587
-#SYMVER mode_strip_sgid 0x40150790
+#SYMVER new_inode 0x767a7de3
+#SYMVER unlock_new_inode 0x16a6bb12
+#SYMVER discard_new_inode 0x7203f7fb
+#SYMVER lock_two_nondirectories 0x5b10a2c0
+#SYMVER unlock_two_nondirectories 0x2792b1ff
+#SYMVER inode_insert5 0x5a1bdfc3
+#SYMVER iget5_locked 0x9bd9c91b
+#SYMVER iget5_locked_rcu 0xf95d61c4
+#SYMVER iget_locked 0x60b9c4b2
+#SYMVER iunique 0x8ef8cf3e
+#SYMVER igrab 0xe58591c8
+#SYMVER ilookup5_nowait 0xd72db8e1
+#SYMVER ilookup5 0x615cf9d7
+#SYMVER ilookup 0xb99f768c
+#SYMVER find_inode_nowait 0x4dbea415
+#SYMVER find_inode_rcu 0x4e39c037
+#SYMVER find_inode_by_ino_rcu 0x2c3b8051
+#SYMVER insert_inode_locked 0x71180658
+#SYMVER insert_inode_locked4 0xe6252834
+#SYMVER generic_delete_inode 0xa933824b
+#SYMVER iput 0xf6dd344f
+#SYMVER bmap 0x7b598ee7
+#SYMVER inode_update_timestamps 0x4ca1cbd2
+#SYMVER generic_update_time 0x88ad5515
+#SYMVER inode_update_time 0x84cd6aae
+#SYMVER touch_atime 0xe05ab71b
+#SYMVER file_remove_privs_flags 0x3e6a8651
+#SYMVER file_remove_privs 0xed0e3756
+#SYMVER file_update_time 0xd4a27da4
+#SYMVER file_modified 0xcdf30e97
+#SYMVER kiocb_modified 0x629aeb7f
+#SYMVER inode_needs_sync 0xb8528a74
+#SYMVER init_special_inode 0x1f5fd41e
+#SYMVER inode_init_owner 0x681b52a8
+#SYMVER inode_owner_or_capable 0xdc0c2c48
+#SYMVER inode_dio_finished 0x7489436f
+#SYMVER inode_dio_wait 0x53bd05f3
+#SYMVER inode_dio_wait_interruptible 0x147ce406
+#SYMVER inode_set_flags 0x8a603ec6
+#SYMVER inode_nohighmem 0x28de245b
+#SYMVER timestamp_truncate 0x032368b7
+#SYMVER current_time 0x284be362
+#SYMVER inode_set_ctime_current 0x817a2118
+#SYMVER in_group_or_capable 0xaa508e20
+#SYMVER mode_strip_sgid 0xa5415930

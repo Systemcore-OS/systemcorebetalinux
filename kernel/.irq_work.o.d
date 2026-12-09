@@ -18,7 +18,7 @@ irq_work.o: kernel/irq_work.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -77,13 +77,13 @@ irq_work.o: kernel/irq_work.c include/linux/compiler-version.h \
  include/linux/minmax.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
  include/linux/wordpart.h include/linux/irq_work.h \
- include/linux/smp_types.h include/linux/llist.h include/linux/rcuwait.h \
- include/linux/rcupdate.h include/linux/irqflags.h \
- include/linux/irqflags_types.h include/linux/cleanup.h \
- arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
- arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/irq_work_types.h include/linux/smp_types.h \
+ include/linux/llist.h include/linux/rcuwait.h include/linux/rcupdate.h \
+ include/linux/irqflags.h include/linux/irqflags_types.h \
+ include/linux/cleanup.h arch/arm64/include/asm/irqflags.h \
+ arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \

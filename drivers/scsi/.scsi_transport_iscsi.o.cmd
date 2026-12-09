@@ -1,4 +1,4 @@
-savedcmd_drivers/scsi/scsi_transport_iscsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/scsi/.scsi_transport_iscsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/scsi/scsi_transport_iscsi"' -DKBUILD_BASENAME='"scsi_transport_iscsi"' -DKBUILD_MODNAME='"scsi_transport_iscsi"' -D__KBUILD_MODNAME=kmod_scsi_transport_iscsi -c -o drivers/scsi/scsi_transport_iscsi.o drivers/scsi/scsi_transport_iscsi.c  
+savedcmd_drivers/scsi/scsi_transport_iscsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/scsi/.scsi_transport_iscsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/scsi/scsi_transport_iscsi"' -DKBUILD_BASENAME='"scsi_transport_iscsi"' -DKBUILD_MODNAME='"scsi_transport_iscsi"' -D__KBUILD_MODNAME=kmod_scsi_transport_iscsi -c -o drivers/scsi/scsi_transport_iscsi.o drivers/scsi/scsi_transport_iscsi.c  
 
 source_drivers/scsi/scsi_transport_iscsi.o := drivers/scsi/scsi_transport_iscsi.c
 
@@ -210,6 +210,7 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -269,6 +270,7 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -276,7 +278,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -317,7 +318,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1142,7 +1144,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1284,7 +1285,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1384,7 +1384,6 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1693,6 +1692,9 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/scsi/scsi_host.h \
     $(wildcard include/config/SCSI_PROC_FS) \
@@ -1735,6 +1737,7 @@ deps_drivers/scsi/scsi_transport_iscsi.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/perf_regs.h \
     $(wildcard include/config/HAVE_PERF_REGS) \
@@ -1754,63 +1757,63 @@ drivers/scsi/scsi_transport_iscsi.o: $(deps_drivers/scsi/scsi_transport_iscsi.o)
 
 $(deps_drivers/scsi/scsi_transport_iscsi.o):
 #SYMVER __tracepoint_iscsi_dbg_conn 0x363ef721
-#SYMVER __traceiter_iscsi_dbg_conn 0xe30dcae9
+#SYMVER __traceiter_iscsi_dbg_conn 0xd31b32c9
 #SYMVER __SCK__tp_func_iscsi_dbg_conn 0x71b768b0
 #SYMVER __tracepoint_iscsi_dbg_eh 0xda09b986
-#SYMVER __traceiter_iscsi_dbg_eh 0xdf52dc96
+#SYMVER __traceiter_iscsi_dbg_eh 0xf87849bd
 #SYMVER __SCK__tp_func_iscsi_dbg_eh 0xe4c79fa6
 #SYMVER __tracepoint_iscsi_dbg_session 0xc6264e7a
-#SYMVER __traceiter_iscsi_dbg_session 0xa30fd6b0
+#SYMVER __traceiter_iscsi_dbg_session 0xcb2b0be1
 #SYMVER __SCK__tp_func_iscsi_dbg_session 0x584a31ab
 #SYMVER __tracepoint_iscsi_dbg_tcp 0xb32662a6
-#SYMVER __traceiter_iscsi_dbg_tcp 0x4c21b76c
+#SYMVER __traceiter_iscsi_dbg_tcp 0xa39f7f4d
 #SYMVER __SCK__tp_func_iscsi_dbg_tcp 0x88768c48
 #SYMVER __tracepoint_iscsi_dbg_sw_tcp 0xa3ac06cf
-#SYMVER __traceiter_iscsi_dbg_sw_tcp 0x396d4ea8
+#SYMVER __traceiter_iscsi_dbg_sw_tcp 0x8209d812
 #SYMVER __SCK__tp_func_iscsi_dbg_sw_tcp 0xab4674c8
-#SYMVER iscsi_create_endpoint 0x2914ac6f
-#SYMVER iscsi_destroy_endpoint 0xad8e104f
-#SYMVER iscsi_put_endpoint 0x30a59971
-#SYMVER iscsi_lookup_endpoint 0xa90c5d21
+#SYMVER iscsi_create_endpoint 0x31722aa0
+#SYMVER iscsi_destroy_endpoint 0x417642b0
+#SYMVER iscsi_put_endpoint 0x76f49de8
+#SYMVER iscsi_lookup_endpoint 0xb16adbee
 #SYMVER iscsi_get_ipaddress_state_name 0xbc071179
 #SYMVER iscsi_get_router_state_name 0x84a005f1
-#SYMVER iscsi_create_iface 0x560288dd
-#SYMVER iscsi_destroy_iface 0xd0dad5d7
-#SYMVER iscsi_flashnode_bus_match 0xa3bf9764
-#SYMVER iscsi_create_flashnode_sess 0xee19146b
-#SYMVER iscsi_create_flashnode_conn 0xf37d394a
-#SYMVER iscsi_find_flashnode_sess 0xbd2ad142
-#SYMVER iscsi_find_flashnode_conn 0x6cc3fbf7
-#SYMVER iscsi_destroy_flashnode_sess 0x0c9ca76e
-#SYMVER iscsi_destroy_all_flashnode 0xa53a7f2d
-#SYMVER iscsi_session_chkready 0x38348bee
-#SYMVER iscsi_is_session_online 0xf278b1bb
-#SYMVER iscsi_is_session_dev 0x9518a07f
-#SYMVER iscsi_host_for_each_session 0xb4ac96f6
-#SYMVER iscsi_block_scsi_eh 0x55e11ff5
-#SYMVER iscsi_unblock_session 0x47b8bc5e
-#SYMVER iscsi_block_session 0xde511f0c
-#SYMVER iscsi_alloc_session 0x6905ecd7
-#SYMVER iscsi_add_session 0xc0b41ea8
-#SYMVER iscsi_create_session 0x819f30d9
-#SYMVER iscsi_remove_session 0x3fcf1e55
-#SYMVER iscsi_force_destroy_session 0xe9101f87
-#SYMVER iscsi_free_session 0x421a4893
-#SYMVER iscsi_alloc_conn 0x1aa1eaec
-#SYMVER iscsi_add_conn 0x939377dc
-#SYMVER iscsi_remove_conn 0x7087e68a
-#SYMVER iscsi_put_conn 0x6167799c
-#SYMVER iscsi_get_conn 0xf452af8b
-#SYMVER iscsi_recv_pdu 0x98e3014b
-#SYMVER iscsi_offload_mesg 0x20345070
-#SYMVER iscsi_conn_error_event 0x70cd7acb
-#SYMVER iscsi_conn_login_event 0xd5adb862
-#SYMVER iscsi_post_host_event 0x2f868896
-#SYMVER iscsi_ping_comp_event 0xc9828a15
-#SYMVER iscsi_session_event 0xfd2bc37b
+#SYMVER iscsi_create_iface 0x68e27c6e
+#SYMVER iscsi_destroy_iface 0x6028b952
+#SYMVER iscsi_flashnode_bus_match 0x68adbf83
+#SYMVER iscsi_create_flashnode_sess 0xb1496608
+#SYMVER iscsi_create_flashnode_conn 0xd775e13c
+#SYMVER iscsi_find_flashnode_sess 0x2e94b28b
+#SYMVER iscsi_find_flashnode_conn 0x2cf65257
+#SYMVER iscsi_destroy_flashnode_sess 0xa99dbd32
+#SYMVER iscsi_destroy_all_flashnode 0x13e4980a
+#SYMVER iscsi_session_chkready 0x49e3955a
+#SYMVER iscsi_is_session_online 0xf2c5f0b0
+#SYMVER iscsi_is_session_dev 0x89e2e187
+#SYMVER iscsi_host_for_each_session 0x3718126e
+#SYMVER iscsi_block_scsi_eh 0xd67b6bf5
+#SYMVER iscsi_unblock_session 0x96bf8940
+#SYMVER iscsi_block_session 0xbbdf53c7
+#SYMVER iscsi_alloc_session 0x16e569c6
+#SYMVER iscsi_add_session 0x8409f04c
+#SYMVER iscsi_create_session 0x26fa189c
+#SYMVER iscsi_remove_session 0x29485af9
+#SYMVER iscsi_force_destroy_session 0x915e9c16
+#SYMVER iscsi_free_session 0x1917b6d5
+#SYMVER iscsi_alloc_conn 0x61c9181c
+#SYMVER iscsi_add_conn 0x5d2c7a2f
+#SYMVER iscsi_remove_conn 0x72cfb32f
+#SYMVER iscsi_put_conn 0x6f53bdc6
+#SYMVER iscsi_get_conn 0xbee803a0
+#SYMVER iscsi_recv_pdu 0x362308c0
+#SYMVER iscsi_offload_mesg 0xb6c402c5
+#SYMVER iscsi_conn_error_event 0x66dabb26
+#SYMVER iscsi_conn_login_event 0x2652a8a7
+#SYMVER iscsi_post_host_event 0xe0aa6bcf
+#SYMVER iscsi_ping_comp_event 0x6b3f496e
+#SYMVER iscsi_session_event 0x3a4d8386
 #SYMVER iscsi_get_discovery_parent_name 0x699fe53e
-#SYMVER iscsi_get_port_speed_name 0x6247fc69
-#SYMVER iscsi_get_port_state_name 0xb878c767
-#SYMVER iscsi_register_transport 0xddffee22
-#SYMVER iscsi_unregister_transport 0x3c77a240
-#SYMVER iscsi_dbg_trace 0x9d884f45
+#SYMVER iscsi_get_port_speed_name 0x19f10de3
+#SYMVER iscsi_get_port_state_name 0x8c01cdce
+#SYMVER iscsi_register_transport 0xb2c92ec4
+#SYMVER iscsi_unregister_transport 0x8eb00ca8
+#SYMVER iscsi_dbg_trace 0x8b44acfe

@@ -1,4 +1,4 @@
-savedcmd_fs/nfs/nfs4trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.nfs4trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Ifs/nfs  -DMODULE  -DKBUILD_BASENAME='"nfs4trace"' -DKBUILD_MODNAME='"nfsv4"' -D__KBUILD_MODNAME=kmod_nfsv4 -c -o fs/nfs/nfs4trace.o fs/nfs/nfs4trace.c  
+savedcmd_fs/nfs/nfs4trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/nfs/.nfs4trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Ifs/nfs  -DMODULE  -DKBUILD_BASENAME='"nfs4trace"' -DKBUILD_MODNAME='"nfsv4"' -D__KBUILD_MODNAME=kmod_nfsv4 -c -o fs/nfs/nfs4trace.o fs/nfs/nfs4trace.c  
 
 source_fs/nfs/nfs4trace.o := fs/nfs/nfs4trace.c
 
@@ -198,6 +198,7 @@ deps_fs/nfs/nfs4trace.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -207,7 +208,6 @@ deps_fs/nfs/nfs4trace.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -670,6 +670,7 @@ deps_fs/nfs/nfs4trace.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -889,6 +890,7 @@ deps_fs/nfs/nfs4trace.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1110,7 +1112,6 @@ deps_fs/nfs/nfs4trace.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1294,7 +1295,6 @@ deps_fs/nfs/nfs4trace.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1399,7 +1399,6 @@ deps_fs/nfs/nfs4trace.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1709,6 +1708,7 @@ deps_fs/nfs/nfs4trace.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/perf_regs.h \
     $(wildcard include/config/HAVE_PERF_REGS) \
@@ -1728,56 +1728,56 @@ fs/nfs/nfs4trace.o: $(deps_fs/nfs/nfs4trace.o)
 
 $(deps_fs/nfs/nfs4trace.o):
 #SYMVER __tracepoint_nfs4_pnfs_read 0x802046c5
-#SYMVER __traceiter_nfs4_pnfs_read 0xf68289b0
+#SYMVER __traceiter_nfs4_pnfs_read 0x4960c49c
 #SYMVER __SCK__tp_func_nfs4_pnfs_read 0xc7a9d954
 #SYMVER __tracepoint_nfs4_pnfs_write 0xd47333c2
-#SYMVER __traceiter_nfs4_pnfs_write 0x0cafeafa
+#SYMVER __traceiter_nfs4_pnfs_write 0xfed298c0
 #SYMVER __SCK__tp_func_nfs4_pnfs_write 0x533c198f
 #SYMVER __tracepoint_nfs4_pnfs_commit_ds 0x02da1276
-#SYMVER __traceiter_nfs4_pnfs_commit_ds 0x4ed55449
+#SYMVER __traceiter_nfs4_pnfs_commit_ds 0x50d9a555
 #SYMVER __SCK__tp_func_nfs4_pnfs_commit_ds 0x5a4314e9
 #SYMVER __tracepoint_pnfs_mds_fallback_pg_init_read 0x1d57c82c
-#SYMVER __traceiter_pnfs_mds_fallback_pg_init_read 0x700503b3
+#SYMVER __traceiter_pnfs_mds_fallback_pg_init_read 0x9bb3a423
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_pg_init_read 0xba53a1ef
 #SYMVER __tracepoint_pnfs_mds_fallback_pg_init_write 0x0d381e90
-#SYMVER __traceiter_pnfs_mds_fallback_pg_init_write 0x20af0843
+#SYMVER __traceiter_pnfs_mds_fallback_pg_init_write 0xdd2eb0e5
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_pg_init_write 0x0ff289f3
 #SYMVER __tracepoint_pnfs_mds_fallback_pg_get_mirror_count 0x8be24f50
-#SYMVER __traceiter_pnfs_mds_fallback_pg_get_mirror_count 0xab4c130f
+#SYMVER __traceiter_pnfs_mds_fallback_pg_get_mirror_count 0xe50c5ae5
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_pg_get_mirror_count 0x7cd013a8
 #SYMVER __tracepoint_pnfs_mds_fallback_read_done 0xdd342fa8
-#SYMVER __traceiter_pnfs_mds_fallback_read_done 0x83aac597
+#SYMVER __traceiter_pnfs_mds_fallback_read_done 0x50e1b177
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_read_done 0x7a4e7f4e
 #SYMVER __tracepoint_pnfs_mds_fallback_write_done 0x6e637af7
-#SYMVER __traceiter_pnfs_mds_fallback_write_done 0x14e4910b
+#SYMVER __traceiter_pnfs_mds_fallback_write_done 0x2ffaf750
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_write_done 0x27ad47ea
 #SYMVER __tracepoint_pnfs_mds_fallback_read_pagelist 0x555bb1db
-#SYMVER __traceiter_pnfs_mds_fallback_read_pagelist 0xf6768dee
+#SYMVER __traceiter_pnfs_mds_fallback_read_pagelist 0x4d84b3b8
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_read_pagelist 0x579126b8
 #SYMVER __tracepoint_pnfs_mds_fallback_write_pagelist 0x0bd06bd1
-#SYMVER __traceiter_pnfs_mds_fallback_write_pagelist 0x6ac431f2
+#SYMVER __traceiter_pnfs_mds_fallback_write_pagelist 0x6dfa727a
 #SYMVER __SCK__tp_func_pnfs_mds_fallback_write_pagelist 0xdf6991a4
 #SYMVER __tracepoint_ff_layout_read_error 0x18b41178
-#SYMVER __traceiter_ff_layout_read_error 0xc6d2d301
+#SYMVER __traceiter_ff_layout_read_error 0xbc3909be
 #SYMVER __SCK__tp_func_ff_layout_read_error 0x785c06ab
 #SYMVER __tracepoint_ff_layout_write_error 0x2f1e21ba
-#SYMVER __traceiter_ff_layout_write_error 0x48c4c737
+#SYMVER __traceiter_ff_layout_write_error 0x9aa7a862
 #SYMVER __SCK__tp_func_ff_layout_write_error 0x30a44ac3
 #SYMVER __tracepoint_ff_layout_commit_error 0x2174b794
-#SYMVER __traceiter_ff_layout_commit_error 0xfa7733ac
+#SYMVER __traceiter_ff_layout_commit_error 0xa3bb0539
 #SYMVER __SCK__tp_func_ff_layout_commit_error 0x08b2c467
 #SYMVER __tracepoint_bl_pr_key_reg 0x39d8a50e
-#SYMVER __traceiter_bl_pr_key_reg 0xf30fc9a5
+#SYMVER __traceiter_bl_pr_key_reg 0x30de4c9b
 #SYMVER __SCK__tp_func_bl_pr_key_reg 0x02884be0
 #SYMVER __tracepoint_bl_pr_key_reg_err 0x0ea40716
-#SYMVER __traceiter_bl_pr_key_reg_err 0x08055a23
+#SYMVER __traceiter_bl_pr_key_reg_err 0x4d0d2130
 #SYMVER __SCK__tp_func_bl_pr_key_reg_err 0x90c878c7
 #SYMVER __tracepoint_bl_pr_key_unreg 0x13776549
-#SYMVER __traceiter_bl_pr_key_unreg 0xa2398972
+#SYMVER __traceiter_bl_pr_key_unreg 0xf69aac82
 #SYMVER __SCK__tp_func_bl_pr_key_unreg 0x94384f04
 #SYMVER __tracepoint_bl_pr_key_unreg_err 0x6bec9822
-#SYMVER __traceiter_bl_pr_key_unreg_err 0xad5a75ed
+#SYMVER __traceiter_bl_pr_key_unreg_err 0xae9a6c5f
 #SYMVER __SCK__tp_func_bl_pr_key_unreg_err 0x33759ebd
 #SYMVER __tracepoint_fl_getdevinfo 0xb4284c9b
-#SYMVER __traceiter_fl_getdevinfo 0x87621618
+#SYMVER __traceiter_fl_getdevinfo 0xc4c47644
 #SYMVER __SCK__tp_func_fl_getdevinfo 0x8f78a275

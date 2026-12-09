@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_gem_shmem_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_gem_shmem_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_gem_shmem_helper"' -DKBUILD_MODNAME='"drm_shmem_helper"' -D__KBUILD_MODNAME=kmod_drm_shmem_helper -c -o drivers/gpu/drm/drm_gem_shmem_helper.o drivers/gpu/drm/drm_gem_shmem_helper.c  
+savedcmd_drivers/gpu/drm/drm_gem_shmem_helper.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_gem_shmem_helper.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_gem_shmem_helper"' -DKBUILD_MODNAME='"drm_shmem_helper"' -D__KBUILD_MODNAME=kmod_drm_shmem_helper -c -o drivers/gpu/drm/drm_gem_shmem_helper.o drivers/gpu/drm/drm_gem_shmem_helper.c  
 
 source_drivers/gpu/drm/drm_gem_shmem_helper.o := drivers/gpu/drm/drm_gem_shmem_helper.c
 
@@ -102,6 +102,7 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -111,7 +112,6 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/linkage.h \
     $(wildcard include/config/ARCH_USE_SYM_ANNOTATIONS) \
@@ -295,6 +295,7 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   include/linux/page-flags.h \
@@ -320,6 +321,7 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -345,7 +347,6 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -635,7 +636,6 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -693,6 +693,7 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -743,6 +744,8 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/TREE_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -901,8 +904,6 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -984,6 +985,7 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1026,7 +1028,6 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1410,22 +1411,22 @@ deps_drivers/gpu/drm/drm_gem_shmem_helper.o := \
 drivers/gpu/drm/drm_gem_shmem_helper.o: $(deps_drivers/gpu/drm/drm_gem_shmem_helper.o)
 
 $(deps_drivers/gpu/drm/drm_gem_shmem_helper.o):
-#SYMVER drm_gem_shmem_create 0x3e11a9de
-#SYMVER drm_gem_shmem_create_with_mnt 0xa8d5c776
-#SYMVER drm_gem_shmem_free 0xa5606763
-#SYMVER drm_gem_shmem_put_pages 0x81a616d9
-#SYMVER drm_gem_shmem_pin_locked 0x6ea659e0
-#SYMVER drm_gem_shmem_unpin_locked 0xd2ccc3c8
-#SYMVER drm_gem_shmem_pin 0x63afc491
-#SYMVER drm_gem_shmem_unpin 0x10f6dd25
-#SYMVER drm_gem_shmem_vmap 0x035d0ffe
-#SYMVER drm_gem_shmem_vunmap 0x73969330
-#SYMVER drm_gem_shmem_madvise 0xb8ca972f
-#SYMVER drm_gem_shmem_purge 0xd3ef5cb4
-#SYMVER drm_gem_shmem_dumb_create 0x2811c5f1
-#SYMVER drm_gem_shmem_vm_ops 0xba5e78c3
-#SYMVER drm_gem_shmem_mmap 0xf91aafc4
-#SYMVER drm_gem_shmem_print_info 0x792aa28b
-#SYMVER drm_gem_shmem_get_sg_table 0xdfd9e95b
-#SYMVER drm_gem_shmem_get_pages_sgt 0x2fe85ed5
-#SYMVER drm_gem_shmem_prime_import_sg_table 0x8265a524
+#SYMVER drm_gem_shmem_create 0xcaa9c6e9
+#SYMVER drm_gem_shmem_create_with_mnt 0x7fd809f3
+#SYMVER drm_gem_shmem_free 0x93286b49
+#SYMVER drm_gem_shmem_put_pages 0x13a0e1f2
+#SYMVER drm_gem_shmem_pin_locked 0xffcd9cd1
+#SYMVER drm_gem_shmem_unpin_locked 0xd0f776ce
+#SYMVER drm_gem_shmem_pin 0x4ab7e529
+#SYMVER drm_gem_shmem_unpin 0x6ab4b98d
+#SYMVER drm_gem_shmem_vmap 0x62f47c75
+#SYMVER drm_gem_shmem_vunmap 0xe7450edb
+#SYMVER drm_gem_shmem_madvise 0x183d21c4
+#SYMVER drm_gem_shmem_purge 0x2c9ccab6
+#SYMVER drm_gem_shmem_dumb_create 0x7d0dbf65
+#SYMVER drm_gem_shmem_vm_ops 0x32018301
+#SYMVER drm_gem_shmem_mmap 0x52816d6d
+#SYMVER drm_gem_shmem_print_info 0xa426626a
+#SYMVER drm_gem_shmem_get_sg_table 0xa861daf1
+#SYMVER drm_gem_shmem_get_pages_sgt 0x75736f0c
+#SYMVER drm_gem_shmem_prime_import_sg_table 0x2630675c

@@ -1,4 +1,4 @@
-savedcmd_kernel/trace/trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/trace/.trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"kernel/trace/trace"' -DKBUILD_BASENAME='"trace"' -DKBUILD_MODNAME='"trace"' -D__KBUILD_MODNAME=kmod_trace -c -o kernel/trace/trace.o kernel/trace/trace.c  
+savedcmd_kernel/trace/trace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/trace/.trace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"kernel/trace/trace"' -DKBUILD_BASENAME='"trace"' -DKBUILD_MODNAME='"trace"' -D__KBUILD_MODNAME=kmod_trace -c -o kernel/trace/trace.o kernel/trace/trace.c  
 
 source_kernel/trace/trace.o := kernel/trace/trace.c
 
@@ -176,6 +176,7 @@ deps_kernel/trace/trace.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -184,7 +185,6 @@ deps_kernel/trace/trace.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/build_bug.h \
@@ -567,6 +567,7 @@ deps_kernel/trace/trace.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -693,7 +694,6 @@ deps_kernel/trace/trace.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -746,6 +746,7 @@ deps_kernel/trace/trace.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -798,6 +799,8 @@ deps_kernel/trace/trace.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_kernel/trace/trace.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -977,6 +978,7 @@ deps_kernel/trace/trace.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1019,7 +1021,6 @@ deps_kernel/trace/trace.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1417,6 +1418,7 @@ deps_kernel/trace/trace.o := \
   arch/arm64/include/asm/syscall.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   arch/arm64/include/asm/setup.h \
   arch/arm64/include/uapi/asm/setup.h \
@@ -1472,29 +1474,29 @@ kernel/trace/trace.o: $(deps_kernel/trace/trace.o)
 $(deps_kernel/trace/trace.o):
 #SYMVER register_ftrace_export 0x9593ef31
 #SYMVER unregister_ftrace_export 0x81f372a2
-#SYMVER trace_array_put 0x7a4a3cc5
+#SYMVER trace_array_put 0x985dbff9
 #SYMVER tracing_on 0x10138352
-#SYMVER __trace_array_puts 0xab267155
+#SYMVER __trace_array_puts 0xee1167a2
 #SYMVER __trace_puts 0x2d41e6f5
 #SYMVER __trace_bputs 0xb1e25684
 #SYMVER tracing_snapshot 0x369fcd70
-#SYMVER tracing_snapshot_cond 0x02d48fbb
+#SYMVER tracing_snapshot_cond 0x29af203c
 #SYMVER tracing_alloc_snapshot 0xe4971ade
 #SYMVER tracing_snapshot_alloc 0x697c5d0d
-#SYMVER tracing_cond_snapshot_data 0xa168341c
-#SYMVER tracing_snapshot_cond_enable 0x0dceb5d8
-#SYMVER tracing_snapshot_cond_disable 0xc7c98e47
+#SYMVER tracing_cond_snapshot_data 0xc95da83d
+#SYMVER tracing_snapshot_cond_enable 0xa76ec0d0
+#SYMVER tracing_snapshot_cond_disable 0xd4448cd8
 #SYMVER tracing_off 0x7944e0fc
 #SYMVER tracing_is_on 0x74baf17a
 #SYMVER trace_handle_return 0x85d120e3
-#SYMVER trace_event_buffer_lock_reserve 0xcb599ab7
-#SYMVER trace_event_buffer_commit 0x87c8f341
+#SYMVER trace_event_buffer_lock_reserve 0xb1db2435
+#SYMVER trace_event_buffer_commit 0x599b5997
 #SYMVER trace_dump_stack 0x9430b198
 #SYMVER trace_printk_init_buffers 0xa2e1b3ef
 #SYMVER trace_vbprintk 0x317d290c
-#SYMVER trace_array_printk 0xa36b6372
-#SYMVER trace_array_init_printk 0xeb7794d3
+#SYMVER trace_array_printk 0x8036ef85
+#SYMVER trace_array_init_printk 0xf6d342dc
 #SYMVER trace_vprintk 0x0286a5cd
-#SYMVER trace_array_get_by_name 0xc701f013
-#SYMVER trace_array_destroy 0x1e35d454
+#SYMVER trace_array_get_by_name 0x2cd6b53e
+#SYMVER trace_array_destroy 0x539089f1
 #SYMVER ftrace_dump 0x17fb15ac

@@ -35,7 +35,7 @@ bio-integrity.o: block/bio-integrity.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -324,9 +324,9 @@ bio-integrity.o: block/bio-integrity.c include/linux/compiler-version.h \
  include/linux/bio.h include/linux/mempool.h \
  include/uapi/linux/blkzoned.h include/linux/sbitmap.h \
  include/linux/file.h include/linux/scatterlist.h \
- include/linux/prefetch.h include/linux/bio-integrity.h block/blk.h \
- include/linux/blk-crypto.h include/linux/memblock.h \
- arch/arm64/include/generated/asm/dma.h include/asm-generic/dma.h \
- include/linux/sched/sysctl.h include/xen/xen.h \
+ include/linux/prefetch.h include/linux/bio-integrity.h \
+ include/linux/t10-pi.h block/blk.h include/linux/blk-crypto.h \
+ include/linux/memblock.h arch/arm64/include/generated/asm/dma.h \
+ include/asm-generic/dma.h include/linux/sched/sysctl.h include/xen/xen.h \
  include/xen/interface/hvm/start_info.h include/xen/balloon.h \
  block/blk-crypto-internal.h

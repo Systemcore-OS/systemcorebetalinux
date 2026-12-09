@@ -1,4 +1,4 @@
-savedcmd_fs/namespace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.namespace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/namespace"' -DKBUILD_BASENAME='"namespace"' -DKBUILD_MODNAME='"namespace"' -D__KBUILD_MODNAME=kmod_namespace -c -o fs/namespace.o fs/namespace.c  
+savedcmd_fs/namespace.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.namespace.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/namespace"' -DKBUILD_BASENAME='"namespace"' -DKBUILD_MODNAME='"namespace"' -D__KBUILD_MODNAME=kmod_namespace -c -o fs/namespace.o fs/namespace.c  
 
 source_fs/namespace.o := fs/namespace.c
 
@@ -193,6 +193,7 @@ deps_fs/namespace.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -202,7 +203,6 @@ deps_fs/namespace.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -666,6 +666,7 @@ deps_fs/namespace.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -884,6 +885,7 @@ deps_fs/namespace.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1128,7 +1130,6 @@ deps_fs/namespace.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1274,6 +1275,7 @@ deps_fs/namespace.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1434,28 +1436,28 @@ deps_fs/namespace.o := \
 fs/namespace.o: $(deps_fs/namespace.o)
 
 $(deps_fs/namespace.o):
-#SYMVER fs_kobj 0x2c14e8b0
-#SYMVER __mnt_is_readonly 0x0a9a4072
-#SYMVER mnt_get_write_access 0xaf476814
-#SYMVER mnt_want_write 0xdc586cb3
-#SYMVER mnt_want_write_file 0xfac2252d
-#SYMVER mnt_put_write_access 0x3d1e24c2
-#SYMVER mnt_drop_write 0xbb5e89e6
-#SYMVER mnt_drop_write_file 0xe1a486b3
-#SYMVER vfs_create_mount 0x5e18bb46
-#SYMVER fc_mount 0xf91bb8ac
-#SYMVER vfs_kern_mount 0x8e5f1c58
-#SYMVER vfs_submount 0x98f4b9f3
-#SYMVER mntput 0x4129e86e
-#SYMVER mntget 0x9f44e27d
-#SYMVER path_is_mountpoint 0xe0dbd4d9
-#SYMVER may_umount_tree 0x69190f7d
-#SYMVER may_umount 0x1ae2234d
-#SYMVER clone_private_mount 0x53d87641
-#SYMVER mnt_set_expiry 0xfe402d65
+#SYMVER fs_kobj 0x00f9197d
+#SYMVER __mnt_is_readonly 0x4493d1e4
+#SYMVER mnt_get_write_access 0xb0c0b229
+#SYMVER mnt_want_write 0x930a5450
+#SYMVER mnt_want_write_file 0x91c60a14
+#SYMVER mnt_put_write_access 0x488b6043
+#SYMVER mnt_drop_write 0x19190274
+#SYMVER mnt_drop_write_file 0xad4ffd93
+#SYMVER vfs_create_mount 0xce15974d
+#SYMVER fc_mount 0x640100f7
+#SYMVER vfs_kern_mount 0x50787483
+#SYMVER vfs_submount 0x2093f274
+#SYMVER mntput 0xb3d9e808
+#SYMVER mntget 0x6ae86524
+#SYMVER path_is_mountpoint 0x1100fb18
+#SYMVER may_umount_tree 0x6783f5da
+#SYMVER may_umount 0x65641f8d
+#SYMVER clone_private_mount 0x180d8e23
+#SYMVER mnt_set_expiry 0x1f35f8cc
 #SYMVER mark_mounts_for_expiry 0x064db9a5
-#SYMVER mount_subtree 0xdc8191fc
-#SYMVER path_is_under 0x978d2ba4
-#SYMVER kern_mount 0xfd0297a5
-#SYMVER kern_unmount 0x7e08d229
-#SYMVER kern_unmount_array 0xd555d64e
+#SYMVER mount_subtree 0xb4491062
+#SYMVER path_is_under 0xef2e8a9f
+#SYMVER kern_mount 0x6d0fbbae
+#SYMVER kern_unmount 0x304a90ad
+#SYMVER kern_unmount_array 0x1f375076

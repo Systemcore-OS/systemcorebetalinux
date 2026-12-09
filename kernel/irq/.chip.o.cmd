@@ -1,4 +1,4 @@
-savedcmd_kernel/irq/chip.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/irq/.chip.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"kernel/irq/chip"' -DKBUILD_BASENAME='"chip"' -DKBUILD_MODNAME='"chip"' -D__KBUILD_MODNAME=kmod_chip -c -o kernel/irq/chip.o kernel/irq/chip.c  
+savedcmd_kernel/irq/chip.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/irq/.chip.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"kernel/irq/chip"' -DKBUILD_BASENAME='"chip"' -DKBUILD_MODNAME='"chip"' -D__KBUILD_MODNAME=kmod_chip -c -o kernel/irq/chip.o kernel/irq/chip.c  
 
 source_kernel/irq/chip.o := kernel/irq/chip.c
 
@@ -189,6 +189,7 @@ deps_kernel/irq/chip.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -217,7 +218,6 @@ deps_kernel/irq/chip.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -239,6 +239,7 @@ deps_kernel/irq/chip.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -248,7 +249,6 @@ deps_kernel/irq/chip.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/uapi/linux/param.h \
@@ -601,6 +601,7 @@ deps_kernel/irq/chip.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -760,6 +761,8 @@ deps_kernel/irq/chip.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -942,8 +945,6 @@ deps_kernel/irq/chip.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1001,6 +1002,7 @@ deps_kernel/irq/chip.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1156,35 +1158,35 @@ deps_kernel/irq/chip.o := \
 kernel/irq/chip.o: $(deps_kernel/irq/chip.o)
 
 $(deps_kernel/irq/chip.o):
-#SYMVER irq_set_chip 0x0b929b18
+#SYMVER irq_set_chip 0xe4483528
 #SYMVER irq_set_irq_type 0x0bc477a2
 #SYMVER irq_set_handler_data 0x3dcb88a0
 #SYMVER irq_set_chip_data 0x20a789ac
-#SYMVER irq_get_irq_data 0x42b02f3e
+#SYMVER irq_get_irq_data 0xe0b0f675
 #SYMVER handle_nested_irq 0x549525ef
-#SYMVER handle_simple_irq 0xd4168ff1
-#SYMVER handle_untracked_irq 0x7b65079e
-#SYMVER handle_level_irq 0x78696a67
-#SYMVER handle_fasteoi_irq 0x8eacc397
-#SYMVER handle_fasteoi_nmi 0x18af6dc3
-#SYMVER handle_edge_irq 0x23e46912
-#SYMVER __irq_set_handler 0x55c26ca7
-#SYMVER irq_set_chained_handler_and_data 0xa544b522
-#SYMVER irq_set_chip_and_handler_name 0xc94df006
+#SYMVER handle_simple_irq 0x26ebf5b1
+#SYMVER handle_untracked_irq 0x20d4cf70
+#SYMVER handle_level_irq 0x55f13f8c
+#SYMVER handle_fasteoi_irq 0x8db19ace
+#SYMVER handle_fasteoi_nmi 0xb70cf257
+#SYMVER handle_edge_irq 0x2f3a6bbb
+#SYMVER __irq_set_handler 0xb0fcedbe
+#SYMVER irq_set_chained_handler_and_data 0xbc2350d9
+#SYMVER irq_set_chip_and_handler_name 0xaf3916bf
 #SYMVER irq_modify_status 0x7522f3ba
-#SYMVER irq_chip_set_parent_state 0x12dee16d
-#SYMVER irq_chip_get_parent_state 0x4797b642
-#SYMVER irq_chip_enable_parent 0xb863e84a
-#SYMVER irq_chip_disable_parent 0x6a667d8d
-#SYMVER irq_chip_ack_parent 0x0fc7b08d
-#SYMVER irq_chip_mask_parent 0xb13763e2
-#SYMVER irq_chip_mask_ack_parent 0x7d206357
-#SYMVER irq_chip_unmask_parent 0x2e901980
-#SYMVER irq_chip_eoi_parent 0x3cc40247
-#SYMVER irq_chip_set_affinity_parent 0x3b76b670
-#SYMVER irq_chip_set_type_parent 0x365900a0
-#SYMVER irq_chip_retrigger_hierarchy 0xf3e0b00d
-#SYMVER irq_chip_set_vcpu_affinity_parent 0x2b766d13
-#SYMVER irq_chip_set_wake_parent 0x7a072cf0
-#SYMVER irq_chip_request_resources_parent 0x08b695b0
-#SYMVER irq_chip_release_resources_parent 0x87134c0c
+#SYMVER irq_chip_set_parent_state 0xce6b0040
+#SYMVER irq_chip_get_parent_state 0x89ff2f80
+#SYMVER irq_chip_enable_parent 0xf64dd0ac
+#SYMVER irq_chip_disable_parent 0x3a389ddd
+#SYMVER irq_chip_ack_parent 0x901121e8
+#SYMVER irq_chip_mask_parent 0x206b1a74
+#SYMVER irq_chip_mask_ack_parent 0xf84b0c2c
+#SYMVER irq_chip_unmask_parent 0x424497f3
+#SYMVER irq_chip_eoi_parent 0x4d2bcf71
+#SYMVER irq_chip_set_affinity_parent 0x583345dc
+#SYMVER irq_chip_set_type_parent 0x492bbaab
+#SYMVER irq_chip_retrigger_hierarchy 0x1cadd996
+#SYMVER irq_chip_set_vcpu_affinity_parent 0x80020f12
+#SYMVER irq_chip_set_wake_parent 0xf09e4b2c
+#SYMVER irq_chip_request_resources_parent 0x37d3eda2
+#SYMVER irq_chip_release_resources_parent 0x8605f7ee

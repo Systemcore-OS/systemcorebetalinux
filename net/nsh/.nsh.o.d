@@ -64,10 +64,10 @@ nsh.o: net/nsh/nsh.c include/linux/compiler-version.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h \
  include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
- arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
- arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
- arch/arm64/include/asm/gpr-num.h \
+ include/linux/jump_label.h include/linux/cleanup.h \
+ arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
+ arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
+ include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
  include/linux/math.h arch/arm64/include/generated/asm/div64.h \
@@ -82,8 +82,8 @@ nsh.o: net/nsh/nsh.c include/linux/compiler-version.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/spinlock_types_raw.h \
  arch/arm64/include/asm/spinlock_types.h \
  include/asm-generic/qspinlock_types.h \
@@ -92,8 +92,8 @@ nsh.o: net/nsh/nsh.c include/linux/compiler-version.h \
  include/linux/hex.h include/linux/kstrtox.h include/linux/log2.h \
  include/linux/minmax.h include/linux/sprintf.h \
  include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/errno.h include/uapi/linux/errno.h \
+ include/linux/wordpart.h include/linux/cpumask.h include/linux/bitmap.h \
+ include/linux/errno.h include/uapi/linux/errno.h \
  arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
@@ -200,23 +200,23 @@ nsh.o: net/nsh/nsh.c include/linux/compiler-version.h \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/sysctl.h include/uapi/linux/sysctl.h include/linux/elf.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/sysctl.h \
+ include/uapi/linux/sysctl.h include/linux/elf.h \
  arch/arm64/include/asm/elf.h arch/arm64/include/generated/asm/user.h \
  include/asm-generic/user.h include/uapi/linux/elf.h \
  include/uapi/linux/elf-em.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/xarray.h \
- include/linux/kconfig.h include/linux/sched/mm.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/bit_spinlock.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
+ include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
+ include/linux/xarray.h include/linux/kconfig.h include/linux/sched/mm.h \
  include/linux/sync_core.h include/linux/sched/coredump.h \
  include/linux/radix-tree.h include/linux/pid.h \
  include/linux/capability.h include/uapi/linux/capability.h \
@@ -383,4 +383,39 @@ nsh.o: net/nsh/nsh.c include/linux/compiler-version.h \
  include/linux/if_ether.h include/linux/if_link.h \
  include/uapi/linux/if_link.h include/uapi/linux/if_bonding.h \
  include/uapi/linux/netdev.h include/linux/hashtable.h include/net/gso.h \
- include/net/nsh.h include/net/tun_proto.h
+ include/net/ip_tunnels.h include/linux/if_tunnel.h include/linux/ip.h \
+ include/uapi/linux/ip.h include/uapi/linux/if_tunnel.h \
+ include/net/dsfield.h include/linux/ipv6.h include/uapi/linux/ipv6.h \
+ include/linux/tcp.h include/linux/win_minmax.h include/net/sock.h \
+ include/linux/rculist_nulls.h include/linux/poll.h \
+ include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
+ include/linux/indirect_call_wrapper.h include/net/dst.h \
+ include/linux/rtnetlink.h include/uapi/linux/rtnetlink.h \
+ include/uapi/linux/if_addr.h include/linux/rcuref.h \
+ include/net/neighbour.h include/net/rtnetlink.h include/net/netlink.h \
+ include/net/tcp_states.h include/linux/net_tstamp.h \
+ include/uapi/linux/net_tstamp.h include/net/l3mdev.h \
+ include/net/fib_rules.h include/uapi/linux/fib_rules.h \
+ include/net/fib_notifier.h include/net/inet_connection_sock.h \
+ include/net/inet_sock.h include/linux/jhash.h \
+ include/linux/unaligned/packed_struct.h include/net/request_sock.h \
+ include/net/rstreason.h include/uapi/linux/mptcp.h \
+ include/uapi/linux/mptcp_pm.h include/net/netns/hash.h \
+ include/net/inet_timewait_sock.h include/net/timewait_sock.h \
+ include/uapi/linux/tcp.h include/linux/udp.h include/uapi/linux/udp.h \
+ include/net/gro_cells.h include/net/inet_ecn.h include/linux/if_vlan.h \
+ include/linux/etherdevice.h include/linux/crc32.h include/linux/bitrev.h \
+ arch/arm64/include/asm/bitrev.h include/linux/unaligned.h \
+ include/vdso/unaligned.h include/uapi/linux/if_vlan.h \
+ include/net/netns/generic.h include/net/lwtunnel.h \
+ include/uapi/linux/lwtunnel.h include/net/route.h include/net/inetpeer.h \
+ include/net/ipv6.h include/linux/jump_label_ratelimit.h \
+ include/net/if_inet6.h include/net/inet_dscp.h include/net/ip_fib.h \
+ include/uapi/linux/in_route.h include/net/arp.h include/linux/if_arp.h \
+ include/uapi/linux/if_arp.h include/net/ndisc.h include/net/ipv6_stubs.h \
+ include/linux/icmpv6.h include/uapi/linux/route.h \
+ include/net/dst_cache.h include/net/ip6_fib.h include/linux/ipv6_route.h \
+ include/uapi/linux/ipv6_route.h include/net/ip6_route.h \
+ include/net/addrconf.h include/net/nexthop.h include/net/nsh.h \
+ include/net/tun_proto.h

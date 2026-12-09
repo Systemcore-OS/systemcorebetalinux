@@ -1,4 +1,4 @@
-savedcmd_lib/maple_tree.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.maple_tree.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/maple_tree"' -DKBUILD_BASENAME='"maple_tree"' -DKBUILD_MODNAME='"maple_tree"' -D__KBUILD_MODNAME=kmod_maple_tree -c -o lib/maple_tree.o lib/maple_tree.c  
+savedcmd_lib/maple_tree.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.maple_tree.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/maple_tree"' -DKBUILD_BASENAME='"maple_tree"' -DKBUILD_MODNAME='"maple_tree"' -D__KBUILD_MODNAME=kmod_maple_tree -c -o lib/maple_tree.o lib/maple_tree.c  
 
 source_lib/maple_tree.o := lib/maple_tree.c
 
@@ -532,6 +532,7 @@ deps_lib/maple_tree.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -637,7 +638,6 @@ deps_lib/maple_tree.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -691,6 +691,7 @@ deps_lib/maple_tree.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -743,6 +744,8 @@ deps_lib/maple_tree.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -918,8 +921,6 @@ deps_lib/maple_tree.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -980,6 +981,7 @@ deps_lib/maple_tree.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1107,7 +1109,6 @@ deps_lib/maple_tree.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1269,6 +1270,7 @@ deps_lib/maple_tree.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1396,40 +1398,40 @@ deps_lib/maple_tree.o := \
 lib/maple_tree.o: $(deps_lib/maple_tree.o)
 
 $(deps_lib/maple_tree.o):
-#SYMVER mas_alloc_cyclic 0xbd586cc0
-#SYMVER mas_walk 0xd14c06aa
-#SYMVER mas_empty_area 0xb3806c29
-#SYMVER mas_empty_area_rev 0xedbe1022
-#SYMVER mas_store 0x1cc0fb0f
-#SYMVER mas_store_gfp 0xb9675d84
-#SYMVER mas_store_prealloc 0xe5320a6e
-#SYMVER mas_preallocate 0xb8bafef1
-#SYMVER mas_destroy 0x69116ab1
-#SYMVER mas_expected_entries 0x2916b28e
-#SYMVER mas_next 0x218ac2a3
-#SYMVER mas_next_range 0x942fc6cf
-#SYMVER mt_next 0x52340057
-#SYMVER mas_prev 0x4a7e37db
-#SYMVER mas_prev_range 0xbe0c337f
-#SYMVER mt_prev 0x2ba519ea
-#SYMVER mas_pause 0x8f3a4456
-#SYMVER mas_find 0x69d026c4
-#SYMVER mas_find_range 0x86b3ab8c
-#SYMVER mas_find_rev 0xf832292b
-#SYMVER mas_find_range_rev 0x311a16a7
-#SYMVER mas_erase 0x772e00d1
-#SYMVER mtree_load 0xa6298b16
-#SYMVER mtree_store_range 0x85ddabee
-#SYMVER mtree_store 0x00e1db6c
-#SYMVER mtree_insert_range 0xaec943de
-#SYMVER mtree_insert 0xdd873f0a
-#SYMVER mtree_alloc_range 0xbf8c14cc
-#SYMVER mtree_alloc_cyclic 0xe678b73d
-#SYMVER mtree_alloc_rrange 0x2f95eb91
-#SYMVER mtree_erase 0x1f1e49c6
-#SYMVER __mt_dup 0x378c0491
-#SYMVER mtree_dup 0x929995b7
-#SYMVER __mt_destroy 0xb85459e5
-#SYMVER mtree_destroy 0x58411362
-#SYMVER mt_find 0xaa10f807
-#SYMVER mt_find_after 0xde9d252b
+#SYMVER mas_alloc_cyclic 0xd3a9916e
+#SYMVER mas_walk 0x5b77a0bf
+#SYMVER mas_empty_area 0x9c163eec
+#SYMVER mas_empty_area_rev 0x72027ddd
+#SYMVER mas_store 0xab640c67
+#SYMVER mas_store_gfp 0x7780af2e
+#SYMVER mas_store_prealloc 0x592735de
+#SYMVER mas_preallocate 0x5c93adf2
+#SYMVER mas_destroy 0x94627a66
+#SYMVER mas_expected_entries 0xa8b5cf03
+#SYMVER mas_next 0xf05ec8bf
+#SYMVER mas_next_range 0x78a6a002
+#SYMVER mt_next 0x8a53cee9
+#SYMVER mas_prev 0x2fb24bc0
+#SYMVER mas_prev_range 0x6ee859d9
+#SYMVER mt_prev 0x967b04be
+#SYMVER mas_pause 0x718ba47f
+#SYMVER mas_find 0x35a31117
+#SYMVER mas_find_range 0xea64b478
+#SYMVER mas_find_rev 0x8cea9ddf
+#SYMVER mas_find_range_rev 0xa2cb6bcd
+#SYMVER mas_erase 0x596f36a2
+#SYMVER mtree_load 0xb21873c6
+#SYMVER mtree_store_range 0xfa725e30
+#SYMVER mtree_store 0xee4b93c9
+#SYMVER mtree_insert_range 0x6ea7bee9
+#SYMVER mtree_insert 0x23926ec2
+#SYMVER mtree_alloc_range 0x2d16cdcf
+#SYMVER mtree_alloc_cyclic 0x36ab8610
+#SYMVER mtree_alloc_rrange 0xe395a8c0
+#SYMVER mtree_erase 0x30550f9e
+#SYMVER __mt_dup 0x9af30a29
+#SYMVER mtree_dup 0x30172e68
+#SYMVER __mt_destroy 0xfec854ee
+#SYMVER mtree_destroy 0x8e706dcf
+#SYMVER mt_find 0x137b96c0
+#SYMVER mt_find_after 0x61211da9

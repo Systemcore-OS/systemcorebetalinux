@@ -1,4 +1,4 @@
-savedcmd_sound/soc/codecs/wm_adsp.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/codecs/.wm_adsp.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"wm_adsp"' -DKBUILD_MODNAME='"snd_soc_wm_adsp"' -D__KBUILD_MODNAME=kmod_snd_soc_wm_adsp -c -o sound/soc/codecs/wm_adsp.o sound/soc/codecs/wm_adsp.c  
+savedcmd_sound/soc/codecs/wm_adsp.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/codecs/.wm_adsp.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"wm_adsp"' -DKBUILD_MODNAME='"snd_soc_wm_adsp"' -D__KBUILD_MODNAME=kmod_snd_soc_wm_adsp -c -o sound/soc/codecs/wm_adsp.o sound/soc/codecs/wm_adsp.c  
 
 source_sound/soc/codecs/wm_adsp.o := sound/soc/codecs/wm_adsp.c
 
@@ -212,6 +212,7 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -271,6 +272,7 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -278,7 +280,6 @@ deps_sound/soc/codecs/wm_adsp.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_sound/soc/codecs/wm_adsp.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1172,7 +1174,6 @@ deps_sound/soc/codecs/wm_adsp.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1416,36 +1417,36 @@ deps_sound/soc/codecs/wm_adsp.o := \
 sound/soc/codecs/wm_adsp.o: $(deps_sound/soc/codecs/wm_adsp.o)
 
 $(deps_sound/soc/codecs/wm_adsp.o):
-#SYMVER wm_adsp_fw_get 0xdf2dfb47
-#SYMVER wm_adsp_fw_put 0xecde91aa
+#SYMVER wm_adsp_fw_get 0x7d05d219
+#SYMVER wm_adsp_fw_put 0x8b657e72
 #SYMVER wm_adsp_fw_enum 0x894458f3
-#SYMVER wm_adsp_control_add 0x716e9ea6
-#SYMVER wm_adsp_write_ctl 0xa2bbec02
-#SYMVER wm_adsp_read_ctl 0x801fe91a
-#SYMVER wm_adsp1_init 0x5b9c8bc8
-#SYMVER wm_adsp1_event 0x28512333
-#SYMVER wm_adsp2_set_dspclk 0x3f1ea294
-#SYMVER wm_adsp2_preloader_get 0xf30818a2
-#SYMVER wm_adsp2_preloader_put 0xc0fb724f
-#SYMVER wm_adsp_power_up 0x310e4090
-#SYMVER wm_adsp_power_down 0xe6c94f09
-#SYMVER wm_adsp_early_event 0x0e89195c
-#SYMVER wm_adsp_run 0x84ef185b
-#SYMVER wm_adsp_stop 0x33ae3496
-#SYMVER wm_adsp_event 0x7b832ee0
-#SYMVER wm_adsp2_component_probe 0xac3359e9
-#SYMVER wm_adsp2_component_remove 0xedf24097
-#SYMVER wm_adsp2_init 0xeb0b475e
-#SYMVER wm_halo_init 0x97241ac9
-#SYMVER wm_adsp2_remove 0x4b8e3d67
-#SYMVER wm_adsp_compr_open 0x90fe4db3
-#SYMVER wm_adsp_compr_free 0xe8127abc
-#SYMVER wm_adsp_compr_set_params 0xd5936b9f
-#SYMVER wm_adsp_compr_get_caps 0xb0813b88
-#SYMVER wm_adsp_compr_trigger 0xf65de0fc
-#SYMVER wm_adsp_compr_handle_irq 0x59b7759c
-#SYMVER wm_adsp_compr_pointer 0xe040f1b6
-#SYMVER wm_adsp_compr_copy 0xfc9a676f
+#SYMVER wm_adsp_control_add 0x10b81617
+#SYMVER wm_adsp_write_ctl 0xa1374437
+#SYMVER wm_adsp_read_ctl 0xcb0e527b
+#SYMVER wm_adsp1_init 0x73c02cfb
+#SYMVER wm_adsp1_event 0x29ddaebc
+#SYMVER wm_adsp2_set_dspclk 0x4fa32b67
+#SYMVER wm_adsp2_preloader_get 0xee295c0f
+#SYMVER wm_adsp2_preloader_put 0x1849f064
+#SYMVER wm_adsp_power_up 0x11748c1a
+#SYMVER wm_adsp_power_down 0x3f16d011
+#SYMVER wm_adsp_early_event 0x00cce6a4
+#SYMVER wm_adsp_run 0xa3844057
+#SYMVER wm_adsp_stop 0xfd3b7ce7
+#SYMVER wm_adsp_event 0x5684bf32
+#SYMVER wm_adsp2_component_probe 0xf9e4252d
+#SYMVER wm_adsp2_component_remove 0x6d83323c
+#SYMVER wm_adsp2_init 0x71ace984
+#SYMVER wm_halo_init 0x977e937c
+#SYMVER wm_adsp2_remove 0x8f782083
+#SYMVER wm_adsp_compr_open 0x9f24288d
+#SYMVER wm_adsp_compr_free 0x9ab0051a
+#SYMVER wm_adsp_compr_set_params 0xff2c6331
+#SYMVER wm_adsp_compr_get_caps 0x16b66615
+#SYMVER wm_adsp_compr_trigger 0x15df0c68
+#SYMVER wm_adsp_compr_handle_irq 0x7817cdcb
+#SYMVER wm_adsp_compr_pointer 0x87102dc5
+#SYMVER wm_adsp_compr_copy 0x73e25f5b
 #SYMVER wm_adsp2_bus_error 0xdd3c79ef
 #SYMVER wm_halo_bus_error 0xea38ee07
 #SYMVER wm_halo_wdt_expire 0x52c16479

@@ -1,4 +1,4 @@
-savedcmd_net/core/net-traces.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.net-traces.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/net-traces"' -DKBUILD_BASENAME='"net_traces"' -DKBUILD_MODNAME='"net_traces"' -D__KBUILD_MODNAME=kmod_net_traces -c -o net/core/net-traces.o net/core/net-traces.c  
+savedcmd_net/core/net-traces.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.net-traces.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/net-traces"' -DKBUILD_BASENAME='"net_traces"' -DKBUILD_MODNAME='"net_traces"' -D__KBUILD_MODNAME=kmod_net_traces -c -o net/core/net-traces.o net/core/net-traces.c  
 
 source_net/core/net-traces.o := net/core/net-traces.c
 
@@ -177,6 +177,7 @@ deps_net/core/net-traces.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -186,7 +187,6 @@ deps_net/core/net-traces.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -278,6 +278,7 @@ deps_net/core/net-traces.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -353,7 +354,6 @@ deps_net/core/net-traces.o := \
     $(wildcard include/config/FORCE_NR_CPUS) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -622,6 +622,7 @@ deps_net/core/net-traces.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -714,7 +715,6 @@ deps_net/core/net-traces.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -955,7 +955,6 @@ deps_net/core/net-traces.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1059,6 +1058,7 @@ deps_net/core/net-traces.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1277,7 +1277,6 @@ deps_net/core/net-traces.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1595,6 +1594,7 @@ deps_net/core/net-traces.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1763,53 +1763,53 @@ net/core/net-traces.o: $(deps_net/core/net-traces.o)
 
 $(deps_net/core/net-traces.o):
 #SYMVER __tracepoint_br_fdb_add 0x77ff80d3
-#SYMVER __traceiter_br_fdb_add 0x2e55493e
+#SYMVER __traceiter_br_fdb_add 0xfad41a40
 #SYMVER __SCK__tp_func_br_fdb_add 0x2ce61f33
 #SYMVER __tracepoint_br_fdb_external_learn_add 0x48c35c9e
-#SYMVER __traceiter_br_fdb_external_learn_add 0xab67f69b
+#SYMVER __traceiter_br_fdb_external_learn_add 0xa543836b
 #SYMVER __SCK__tp_func_br_fdb_external_learn_add 0x8954dc8e
 #SYMVER __tracepoint_fdb_delete 0xd9b19aa5
-#SYMVER __traceiter_fdb_delete 0x31ec2f0f
+#SYMVER __traceiter_fdb_delete 0x1c7177a7
 #SYMVER __SCK__tp_func_fdb_delete 0x82a80545
 #SYMVER __tracepoint_br_fdb_update 0x3e6d9d64
-#SYMVER __traceiter_br_fdb_update 0x6c242ebc
+#SYMVER __traceiter_br_fdb_update 0xe6ee096e
 #SYMVER __SCK__tp_func_br_fdb_update 0x053d738a
 #SYMVER __tracepoint_br_mdb_full 0x7cce902d
-#SYMVER __traceiter_br_mdb_full 0xfe27d7dc
+#SYMVER __traceiter_br_mdb_full 0xb1833183
 #SYMVER __SCK__tp_func_br_mdb_full 0xdc9f6bca
 #SYMVER __tracepoint_neigh_update 0xef67ec35
-#SYMVER __traceiter_neigh_update 0x1bf07507
+#SYMVER __traceiter_neigh_update 0x42f52efd
 #SYMVER __SCK__tp_func_neigh_update 0xd1a9ca15
 #SYMVER __tracepoint_neigh_update_done 0x331adc21
-#SYMVER __traceiter_neigh_update_done 0x22588c49
+#SYMVER __traceiter_neigh_update_done 0x683df56a
 #SYMVER __SCK__tp_func_neigh_update_done 0xad76a3f0
 #SYMVER __tracepoint_neigh_timer_handler 0x062d117f
-#SYMVER __traceiter_neigh_timer_handler 0xfe4d1625
+#SYMVER __traceiter_neigh_timer_handler 0xe6fbc45a
 #SYMVER __SCK__tp_func_neigh_timer_handler 0x5eb417e0
 #SYMVER __tracepoint_neigh_event_send_done 0x267941b3
-#SYMVER __traceiter_neigh_event_send_done 0xa5c9437e
+#SYMVER __traceiter_neigh_event_send_done 0xe8b0212b
 #SYMVER __SCK__tp_func_neigh_event_send_done 0x39c32aca
 #SYMVER __tracepoint_neigh_event_send_dead 0x5b83d7ab
-#SYMVER __traceiter_neigh_event_send_dead 0xba00bb1c
+#SYMVER __traceiter_neigh_event_send_dead 0xa3d61e3b
 #SYMVER __SCK__tp_func_neigh_event_send_dead 0x4439bcd2
 #SYMVER __tracepoint_neigh_cleanup_and_release 0xebe496ca
-#SYMVER __traceiter_neigh_cleanup_and_release 0xba55687a
+#SYMVER __traceiter_neigh_cleanup_and_release 0x16f36455
 #SYMVER __SCK__tp_func_neigh_cleanup_and_release 0x2a7316da
 #SYMVER __tracepoint_kfree_skb 0xfb0d7867
-#SYMVER __traceiter_kfree_skb 0x6bc46500
+#SYMVER __traceiter_kfree_skb 0xab68e30b
 #SYMVER __SCK__tp_func_kfree_skb 0x3c3c85d8
 #SYMVER __tracepoint_napi_poll 0x9bb3fcd1
-#SYMVER __traceiter_napi_poll 0x30f1c51e
+#SYMVER __traceiter_napi_poll 0x69e23afd
 #SYMVER __SCK__tp_func_napi_poll 0x5c82016e
 #SYMVER __tracepoint_tcp_send_reset 0x959682a4
-#SYMVER __traceiter_tcp_send_reset 0x034282b6
+#SYMVER __traceiter_tcp_send_reset 0x45c41b4c
 #SYMVER __SCK__tp_func_tcp_send_reset 0xd21f1d35
 #SYMVER __tracepoint_tcp_bad_csum 0x938cf9d8
-#SYMVER __traceiter_tcp_bad_csum 0xb28c4248
+#SYMVER __traceiter_tcp_bad_csum 0x690a133f
 #SYMVER __SCK__tp_func_tcp_bad_csum 0xad42dff8
 #SYMVER __tracepoint_udp_fail_queue_rcv_skb 0x0d435bd5
-#SYMVER __traceiter_udp_fail_queue_rcv_skb 0x1f1db565
+#SYMVER __traceiter_udp_fail_queue_rcv_skb 0x8972fc57
 #SYMVER __SCK__tp_func_udp_fail_queue_rcv_skb 0x24852826
 #SYMVER __tracepoint_sk_data_ready 0xe6aef439
-#SYMVER __traceiter_sk_data_ready 0xe948712f
+#SYMVER __traceiter_sk_data_ready 0x530c96a6
 #SYMVER __SCK__tp_func_sk_data_ready 0xddfe1ad7

@@ -1,4 +1,4 @@
-savedcmd_drivers/hid/hid-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/hid/.hid-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/hid/hid"' -DKBUILD_BASENAME='"hid_core"' -DKBUILD_MODNAME='"hid"' -D__KBUILD_MODNAME=kmod_hid -c -o drivers/hid/hid-core.o drivers/hid/hid-core.c  
+savedcmd_drivers/hid/hid-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/hid/.hid-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/hid/hid"' -DKBUILD_BASENAME='"hid_core"' -DKBUILD_MODNAME='"hid"' -D__KBUILD_MODNAME=kmod_hid -c -o drivers/hid/hid-core.o drivers/hid/hid-core.c  
 
 source_drivers/hid/hid-core.o := drivers/hid/hid-core.c
 
@@ -212,6 +212,7 @@ deps_drivers/hid/hid-core.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -271,6 +272,7 @@ deps_drivers/hid/hid-core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -278,7 +280,6 @@ deps_drivers/hid/hid-core.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -319,7 +320,6 @@ deps_drivers/hid/hid-core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -588,6 +588,7 @@ deps_drivers/hid/hid-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_drivers/hid/hid-core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_drivers/hid/hid-core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_drivers/hid/hid-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1037,7 +1039,6 @@ deps_drivers/hid/hid-core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1383,39 +1384,39 @@ deps_drivers/hid/hid-core.o := \
 drivers/hid/hid-core.o: $(deps_drivers/hid/hid-core.o)
 
 $(deps_drivers/hid/hid-core.o):
-#SYMVER hid_register_report 0x1f10e638
-#SYMVER hid_parse_report 0xe270a34d
-#SYMVER hid_validate_values 0x0ebc97d7
-#SYMVER hid_setup_resolution_multiplier 0x86b4badf
-#SYMVER hid_open_report 0xefe3b2c3
-#SYMVER hid_field_extract 0xbae21d80
-#SYMVER hid_output_report 0x3df109cb
-#SYMVER hid_alloc_report_buf 0x7014c695
-#SYMVER hid_set_field 0xdc3329a5
-#SYMVER hid_find_field 0x581e121b
-#SYMVER __hid_request 0x9c72a50f
-#SYMVER hid_report_raw_event 0x023d92f8
-#SYMVER hid_input_report 0xe07c41ac
-#SYMVER hid_safe_input_report 0xece5801d
-#SYMVER hid_match_id 0x4fe8652a
-#SYMVER hid_connect 0x1b0a3e41
-#SYMVER hid_disconnect 0x7a1b2034
-#SYMVER hid_hw_start 0x0dbf9494
-#SYMVER hid_hw_stop 0x51332834
-#SYMVER hid_hw_open 0x435b4f3e
-#SYMVER hid_hw_close 0x84163091
-#SYMVER hid_hw_request 0x890d4189
-#SYMVER hid_hw_raw_request 0x7581c32e
-#SYMVER hid_hw_output_report 0xfa9d532d
-#SYMVER hid_driver_suspend 0x4d9fec66
-#SYMVER hid_driver_reset_resume 0x4c775913
-#SYMVER hid_driver_resume 0x0ffc41ca
-#SYMVER hid_match_device 0x9a5a543a
-#SYMVER hid_compare_device_paths 0xbd885a4d
-#SYMVER hid_bus_type 0xe5739302
-#SYMVER hid_add_device 0x0eca8839
-#SYMVER hid_allocate_device 0x7126b410
-#SYMVER hid_destroy_device 0x0d603362
-#SYMVER __hid_register_driver 0x3791b9d3
-#SYMVER hid_unregister_driver 0x43ba8876
-#SYMVER hid_check_keys_pressed 0x84a02a4a
+#SYMVER hid_register_report 0xdb4ce3d6
+#SYMVER hid_parse_report 0x6bfe3fef
+#SYMVER hid_validate_values 0xab473972
+#SYMVER hid_setup_resolution_multiplier 0xd0bfdd3e
+#SYMVER hid_open_report 0x9b41283a
+#SYMVER hid_field_extract 0x1c92c4ee
+#SYMVER hid_output_report 0xcbe1b9be
+#SYMVER hid_alloc_report_buf 0x232579e2
+#SYMVER hid_set_field 0xb23bafea
+#SYMVER hid_find_field 0x8fcab867
+#SYMVER __hid_request 0x695cafa3
+#SYMVER hid_report_raw_event 0x3e024b2a
+#SYMVER hid_input_report 0x9d41541f
+#SYMVER hid_safe_input_report 0xbec418ec
+#SYMVER hid_match_id 0xc0c61dc2
+#SYMVER hid_connect 0xf11406d8
+#SYMVER hid_disconnect 0x34e81fdc
+#SYMVER hid_hw_start 0x301cf6ba
+#SYMVER hid_hw_stop 0xea9e5f08
+#SYMVER hid_hw_open 0xdee98fb0
+#SYMVER hid_hw_close 0x84fcfdde
+#SYMVER hid_hw_request 0x49dad610
+#SYMVER hid_hw_raw_request 0x059f0f90
+#SYMVER hid_hw_output_report 0xce2a24f7
+#SYMVER hid_driver_suspend 0xeddaa3a7
+#SYMVER hid_driver_reset_resume 0xf4d84e65
+#SYMVER hid_driver_resume 0x490818d1
+#SYMVER hid_match_device 0xf5a0230a
+#SYMVER hid_compare_device_paths 0x036cb0b1
+#SYMVER hid_bus_type 0x4f4cce66
+#SYMVER hid_add_device 0xcf2e510e
+#SYMVER hid_allocate_device 0xa1a56ffb
+#SYMVER hid_destroy_device 0x47e48469
+#SYMVER __hid_register_driver 0xcaee80f3
+#SYMVER hid_unregister_driver 0xee0d6ee6
+#SYMVER hid_check_keys_pressed 0x0c08d148

@@ -3,12 +3,11 @@ sysrq.o: drivers/tty/sysrq.c include/linux/compiler-version.h \
  include/linux/compiler_types.h include/linux/compiler-context-analysis.h \
  include/linux/compiler_attributes.h include/linux/compiler-gcc.h \
  arch/arm64/include/asm/compiler.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/list.h \
- include/linux/container_of.h include/linux/build_bug.h \
- include/linux/compiler.h include/linux/compiler_types.h \
- arch/arm64/include/asm/rwonce.h include/asm-generic/rwonce.h \
- include/linux/kasan-checks.h include/linux/types.h \
- include/uapi/linux/types.h arch/arm64/include/generated/uapi/asm/types.h \
+ include/linux/cleanup.h include/linux/compiler.h \
+ include/linux/compiler_types.h arch/arm64/include/asm/rwonce.h \
+ include/asm-generic/rwonce.h include/linux/kasan-checks.h \
+ include/linux/types.h include/uapi/linux/types.h \
+ arch/arm64/include/generated/uapi/asm/types.h \
  include/uapi/asm-generic/types.h include/asm-generic/int-ll64.h \
  include/uapi/asm-generic/int-ll64.h \
  arch/arm64/include/uapi/asm/bitsperlong.h \
@@ -16,6 +15,8 @@ sysrq.o: drivers/tty/sysrq.c include/linux/compiler-version.h \
  include/uapi/linux/posix_types.h include/linux/stddef.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
+ include/linux/rculist.h include/linux/list.h \
+ include/linux/container_of.h include/linux/build_bug.h \
  include/linux/poison.h include/linux/const.h include/vdso/const.h \
  include/uapi/linux/const.h arch/arm64/include/asm/barrier.h \
  arch/arm64/include/asm/alternative-macros.h include/vdso/bits.h \
@@ -34,10 +35,10 @@ sysrq.o: drivers/tty/sysrq.c include/linux/compiler-version.h \
  include/linux/atomic/atomic-instrumented.h include/linux/instrumented.h \
  include/linux/kmsan-checks.h include/linux/irqflags.h \
  include/linux/irqflags_types.h include/linux/typecheck.h \
- include/linux/cleanup.h arch/arm64/include/asm/irqflags.h \
- arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/sysreg.h \
- include/linux/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
+ arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
+ arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/sysreg.h include/linux/bits.h \
+ include/uapi/linux/bits.h include/linux/overflow.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
  include/linux/kasan-tags.h arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
@@ -69,8 +70,8 @@ sysrq.o: drivers/tty/sysrq.c include/linux/compiler-version.h \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \
@@ -335,20 +336,20 @@ sysrq.o: drivers/tty/sysrq.c include/linux/compiler-version.h \
  arch/arm64/include/asm/syscall_wrapper.h include/linux/cpu.h \
  include/linux/node.h include/linux/cpuhotplug.h \
  include/linux/cpuhplock.h include/linux/cpu_smt.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
- include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
- include/linux/kthread.h include/linux/cgroup_subsys.h \
- include/linux/cgroup_refcnt.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/file.h \
- include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
- include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
- include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
- include/linux/btf_ids.h include/uapi/linux/btf.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
+ include/linux/psi_types.h include/linux/kthread.h \
+ include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/file.h include/linux/sockptr.h include/linux/bpf.h \
+ include/uapi/linux/bpf.h include/uapi/linux/bpf_common.h \
+ include/uapi/linux/filter.h include/linux/bpfptr.h include/linux/btf.h \
+ include/linux/bsearch.h include/linux/btf_ids.h include/uapi/linux/btf.h \
  include/linux/rcupdate_trace.h include/linux/static_call.h \
  include/linux/memcontrol.h include/linux/page_counter.h \
  include/linux/vmpressure.h include/linux/eventfd.h \

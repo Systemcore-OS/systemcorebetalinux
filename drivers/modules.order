@@ -133,7 +133,7 @@ drivers/spi/spi-dw-mmio.o
 drivers/spi/spi-gpio.o
 drivers/spi/spi-rp2040-gpio-bridge.o
 drivers/net/phy/ax88796b.o
-drivers/net/phy/realtek.o
+drivers/net/phy/realtek/realtek.o
 drivers/net/mdio/mdio-bitbang.o
 drivers/net/can/usb/usb_8dev.o
 drivers/net/can/usb/ems_usb.o

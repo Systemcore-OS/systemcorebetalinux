@@ -19,7 +19,7 @@ memweight.o: lib/memweight.c include/linux/compiler-version.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  arch/arm64/include/asm/brk-imm.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/ratelimit_types.h \
  include/linux/bits.h include/linux/const.h include/vdso/const.h \

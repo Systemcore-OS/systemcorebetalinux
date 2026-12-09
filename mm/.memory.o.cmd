@@ -1,4 +1,4 @@
-savedcmd_mm/memory.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.memory.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"mm/memory"' -DKBUILD_BASENAME='"memory"' -DKBUILD_MODNAME='"memory"' -D__KBUILD_MODNAME=kmod_memory -c -o mm/memory.o mm/memory.c  
+savedcmd_mm/memory.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.memory.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"mm/memory"' -DKBUILD_BASENAME='"memory"' -DKBUILD_MODNAME='"memory"' -D__KBUILD_MODNAME=kmod_memory -c -o mm/memory.o mm/memory.c  
 
 source_mm/memory.o := mm/memory.c
 
@@ -566,6 +566,7 @@ deps_mm/memory.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -787,6 +788,8 @@ deps_mm/memory.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -975,8 +978,6 @@ deps_mm/memory.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -1033,6 +1034,7 @@ deps_mm/memory.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1061,7 +1063,6 @@ deps_mm/memory.o := \
   include/linux/projid.h \
   include/uapi/linux/quota.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1402,6 +1403,7 @@ deps_mm/memory.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1457,22 +1459,22 @@ mm/memory.o: $(deps_mm/memory.o)
 $(deps_mm/memory.o):
 #SYMVER high_memory 0x8a7d1c31
 #SYMVER zero_pfn 0x85efc7e0
-#SYMVER zap_vma_ptes 0xfb576482
-#SYMVER vm_insert_pages 0x184ab9cf
-#SYMVER vm_insert_page 0xf3f554fd
-#SYMVER vm_map_pages 0xcb933c73
-#SYMVER vm_map_pages_zero 0xdaf72882
-#SYMVER vmf_insert_pfn_prot 0x152612a1
-#SYMVER vmf_insert_pfn 0x4acb8328
-#SYMVER vmf_insert_mixed 0x157a815a
-#SYMVER remap_pfn_range 0x47fa3bc2
-#SYMVER vm_iomap_memory 0x873dd7f0
-#SYMVER apply_to_page_range 0x703bc9a8
-#SYMVER apply_to_existing_page_range 0x800d18e0
-#SYMVER unmap_mapping_pages 0x49a1c54b
-#SYMVER unmap_mapping_range 0x9e09a39c
-#SYMVER handle_mm_fault 0x14d55ccc
-#SYMVER follow_pfnmap_start 0x0f49c62d
-#SYMVER follow_pfnmap_end 0x4012a2db
-#SYMVER generic_access_phys 0x34f42e97
-#SYMVER access_process_vm 0x92b7c658
+#SYMVER zap_vma_ptes 0xba7fb571
+#SYMVER vm_insert_pages 0x9b2ac85e
+#SYMVER vm_insert_page 0xa3d45db8
+#SYMVER vm_map_pages 0x3758be3b
+#SYMVER vm_map_pages_zero 0x4826dce9
+#SYMVER vmf_insert_pfn_prot 0xd22c1f35
+#SYMVER vmf_insert_pfn 0xee242795
+#SYMVER vmf_insert_mixed 0x62762200
+#SYMVER remap_pfn_range 0xf4012fe0
+#SYMVER vm_iomap_memory 0xad510e22
+#SYMVER apply_to_page_range 0x5f4ecbc9
+#SYMVER apply_to_existing_page_range 0xf7347bd9
+#SYMVER unmap_mapping_pages 0x694503d1
+#SYMVER unmap_mapping_range 0xf9568c21
+#SYMVER handle_mm_fault 0xa5cb3bce
+#SYMVER follow_pfnmap_start 0x65a81541
+#SYMVER follow_pfnmap_end 0xcc4a4e1a
+#SYMVER generic_access_phys 0xcdc584da
+#SYMVER access_process_vm 0x91f9309b

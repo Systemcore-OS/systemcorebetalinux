@@ -1,4 +1,4 @@
-savedcmd_lib/sbitmap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.sbitmap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/sbitmap"' -DKBUILD_BASENAME='"sbitmap"' -DKBUILD_MODNAME='"sbitmap"' -D__KBUILD_MODNAME=kmod_sbitmap -c -o lib/sbitmap.o lib/sbitmap.c  
+savedcmd_lib/sbitmap.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.sbitmap.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/sbitmap"' -DKBUILD_BASENAME='"sbitmap"' -DKBUILD_MODNAME='"sbitmap"' -D__KBUILD_MODNAME=kmod_sbitmap -c -o lib/sbitmap.o lib/sbitmap.c  
 
 source_lib/sbitmap.o := lib/sbitmap.c
 
@@ -269,6 +269,7 @@ deps_lib/sbitmap.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -408,7 +409,6 @@ deps_lib/sbitmap.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -538,6 +538,7 @@ deps_lib/sbitmap.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -748,6 +749,8 @@ deps_lib/sbitmap.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -795,8 +798,6 @@ deps_lib/sbitmap.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -886,6 +887,7 @@ deps_lib/sbitmap.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -929,19 +931,19 @@ $(deps_lib/sbitmap.o):
 #SYMVER sbitmap_get_shallow 0xe7a1faf1
 #SYMVER sbitmap_any_bit_set 0x3be2f105
 #SYMVER sbitmap_weight 0x233622c7
-#SYMVER sbitmap_show 0x572518d7
-#SYMVER sbitmap_bitmap_show 0x3019f0de
-#SYMVER sbitmap_queue_init_node 0x2076fea9
-#SYMVER sbitmap_queue_recalculate_wake_batch 0x1a49969a
-#SYMVER sbitmap_queue_resize 0x06399c77
-#SYMVER __sbitmap_queue_get 0x53dd348b
-#SYMVER sbitmap_queue_get_shallow 0x3c4f87c8
-#SYMVER sbitmap_queue_min_shallow_depth 0x43e81167
-#SYMVER sbitmap_queue_wake_up 0x64a128de
-#SYMVER sbitmap_queue_clear 0x3745a9e0
-#SYMVER sbitmap_queue_wake_all 0xa96b5487
-#SYMVER sbitmap_queue_show 0x3296925f
-#SYMVER sbitmap_add_wait_queue 0x7636966b
-#SYMVER sbitmap_del_wait_queue 0xadddf91b
-#SYMVER sbitmap_prepare_to_wait 0xfca0bf79
-#SYMVER sbitmap_finish_wait 0x106f57de
+#SYMVER sbitmap_show 0x3b39cde2
+#SYMVER sbitmap_bitmap_show 0xd897daa2
+#SYMVER sbitmap_queue_init_node 0xd2654046
+#SYMVER sbitmap_queue_recalculate_wake_batch 0xd5568b0b
+#SYMVER sbitmap_queue_resize 0xf5dd0118
+#SYMVER __sbitmap_queue_get 0xfd201696
+#SYMVER sbitmap_queue_get_shallow 0x3a76eaf1
+#SYMVER sbitmap_queue_min_shallow_depth 0xfc98cae5
+#SYMVER sbitmap_queue_wake_up 0x5a3e691f
+#SYMVER sbitmap_queue_clear 0xd49f8c30
+#SYMVER sbitmap_queue_wake_all 0xb1e1a5da
+#SYMVER sbitmap_queue_show 0x03f3dab9
+#SYMVER sbitmap_add_wait_queue 0xd546b5e6
+#SYMVER sbitmap_del_wait_queue 0x4d41a284
+#SYMVER sbitmap_prepare_to_wait 0xf989114a
+#SYMVER sbitmap_finish_wait 0x420cf493

@@ -198,16 +198,16 @@ vc_sm.o: drivers/staging/vc04_services/vc-sm-cma/vc_sm.c \
  include/linux/page-flags.h include/linux/local_lock.h \
  include/linux/local_lock_internal.h include/linux/zswap.h \
  include/linux/memory_hotplug.h include/linux/notifier.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- arch/arm64/include/generated/asm/mmzone.h include/asm-generic/mmzone.h \
- include/linux/topology.h include/linux/arch_topology.h \
- arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
- include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/kconfig.h include/linux/sched/mm.h \
- include/linux/sync_core.h include/linux/sched/coredump.h \
- include/linux/uidgid.h include/linux/highuid.h \
- include/linux/kobject_ns.h include/linux/stat.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
+ include/asm-generic/mmzone.h include/linux/topology.h \
+ include/linux/arch_topology.h arch/arm64/include/asm/topology.h \
+ arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
+ include/asm-generic/topology.h include/linux/kconfig.h \
+ include/linux/sched/mm.h include/linux/sync_core.h \
+ include/linux/sched/coredump.h include/linux/uidgid.h \
+ include/linux/highuid.h include/linux/kobject_ns.h include/linux/stat.h \
  arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
@@ -228,7 +228,7 @@ vc_sm.o: drivers/staging/vc04_services/vc-sm-cma/vc_sm.c \
  include/linux/elf.h arch/arm64/include/asm/elf.h \
  arch/arm64/include/generated/asm/user.h include/asm-generic/user.h \
  include/uapi/linux/elf.h include/uapi/linux/elf-em.h include/linux/fs.h \
- include/linux/wait_bit.h include/linux/dcache.h include/linux/rculist.h \
+ include/linux/wait_bit.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \
  include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
@@ -336,17 +336,17 @@ vc_sm.o: drivers/staging/vc04_services/vc-sm-cma/vc_sm.c \
  include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
  include/uapi/linux/if.h include/uapi/linux/libc-compat.h \
  include/uapi/linux/hdlc/ioctl.h arch/arm64/include/asm/syscall_wrapper.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
- include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
- include/linux/kthread.h include/linux/cgroup_subsys.h \
- include/linux/cgroup_refcnt.h include/linux/security.h \
- include/linux/kernel_read_file.h include/linux/sockptr.h \
- include/linux/bpf.h include/uapi/linux/bpf.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h include/linux/bpf-cgroup-defs.h \
+ include/linux/psi_types.h include/linux/kthread.h \
+ include/linux/cgroup_subsys.h include/linux/cgroup_refcnt.h \
+ include/linux/security.h include/linux/kernel_read_file.h \
+ include/linux/sockptr.h include/linux/bpf.h include/uapi/linux/bpf.h \
  include/uapi/linux/bpf_common.h include/uapi/linux/filter.h \
  include/linux/bpfptr.h include/linux/btf.h include/linux/bsearch.h \
  include/linux/btf_ids.h include/uapi/linux/btf.h \

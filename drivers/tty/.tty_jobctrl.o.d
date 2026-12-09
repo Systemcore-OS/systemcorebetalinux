@@ -20,8 +20,8 @@ tty_jobctrl.o: drivers/tty/tty_jobctrl.c include/linux/compiler-version.h \
  include/linux/compiler.h arch/arm64/include/asm/rwonce.h \
  include/asm-generic/rwonce.h include/linux/kasan-checks.h \
  include/linux/kcsan-checks.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/build_bug.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
@@ -90,9 +90,9 @@ tty_jobctrl.o: drivers/tty/tty_jobctrl.c include/linux/compiler-version.h \
  arch/arm64/include/generated/uapi/asm/siginfo.h include/linux/string.h \
  include/linux/args.h include/linux/array_size.h include/linux/err.h \
  include/uapi/linux/string.h arch/arm64/include/asm/string.h \
- include/linux/sched/signal.h include/linux/rculist.h \
- include/linux/rcupdate.h include/linux/irqflags.h \
- include/linux/irqflags_types.h include/linux/cleanup.h \
+ include/linux/sched/signal.h include/linux/cleanup.h \
+ include/linux/rculist.h include/linux/rcupdate.h \
+ include/linux/irqflags.h include/linux/irqflags_types.h \
  arch/arm64/include/asm/irqflags.h arch/arm64/include/asm/ptrace.h \
  arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/cputype.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \

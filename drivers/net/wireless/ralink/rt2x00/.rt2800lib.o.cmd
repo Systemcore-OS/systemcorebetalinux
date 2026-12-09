@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ralink/rt2x00/.rt2800lib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"rt2800lib"' -DKBUILD_MODNAME='"rt2800lib"' -D__KBUILD_MODNAME=kmod_rt2800lib -c -o drivers/net/wireless/ralink/rt2x00/rt2800lib.o drivers/net/wireless/ralink/rt2x00/rt2800lib.c  
+savedcmd_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ralink/rt2x00/.rt2800lib.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"rt2800lib"' -DKBUILD_MODNAME='"rt2800lib"' -D__KBUILD_MODNAME=kmod_rt2800lib -c -o drivers/net/wireless/ralink/rt2x00/rt2800lib.o drivers/net/wireless/ralink/rt2x00/rt2800lib.c  
 
 source_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := drivers/net/wireless/ralink/rt2x00/rt2800lib.c
 
@@ -272,6 +272,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -325,7 +326,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -594,6 +594,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -784,6 +785,8 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -833,8 +836,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -908,6 +909,7 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1079,7 +1081,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1170,7 +1171,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1379,7 +1379,6 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1622,47 +1621,47 @@ deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o := \
 drivers/net/wireless/ralink/rt2x00/rt2800lib.o: $(deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o)
 
 $(deps_drivers/net/wireless/ralink/rt2x00/rt2800lib.o):
-#SYMVER rt2800_mcu_request 0x135dce3c
-#SYMVER rt2800_wait_csr_ready 0x1fd302cd
-#SYMVER rt2800_wait_wpdma_ready 0x8648f7f8
-#SYMVER rt2800_disable_wpdma 0xccd527f4
-#SYMVER rt2800_get_txwi_rxwi_size 0x642f539f
-#SYMVER rt2800_check_firmware 0x66d0d04d
-#SYMVER rt2800_load_firmware 0x7a27e7f6
-#SYMVER rt2800_write_tx_data 0xf6001a67
-#SYMVER rt2800_process_rxwi 0x89e642b9
-#SYMVER rt2800_txdone_entry 0x9bef7572
-#SYMVER rt2800_txdone 0x352fd34b
-#SYMVER rt2800_txstatus_timeout 0xf1378cb0
-#SYMVER rt2800_txstatus_pending 0xd6b13a5f
-#SYMVER rt2800_txdone_nostatus 0x5369ccf2
-#SYMVER rt2800_watchdog 0x7849e517
-#SYMVER rt2800_write_beacon 0x3e40c3ef
-#SYMVER rt2800_clear_beacon 0x5f5a1f7e
-#SYMVER rt2800_rfkill_poll 0x33a3f8c7
-#SYMVER rt2800_config_shared_key 0x8fb68cd9
-#SYMVER rt2800_config_pairwise_key 0x7da7cef4
-#SYMVER rt2800_sta_add 0xc1cf2b88
-#SYMVER rt2800_sta_remove 0x00bde5eb
-#SYMVER rt2800_pre_reset_hw 0x82b02269
-#SYMVER rt2800_config_filter 0xb9a3f694
-#SYMVER rt2800_config_intf 0x7fe1dec2
-#SYMVER rt2800_config_erp 0xa3c862b7
-#SYMVER rt2800_config_ant 0x5ad725b3
-#SYMVER rt2800_gain_calibration 0x22365eed
-#SYMVER rt2800_vco_calibration 0x29bc018e
-#SYMVER rt2800_config 0xe9ef5858
-#SYMVER rt2800_link_stats 0x1c8606a1
-#SYMVER rt2800_reset_tuner 0x6b67213a
-#SYMVER rt2800_link_tuner 0xc8e7c3ab
-#SYMVER rt2800_enable_radio 0x474a82ce
-#SYMVER rt2800_disable_radio 0x2e2c2a3b
-#SYMVER rt2800_efuse_detect 0x6a07ae00
-#SYMVER rt2800_read_eeprom_efuse 0xd5eb5fdc
-#SYMVER rt2800_probe_hw 0x9e36d744
-#SYMVER rt2800_get_key_seq 0x2de5a65c
-#SYMVER rt2800_set_rts_threshold 0x832db731
-#SYMVER rt2800_conf_tx 0xc56b7fc3
-#SYMVER rt2800_get_tsf 0x50c1916a
-#SYMVER rt2800_ampdu_action 0x87d620a9
-#SYMVER rt2800_get_survey 0x893881fe
+#SYMVER rt2800_mcu_request 0xfe811753
+#SYMVER rt2800_wait_csr_ready 0x900f01e6
+#SYMVER rt2800_wait_wpdma_ready 0x3a60551e
+#SYMVER rt2800_disable_wpdma 0x481542ed
+#SYMVER rt2800_get_txwi_rxwi_size 0x1e3c2489
+#SYMVER rt2800_check_firmware 0xa37020a6
+#SYMVER rt2800_load_firmware 0x736f98ee
+#SYMVER rt2800_write_tx_data 0x022a9e86
+#SYMVER rt2800_process_rxwi 0x69599bf6
+#SYMVER rt2800_txdone_entry 0xd21461e3
+#SYMVER rt2800_txdone 0xb7a7770f
+#SYMVER rt2800_txstatus_timeout 0xc225e15c
+#SYMVER rt2800_txstatus_pending 0x5cdbe76f
+#SYMVER rt2800_txdone_nostatus 0x7f889eab
+#SYMVER rt2800_watchdog 0x5242b344
+#SYMVER rt2800_write_beacon 0xc28a43aa
+#SYMVER rt2800_clear_beacon 0xeebc7f3f
+#SYMVER rt2800_rfkill_poll 0x17de051b
+#SYMVER rt2800_config_shared_key 0x28b5be9c
+#SYMVER rt2800_config_pairwise_key 0xd1a45d6b
+#SYMVER rt2800_sta_add 0xed5640dc
+#SYMVER rt2800_sta_remove 0x065da4a2
+#SYMVER rt2800_pre_reset_hw 0x1c058bd2
+#SYMVER rt2800_config_filter 0x196f6977
+#SYMVER rt2800_config_intf 0x90025cb2
+#SYMVER rt2800_config_erp 0x1b97d333
+#SYMVER rt2800_config_ant 0x623591ed
+#SYMVER rt2800_gain_calibration 0x5f15047a
+#SYMVER rt2800_vco_calibration 0xd82c35f8
+#SYMVER rt2800_config 0xeb9f006a
+#SYMVER rt2800_link_stats 0xd2c14966
+#SYMVER rt2800_reset_tuner 0x943116b1
+#SYMVER rt2800_link_tuner 0x4ce9567c
+#SYMVER rt2800_enable_radio 0xf738eec4
+#SYMVER rt2800_disable_radio 0x0e3998ad
+#SYMVER rt2800_efuse_detect 0x5a348d98
+#SYMVER rt2800_read_eeprom_efuse 0x92f749d5
+#SYMVER rt2800_probe_hw 0x078d5375
+#SYMVER rt2800_get_key_seq 0x6bc482a4
+#SYMVER rt2800_set_rts_threshold 0x9ac99cb9
+#SYMVER rt2800_conf_tx 0xe34258b8
+#SYMVER rt2800_get_tsf 0x11eb9845
+#SYMVER rt2800_ampdu_action 0x76925b51
+#SYMVER rt2800_get_survey 0xa032e5aa

@@ -19,7 +19,7 @@ health.o: net/devlink/health.c include/linux/compiler-version.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -82,13 +82,12 @@ health.o: net/devlink/health.c include/linux/compiler-version.h \
  arch/arm64/include/generated/uapi/asm/ioctl.h \
  include/asm-generic/ioctl.h include/uapi/asm-generic/ioctl.h \
  include/linux/irqnr.h include/uapi/linux/irqnr.h include/linux/prandom.h \
- include/linux/once.h include/linux/jump_label.h \
+ include/linux/once.h include/linux/jump_label.h include/linux/cleanup.h \
  arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
  include/linux/wait.h include/linux/spinlock.h include/linux/preempt.h \
- include/linux/cleanup.h arch/arm64/include/asm/preempt.h \
- include/linux/thread_info.h include/linux/restart_block.h \
- include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ arch/arm64/include/asm/preempt.h include/linux/thread_info.h \
+ include/linux/restart_block.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  arch/arm64/include/asm/current.h arch/arm64/include/asm/thread_info.h \
  arch/arm64/include/asm/memory.h include/linux/sizes.h \
@@ -260,14 +259,15 @@ health.o: net/devlink/health.c include/linux/compiler-version.h \
  include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
  include/linux/idr.h include/linux/kobject_ns.h include/linux/secretmem.h \
  include/linux/vmstat.h include/linux/vm_event_item.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/socket.h \
+ include/linux/sockptr.h include/linux/uio.h include/uapi/linux/uio.h \
+ include/uapi/linux/net.h include/linux/socket.h \
  arch/arm64/include/generated/uapi/asm/socket.h \
  include/uapi/asm-generic/socket.h \
  arch/arm64/include/generated/uapi/asm/sockios.h \
  include/uapi/asm-generic/sockios.h include/uapi/linux/sockios.h \
- include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
- include/net/netlink.h include/linux/netlink.h include/linux/skbuff.h \
- include/linux/bvec.h include/linux/highmem.h include/linux/cacheflush.h \
+ include/uapi/linux/socket.h include/net/netlink.h \
+ include/linux/netlink.h include/linux/skbuff.h include/linux/bvec.h \
+ include/linux/highmem.h include/linux/cacheflush.h \
  arch/arm64/include/asm/cacheflush.h include/linux/kgdb.h \
  include/linux/kprobes.h include/linux/ftrace.h \
  include/linux/trace_recursion.h include/linux/interrupt.h \

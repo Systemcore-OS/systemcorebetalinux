@@ -1,4 +1,4 @@
-savedcmd_drivers/net/phy/mdio_bus.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.mdio_bus.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"mdio_bus"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/mdio_bus.o drivers/net/phy/mdio_bus.c  
+savedcmd_drivers/net/phy/mdio_bus.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.mdio_bus.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"mdio_bus"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/mdio_bus.o drivers/net/phy/mdio_bus.c  
 
 source_drivers/net/phy/mdio_bus.o := drivers/net/phy/mdio_bus.c
 
@@ -275,6 +275,7 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -411,7 +412,6 @@ deps_drivers/net/phy/mdio_bus.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -541,6 +541,7 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -899,8 +902,6 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -963,6 +964,7 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1031,7 +1033,6 @@ deps_drivers/net/phy/mdio_bus.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1207,7 +1208,6 @@ deps_drivers/net/phy/mdio_bus.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1356,7 +1356,6 @@ deps_drivers/net/phy/mdio_bus.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1626,6 +1625,7 @@ deps_drivers/net/phy/mdio_bus.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1646,34 +1646,34 @@ deps_drivers/net/phy/mdio_bus.o := \
 drivers/net/phy/mdio_bus.o: $(deps_drivers/net/phy/mdio_bus.o)
 
 $(deps_drivers/net/phy/mdio_bus.o):
-#SYMVER mdiobus_register_device 0x506b3971
-#SYMVER mdiobus_unregister_device 0xa46a09e5
-#SYMVER mdiobus_get_phy 0x6ceaddcf
-#SYMVER mdiobus_is_registered_device 0x0b1e5d0b
-#SYMVER mdiobus_alloc_size 0x053a0d98
-#SYMVER mdio_find_bus 0xab77724d
-#SYMVER of_mdio_find_bus 0x309ec02c
-#SYMVER mdiobus_scan_c22 0xc883c307
-#SYMVER __mdiobus_register 0x2f5daae0
-#SYMVER mdiobus_unregister 0x2d3f1a0b
-#SYMVER mdiobus_free 0xf46b55e9
-#SYMVER __mdiobus_read 0x4243dcc7
-#SYMVER __mdiobus_write 0x7984ffa2
-#SYMVER __mdiobus_modify_changed 0x2f80721b
-#SYMVER __mdiobus_c45_read 0x0edc22a8
-#SYMVER __mdiobus_c45_write 0xd0540adb
-#SYMVER mdiobus_read_nested 0x764a6749
-#SYMVER mdiobus_read 0xd616effd
-#SYMVER mdiobus_c45_read 0x60f063c3
-#SYMVER mdiobus_c45_read_nested 0x478f990a
-#SYMVER mdiobus_write_nested 0xc14d92ec
-#SYMVER mdiobus_write 0x35a846f5
-#SYMVER mdiobus_c45_write 0x42298938
-#SYMVER mdiobus_c45_write_nested 0x389f97c8
-#SYMVER __mdiobus_modify 0xe4afb632
-#SYMVER mdiobus_modify 0xeaeb0636
-#SYMVER mdiobus_c45_modify 0x56c3d563
-#SYMVER mdiobus_modify_changed 0xa046c55a
-#SYMVER mdiobus_c45_modify_changed 0x5eb98c02
-#SYMVER mdio_bus_type 0x0f36db0c
+#SYMVER mdiobus_register_device 0xb5eebca9
+#SYMVER mdiobus_unregister_device 0x46b38590
+#SYMVER mdiobus_get_phy 0x6fbcc221
+#SYMVER mdiobus_is_registered_device 0x52bc82ca
+#SYMVER mdiobus_alloc_size 0xc381faaa
+#SYMVER mdio_find_bus 0x6366983a
+#SYMVER of_mdio_find_bus 0xd5bf1054
+#SYMVER mdiobus_scan_c22 0x8f325a67
+#SYMVER __mdiobus_register 0x2716a7bd
+#SYMVER mdiobus_unregister 0x9be733a6
+#SYMVER mdiobus_free 0xfe5bc9cd
+#SYMVER __mdiobus_read 0x327215de
+#SYMVER __mdiobus_write 0xed006ba9
+#SYMVER __mdiobus_modify_changed 0x2f95f7bd
+#SYMVER __mdiobus_c45_read 0xcadc3f1e
+#SYMVER __mdiobus_c45_write 0xe2c407f1
+#SYMVER mdiobus_read_nested 0xcfb698a6
+#SYMVER mdiobus_read 0x61011d3b
+#SYMVER mdiobus_c45_read 0x902d3e6a
+#SYMVER mdiobus_c45_read_nested 0x07b5e168
+#SYMVER mdiobus_write_nested 0x8b212fb5
+#SYMVER mdiobus_write 0x37015a27
+#SYMVER mdiobus_c45_write 0xe05bb647
+#SYMVER mdiobus_c45_write_nested 0x32a366c4
+#SYMVER __mdiobus_modify 0x87878782
+#SYMVER mdiobus_modify 0xe401b268
+#SYMVER mdiobus_c45_modify 0xf34bba5d
+#SYMVER mdiobus_modify_changed 0xd1a5beb9
+#SYMVER mdiobus_c45_modify_changed 0x0de1df6d
+#SYMVER mdio_bus_type 0x86e44d87
 #SYMVER mdio_bus_exit 0xfab30dc0

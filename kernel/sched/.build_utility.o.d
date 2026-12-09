@@ -381,16 +381,17 @@ build_utility.o: kernel/sched/build_utility.c \
  include/linux/sched/task_flags.h include/linux/cgroup_api.h \
  include/linux/context_tracking.h include/linux/fs_api.h \
  include/linux/hrtimer_api.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/kref_api.h \
- include/linux/ktime_api.h include/linux/lockdep_api.h \
- include/linux/mutex_api.h include/linux/profile.h \
- include/linux/softirq.h include/linux/stop_machine.h \
- include/linux/syscalls_api.h include/linux/syscalls.h \
- include/trace/syscall.h include/linux/tracepoint.h \
- include/linux/trace_events.h include/linux/ring_buffer.h \
- include/uapi/linux/trace_mmap.h include/linux/trace_seq.h \
- include/linux/seq_buf.h include/linux/perf_event.h \
- include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/kref_api.h include/linux/ktime_api.h \
+ include/linux/lockdep_api.h include/linux/mutex_api.h \
+ include/linux/profile.h include/linux/softirq.h \
+ include/linux/stop_machine.h include/linux/syscalls_api.h \
+ include/linux/syscalls.h include/trace/syscall.h \
+ include/linux/tracepoint.h include/linux/trace_events.h \
+ include/linux/ring_buffer.h include/uapi/linux/trace_mmap.h \
+ include/linux/trace_seq.h include/linux/seq_buf.h \
+ include/linux/perf_event.h include/uapi/linux/perf_event.h \
+ include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/jump_label_ratelimit.h \
  include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \

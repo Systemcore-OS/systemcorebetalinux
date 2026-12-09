@@ -33,7 +33,7 @@ cache.o: net/sunrpc/cache.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -271,15 +271,16 @@ cache.o: net/sunrpc/cache.c include/linux/compiler-version.h \
  include/asm-generic/pgtable_uffd.h include/linux/memremap.h \
  include/linux/ioport.h include/linux/huge_mm.h include/linux/secretmem.h \
  include/linux/vmstat.h include/linux/vm_event_item.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/socket.h \
+ include/linux/sockptr.h include/linux/uio.h include/uapi/linux/uio.h \
+ include/uapi/linux/net.h include/linux/socket.h \
  arch/arm64/include/generated/uapi/asm/socket.h \
  include/uapi/asm-generic/socket.h \
  arch/arm64/include/generated/uapi/asm/sockios.h \
  include/uapi/asm-generic/sockios.h include/uapi/linux/sockios.h \
- include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
- include/linux/pagemap.h include/linux/highmem.h \
- include/linux/cacheflush.h arch/arm64/include/asm/cacheflush.h \
- include/linux/kgdb.h include/linux/kprobes.h include/linux/ftrace.h \
+ include/uapi/linux/socket.h include/linux/pagemap.h \
+ include/linux/highmem.h include/linux/cacheflush.h \
+ arch/arm64/include/asm/cacheflush.h include/linux/kgdb.h \
+ include/linux/kprobes.h include/linux/ftrace.h \
  include/linux/trace_recursion.h include/linux/interrupt.h \
  include/linux/irqreturn.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/ftrace_irq.h \

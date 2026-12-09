@@ -26,7 +26,7 @@ misc.o: fs/netfs/misc.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
@@ -192,13 +192,13 @@ misc.o: fs/netfs/misc.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/memcontrol.h \
- include/linux/cgroup.h include/linux/rculist.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/fs.h \
+ include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
  include/linux/rculist_bl.h include/linux/list_bl.h \
  include/linux/bit_spinlock.h include/linux/lockref.h \
@@ -334,7 +334,8 @@ misc.o: fs/netfs/misc.c include/linux/compiler-version.h \
  include/linux/pagevec.h include/linux/bio.h include/linux/mempool.h \
  include/linux/node.h include/linux/pagemap.h \
  include/linux/hugetlb_inline.h include/uapi/linux/mempolicy.h \
- fs/netfs/internal.h include/linux/folio_queue.h include/linux/netfs.h \
+ include/linux/rmap.h fs/netfs/internal.h include/linux/folio_queue.h \
+ include/linux/netfs.h include/linux/rolling_buffer.h \
  include/linux/fscache.h include/linux/fscache-cache.h \
  include/trace/events/netfs.h include/linux/tracepoint.h \
  include/linux/static_call.h include/linux/cpu.h \

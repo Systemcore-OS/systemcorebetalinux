@@ -116,6 +116,51 @@ static int mcp251xfd_ring_set_coalesce(struct net_device *ndev,
 	return 0;
 }
 
+static const char mcp251xfd_timestamp_stats[][ETH_GSTRING_LEN] = {
+	"ts_syncs",
+	"ts_samples_rejected",
+	"ts_holdover",
+	"ts_reanchored",
+	"ts_offset_ns",
+	"ts_freq_ppb",
+	"ts_width_ns",
+	"ts_width_min_ns",
+};
+
+static int mcp251xfd_get_sset_count(struct net_device *ndev, int sset)
+{
+	if (sset != ETH_SS_STATS)
+		return -EOPNOTSUPP;
+
+	return ARRAY_SIZE(mcp251xfd_timestamp_stats);
+}
+
+static void mcp251xfd_get_strings(struct net_device *ndev, u32 sset, u8 *data)
+{
+	if (sset == ETH_SS_STATS)
+		memcpy(data, mcp251xfd_timestamp_stats,
+		       sizeof(mcp251xfd_timestamp_stats));
+}
+
+/* ts_offset_ns and ts_freq_ppb are signed, printed as u64 by ethtool */
+static void mcp251xfd_get_ethtool_stats(struct net_device *ndev,
+					struct ethtool_stats *stats, u64 *data)
+{
+	struct mcp251xfd_priv *priv = netdev_priv(ndev);
+	struct mcp251xfd_timestamp *ts = &priv->timestamp;
+
+	spin_lock(&ts->lock);
+	data[0] = ts->syncs;
+	data[1] = ts->rejected;
+	data[2] = ts->holdover;
+	data[3] = ts->reanchored;
+	data[4] = ts->offset_ns;
+	data[5] = ts->freq_ppb;
+	data[6] = ts->width_ns;
+	data[7] = ts->width_min == U64_MAX ? 0 : ts->width_min;
+	spin_unlock(&ts->lock);
+}
+
 static const struct ethtool_ops mcp251xfd_ethtool_ops = {
 	.supported_coalesce_params = ETHTOOL_COALESCE_RX_USECS_IRQ |
 		ETHTOOL_COALESCE_RX_MAX_FRAMES_IRQ |
@@ -126,6 +171,9 @@ static const struct ethtool_ops mcp251xfd_ethtool_ops = {
 	.get_coalesce = mcp251xfd_ring_get_coalesce,
 	.set_coalesce = mcp251xfd_ring_set_coalesce,
 	.get_ts_info = can_ethtool_op_get_ts_info_hwts,
+	.get_sset_count = mcp251xfd_get_sset_count,
+	.get_strings = mcp251xfd_get_strings,
+	.get_ethtool_stats = mcp251xfd_get_ethtool_stats,
 };
 
 void mcp251xfd_ethtool_init(struct mcp251xfd_priv *priv)

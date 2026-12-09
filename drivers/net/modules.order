@@ -1,5 +1,5 @@
 drivers/net/phy/ax88796b.o
-drivers/net/phy/realtek.o
+drivers/net/phy/realtek/realtek.o
 drivers/net/mdio/mdio-bitbang.o
 drivers/net/can/usb/usb_8dev.o
 drivers/net/can/usb/ems_usb.o

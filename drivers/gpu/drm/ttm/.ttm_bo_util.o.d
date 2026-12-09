@@ -20,7 +20,7 @@ ttm_bo_util.o: drivers/gpu/drm/ttm/ttm_bo_util.c \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
@@ -196,14 +196,14 @@ ttm_bo_util.o: drivers/gpu/drm/ttm/ttm_bo_util.c \
  include/linux/percpu_counter.h arch/arm64/include/asm/mmu.h \
  arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
  include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
- include/linux/srcu.h include/linux/rcu_segcblist.h \
- include/linux/srcutree.h include/linux/rcu_node_tree.h \
- include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
- include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
- include/linux/page_table_check.h include/drm/ttm/ttm_bo.h \
- include/drm/drm_gem.h include/linux/dma-buf.h include/linux/iosys-map.h \
- include/linux/io.h arch/arm64/include/asm/io.h include/linux/pgtable.h \
- include/asm-generic/pgtable_uffd.h \
+ include/linux/srcu.h include/linux/rculist.h \
+ include/linux/rcu_segcblist.h include/linux/srcutree.h \
+ include/linux/rcu_node_tree.h include/linux/interval_tree.h \
+ arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
+ arch/arm64/include/asm/por.h include/linux/page_table_check.h \
+ include/drm/ttm/ttm_bo.h include/drm/drm_gem.h include/linux/dma-buf.h \
+ include/linux/iosys-map.h include/linux/io.h arch/arm64/include/asm/io.h \
+ include/linux/pgtable.h include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
@@ -226,10 +226,9 @@ ttm_bo_util.o: drivers/gpu/drm/ttm/ttm_bo_util.c \
  include/linux/sched/coredump.h include/linux/fs.h \
  include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/stat.h \
- arch/arm64/include/asm/stat.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
  arch/arm64/include/generated/uapi/asm/stat.h \
  include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
  include/asm-generic/compat.h include/linux/sched/task_stack.h \

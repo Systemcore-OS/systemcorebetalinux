@@ -20,8 +20,8 @@ header_ops.o: net/ieee802154/header_ops.c \
  include/linux/compiler.h arch/arm64/include/asm/rwonce.h \
  include/asm-generic/rwonce.h include/linux/kasan-checks.h \
  include/linux/kcsan-checks.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/build_bug.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/build_bug.h \
  include/linux/kern_levels.h include/linux/linkage.h \
  include/linux/export.h arch/arm64/include/asm/linkage.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
@@ -83,7 +83,7 @@ header_ops.o: net/ieee802154/header_ops.c \
  arch/arm64/include/generated/uapi/asm/ioctl.h \
  include/asm-generic/ioctl.h include/uapi/asm-generic/ioctl.h \
  include/linux/irqnr.h include/uapi/linux/irqnr.h include/linux/prandom.h \
- include/linux/once.h include/linux/jump_label.h \
+ include/linux/once.h include/linux/jump_label.h include/linux/cleanup.h \
  arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
  include/net/mac802154.h include/linux/unaligned.h \
  include/linux/unaligned/packed_struct.h include/vdso/unaligned.h \
@@ -112,7 +112,7 @@ header_ops.o: net/ieee802154/header_ops.c \
  include/asm-generic/getorder.h arch/arm64/include/asm/tlbbatch.h \
  include/linux/auxvec.h include/uapi/linux/auxvec.h \
  arch/arm64/include/uapi/asm/auxvec.h include/linux/kref.h \
- include/linux/spinlock.h include/linux/preempt.h include/linux/cleanup.h \
+ include/linux/spinlock.h include/linux/preempt.h \
  arch/arm64/include/asm/preempt.h include/linux/irqflags.h \
  include/linux/irqflags_types.h arch/arm64/include/asm/irqflags.h \
  arch/arm64/include/asm/ptrace.h arch/arm64/include/asm/cpufeature.h \

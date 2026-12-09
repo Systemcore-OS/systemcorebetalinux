@@ -36,7 +36,7 @@ scsiglue.o: drivers/usb/storage/scsiglue.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -327,11 +327,11 @@ scsiglue.o: drivers/usb/storage/scsiglue.c \
  include/linux/file.h include/linux/dma-mapping.h \
  include/linux/scatterlist.h include/scsi/scsi.h \
  include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- include/scsi/scsi_cmnd.h include/linux/t10-pi.h include/linux/blk-mq.h \
- include/linux/prefetch.h include/scsi/scsi_device.h \
- include/scsi/scsi_devinfo.h include/scsi/scsi_eh.h \
- drivers/usb/storage/usb.h include/linux/usb.h \
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h include/scsi/scsi_cmnd.h \
+ include/linux/t10-pi.h include/linux/blk-mq.h include/linux/prefetch.h \
+ include/scsi/scsi_device.h include/scsi/scsi_devinfo.h \
+ include/scsi/scsi_eh.h drivers/usb/storage/usb.h include/linux/usb.h \
  include/linux/mod_devicetable.h include/uapi/linux/mei.h \
  include/uapi/linux/mei_uuid.h include/linux/usb/ch9.h \
  include/uapi/linux/usb/ch9.h include/linux/delay.h \

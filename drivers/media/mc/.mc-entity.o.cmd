@@ -1,4 +1,4 @@
-savedcmd_drivers/media/mc/mc-entity.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/mc/.mc-entity.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"mc_entity"' -DKBUILD_MODNAME='"mc"' -D__KBUILD_MODNAME=kmod_mc -c -o drivers/media/mc/mc-entity.o drivers/media/mc/mc-entity.c  
+savedcmd_drivers/media/mc/mc-entity.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/mc/.mc-entity.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"mc_entity"' -DKBUILD_MODNAME='"mc"' -D__KBUILD_MODNAME=kmod_mc -c -o drivers/media/mc/mc-entity.o drivers/media/mc/mc-entity.c  
 
 source_drivers/media/mc/mc-entity.o := drivers/media/mc/mc-entity.c
 
@@ -517,6 +517,7 @@ deps_drivers/media/mc/mc-entity.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -644,7 +645,6 @@ deps_drivers/media/mc/mc-entity.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -698,6 +698,7 @@ deps_drivers/media/mc/mc-entity.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -749,6 +750,8 @@ deps_drivers/media/mc/mc-entity.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -939,8 +942,6 @@ deps_drivers/media/mc/mc-entity.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1001,6 +1002,7 @@ deps_drivers/media/mc/mc-entity.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1181,7 +1183,6 @@ deps_drivers/media/mc/mc-entity.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1216,42 +1217,42 @@ deps_drivers/media/mc/mc-entity.o := \
 drivers/media/mc/mc-entity.o: $(deps_drivers/media/mc/mc-entity.o)
 
 $(deps_drivers/media/mc/mc-entity.o):
-#SYMVER media_entity_enum_init 0x6c4171dc
+#SYMVER media_entity_enum_init 0x539cb421
 #SYMVER media_entity_enum_cleanup 0xe5ceecd6
-#SYMVER media_entity_pads_init 0x3442baef
-#SYMVER media_graph_walk_init 0xa7b4ac21
-#SYMVER media_graph_walk_cleanup 0x81e5d580
-#SYMVER media_graph_walk_start 0x7114ece1
-#SYMVER media_graph_walk_next 0x56c96f39
-#SYMVER __media_pipeline_start 0xba513a1f
-#SYMVER media_pipeline_start 0x6b18d2c7
-#SYMVER __media_pipeline_stop 0x938892b0
-#SYMVER media_pipeline_stop 0x46325b37
-#SYMVER media_pipeline_alloc_start 0x3722c9f6
-#SYMVER __media_pipeline_pad_iter_next 0x7245d37a
-#SYMVER media_pipeline_entity_iter_init 0xf5553522
+#SYMVER media_entity_pads_init 0x9092ffe7
+#SYMVER media_graph_walk_init 0x6a3efa22
+#SYMVER media_graph_walk_cleanup 0xcc252431
+#SYMVER media_graph_walk_start 0x4d4a760d
+#SYMVER media_graph_walk_next 0xa6433120
+#SYMVER __media_pipeline_start 0xe42918f6
+#SYMVER media_pipeline_start 0x3a6e1f5e
+#SYMVER __media_pipeline_stop 0xce7990da
+#SYMVER media_pipeline_stop 0x7f2c8090
+#SYMVER media_pipeline_alloc_start 0xe50ec8e0
+#SYMVER __media_pipeline_pad_iter_next 0x32e221a1
+#SYMVER media_pipeline_entity_iter_init 0xa88ff813
 #SYMVER media_pipeline_entity_iter_cleanup 0x65dd67e0
-#SYMVER __media_pipeline_entity_iter_next 0x9ee459ee
-#SYMVER media_get_pad_index 0x61cd038a
-#SYMVER media_create_pad_link 0xaa2a12b8
-#SYMVER media_create_pad_links 0xa6b9a935
-#SYMVER __media_entity_remove_links 0x1d8ce29f
-#SYMVER media_entity_remove_links 0xbca74e77
-#SYMVER __media_entity_setup_link 0xc383bffe
-#SYMVER media_entity_setup_link 0xe2969f37
-#SYMVER media_entity_find_link 0x50a7b142
-#SYMVER media_pad_remote_pad_first 0xa25ec005
-#SYMVER media_entity_remote_pad_unique 0x530a4dff
-#SYMVER media_pad_remote_pad_unique 0x00d6ee9b
-#SYMVER media_entity_get_fwnode_pad 0x95bad181
-#SYMVER media_entity_pipeline 0x6e594ced
-#SYMVER media_pad_pipeline 0x6c803137
-#SYMVER media_devnode_create 0xb604409c
-#SYMVER media_devnode_remove 0xf569fac7
-#SYMVER media_create_intf_link 0x1c931ada
-#SYMVER __media_remove_intf_link 0x22a08d71
-#SYMVER media_remove_intf_link 0x24c3ce55
-#SYMVER __media_remove_intf_links 0x7ce896ae
-#SYMVER media_remove_intf_links 0xd298d748
-#SYMVER media_create_ancillary_link 0x712f55e8
-#SYMVER __media_entity_next_link 0x8897fcd9
+#SYMVER __media_pipeline_entity_iter_next 0xdffaf540
+#SYMVER media_get_pad_index 0x5146d8fd
+#SYMVER media_create_pad_link 0x0ae71041
+#SYMVER media_create_pad_links 0xfac97a70
+#SYMVER __media_entity_remove_links 0x2b6cbf44
+#SYMVER media_entity_remove_links 0xbc100136
+#SYMVER __media_entity_setup_link 0x2e9f3c78
+#SYMVER media_entity_setup_link 0x739e62f8
+#SYMVER media_entity_find_link 0xbbf091d7
+#SYMVER media_pad_remote_pad_first 0x12c5f91b
+#SYMVER media_entity_remote_pad_unique 0x41d923dd
+#SYMVER media_pad_remote_pad_unique 0xfa6948c1
+#SYMVER media_entity_get_fwnode_pad 0x77f92032
+#SYMVER media_entity_pipeline 0xdf636feb
+#SYMVER media_pad_pipeline 0xd00b96b3
+#SYMVER media_devnode_create 0xc1a52690
+#SYMVER media_devnode_remove 0x0a70f2e1
+#SYMVER media_create_intf_link 0xa3012a35
+#SYMVER __media_remove_intf_link 0x487e580b
+#SYMVER media_remove_intf_link 0xdb5b6929
+#SYMVER __media_remove_intf_links 0x3a6bacfa
+#SYMVER media_remove_intf_links 0x84f7c054
+#SYMVER media_create_ancillary_link 0x5ebb1ea6
+#SYMVER __media_entity_next_link 0xdddc51af

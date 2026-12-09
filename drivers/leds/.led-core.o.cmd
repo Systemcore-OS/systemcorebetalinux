@@ -1,4 +1,4 @@
-savedcmd_drivers/leds/led-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/leds/.led-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/leds/led-core"' -DKBUILD_BASENAME='"led_core"' -DKBUILD_MODNAME='"led_core"' -D__KBUILD_MODNAME=kmod_led_core -c -o drivers/leds/led-core.o drivers/leds/led-core.c  
+savedcmd_drivers/leds/led-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/leds/.led-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/leds/led-core"' -DKBUILD_BASENAME='"led_core"' -DKBUILD_MODNAME='"led_core"' -D__KBUILD_MODNAME=kmod_led_core -c -o drivers/leds/led-core.o drivers/leds/led-core.c  
 
 source_drivers/leds/led-core.o := drivers/leds/led-core.c
 
@@ -353,6 +353,7 @@ deps_drivers/leds/led-core.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -439,7 +440,6 @@ deps_drivers/leds/led-core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -569,6 +569,7 @@ deps_drivers/leds/led-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -783,6 +784,8 @@ deps_drivers/leds/led-core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -904,8 +907,6 @@ deps_drivers/leds/led-core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -968,6 +969,7 @@ deps_drivers/leds/led-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1036,22 +1038,22 @@ deps_drivers/leds/led-core.o := \
 drivers/leds/led-core.o: $(deps_drivers/leds/led-core.o)
 
 $(deps_drivers/leds/led-core.o):
-#SYMVER leds_list_lock 0xbaf5e099
+#SYMVER leds_list_lock 0xee29fa3f
 #SYMVER leds_list 0x24eb7e32
-#SYMVER led_init_core 0x882894bc
-#SYMVER led_blink_set 0x40f4e64c
-#SYMVER led_blink_set_oneshot 0x06995fab
-#SYMVER led_blink_set_nosleep 0x656e17cf
-#SYMVER led_stop_software_blink 0xdaf3faa8
-#SYMVER led_set_brightness 0x43f9c25c
-#SYMVER led_set_brightness_nopm 0x35d2618b
-#SYMVER led_set_brightness_nosleep 0xb281ba98
-#SYMVER led_set_brightness_sync 0x606dbaa4
-#SYMVER led_mc_set_brightness 0xe91fcebb
-#SYMVER led_update_brightness 0x9d276591
-#SYMVER led_get_default_pattern 0x9b5a1b92
-#SYMVER led_sysfs_disable 0xe9532795
-#SYMVER led_sysfs_enable 0x1ad28d2e
-#SYMVER led_compose_name 0xfea8b6f0
+#SYMVER led_init_core 0xa637f717
+#SYMVER led_blink_set 0x0b6338ac
+#SYMVER led_blink_set_oneshot 0x7f9f3f70
+#SYMVER led_blink_set_nosleep 0x0d71af2c
+#SYMVER led_stop_software_blink 0x11757c6c
+#SYMVER led_set_brightness 0xff2a08da
+#SYMVER led_set_brightness_nopm 0x18da20dd
+#SYMVER led_set_brightness_nosleep 0xa6a18c3c
+#SYMVER led_set_brightness_sync 0xc5294d4d
+#SYMVER led_mc_set_brightness 0x8a4f6dc6
+#SYMVER led_update_brightness 0x20ba40c4
+#SYMVER led_get_default_pattern 0x6162cae7
+#SYMVER led_sysfs_disable 0x98378276
+#SYMVER led_sysfs_enable 0xcb884ed0
+#SYMVER led_compose_name 0xd7f3800c
 #SYMVER led_get_color_name 0x891e3f8c
-#SYMVER led_init_default_state_get 0x9a9b7ea1
+#SYMVER led_init_default_state_get 0x2885706f

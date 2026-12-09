@@ -34,7 +34,8 @@ drm_fb_helper.o: drivers/gpu/drm/drm_fb_helper.c \
  include/linux/kmsan-checks.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
- include/linux/irq_work.h include/linux/smp_types.h include/linux/llist.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ include/linux/smp_types.h include/linux/llist.h \
  include/linux/container_of.h include/linux/rcuwait.h \
  include/linux/rcupdate.h include/linux/irqflags.h \
  include/linux/irqflags_types.h include/linux/typecheck.h \
@@ -71,8 +72,8 @@ drm_fb_helper.o: drivers/gpu/drm/drm_fb_helper.c \
  include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/uapi/linux/param.h \
  arch/arm64/include/uapi/asm/param.h include/asm-generic/param.h \
  include/uapi/asm-generic/param.h include/linux/spinlock_types_raw.h \

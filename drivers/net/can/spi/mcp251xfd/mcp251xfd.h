@@ -16,11 +16,12 @@
 #include <linux/can/rx-offload.h>
 #include <linux/gpio/consumer.h>
 #include <linux/kernel.h>
+#include <linux/math64.h>
 #include <linux/netdevice.h>
 #include <linux/regmap.h>
 #include <linux/regulator/consumer.h>
+#include <linux/seqlock.h>
 #include <linux/spi/spi.h>
-#include <linux/timecounter.h>
 #include <linux/workqueue.h>
 
 /* MPC251x registers */
@@ -379,9 +380,6 @@
 #define MCP251XFD_SYSCLOCK_HZ_MAX 40000000
 #define MCP251XFD_SYSCLOCK_HZ_MIN 1000000
 #define MCP251XFD_SPICLOCK_HZ_MAX 20000000
-#define MCP251XFD_TIMESTAMP_WORK_DELAY_SEC 45
-static_assert(MCP251XFD_TIMESTAMP_WORK_DELAY_SEC <
-	      CYCLECOUNTER_MASK(32) / MCP251XFD_SYSCLOCK_HZ_MAX / 2);
 #define MCP251XFD_OSC_PLL_MULTIPLIER 10
 #define MCP251XFD_OSC_STAB_SLEEP_US (3 * USEC_PER_MSEC)
 #define MCP251XFD_OSC_STAB_TIMEOUT_US (10 * MCP251XFD_OSC_STAB_SLEEP_US)
@@ -614,6 +612,56 @@ enum mcp251xfd_flags {
 	__MCP251XFD_FLAGS_SIZE__
 };
 
+#define MCP251XFD_TIMESTAMP_MONO_HIST 128
+#define MCP251XFD_TIMESTAMP_MONO_LEAD_MAX_NS NSEC_PER_MSEC
+
+struct mcp251xfd_timestamp {
+	seqcount_spinlock_t seq;
+	spinlock_t lock;
+	struct delayed_work work;
+
+	/* TBC -> CLOCK_MONOTONIC_RAW, pivoted at cyc: cycles at or past the
+	 * pivot scale by mult, cycles before it by mult_prev.
+	 */
+	u32 cyc;
+	u64 ns;
+	u32 mult;
+	u32 mult_prev;
+	u32 mult_freq;
+	u32 mult_nom;
+	u32 shift;
+
+	u64 last_host;
+	u64 last_sync_host;
+	u64 half_period_ns;
+	u64 reanchor_age_ns;
+
+	s64 freq_ppb;
+	u64 width_min;
+	u64 start_width;
+	bool synced;
+	bool anchored;
+
+	/* CLOCK_MONOTONIC_RAW -> CLOCK_MONOTONIC: pairs of both clocks,
+	 * oldest to newest in a ring, taken while frames are handled.
+	 */
+	spinlock_t mono_lock;
+	struct {
+		u64 raw;
+		u64 mono;
+	} mono_hist[MCP251XFD_TIMESTAMP_MONO_HIST];
+	unsigned int mono_head;
+	unsigned int mono_count;
+
+	/* diagnostics, exposed through ethtool -S */
+	u64 syncs;
+	u64 rejected;
+	u64 holdover;
+	u64 reanchored;
+	s64 offset_ns;
+	u64 width_ns;
+};
+
 struct mcp251xfd_priv {
 	struct can_priv can;
 	struct can_rx_offload offload;
@@ -658,9 +706,7 @@ struct mcp251xfd_priv {
 	struct mcp251xfd_ecc ecc;
 	struct mcp251xfd_regs_status regs_status;
 
-	struct cyclecounter cc;
-	struct timecounter tc;
-	struct delayed_work timestamp;
+	struct mcp251xfd_timestamp timestamp;
 
 	struct gpio_desc *rx_int;
 	struct clk *clk;
@@ -821,21 +867,71 @@ static inline int mcp251xfd_get_timestamp_raw(const struct mcp251xfd_priv *priv,
 	return regmap_read(priv->map_reg, MCP251XFD_REG_TBC, ts_raw);
 }
 
+extern bool mcp251xfd_timestamp_hw;
+u64 mcp251xfd_timestamp_raw2mono(struct mcp251xfd_priv *priv, u64 raw_ns);
+
+/* TBC value to CLOCK_MONOTONIC_RAW nanoseconds */
+static inline u64 mcp251xfd_timestamp_cyc2ns(const struct mcp251xfd_priv *priv,
+					     u32 cyc)
+{
+	const struct mcp251xfd_timestamp *ts = &priv->timestamp;
+	u32 delta, pivot_cyc, mult, mult_prev;
+	u64 ns, pivot_ns;
+	unsigned int seq;
+
+	if (!mcp251xfd_timestamp_hw)
+		return ktime_get_raw_ns();
+
+	do {
+		seq = read_seqcount_begin(&ts->seq);
+		pivot_cyc = READ_ONCE(ts->cyc);
+		pivot_ns = READ_ONCE(ts->ns);
+		delta = cyc - pivot_cyc;
+		if ((s32)delta >= 0) {
+			mult = READ_ONCE(ts->mult);
+			ns = pivot_ns + mul_u64_u32_shr(delta, mult, ts->shift);
+		} else {
+			u64 back;
+
+			mult_prev = READ_ONCE(ts->mult_prev);
+			back = mul_u64_u32_shr(pivot_cyc - cyc, mult_prev,
+					       ts->shift);
+			ns = back < pivot_ns ? pivot_ns - back : 0;
+		}
+	} while (read_seqcount_retry(&ts->seq, seq));
+
+	return ns;
+}
+
+static inline u64 mcp251xfd_timestamp_pivot_ns(const struct mcp251xfd_priv *priv)
+{
+	const struct mcp251xfd_timestamp *ts = &priv->timestamp;
+	unsigned int seq;
+	u64 ns;
+
+	do {
+		seq = read_seqcount_begin(&ts->seq);
+		ns = READ_ONCE(ts->ns);
+	} while (read_seqcount_retry(&ts->seq, seq));
+
+	return ns;
+}
+
 static inline void mcp251xfd_skb_set_timestamp(struct sk_buff *skb, u64 ns)
 {
 	struct skb_shared_hwtstamps *hwtstamps = skb_hwtstamps(skb);
 
-	hwtstamps->hwtstamp = ktime_get_raw();
+	hwtstamps->hwtstamp = ns_to_ktime(ns);
 }
 
 static inline
-void mcp251xfd_skb_set_timestamp_raw(const struct mcp251xfd_priv *priv,
+void mcp251xfd_skb_set_timestamp_raw(struct mcp251xfd_priv *priv,
 				     struct sk_buff *skb, u32 ts_raw)
 {
-	u64 ns;
+	u64 raw_ns = mcp251xfd_timestamp_cyc2ns(priv, ts_raw);
 
-	ns = timecounter_cyc2time(&priv->tc, ts_raw);
-	mcp251xfd_skb_set_timestamp(skb, ns);
+	mcp251xfd_skb_set_timestamp(skb,
+				    mcp251xfd_timestamp_raw2mono(priv, raw_ns));
 }
 
 static inline u16 mcp251xfd_get_tef_obj_addr(u8 n)
@@ -956,7 +1052,10 @@ void mcp251xfd_ring_free(struct mcp251xfd_priv *priv);
 int mcp251xfd_ring_alloc(struct mcp251xfd_priv *priv);
 int mcp251xfd_handle_rxif(struct mcp251xfd_priv *priv);
 int mcp251xfd_handle_tefif(struct mcp251xfd_priv *priv);
+int mcp251xfd_get_timestamp_raw_clean(const struct mcp251xfd_priv *priv,
+				      u32 *ts_raw);
 void mcp251xfd_timestamp_init(struct mcp251xfd_priv *priv);
+void mcp251xfd_timestamp_reset(struct mcp251xfd_priv *priv);
 void mcp251xfd_timestamp_start(struct mcp251xfd_priv *priv);
 void mcp251xfd_timestamp_stop(struct mcp251xfd_priv *priv);
 

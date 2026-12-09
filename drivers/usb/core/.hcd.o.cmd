@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/core/hcd.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/core/.hcd.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/usb/core/usbcore"' -DKBUILD_BASENAME='"hcd"' -DKBUILD_MODNAME='"usbcore"' -D__KBUILD_MODNAME=kmod_usbcore -c -o drivers/usb/core/hcd.o drivers/usb/core/hcd.c  
+savedcmd_drivers/usb/core/hcd.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/core/.hcd.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/usb/core/usbcore"' -DKBUILD_BASENAME='"hcd"' -DKBUILD_MODNAME='"usbcore"' -D__KBUILD_MODNAME=kmod_usbcore -c -o drivers/usb/core/hcd.o drivers/usb/core/hcd.c  
 
 source_drivers/usb/core/hcd.o := drivers/usb/core/hcd.c
 
@@ -217,6 +217,7 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -276,6 +277,7 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -283,7 +285,6 @@ deps_drivers/usb/core/hcd.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -324,7 +325,6 @@ deps_drivers/usb/core/hcd.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -593,6 +593,7 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -783,6 +784,8 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -832,8 +835,6 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -907,6 +908,7 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1049,7 +1051,6 @@ deps_drivers/usb/core/hcd.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1435,31 +1436,31 @@ drivers/usb/core/hcd.o: $(deps_drivers/usb/core/hcd.o)
 
 $(deps_drivers/usb/core/hcd.o):
 #SYMVER usb_hcds_loaded 0xc17515d7
-#SYMVER usb_bus_idr 0x786276bd
-#SYMVER usb_bus_idr_lock 0xcd12e721
-#SYMVER usb_hcd_poll_rh_status 0x21c51544
-#SYMVER usb_hcd_start_port_resume 0x12240646
-#SYMVER usb_hcd_end_port_resume 0x1c38fdf2
+#SYMVER usb_bus_idr 0x012629b3
+#SYMVER usb_bus_idr_lock 0xdbadb564
+#SYMVER usb_hcd_poll_rh_status 0x3f102b38
+#SYMVER usb_hcd_start_port_resume 0xefe3b7e3
+#SYMVER usb_hcd_end_port_resume 0x693a162c
 #SYMVER usb_calc_bus_time 0x7e64181d
-#SYMVER usb_hcd_link_urb_to_ep 0x08301bca
-#SYMVER usb_hcd_check_unlink_urb 0x1d7b59ef
-#SYMVER usb_hcd_unlink_urb_from_ep 0x9645031a
-#SYMVER usb_hcd_unmap_urb_setup_for_dma 0xe621f4fb
-#SYMVER usb_hcd_unmap_urb_for_dma 0x3ddda55a
-#SYMVER usb_hcd_map_urb_for_dma 0x6cd849e4
-#SYMVER usb_hcd_giveback_urb 0x48f36345
-#SYMVER usb_alloc_streams 0x8734f438
-#SYMVER usb_free_streams 0xf9a0b3b4
-#SYMVER usb_hcd_resume_root_hub 0x26a16bd2
+#SYMVER usb_hcd_link_urb_to_ep 0xedae070b
+#SYMVER usb_hcd_check_unlink_urb 0x9b6e5736
+#SYMVER usb_hcd_unlink_urb_from_ep 0x639dda19
+#SYMVER usb_hcd_unmap_urb_setup_for_dma 0x5b0edd69
+#SYMVER usb_hcd_unmap_urb_for_dma 0x9d52d722
+#SYMVER usb_hcd_map_urb_for_dma 0x0b313691
+#SYMVER usb_hcd_giveback_urb 0x271a6db0
+#SYMVER usb_alloc_streams 0x5386a5e1
+#SYMVER usb_free_streams 0xa48eb789
+#SYMVER usb_hcd_resume_root_hub 0xf4f41dad
 #SYMVER usb_hcd_irq 0x70cf032f
-#SYMVER usb_hc_died 0xd59f4d5c
-#SYMVER __usb_create_hcd 0xdc72d4af
-#SYMVER usb_create_shared_hcd 0xf5de690e
-#SYMVER usb_create_hcd 0x8e9001b0
-#SYMVER usb_get_hcd 0x4e87929e
-#SYMVER usb_put_hcd 0x03d21fdc
-#SYMVER usb_hcd_is_primary_hcd 0xab177b12
-#SYMVER usb_add_hcd 0x93265949
-#SYMVER usb_remove_hcd 0x8e90070c
-#SYMVER usb_hcd_platform_shutdown 0x28c730a1
-#SYMVER usb_hcd_setup_local_mem 0x202fc201
+#SYMVER usb_hc_died 0xd7ab6456
+#SYMVER __usb_create_hcd 0xd07365bf
+#SYMVER usb_create_shared_hcd 0xa2d95337
+#SYMVER usb_create_hcd 0x74f7b82e
+#SYMVER usb_get_hcd 0xe82a9104
+#SYMVER usb_put_hcd 0x6aa81df1
+#SYMVER usb_hcd_is_primary_hcd 0x73fe2f45
+#SYMVER usb_add_hcd 0x25a3c80e
+#SYMVER usb_remove_hcd 0x8e0d228a
+#SYMVER usb_hcd_platform_shutdown 0x700bb6e0
+#SYMVER usb_hcd_setup_local_mem 0x55718741

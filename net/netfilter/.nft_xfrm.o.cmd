@@ -1,4 +1,4 @@
-savedcmd_net/netfilter/nft_xfrm.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/netfilter/.nft_xfrm.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"nft_xfrm"' -DKBUILD_MODNAME='"nft_xfrm"' -D__KBUILD_MODNAME=kmod_nft_xfrm -c -o net/netfilter/nft_xfrm.o net/netfilter/nft_xfrm.c  
+savedcmd_net/netfilter/nft_xfrm.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/netfilter/.nft_xfrm.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"nft_xfrm"' -DKBUILD_MODNAME='"nft_xfrm"' -D__KBUILD_MODNAME=kmod_nft_xfrm -c -o net/netfilter/nft_xfrm.o net/netfilter/nft_xfrm.c  
 
 source_net/netfilter/nft_xfrm.o := net/netfilter/nft_xfrm.c
 
@@ -264,6 +264,7 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -317,7 +318,6 @@ deps_net/netfilter/nft_xfrm.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -979,7 +981,6 @@ deps_net/netfilter/nft_xfrm.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1158,7 +1159,6 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1412,7 +1412,6 @@ deps_net/netfilter/nft_xfrm.o := \
   include/net/compat.h \
   include/uapi/linux/netlink.h \
   include/linux/netfilter.h \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NETFILTER_FAMILY_ARP) \
     $(wildcard include/config/NETFILTER_FAMILY_BRIDGE) \
     $(wildcard include/config/NF_NAT) \
@@ -1603,6 +1602,76 @@ deps_net/netfilter/nft_xfrm.o := \
   include/linux/crc-ccitt.h \
   include/uapi/linux/ppp_defs.h \
   include/net/netns/generic.h \
+  include/net/dst_metadata.h \
+    $(wildcard include/config/DST_CACHE) \
+  include/net/ip_tunnels.h \
+    $(wildcard include/config/IPV6_SIT_6RD) \
+  include/linux/if_tunnel.h \
+  include/linux/ip.h \
+  include/uapi/linux/ip.h \
+  include/uapi/linux/if_tunnel.h \
+  include/net/dsfield.h \
+  include/linux/ipv6.h \
+    $(wildcard include/config/IPV6_ROUTER_PREF) \
+    $(wildcard include/config/IPV6_ROUTE_INFO) \
+    $(wildcard include/config/IPV6_OPTIMISTIC_DAD) \
+    $(wildcard include/config/IPV6_SEG6_HMAC) \
+    $(wildcard include/config/IPV6_MIP6) \
+  include/uapi/linux/ipv6.h \
+  include/linux/tcp.h \
+    $(wildcard include/config/TCP_AO) \
+    $(wildcard include/config/BPF) \
+    $(wildcard include/config/TCP_MD5SIG) \
+  include/linux/win_minmax.h \
+  include/net/inet_connection_sock.h \
+  include/net/inet_sock.h \
+  include/net/request_sock.h \
+    $(wildcard include/config/SYN_COOKIES) \
+  include/net/rstreason.h \
+  include/uapi/linux/mptcp.h \
+  include/uapi/linux/mptcp_pm.h \
+  include/net/netns/hash.h \
+  include/net/inet_timewait_sock.h \
+  include/net/timewait_sock.h \
+  include/uapi/linux/tcp.h \
+  include/linux/udp.h \
+  include/uapi/linux/udp.h \
+  include/net/gro_cells.h \
+  include/net/inet_ecn.h \
+  include/linux/if_vlan.h \
+  include/linux/etherdevice.h \
+  include/linux/crc32.h \
+  include/linux/bitrev.h \
+    $(wildcard include/config/HAVE_ARCH_BITREVERSE) \
+  arch/arm64/include/asm/bitrev.h \
+  include/uapi/linux/if_vlan.h \
+  include/net/lwtunnel.h \
+  include/uapi/linux/lwtunnel.h \
+  include/net/route.h \
+  include/net/inetpeer.h \
+  include/net/ipv6.h \
+  include/linux/jump_label_ratelimit.h \
+  include/net/if_inet6.h \
+  include/net/inet_dscp.h \
+  include/net/ip_fib.h \
+  include/uapi/linux/in_route.h \
+  include/net/arp.h \
+  include/linux/if_arp.h \
+    $(wildcard include/config/FIREWIRE_NET) \
+  include/uapi/linux/if_arp.h \
+  include/net/ndisc.h \
+  include/net/ipv6_stubs.h \
+  include/linux/icmpv6.h \
+  include/uapi/linux/route.h \
+  include/net/dst_cache.h \
+  include/net/ip6_fib.h \
+  include/linux/ipv6_route.h \
+  include/uapi/linux/ipv6_route.h \
+  include/net/ip6_route.h \
+  include/net/addrconf.h \
+  include/net/nexthop.h \
+  include/net/macsec.h \
+  include/uapi/linux/if_macsec.h \
   include/net/xfrm.h \
     $(wildcard include/config/XFRM_SUB_POLICY) \
     $(wildcard include/config/NET_PKTGEN) \
@@ -1618,55 +1687,6 @@ deps_net/netfilter/nft_xfrm.o := \
   include/uapi/linux/fanotify.h \
   arch/arm64/include/asm/syscall.h \
   include/net/ip.h \
-  include/linux/ip.h \
-  include/uapi/linux/ip.h \
-  include/net/inet_sock.h \
-  include/net/request_sock.h \
-    $(wildcard include/config/SYN_COOKIES) \
-  include/net/rstreason.h \
-  include/uapi/linux/mptcp.h \
-  include/uapi/linux/mptcp_pm.h \
-  include/net/netns/hash.h \
-  include/net/route.h \
-  include/net/inetpeer.h \
-  include/net/ipv6.h \
-  include/linux/ipv6.h \
-    $(wildcard include/config/IPV6_ROUTER_PREF) \
-    $(wildcard include/config/IPV6_ROUTE_INFO) \
-    $(wildcard include/config/IPV6_OPTIMISTIC_DAD) \
-    $(wildcard include/config/IPV6_SEG6_HMAC) \
-    $(wildcard include/config/IPV6_MIP6) \
-  include/uapi/linux/ipv6.h \
-  include/linux/tcp.h \
-    $(wildcard include/config/TCP_AO) \
-    $(wildcard include/config/BPF) \
-    $(wildcard include/config/TCP_MD5SIG) \
-  include/linux/win_minmax.h \
-  include/net/inet_connection_sock.h \
-  include/net/inet_timewait_sock.h \
-  include/net/timewait_sock.h \
-  include/uapi/linux/tcp.h \
-  include/linux/udp.h \
-  include/uapi/linux/udp.h \
-  include/linux/jump_label_ratelimit.h \
-  include/net/if_inet6.h \
-  include/net/inet_dscp.h \
-  include/net/ip_fib.h \
-  include/uapi/linux/in_route.h \
-  include/net/arp.h \
-  include/linux/if_arp.h \
-    $(wildcard include/config/FIREWIRE_NET) \
-  include/uapi/linux/if_arp.h \
-  include/net/ndisc.h \
-  include/net/ipv6_stubs.h \
-  include/linux/icmpv6.h \
-  include/uapi/linux/route.h \
-  include/net/lwtunnel.h \
-  include/uapi/linux/lwtunnel.h \
-  include/net/ip6_fib.h \
-  include/linux/ipv6_route.h \
-  include/uapi/linux/ipv6_route.h \
-  include/net/gro_cells.h \
 
 net/netfilter/nft_xfrm.o: $(deps_net/netfilter/nft_xfrm.o)
 

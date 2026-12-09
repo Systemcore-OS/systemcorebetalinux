@@ -1,4 +1,4 @@
-savedcmd_drivers/cpufreq/cpufreq.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/cpufreq/.cpufreq.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/cpufreq/cpufreq"' -DKBUILD_BASENAME='"cpufreq"' -DKBUILD_MODNAME='"cpufreq"' -D__KBUILD_MODNAME=kmod_cpufreq -c -o drivers/cpufreq/cpufreq.o drivers/cpufreq/cpufreq.c  
+savedcmd_drivers/cpufreq/cpufreq.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/cpufreq/.cpufreq.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/cpufreq/cpufreq"' -DKBUILD_BASENAME='"cpufreq"' -DKBUILD_MODNAME='"cpufreq"' -D__KBUILD_MODNAME=kmod_cpufreq -c -o drivers/cpufreq/cpufreq.o drivers/cpufreq/cpufreq.c  
 
 source_drivers/cpufreq/cpufreq.o := drivers/cpufreq/cpufreq.c
 
@@ -318,6 +318,7 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -437,7 +438,6 @@ deps_drivers/cpufreq/cpufreq.o := \
     $(wildcard include/config/FORCE_NR_CPUS) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -567,6 +567,7 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -781,6 +782,8 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -902,8 +905,6 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -966,6 +967,7 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1246,7 +1248,6 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1376,6 +1377,7 @@ deps_drivers/cpufreq/cpufreq.o := \
   include/vdso/clocksource.h \
   include/linux/units.h \
   include/trace/events/power.h \
+    $(wildcard include/config/CPU_IDLE_GOV_HALTPOLL) \
   include/linux/tracepoint.h \
     $(wildcard include/config/HAVE_SYSCALL_TRACEPOINTS) \
     $(wildcard include/config/ARCH_WANTS_NO_INSTR) \
@@ -1404,6 +1406,7 @@ deps_drivers/cpufreq/cpufreq.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1452,39 +1455,39 @@ drivers/cpufreq/cpufreq.o: $(deps_drivers/cpufreq/cpufreq.o)
 
 $(deps_drivers/cpufreq/cpufreq.o):
 #SYMVER have_governor_per_policy 0x47aad3b9
-#SYMVER get_governor_parent_kobj 0x247091e3
+#SYMVER get_governor_parent_kobj 0xe8b6bc17
 #SYMVER get_cpu_idle_time 0x9fe899b7
-#SYMVER cpufreq_generic_init 0x6e96c413
-#SYMVER cpufreq_cpu_get_raw 0x424e157d
+#SYMVER cpufreq_generic_init 0xadd71784
+#SYMVER cpufreq_cpu_get_raw 0x1780dbf6
 #SYMVER cpufreq_generic_get 0xba2b7f64
-#SYMVER cpufreq_cpu_get 0x6d2f11c6
-#SYMVER cpufreq_cpu_put 0xa6c45df6
-#SYMVER cpufreq_freq_transition_begin 0xc5b99bdf
-#SYMVER cpufreq_freq_transition_end 0xabaac586
-#SYMVER cpufreq_enable_fast_switch 0xa0fb713f
-#SYMVER cpufreq_disable_fast_switch 0xb1339bd8
-#SYMVER cpufreq_driver_resolve_freq 0xb41b1690
-#SYMVER cpufreq_policy_transition_delay_us 0x78d602e2
+#SYMVER cpufreq_cpu_get 0x1c35303f
+#SYMVER cpufreq_cpu_put 0x0e0e7d5a
+#SYMVER cpufreq_freq_transition_begin 0x5eb51008
+#SYMVER cpufreq_freq_transition_end 0xfc1facf4
+#SYMVER cpufreq_enable_fast_switch 0xdb38155b
+#SYMVER cpufreq_disable_fast_switch 0xa39ded7e
+#SYMVER cpufreq_driver_resolve_freq 0xdefd4f02
+#SYMVER cpufreq_policy_transition_delay_us 0xe1bcd810
 #SYMVER cpufreq_show_cpus 0xe786e4bc
-#SYMVER refresh_frequency_limits 0x40498690
+#SYMVER refresh_frequency_limits 0x053f5610
 #SYMVER cpufreq_quick_get 0x7c46233a
 #SYMVER cpufreq_quick_get_max 0x33f0768c
 #SYMVER cpufreq_get_hw_max_freq 0x4462d35e
 #SYMVER cpufreq_get 0x9305f8e6
-#SYMVER cpufreq_generic_suspend 0x1d0a677f
+#SYMVER cpufreq_generic_suspend 0xd4f7c739
 #SYMVER cpufreq_get_current_driver 0x7cd6f042
 #SYMVER cpufreq_get_driver_data 0x553b49a4
 #SYMVER cpufreq_register_notifier 0x65d9e877
 #SYMVER cpufreq_unregister_notifier 0x6214aef2
-#SYMVER cpufreq_driver_fast_switch 0x22c9061c
-#SYMVER __cpufreq_driver_target 0x72d39d1f
-#SYMVER cpufreq_driver_target 0x018157a9
-#SYMVER cpufreq_register_governor 0x77d20594
-#SYMVER cpufreq_unregister_governor 0x09330da6
-#SYMVER cpufreq_get_policy 0x5330c6d5
+#SYMVER cpufreq_driver_fast_switch 0xba7c0791
+#SYMVER __cpufreq_driver_target 0x3fe818b9
+#SYMVER cpufreq_driver_target 0xbab111a2
+#SYMVER cpufreq_register_governor 0x52df8785
+#SYMVER cpufreq_unregister_governor 0xc264a0d2
+#SYMVER cpufreq_get_policy 0x945347d9
 #SYMVER cpufreq_update_policy 0xc37f9c6e
 #SYMVER cpufreq_update_limits 0x816a41ca
 #SYMVER cpufreq_enable_boost_support 0xf30a5502
 #SYMVER cpufreq_boost_enabled 0xb445f8b9
-#SYMVER cpufreq_register_driver 0x93592ee2
-#SYMVER cpufreq_unregister_driver 0x2b14e226
+#SYMVER cpufreq_register_driver 0x411c8362
+#SYMVER cpufreq_unregister_driver 0x4a380d2e

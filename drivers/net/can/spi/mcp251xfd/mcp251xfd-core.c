@@ -897,7 +897,7 @@ mcp251xfd_alloc_can_err_skb(struct mcp251xfd_priv *priv,
 	struct sk_buff *skb;
 	int err;
 
-	err = mcp251xfd_get_timestamp_raw(priv, ts_raw);
+	err = mcp251xfd_get_timestamp_raw_clean(priv, ts_raw);
 	if (err)
 		return NULL;
 
@@ -983,7 +983,7 @@ static int mcp251xfd_handle_ivmif(struct mcp251xfd_priv *priv)
 	struct can_frame *cf = NULL;
 	int err;
 
-	err = mcp251xfd_get_timestamp_raw(priv, &ts_raw);
+	err = mcp251xfd_get_timestamp_raw_clean(priv, &ts_raw);
 	if (err)
 		return err;
 
@@ -1643,7 +1643,7 @@ static int mcp251xfd_open(struct net_device *ndev)
 	if (err)
 		goto out_mcp251xfd_ring_free;
 
-	mcp251xfd_timestamp_init(priv);
+	mcp251xfd_timestamp_reset(priv);
 
 	err = mcp251xfd_chip_start(priv);
 	if (err)
@@ -2180,6 +2180,8 @@ static int mcp251xfd_probe(struct spi_device *spi)
 					MCP251XFD_NAPI_WEIGHT);
 	if (err)
 		goto out_free_candev;
+
+	mcp251xfd_timestamp_init(priv);
 
 	err = mcp251xfd_register(priv);
 	if (err) {

@@ -1,4 +1,4 @@
-savedcmd_kernel/sched/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/sched/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wno-unused-but-set-variable -fno-omit-frame-pointer    -DKBUILD_MODFILE='"kernel/sched/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o kernel/sched/core.o kernel/sched/core.c  
+savedcmd_kernel/sched/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/sched/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wno-unused-but-set-variable -fno-omit-frame-pointer    -DKBUILD_MODFILE='"kernel/sched/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o kernel/sched/core.o kernel/sched/core.c  
 
 source_kernel/sched/core.o := kernel/sched/core.c
 
@@ -218,6 +218,7 @@ deps_kernel/sched/core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -227,7 +228,6 @@ deps_kernel/sched/core.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -673,6 +673,7 @@ deps_kernel/sched/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -889,6 +890,7 @@ deps_kernel/sched/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1108,7 +1110,6 @@ deps_kernel/sched/core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1310,6 +1311,7 @@ deps_kernel/sched/core.o := \
   include/asm-generic/local.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1486,7 +1488,6 @@ deps_kernel/sched/core.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/IP_VS) \
@@ -1585,7 +1586,6 @@ deps_kernel/sched/core.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1712,6 +1712,7 @@ deps_kernel/sched/core.o := \
   include/linux/stop_machine.h \
   include/linux/u64_stats_sync_api.h \
   include/trace/events/power.h \
+    $(wildcard include/config/CPU_IDLE_GOV_HALTPOLL) \
   kernel/sched/../workqueue_internal.h \
   kernel/sched/cpupri.h \
   kernel/sched/cpudeadline.h \
@@ -1741,46 +1742,46 @@ $(deps_kernel/sched/core.o):
 #SYMVER __traceiter_ipi_send_cpumask 0xb0eb8b1d
 #SYMVER __SCK__tp_func_ipi_send_cpumask 0xaf7ad94c
 #SYMVER __tracepoint_pelt_cfs_tp 0x56ef15d0
-#SYMVER __traceiter_pelt_cfs_tp 0xaa02988b
+#SYMVER __traceiter_pelt_cfs_tp 0x84446ac4
 #SYMVER __SCK__tp_func_pelt_cfs_tp 0xf6beee37
 #SYMVER __tracepoint_pelt_rt_tp 0x50eabb98
-#SYMVER __traceiter_pelt_rt_tp 0xafd07bbf
+#SYMVER __traceiter_pelt_rt_tp 0x91cbcf6b
 #SYMVER __SCK__tp_func_pelt_rt_tp 0x0bf32478
 #SYMVER __tracepoint_pelt_dl_tp 0xd5f5865d
-#SYMVER __traceiter_pelt_dl_tp 0xfa85061f
+#SYMVER __traceiter_pelt_dl_tp 0x0fa7a1a2
 #SYMVER __SCK__tp_func_pelt_dl_tp 0x8eec19bd
 #SYMVER __tracepoint_pelt_irq_tp 0x10185973
-#SYMVER __traceiter_pelt_irq_tp 0xa7d384c3
+#SYMVER __traceiter_pelt_irq_tp 0x93e32743
 #SYMVER __SCK__tp_func_pelt_irq_tp 0xb049a294
 #SYMVER __tracepoint_pelt_se_tp 0xc636d60f
-#SYMVER __traceiter_pelt_se_tp 0xf6569b8d
+#SYMVER __traceiter_pelt_se_tp 0x5c99c5c5
 #SYMVER __SCK__tp_func_pelt_se_tp 0x9d2f49ef
 #SYMVER __tracepoint_pelt_hw_tp 0xb507e0b5
-#SYMVER __traceiter_pelt_hw_tp 0xa6998c97
+#SYMVER __traceiter_pelt_hw_tp 0x3614a7c9
 #SYMVER __SCK__tp_func_pelt_hw_tp 0xee1e7f55
 #SYMVER __tracepoint_sched_cpu_capacity_tp 0x26c44a3b
-#SYMVER __traceiter_sched_cpu_capacity_tp 0x584e63e0
+#SYMVER __traceiter_sched_cpu_capacity_tp 0x95ffba15
 #SYMVER __SCK__tp_func_sched_cpu_capacity_tp 0x397e2142
 #SYMVER __tracepoint_sched_overutilized_tp 0xb0802f90
-#SYMVER __traceiter_sched_overutilized_tp 0x933b52e7
+#SYMVER __traceiter_sched_overutilized_tp 0x89ba31d6
 #SYMVER __SCK__tp_func_sched_overutilized_tp 0xaf3a44e9
 #SYMVER __tracepoint_sched_util_est_cfs_tp 0x31dc42f5
-#SYMVER __traceiter_sched_util_est_cfs_tp 0xfdab791d
+#SYMVER __traceiter_sched_util_est_cfs_tp 0x480a0ca2
 #SYMVER __SCK__tp_func_sched_util_est_cfs_tp 0x2e66298c
 #SYMVER __tracepoint_sched_util_est_se_tp 0x282b3f94
-#SYMVER __traceiter_sched_util_est_se_tp 0xe580c21c
+#SYMVER __traceiter_sched_util_est_se_tp 0x49edd77f
 #SYMVER __SCK__tp_func_sched_util_est_se_tp 0x48c32847
 #SYMVER __tracepoint_sched_update_nr_running_tp 0x476461e8
-#SYMVER __traceiter_sched_update_nr_running_tp 0x3329dbe1
+#SYMVER __traceiter_sched_update_nr_running_tp 0xee20b7f2
 #SYMVER __SCK__tp_func_sched_update_nr_running_tp 0x5a12e60c
 #SYMVER __tracepoint_sched_compute_energy_tp 0xe6524498
-#SYMVER __traceiter_sched_compute_energy_tp 0x3097aa23
+#SYMVER __traceiter_sched_compute_energy_tp 0xcebe9082
 #SYMVER __SCK__tp_func_sched_compute_energy_tp 0xc2cf214d
 #SYMVER migrate_disable 0x49608959
 #SYMVER migrate_enable 0x4d7272e4
-#SYMVER set_cpus_allowed_ptr 0xf53959b4
-#SYMVER kick_process 0xfe539581
-#SYMVER wake_up_process 0xa18f2886
+#SYMVER set_cpus_allowed_ptr 0x23c46560
+#SYMVER kick_process 0x05e702c1
+#SYMVER wake_up_process 0xc7c32c24
 #SYMVER single_task_running 0x4248ae3c
 #SYMVER kstat 0x38869d88
 #SYMVER kernel_cpustat 0xb58aeaab
@@ -1788,9 +1789,9 @@ $(deps_kernel/sched/core.o):
 #SYMVER preempt_schedule 0x43b0c9c3
 #SYMVER preempt_schedule_notrace 0xf70e4a4d
 #SYMVER default_wake_function 0xaad8c7d6
-#SYMVER __cond_resched_lock 0x571a58b3
-#SYMVER __cond_resched_rwlock_read 0x3e52de23
-#SYMVER __cond_resched_rwlock_write 0xcb80476a
+#SYMVER __cond_resched_lock 0x2025675f
+#SYMVER __cond_resched_rwlock_read 0x5cb77398
+#SYMVER __cond_resched_rwlock_write 0xc198f6aa
 #SYMVER io_schedule_timeout 0xfbc4f89e
 #SYMVER io_schedule 0x93a6e0b2
-#SYMVER sched_show_task 0x52650ab8
+#SYMVER sched_show_task 0x92667bed

@@ -1,4 +1,4 @@
-savedcmd_net/core/dev.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.dev.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/dev"' -DKBUILD_BASENAME='"dev"' -DKBUILD_MODNAME='"dev"' -D__KBUILD_MODNAME=kmod_dev -c -o net/core/dev.o net/core/dev.c  
+savedcmd_net/core/dev.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.dev.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/dev"' -DKBUILD_BASENAME='"dev"' -DKBUILD_MODNAME='"dev"' -D__KBUILD_MODNAME=kmod_dev -c -o net/core/dev.o net/core/dev.c  
 
 source_net/core/dev.o := net/core/dev.c
 
@@ -301,6 +301,7 @@ deps_net/core/dev.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -437,7 +438,6 @@ deps_net/core/dev.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -565,6 +565,7 @@ deps_net/core/dev.o := \
   arch/arm64/include/asm/tlbbatch.h \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -822,6 +823,8 @@ deps_net/core/dev.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -939,8 +942,6 @@ deps_net/core/dev.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -986,6 +987,7 @@ deps_net/core/dev.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1115,7 +1117,6 @@ deps_net/core/dev.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1323,7 +1324,6 @@ deps_net/core/dev.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1415,7 +1415,6 @@ deps_net/core/dev.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1812,6 +1811,7 @@ deps_net/core/dev.o := \
   include/linux/errqueue.h \
   include/uapi/linux/errqueue.h \
   include/linux/netfilter_netdev.h \
+    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
   include/linux/netfilter.h \
   include/linux/netfilter/nf_conntrack_zones_common.h \
   include/linux/crash_dump.h \
@@ -1859,46 +1859,46 @@ deps_net/core/dev.o := \
 net/core/dev.o: $(deps_net/core/dev.o)
 
 $(deps_net/core/dev.o):
-#SYMVER netdev_name_in_use 0xf64c8509
-#SYMVER softnet_data 0xe48a7ca6
-#SYMVER dev_add_pack 0x4ae3b85e
-#SYMVER __dev_remove_pack 0xc6c06bbf
-#SYMVER dev_remove_pack 0xc36382c1
-#SYMVER dev_get_iflink 0xbe8d2a59
-#SYMVER dev_fill_metadata_dst 0x43da45fe
-#SYMVER dev_fill_forward_path 0xd7ae3051
-#SYMVER __dev_get_by_name 0x875c461d
-#SYMVER dev_get_by_name_rcu 0x67e04515
-#SYMVER dev_get_by_name 0x5f37a2af
-#SYMVER netdev_get_by_name 0xbbb0b52b
-#SYMVER __dev_get_by_index 0x84f518ae
-#SYMVER dev_get_by_index_rcu 0x251c4b6e
-#SYMVER dev_get_by_index 0x116b0cd1
-#SYMVER netdev_get_by_index 0x3bcbc3c9
-#SYMVER dev_get_by_napi_id 0x402ef0b1
-#SYMVER dev_getbyhwaddr_rcu 0x9cba74f2
-#SYMVER dev_getbyhwaddr 0xc8c83c44
-#SYMVER dev_getfirstbyhwtype 0xc106c1fe
-#SYMVER __dev_get_by_flags 0x90fae186
+#SYMVER netdev_name_in_use 0x59191fd7
+#SYMVER softnet_data 0x7adb0b87
+#SYMVER dev_add_pack 0xf09c314a
+#SYMVER __dev_remove_pack 0xa59e964d
+#SYMVER dev_remove_pack 0x35567764
+#SYMVER dev_get_iflink 0xaba76cc0
+#SYMVER dev_fill_metadata_dst 0x0013f194
+#SYMVER dev_fill_forward_path 0x2226ad5b
+#SYMVER __dev_get_by_name 0x1326f59b
+#SYMVER dev_get_by_name_rcu 0x58510c94
+#SYMVER dev_get_by_name 0xd6c7433d
+#SYMVER netdev_get_by_name 0xeefa4892
+#SYMVER __dev_get_by_index 0x4469fc57
+#SYMVER dev_get_by_index_rcu 0x4705f767
+#SYMVER dev_get_by_index 0x400fdfe1
+#SYMVER netdev_get_by_index 0xa649c540
+#SYMVER dev_get_by_napi_id 0xf31f9eaa
+#SYMVER dev_getbyhwaddr_rcu 0x940cf6bd
+#SYMVER dev_getbyhwaddr 0x1f033541
+#SYMVER dev_getfirstbyhwtype 0xbc2cc720
+#SYMVER __dev_get_by_flags 0x76910b05
 #SYMVER dev_valid_name 0x62849ac7
-#SYMVER dev_alloc_name 0xa537b830
-#SYMVER dev_set_alias 0x699ac8f7
-#SYMVER netdev_features_change 0x6ae297fc
-#SYMVER netdev_state_change 0xd85dde78
-#SYMVER __netdev_notify_peers 0xb183f1da
-#SYMVER netdev_notify_peers 0x3d5b644c
-#SYMVER dev_open 0xf455c45e
+#SYMVER dev_alloc_name 0xc7013f41
+#SYMVER dev_set_alias 0x505ae673
+#SYMVER netdev_features_change 0x695cec6b
+#SYMVER netdev_state_change 0xebdd015d
+#SYMVER __netdev_notify_peers 0x5744d6c2
+#SYMVER netdev_notify_peers 0x49b307e9
+#SYMVER dev_open 0x26e8171d
 #SYMVER dev_close_many 0x58b4645c
-#SYMVER dev_close 0x85a8f972
-#SYMVER dev_disable_lro 0x70a1e4dc
+#SYMVER dev_close 0x6c1d46d1
+#SYMVER dev_disable_lro 0x82def339
 #SYMVER netdev_cmd_to_name 0x3ae65f46
 #SYMVER register_netdevice_notifier 0xd2da1048
 #SYMVER unregister_netdevice_notifier 0x9d0d6206
-#SYMVER register_netdevice_notifier_net 0x4d62beb2
-#SYMVER unregister_netdevice_notifier_net 0x8d24c4a5
-#SYMVER register_netdevice_notifier_dev_net 0x54b7db58
-#SYMVER unregister_netdevice_notifier_dev_net 0xc26afe69
-#SYMVER call_netdevice_notifiers 0x918a9eb7
+#SYMVER register_netdevice_notifier_net 0xa2306a6c
+#SYMVER unregister_netdevice_notifier_net 0xc8cef995
+#SYMVER register_netdevice_notifier_dev_net 0xf0f8e587
+#SYMVER unregister_netdevice_notifier_dev_net 0xd38facae
+#SYMVER call_netdevice_notifiers 0x62920099
 #SYMVER net_inc_ingress_queue 0x2c3054f9
 #SYMVER net_dec_ingress_queue 0x46013233
 #SYMVER net_inc_egress_queue 0x07be6905
@@ -1907,147 +1907,147 @@ $(deps_net/core/dev.o):
 #SYMVER netstamp_needed_key 0x391df80a
 #SYMVER net_enable_timestamp 0x54e6fcdd
 #SYMVER net_disable_timestamp 0x199ed0cd
-#SYMVER is_skb_forwardable 0x522b9caf
-#SYMVER __dev_forward_skb 0x07dab363
-#SYMVER dev_forward_skb 0x3699b0e2
-#SYMVER dev_nit_active 0xc2aa8c7f
-#SYMVER dev_queue_xmit_nit 0xcd17bf6e
-#SYMVER netdev_txq_to_tc 0x635f1393
-#SYMVER __netif_set_xps_queue 0x839e45f6
-#SYMVER netif_set_xps_queue 0xff475bc4
-#SYMVER netdev_reset_tc 0xc22f1b59
-#SYMVER netdev_set_tc_queue 0x6d3bbc5d
-#SYMVER netdev_set_num_tc 0x6e232b7f
-#SYMVER netdev_unbind_sb_channel 0xac149105
-#SYMVER netdev_bind_sb_channel_queue 0x77412ec7
-#SYMVER netdev_set_sb_channel 0x68def0fe
-#SYMVER netif_set_real_num_tx_queues 0x888ea319
-#SYMVER netif_set_real_num_rx_queues 0xb444a21b
-#SYMVER netif_set_real_num_queues 0x31aacffd
-#SYMVER netif_set_tso_max_size 0x64d25322
-#SYMVER netif_set_tso_max_segs 0xa9e15ecb
-#SYMVER netif_inherit_tso_max 0xdaac3193
+#SYMVER is_skb_forwardable 0x69811dbd
+#SYMVER __dev_forward_skb 0x1ad6fcda
+#SYMVER dev_forward_skb 0xf4a6aabe
+#SYMVER dev_nit_active 0x60bcc10b
+#SYMVER dev_queue_xmit_nit 0x40c7e696
+#SYMVER netdev_txq_to_tc 0x4419386b
+#SYMVER __netif_set_xps_queue 0x41124947
+#SYMVER netif_set_xps_queue 0xf738851b
+#SYMVER netdev_reset_tc 0xc7130e24
+#SYMVER netdev_set_tc_queue 0xb6412210
+#SYMVER netdev_set_num_tc 0xec5a58af
+#SYMVER netdev_unbind_sb_channel 0x92006e9c
+#SYMVER netdev_bind_sb_channel_queue 0xae6c82f1
+#SYMVER netdev_set_sb_channel 0xbe55dd9b
+#SYMVER netif_set_real_num_tx_queues 0xfc696b8d
+#SYMVER netif_set_real_num_rx_queues 0x89e55116
+#SYMVER netif_set_real_num_queues 0xf80c06a1
+#SYMVER netif_set_tso_max_size 0x956a3ce4
+#SYMVER netif_set_tso_max_segs 0x1d011feb
+#SYMVER netif_inherit_tso_max 0xf2c259eb
 #SYMVER netif_get_num_default_rss_queues 0x0274dc2b
-#SYMVER __netif_schedule 0xa8c69131
-#SYMVER netif_schedule_queue 0xa083fe7b
-#SYMVER netif_tx_wake_queue 0x916bad23
-#SYMVER dev_kfree_skb_irq_reason 0xcd1fe0fa
-#SYMVER dev_kfree_skb_any_reason 0xdb44f216
-#SYMVER netif_device_detach 0x2acc5d60
-#SYMVER netif_device_attach 0xcef91490
-#SYMVER skb_checksum_help 0x980f7c25
-#SYMVER skb_crc32c_csum_help 0xda2e7aa6
-#SYMVER netdev_rx_csum_fault 0xacabebd1
-#SYMVER passthru_features_check 0x4023fd5b
-#SYMVER netif_skb_features 0xeff9ef61
-#SYMVER skb_csum_hwoffload_help 0x14a5dc64
-#SYMVER validate_xmit_skb_list 0xc96ef368
-#SYMVER dev_loopback_xmit 0x81bd15e5
-#SYMVER netdev_xmit_skip_txqueue 0xed8c384b
-#SYMVER dev_pick_tx_zero 0x807f931e
-#SYMVER netdev_pick_tx 0x92962109
-#SYMVER __dev_queue_xmit 0x064e1f80
-#SYMVER __dev_direct_xmit 0xba7202d8
+#SYMVER __netif_schedule 0xb843a38b
+#SYMVER netif_schedule_queue 0x49ccfdd8
+#SYMVER netif_tx_wake_queue 0xa193aa93
+#SYMVER dev_kfree_skb_irq_reason 0x59655d8d
+#SYMVER dev_kfree_skb_any_reason 0xa1455052
+#SYMVER netif_device_detach 0xe1235477
+#SYMVER netif_device_attach 0x12f3abc5
+#SYMVER skb_checksum_help 0xa95cb051
+#SYMVER skb_crc32c_csum_help 0xe0201dc4
+#SYMVER netdev_rx_csum_fault 0xed67f39e
+#SYMVER passthru_features_check 0x451e9d8d
+#SYMVER netif_skb_features 0xf172a993
+#SYMVER skb_csum_hwoffload_help 0x94de85db
+#SYMVER validate_xmit_skb_list 0xa4888011
+#SYMVER dev_loopback_xmit 0xdfc4f384
+#SYMVER netdev_xmit_skip_txqueue 0xba516755
+#SYMVER dev_pick_tx_zero 0x53169ee3
+#SYMVER netdev_pick_tx 0x0a950e61
+#SYMVER __dev_queue_xmit 0x83aa85a3
+#SYMVER __dev_direct_xmit 0xecbf7f00
 #SYMVER rps_needed 0x8761c87b
 #SYMVER rfs_needed 0xadd139d4
-#SYMVER rps_may_expire_flow 0xe2f2af75
-#SYMVER do_xdp_generic 0x85832d00
-#SYMVER __netif_rx 0x0c34dfb8
-#SYMVER netif_rx 0x614f96ad
-#SYMVER netdev_is_rx_handler_busy 0x1c3b036c
-#SYMVER netdev_rx_handler_register 0xb6cf6774
-#SYMVER netdev_rx_handler_unregister 0x08114da7
-#SYMVER netif_receive_skb_core 0x8b22b35c
-#SYMVER netif_receive_skb 0xb60e9db0
+#SYMVER rps_may_expire_flow 0x0f40ac2a
+#SYMVER do_xdp_generic 0x80cb4d8c
+#SYMVER __netif_rx 0x8af5a921
+#SYMVER netif_rx 0xce070b6c
+#SYMVER netdev_is_rx_handler_busy 0x773763bd
+#SYMVER netdev_rx_handler_register 0x0e6e3854
+#SYMVER netdev_rx_handler_unregister 0xdbfbace6
+#SYMVER netif_receive_skb_core 0xac777760
+#SYMVER netif_receive_skb 0xc5b02711
 #SYMVER netif_receive_skb_list 0x6b8bf149
-#SYMVER __napi_schedule 0x125d090b
-#SYMVER napi_schedule_prep 0xb5ce5c41
-#SYMVER __napi_schedule_irqoff 0x4f52809c
-#SYMVER napi_complete_done 0xf2405754
+#SYMVER __napi_schedule 0x691756e2
+#SYMVER napi_schedule_prep 0x76796b06
+#SYMVER __napi_schedule_irqoff 0xfbb80c2f
+#SYMVER napi_complete_done 0x8844754a
 #SYMVER napi_busy_loop 0x29604158
-#SYMVER dev_set_threaded 0x1434151f
-#SYMVER netif_queue_set_napi 0x93ece015
-#SYMVER netif_napi_add_weight 0x61b48281
-#SYMVER napi_disable 0x657ad05c
-#SYMVER napi_enable 0x52e43dde
-#SYMVER __netif_napi_del 0x66195ba0
-#SYMVER netdev_has_upper_dev 0x592e627e
-#SYMVER netdev_has_upper_dev_all_rcu 0x86c5c992
-#SYMVER netdev_has_any_upper_dev 0xbf29c05f
-#SYMVER netdev_master_upper_dev_get 0x8ead064b
+#SYMVER dev_set_threaded 0xc3bd21d2
+#SYMVER netif_queue_set_napi 0x006392ab
+#SYMVER netif_napi_add_weight 0xba014ee8
+#SYMVER napi_disable 0x18e511af
+#SYMVER napi_enable 0x7c114d9d
+#SYMVER __netif_napi_del 0x371816fb
+#SYMVER netdev_has_upper_dev 0x240e7aba
+#SYMVER netdev_has_upper_dev_all_rcu 0x59084c6d
+#SYMVER netdev_has_any_upper_dev 0x96c425ca
+#SYMVER netdev_master_upper_dev_get 0xb11c4fca
 #SYMVER netdev_adjacent_get_private 0xa0dad88e
-#SYMVER netdev_upper_get_next_dev_rcu 0xa9f43baf
-#SYMVER netdev_walk_all_upper_dev_rcu 0x9e95be70
-#SYMVER netdev_lower_get_next_private 0x60ab0d21
-#SYMVER netdev_lower_get_next_private_rcu 0x6e50dbdc
-#SYMVER netdev_lower_get_next 0xd34758dd
-#SYMVER netdev_walk_all_lower_dev 0xee92b4db
-#SYMVER netdev_next_lower_dev_rcu 0x46853e1a
-#SYMVER netdev_walk_all_lower_dev_rcu 0xf5e791df
-#SYMVER netdev_lower_get_first_private_rcu 0xc6f41a74
-#SYMVER netdev_master_upper_dev_get_rcu 0x273da400
-#SYMVER netdev_upper_dev_link 0xd8c56f46
-#SYMVER netdev_master_upper_dev_link 0x41856927
-#SYMVER netdev_upper_dev_unlink 0x94633391
-#SYMVER netdev_adjacent_change_prepare 0x4f19b16e
-#SYMVER netdev_adjacent_change_commit 0xd0c98086
-#SYMVER netdev_adjacent_change_abort 0x6e8ee688
-#SYMVER netdev_bonding_info_change 0x9c123f91
-#SYMVER netdev_offload_xstats_enable 0x62fe819a
-#SYMVER netdev_offload_xstats_disable 0x2807a840
-#SYMVER netdev_offload_xstats_enabled 0xda291756
-#SYMVER netdev_offload_xstats_get 0x127de589
+#SYMVER netdev_upper_get_next_dev_rcu 0xba23ab9c
+#SYMVER netdev_walk_all_upper_dev_rcu 0xf04b68c2
+#SYMVER netdev_lower_get_next_private 0x1a865974
+#SYMVER netdev_lower_get_next_private_rcu 0xf9b4c41b
+#SYMVER netdev_lower_get_next 0x4b371cf8
+#SYMVER netdev_walk_all_lower_dev 0xf164be3c
+#SYMVER netdev_next_lower_dev_rcu 0xdb073893
+#SYMVER netdev_walk_all_lower_dev_rcu 0xdd26c665
+#SYMVER netdev_lower_get_first_private_rcu 0xb56522fc
+#SYMVER netdev_master_upper_dev_get_rcu 0x462b71d5
+#SYMVER netdev_upper_dev_link 0x7ef08e3e
+#SYMVER netdev_master_upper_dev_link 0x7394db25
+#SYMVER netdev_upper_dev_unlink 0xeb3dca0c
+#SYMVER netdev_adjacent_change_prepare 0x8456d985
+#SYMVER netdev_adjacent_change_commit 0x6b720f0d
+#SYMVER netdev_adjacent_change_abort 0x8e197ce0
+#SYMVER netdev_bonding_info_change 0xead25c29
+#SYMVER netdev_offload_xstats_enable 0x2a893533
+#SYMVER netdev_offload_xstats_disable 0x627f17b1
+#SYMVER netdev_offload_xstats_enabled 0xec89c3ae
+#SYMVER netdev_offload_xstats_get 0x524f8e11
 #SYMVER netdev_offload_xstats_report_delta 0x9fb41842
 #SYMVER netdev_offload_xstats_report_used 0xd2d88506
-#SYMVER netdev_offload_xstats_push_delta 0x51be121a
-#SYMVER netdev_get_xmit_slave 0x152350ea
-#SYMVER netdev_sk_get_lowest_dev 0x8e236973
-#SYMVER netdev_lower_dev_get_private 0x00485155
-#SYMVER netdev_lower_state_changed 0xf6aeb00c
-#SYMVER dev_set_promiscuity 0x33574f10
-#SYMVER dev_set_allmulti 0x2858113e
-#SYMVER dev_get_flags 0xed560078
-#SYMVER dev_change_flags 0x6923e33d
-#SYMVER __dev_set_mtu 0x283d3da8
-#SYMVER dev_set_mtu 0xb20698b2
-#SYMVER dev_pre_changeaddr_notify 0x8b227428
-#SYMVER dev_set_mac_address 0x60d533de
-#SYMVER dev_set_mac_address_user 0x236e600a
-#SYMVER dev_get_mac_address 0x2095e2d4
-#SYMVER dev_get_port_parent_id 0x6690b6cc
-#SYMVER netdev_port_same_parent_id 0x98727a00
-#SYMVER dev_xdp_prog_count 0xb9c46e56
-#SYMVER dev_xdp_propagate 0x469c729b
-#SYMVER netdev_update_features 0xd129c379
-#SYMVER netdev_change_features 0xc0623f69
-#SYMVER netif_stacked_transfer_operstate 0x124489e3
-#SYMVER netif_tx_stop_all_queues 0xfac784a6
-#SYMVER register_netdevice 0x8c221256
-#SYMVER init_dummy_netdev 0xfcfc1b5a
-#SYMVER register_netdev 0xcca370db
-#SYMVER netdev_refcnt_read 0xb5179f46
+#SYMVER netdev_offload_xstats_push_delta 0xd09ad9ab
+#SYMVER netdev_get_xmit_slave 0x4552766f
+#SYMVER netdev_sk_get_lowest_dev 0x59e86076
+#SYMVER netdev_lower_dev_get_private 0x24d58092
+#SYMVER netdev_lower_state_changed 0xed37cc1d
+#SYMVER dev_set_promiscuity 0x32473a5c
+#SYMVER dev_set_allmulti 0x34b2ef12
+#SYMVER dev_get_flags 0xaa94353b
+#SYMVER dev_change_flags 0x96d0bd51
+#SYMVER __dev_set_mtu 0x4a00a9d3
+#SYMVER dev_set_mtu 0xda1a12eb
+#SYMVER dev_pre_changeaddr_notify 0xec1241f6
+#SYMVER dev_set_mac_address 0xcc948e03
+#SYMVER dev_set_mac_address_user 0x5e59f5c9
+#SYMVER dev_get_mac_address 0x687e644a
+#SYMVER dev_get_port_parent_id 0x4765ace8
+#SYMVER netdev_port_same_parent_id 0x43be0edf
+#SYMVER dev_xdp_prog_count 0x22311ce6
+#SYMVER dev_xdp_propagate 0x6ad2a6fd
+#SYMVER netdev_update_features 0x96dd4d0b
+#SYMVER netdev_change_features 0x45417fa5
+#SYMVER netif_stacked_transfer_operstate 0x85fb7afb
+#SYMVER netif_tx_stop_all_queues 0xbc58dfb6
+#SYMVER register_netdevice 0x7cb3b3bc
+#SYMVER init_dummy_netdev 0xd33ccf52
+#SYMVER register_netdev 0xb109566e
+#SYMVER netdev_refcnt_read 0x55258bb5
 #SYMVER netdev_stats_to_stats64 0xcf3b69b3
-#SYMVER netdev_core_stats_inc 0x8558f6a9
-#SYMVER dev_get_stats 0x6c14d4f6
+#SYMVER netdev_core_stats_inc 0xae0eba59
+#SYMVER dev_get_stats 0x9be9df30
 #SYMVER dev_fetch_sw_netstats 0x8fa5a6ee
-#SYMVER dev_get_tstats64 0xd8f711b9
-#SYMVER netdev_set_default_ethtool_ops 0xe5702396
-#SYMVER netdev_sw_irq_coalesce_default_on 0x0a87ff65
-#SYMVER alloc_netdev_mqs 0x1f1ee44f
-#SYMVER free_netdev 0xd493a955
-#SYMVER alloc_netdev_dummy 0x2cab7e17
+#SYMVER dev_get_tstats64 0x8011e027
+#SYMVER netdev_set_default_ethtool_ops 0x80f8ebf9
+#SYMVER netdev_sw_irq_coalesce_default_on 0x19963117
+#SYMVER alloc_netdev_mqs 0xe57f123d
+#SYMVER free_netdev 0xc061fe09
+#SYMVER alloc_netdev_dummy 0x2cd5b49c
 #SYMVER synchronize_net 0x609f1c7e
-#SYMVER unregister_netdevice_queue 0xe03add30
+#SYMVER unregister_netdevice_queue 0xa12a7d61
 #SYMVER unregister_netdevice_many 0x9fdecc31
-#SYMVER unregister_netdev 0xc1498fe7
-#SYMVER __dev_change_net_namespace 0x5de0bc86
+#SYMVER unregister_netdev 0x14c58ca2
+#SYMVER __dev_change_net_namespace 0x23a3c5d9
 #SYMVER netdev_increment_features 0x69668826
-#SYMVER netdev_compute_master_upper_features 0xe09c9eb4
-#SYMVER netdev_printk 0xa9f7977c
-#SYMVER netdev_emerg 0x302e4899
-#SYMVER netdev_alert 0x867560f6
-#SYMVER netdev_crit 0x7e0b858a
-#SYMVER netdev_err 0x77f571c0
-#SYMVER netdev_warn 0xbbfa43ea
-#SYMVER netdev_notice 0xcffaabf1
-#SYMVER netdev_info 0xf4117649
+#SYMVER netdev_compute_master_upper_features 0x0c1e5146
+#SYMVER netdev_printk 0x857b0b4b
+#SYMVER netdev_emerg 0xc9e0adca
+#SYMVER netdev_alert 0x85ada3f8
+#SYMVER netdev_crit 0xe34612dc
+#SYMVER netdev_err 0x8880f1ae
+#SYMVER netdev_warn 0xb8fa6d8e
+#SYMVER netdev_notice 0xcec87668
+#SYMVER netdev_info 0xf21fda20

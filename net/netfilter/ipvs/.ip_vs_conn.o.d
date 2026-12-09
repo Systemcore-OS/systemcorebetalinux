@@ -200,7 +200,7 @@ ip_vs_conn.o: net/netfilter/ipvs/ip_vs_conn.c \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -249,7 +249,7 @@ ip_vs_conn.o: net/netfilter/ipvs/ip_vs_conn.c \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
  include/net/netns/unix.h include/net/netns/packet.h \
- include/linux/rculist.h include/net/netns/ipv4.h include/net/inet_frag.h \
+ include/net/netns/ipv4.h include/net/inet_frag.h \
  include/linux/rhashtable-types.h include/net/dropreason-core.h \
  include/linux/siphash.h include/net/netns/ipv6.h include/net/dst_ops.h \
  include/uapi/linux/icmpv6.h include/net/netns/nexthop.h \

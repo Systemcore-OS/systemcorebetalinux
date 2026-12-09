@@ -1,4 +1,4 @@
-savedcmd_drivers/media/common/videobuf2/videobuf2-v4l2.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/common/videobuf2/.videobuf2-v4l2.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"videobuf2_v4l2"' -DKBUILD_MODNAME='"videobuf2_v4l2"' -D__KBUILD_MODNAME=kmod_videobuf2_v4l2 -c -o drivers/media/common/videobuf2/videobuf2-v4l2.o drivers/media/common/videobuf2/videobuf2-v4l2.c  
+savedcmd_drivers/media/common/videobuf2/videobuf2-v4l2.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/media/common/videobuf2/.videobuf2-v4l2.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"videobuf2_v4l2"' -DKBUILD_MODNAME='"videobuf2_v4l2"' -D__KBUILD_MODNAME=kmod_videobuf2_v4l2 -c -o drivers/media/common/videobuf2/videobuf2-v4l2.o drivers/media/common/videobuf2/videobuf2-v4l2.c  
 
 source_drivers/media/common/videobuf2/videobuf2-v4l2.o := drivers/media/common/videobuf2/videobuf2-v4l2.c
 
@@ -309,6 +309,7 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -429,7 +430,6 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -559,6 +559,7 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -773,6 +774,8 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -894,8 +897,6 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -958,6 +959,7 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1082,7 +1084,6 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1477,39 +1478,39 @@ deps_drivers/media/common/videobuf2/videobuf2-v4l2.o := \
 drivers/media/common/videobuf2/videobuf2-v4l2.o: $(deps_drivers/media/common/videobuf2/videobuf2-v4l2.o)
 
 $(deps_drivers/media/common/videobuf2/videobuf2-v4l2.o):
-#SYMVER vb2_find_buffer 0xdf4dc05c
-#SYMVER vb2_querybuf 0x3223b839
-#SYMVER vb2_reqbufs 0xb5932386
-#SYMVER vb2_prepare_buf 0xa0db7040
-#SYMVER vb2_create_bufs 0xdbc57bc6
-#SYMVER vb2_qbuf 0x2f8722cb
-#SYMVER vb2_dqbuf 0xf96fcb90
-#SYMVER vb2_streamon 0x0e42ad4d
-#SYMVER vb2_streamoff 0x0ebdcc2a
-#SYMVER vb2_expbuf 0x299ca88d
-#SYMVER vb2_queue_init_name 0x232f71d3
-#SYMVER vb2_queue_init 0xa68a0934
-#SYMVER vb2_queue_release 0xb6904f51
-#SYMVER vb2_queue_change_type 0x700b87da
-#SYMVER vb2_poll 0x1961dc63
-#SYMVER vb2_ioctl_remove_bufs 0x6517d198
-#SYMVER vb2_ioctl_reqbufs 0xa8d2c20f
-#SYMVER vb2_ioctl_create_bufs 0xeee53d4d
-#SYMVER vb2_ioctl_prepare_buf 0x7eba6786
-#SYMVER vb2_ioctl_querybuf 0xfa8d7412
-#SYMVER vb2_ioctl_qbuf 0x57d76317
-#SYMVER vb2_ioctl_dqbuf 0x16821889
-#SYMVER vb2_ioctl_streamon 0x793e86c8
-#SYMVER vb2_ioctl_streamoff 0x67ccacbb
-#SYMVER vb2_ioctl_expbuf 0xceb5565d
-#SYMVER vb2_fop_mmap 0x0ad7ec40
-#SYMVER _vb2_fop_release 0x11e3b75e
-#SYMVER vb2_fop_release 0x70463984
-#SYMVER vb2_fop_write 0x78defd44
-#SYMVER vb2_fop_read 0x769089e4
-#SYMVER vb2_fop_poll 0x2909b1c4
-#SYMVER vb2_video_unregister_device 0xfa5a54e3
-#SYMVER vb2_ops_wait_prepare 0x001f8fd9
-#SYMVER vb2_ops_wait_finish 0x7a076a30
-#SYMVER vb2_request_validate 0x30d554f9
-#SYMVER vb2_request_queue 0x4766771c
+#SYMVER vb2_find_buffer 0xd8e3a35c
+#SYMVER vb2_querybuf 0x90c2bc26
+#SYMVER vb2_reqbufs 0x772d69fc
+#SYMVER vb2_prepare_buf 0xb6a487b0
+#SYMVER vb2_create_bufs 0x6eea50ca
+#SYMVER vb2_qbuf 0xa34360b7
+#SYMVER vb2_dqbuf 0xe2725f2a
+#SYMVER vb2_streamon 0xcb6b898d
+#SYMVER vb2_streamoff 0x78876cc9
+#SYMVER vb2_expbuf 0x42728005
+#SYMVER vb2_queue_init_name 0x0be1cc7b
+#SYMVER vb2_queue_init 0x91db596c
+#SYMVER vb2_queue_release 0xefc83641
+#SYMVER vb2_queue_change_type 0x4e7fea87
+#SYMVER vb2_poll 0xad9afae0
+#SYMVER vb2_ioctl_remove_bufs 0xc1f4e0c3
+#SYMVER vb2_ioctl_reqbufs 0xeaff8cba
+#SYMVER vb2_ioctl_create_bufs 0xd0e94a26
+#SYMVER vb2_ioctl_prepare_buf 0x89a12596
+#SYMVER vb2_ioctl_querybuf 0x2921a8c1
+#SYMVER vb2_ioctl_qbuf 0x6d8821e3
+#SYMVER vb2_ioctl_dqbuf 0x8fe0db13
+#SYMVER vb2_ioctl_streamon 0x6a9043fb
+#SYMVER vb2_ioctl_streamoff 0x3216c22f
+#SYMVER vb2_ioctl_expbuf 0x424e837a
+#SYMVER vb2_fop_mmap 0x04795970
+#SYMVER _vb2_fop_release 0xa6e2cd40
+#SYMVER vb2_fop_release 0x7e393a9e
+#SYMVER vb2_fop_write 0xb2d97481
+#SYMVER vb2_fop_read 0xecd91a00
+#SYMVER vb2_fop_poll 0x129ee45d
+#SYMVER vb2_video_unregister_device 0x13280c2e
+#SYMVER vb2_ops_wait_prepare 0xc3937152
+#SYMVER vb2_ops_wait_finish 0x4dd986e1
+#SYMVER vb2_request_validate 0x955db8bb
+#SYMVER vb2_request_queue 0x53b22924

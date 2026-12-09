@@ -445,9 +445,9 @@ route.o: net/ipv6/route.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/trace/stages/init.h \
- include/trace/stages/stage1_struct_define.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/trace/stages/init.h include/trace/stages/stage1_struct_define.h \
  include/trace/stages/stage2_data_offsets.h \
  include/trace/stages/stage3_trace_output.h \
  include/trace/stages/stage4_event_fields.h \

@@ -1,4 +1,4 @@
-savedcmd_crypto/algapi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,crypto/.algapi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"crypto/crypto_algapi"' -DKBUILD_BASENAME='"algapi"' -DKBUILD_MODNAME='"crypto_algapi"' -D__KBUILD_MODNAME=kmod_crypto_algapi -c -o crypto/algapi.o crypto/algapi.c  
+savedcmd_crypto/algapi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,crypto/.algapi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"crypto/crypto_algapi"' -DKBUILD_BASENAME='"algapi"' -DKBUILD_MODNAME='"crypto_algapi"' -D__KBUILD_MODNAME=kmod_crypto_algapi -c -o crypto/algapi.o crypto/algapi.c  
 
 source_crypto/algapi.o := crypto/algapi.c
 
@@ -184,6 +184,7 @@ deps_crypto/algapi.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -222,7 +223,6 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -244,6 +244,7 @@ deps_crypto/algapi.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -253,7 +254,6 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/uapi/linux/param.h \
@@ -530,6 +530,7 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -653,7 +654,6 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -707,6 +707,7 @@ deps_crypto/algapi.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -758,6 +759,8 @@ deps_crypto/algapi.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -849,8 +852,6 @@ deps_crypto/algapi.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -922,6 +923,7 @@ deps_crypto/algapi.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1042,7 +1044,6 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1152,7 +1153,6 @@ deps_crypto/algapi.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1324,7 +1324,6 @@ deps_crypto/algapi.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1565,34 +1564,34 @@ deps_crypto/algapi.o := \
 crypto/algapi.o: $(deps_crypto/algapi.o)
 
 $(deps_crypto/algapi.o):
-#SYMVER crypto_remove_spawns 0xf6f97255
+#SYMVER crypto_remove_spawns 0x0e8b587f
 #SYMVER crypto_alg_tested 0x808ec1a3
 #SYMVER crypto_remove_final 0x3de9cae1
-#SYMVER crypto_register_alg 0x387c5352
-#SYMVER crypto_unregister_alg 0x1ecda068
-#SYMVER crypto_register_algs 0x939ef172
-#SYMVER crypto_unregister_algs 0xa475b19f
-#SYMVER crypto_register_template 0x3e6d7d92
-#SYMVER crypto_register_templates 0x04a26196
-#SYMVER crypto_unregister_template 0xc500ebec
-#SYMVER crypto_unregister_templates 0x430f1de4
-#SYMVER crypto_lookup_template 0xdeab059b
-#SYMVER crypto_register_instance 0x1e5fb7ce
-#SYMVER crypto_unregister_instance 0xda4db25f
-#SYMVER crypto_grab_spawn 0xbe360de6
-#SYMVER crypto_drop_spawn 0xb3f713cd
-#SYMVER crypto_spawn_tfm 0x9a58813c
-#SYMVER crypto_spawn_tfm2 0x4c7979c9
+#SYMVER crypto_register_alg 0xfbb5b1c8
+#SYMVER crypto_unregister_alg 0xdb45c215
+#SYMVER crypto_register_algs 0xf857bcc9
+#SYMVER crypto_unregister_algs 0x57f35e40
+#SYMVER crypto_register_template 0xaedb445f
+#SYMVER crypto_register_templates 0x7a51cdef
+#SYMVER crypto_unregister_template 0x6b791682
+#SYMVER crypto_unregister_templates 0xba77d454
+#SYMVER crypto_lookup_template 0x74815730
+#SYMVER crypto_register_instance 0x2dd64694
+#SYMVER crypto_unregister_instance 0x2cb184a9
+#SYMVER crypto_grab_spawn 0xc2dee055
+#SYMVER crypto_drop_spawn 0xe2c04bc7
+#SYMVER crypto_spawn_tfm 0x28b4077f
+#SYMVER crypto_spawn_tfm2 0x6720f10e
 #SYMVER crypto_register_notifier 0x9879932b
 #SYMVER crypto_unregister_notifier 0x710c73b6
 #SYMVER crypto_get_attr_type 0xfdbd7a17
 #SYMVER crypto_check_attr_type 0x4934bdd0
 #SYMVER crypto_attr_alg_name 0x9a11a0fc
-#SYMVER crypto_inst_setname 0xbf5a2c01
+#SYMVER crypto_inst_setname 0x5e5484e1
 #SYMVER crypto_init_queue 0x499043d3
-#SYMVER crypto_enqueue_request 0x2124b63b
-#SYMVER crypto_enqueue_request_head 0x7135fa81
-#SYMVER crypto_dequeue_request 0xa0d71293
+#SYMVER crypto_enqueue_request 0x8a092c75
+#SYMVER crypto_enqueue_request_head 0x66fd05f0
+#SYMVER crypto_dequeue_request 0x8767ca2c
 #SYMVER crypto_inc 0x3ef051c8
-#SYMVER crypto_alg_extsize 0x29edb4c6
-#SYMVER crypto_type_has_alg 0x13d5a9fa
+#SYMVER crypto_alg_extsize 0xe31d4a92
+#SYMVER crypto_type_has_alg 0xabff7deb

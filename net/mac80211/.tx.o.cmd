@@ -1,4 +1,4 @@
-savedcmd_net/mac80211/tx.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/mac80211/.tx.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -DDEBUG  -DMODULE  -DKBUILD_BASENAME='"tx"' -DKBUILD_MODNAME='"mac80211"' -D__KBUILD_MODNAME=kmod_mac80211 -c -o net/mac80211/tx.o net/mac80211/tx.c  
+savedcmd_net/mac80211/tx.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/mac80211/.tx.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -DDEBUG  -DMODULE  -DKBUILD_BASENAME='"tx"' -DKBUILD_MODNAME='"mac80211"' -D__KBUILD_MODNAME=kmod_mac80211 -c -o net/mac80211/tx.o net/mac80211/tx.c  
 
 source_net/mac80211/tx.o := net/mac80211/tx.c
 
@@ -259,6 +259,7 @@ deps_net/mac80211/tx.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -314,7 +315,6 @@ deps_net/mac80211/tx.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -518,6 +518,7 @@ deps_net/mac80211/tx.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -645,7 +646,6 @@ deps_net/mac80211/tx.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -699,6 +699,7 @@ deps_net/mac80211/tx.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -750,6 +751,8 @@ deps_net/mac80211/tx.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -788,7 +791,6 @@ deps_net/mac80211/tx.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -824,8 +826,6 @@ deps_net/mac80211/tx.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -916,6 +916,7 @@ deps_net/mac80211/tx.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1127,7 +1128,6 @@ deps_net/mac80211/tx.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1355,7 +1355,6 @@ deps_net/mac80211/tx.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1687,29 +1686,29 @@ deps_net/mac80211/tx.o := \
 net/mac80211/tx.o: $(deps_net/mac80211/tx.o)
 
 $(deps_net/mac80211/tx.o):
-#SYMVER ieee80211_tx_prepare_skb 0x590b1980
-#SYMVER ieee80211_tx_dequeue 0xdb8fd965
-#SYMVER ieee80211_next_txq 0x313f6692
-#SYMVER __ieee80211_schedule_txq 0xc1aae1b6
-#SYMVER ieee80211_txq_airtime_check 0x17fcc1de
-#SYMVER ieee80211_txq_may_transmit 0x2521e75d
-#SYMVER ieee80211_txq_schedule_start 0x8b706d10
+#SYMVER ieee80211_tx_prepare_skb 0x832dec04
+#SYMVER ieee80211_tx_dequeue 0x81992e4b
+#SYMVER ieee80211_next_txq 0xc93bb179
+#SYMVER __ieee80211_schedule_txq 0x82c72580
+#SYMVER ieee80211_txq_airtime_check 0xd2164545
+#SYMVER ieee80211_txq_may_transmit 0x096eb77b
+#SYMVER ieee80211_txq_schedule_start 0x40f5051f
 #SYMVER ieee80211_beacon_update_cntdwn 0xbf02db51
 #SYMVER ieee80211_beacon_set_cntdwn 0x22f687e2
 #SYMVER ieee80211_beacon_cntdwn_is_complete 0x013c0013
-#SYMVER ieee80211_beacon_get_template 0x6c30a90a
-#SYMVER ieee80211_beacon_get_template_ema_index 0x59471e70
-#SYMVER ieee80211_beacon_free_ema_list 0x3e6ee412
-#SYMVER ieee80211_beacon_get_template_ema_list 0xdb44eb87
-#SYMVER ieee80211_beacon_get_tim 0xd1b5693a
-#SYMVER ieee80211_proberesp_get 0x3cc9f624
-#SYMVER ieee80211_get_fils_discovery_tmpl 0xee83f5da
-#SYMVER ieee80211_get_unsol_bcast_probe_resp_tmpl 0x1add03a6
-#SYMVER ieee80211_pspoll_get 0xc6ed0107
-#SYMVER ieee80211_nullfunc_get 0x546b925c
-#SYMVER ieee80211_probereq_get 0xde5eaf08
-#SYMVER ieee80211_rts_get 0x976be58c
-#SYMVER ieee80211_ctstoself_get 0x1aeb4663
-#SYMVER ieee80211_get_buffered_bc 0x6351ed29
+#SYMVER ieee80211_beacon_get_template 0x0afd866a
+#SYMVER ieee80211_beacon_get_template_ema_index 0x1d2d8a97
+#SYMVER ieee80211_beacon_free_ema_list 0x18cc334b
+#SYMVER ieee80211_beacon_get_template_ema_list 0x1e587f45
+#SYMVER ieee80211_beacon_get_tim 0x659687fc
+#SYMVER ieee80211_proberesp_get 0xa1335fbf
+#SYMVER ieee80211_get_fils_discovery_tmpl 0x7f7bad0d
+#SYMVER ieee80211_get_unsol_bcast_probe_resp_tmpl 0x13984ea7
+#SYMVER ieee80211_pspoll_get 0x9cfbf629
+#SYMVER ieee80211_nullfunc_get 0xffa289ba
+#SYMVER ieee80211_probereq_get 0x77c13af1
+#SYMVER ieee80211_rts_get 0x63efce78
+#SYMVER ieee80211_ctstoself_get 0xf626e540
+#SYMVER ieee80211_get_buffered_bc 0x5eee384e
 #SYMVER ieee80211_reserve_tid 0xe05f44b7
 #SYMVER ieee80211_unreserve_tid 0xba1edeae

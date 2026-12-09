@@ -1,4 +1,4 @@
-savedcmd_drivers/tty/tty_ioctl.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/.tty_ioctl.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/tty/tty_ioctl"' -DKBUILD_BASENAME='"tty_ioctl"' -DKBUILD_MODNAME='"tty_ioctl"' -D__KBUILD_MODNAME=kmod_tty_ioctl -c -o drivers/tty/tty_ioctl.o drivers/tty/tty_ioctl.c  
+savedcmd_drivers/tty/tty_ioctl.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/.tty_ioctl.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/tty/tty_ioctl"' -DKBUILD_BASENAME='"tty_ioctl"' -DKBUILD_MODNAME='"tty_ioctl"' -D__KBUILD_MODNAME=kmod_tty_ioctl -c -o drivers/tty/tty_ioctl.o drivers/tty/tty_ioctl.c  
 
 source_drivers/tty/tty_ioctl.o := drivers/tty/tty_ioctl.c
 
@@ -105,6 +105,7 @@ deps_drivers/tty/tty_ioctl.o := \
     $(wildcard include/config/AUDIT) \
     $(wildcard include/config/STACK_GROWSUP) \
     $(wildcard include/config/LOCKDEP) \
+  include/linux/cleanup.h \
   include/linux/rculist.h \
     $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/list.h \
@@ -195,7 +196,6 @@ deps_drivers/tty/tty_ioctl.o := \
     $(wildcard include/config/TRACE_IRQFLAGS_SUPPORT) \
   include/linux/irqflags_types.h \
   include/linux/typecheck.h \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/irqflags.h \
     $(wildcard include/config/ARM64_DEBUG_PRIORITY_MASKING) \
   arch/arm64/include/asm/ptrace.h \
@@ -270,6 +270,7 @@ deps_drivers/tty/tty_ioctl.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -279,7 +280,6 @@ deps_drivers/tty/tty_ioctl.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/uapi/linux/param.h \
@@ -582,6 +582,7 @@ deps_drivers/tty/tty_ioctl.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -763,6 +764,7 @@ deps_drivers/tty/tty_ioctl.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1103,7 +1105,6 @@ deps_drivers/tty/tty_ioctl.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1165,16 +1166,16 @@ deps_drivers/tty/tty_ioctl.o := \
 drivers/tty/tty_ioctl.o: $(deps_drivers/tty/tty_ioctl.o)
 
 $(deps_drivers/tty/tty_ioctl.o):
-#SYMVER tty_chars_in_buffer 0x0348ab5f
-#SYMVER tty_write_room 0xffbf55df
-#SYMVER tty_driver_flush_buffer 0x326c779f
-#SYMVER tty_unthrottle 0x61cfc49d
-#SYMVER tty_wait_until_sent 0xfdb61b7a
+#SYMVER tty_chars_in_buffer 0xe96d6a6e
+#SYMVER tty_write_room 0x7578ebaa
+#SYMVER tty_driver_flush_buffer 0x9bfea6bb
+#SYMVER tty_unthrottle 0xa0a319c3
+#SYMVER tty_wait_until_sent 0x39453ae7
 #SYMVER tty_termios_copy_hw 0xe816048f
 #SYMVER tty_termios_hw_change 0xcd9c13a3
 #SYMVER tty_get_char_size 0xf72a65ea
 #SYMVER tty_get_frame_size 0x1687ec20
-#SYMVER tty_set_termios 0xb7f491b2
-#SYMVER tty_mode_ioctl 0x8295e677
-#SYMVER tty_perform_flush 0x528183fa
-#SYMVER n_tty_ioctl_helper 0x8ce6ece0
+#SYMVER tty_set_termios 0x1b0f69e1
+#SYMVER tty_mode_ioctl 0xf0f08250
+#SYMVER tty_perform_flush 0x94df76c2
+#SYMVER n_tty_ioctl_helper 0x6d20a199

@@ -27,7 +27,7 @@ libiscsi.o: drivers/scsi/libiscsi.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/linux/const.h include/vdso/const.h include/uapi/linux/const.h \
@@ -195,7 +195,7 @@ libiscsi.o: drivers/scsi/libiscsi.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h include/linux/topology.h \
@@ -203,11 +203,10 @@ libiscsi.o: drivers/scsi/libiscsi.c include/linux/compiler-version.h \
  arch/arm64/include/asm/numa.h include/asm-generic/numa.h \
  include/asm-generic/topology.h include/linux/percpu-refcount.h \
  include/linux/hash.h include/linux/kasan.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/sched/task.h \
- include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
- include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
- arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/signal.h include/linux/sched/jobctl.h \
+ include/linux/sched/task.h include/linux/uaccess.h \
+ include/linux/fault-inject-usercopy.h include/linux/nospec.h \
+ arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/extable.h include/asm-generic/access_ok.h \
  include/linux/cred.h include/linux/capability.h \
@@ -437,8 +436,9 @@ libiscsi.o: drivers/scsi/libiscsi.c include/linux/compiler-version.h \
  include/linux/sbitmap.h include/linux/t10-pi.h include/linux/blk-mq.h \
  include/scsi/scsi_device.h include/scsi/scsi.h \
  include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- include/scsi/scsi_eh.h include/scsi/scsi_tcq.h include/scsi/scsi_host.h \
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h include/scsi/scsi_eh.h \
+ include/scsi/scsi_tcq.h include/scsi/scsi_host.h \
  include/scsi/iscsi_proto.h include/scsi/scsi_transport.h \
  include/linux/transport_class.h include/linux/attribute_container.h \
  include/scsi/scsi_transport_iscsi.h include/scsi/iscsi_if.h \

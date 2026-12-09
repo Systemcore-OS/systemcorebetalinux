@@ -1,4 +1,4 @@
-savedcmd_drivers/spi/spi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/spi/.spi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/spi/spi"' -DKBUILD_BASENAME='"spi"' -DKBUILD_MODNAME='"spi"' -D__KBUILD_MODNAME=kmod_spi -c -o drivers/spi/spi.o drivers/spi/spi.c  
+savedcmd_drivers/spi/spi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/spi/.spi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/spi/spi"' -DKBUILD_BASENAME='"spi"' -DKBUILD_MODNAME='"spi"' -D__KBUILD_MODNAME=kmod_spi -c -o drivers/spi/spi.o drivers/spi/spi.c  
 
 source_drivers/spi/spi.o := drivers/spi/spi.c
 
@@ -189,6 +189,7 @@ deps_drivers/spi/spi.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -196,7 +197,6 @@ deps_drivers/spi/spi.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -281,6 +281,7 @@ deps_drivers/spi/spi.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -336,7 +337,6 @@ deps_drivers/spi/spi.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -556,6 +556,7 @@ deps_drivers/spi/spi.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -683,7 +684,6 @@ deps_drivers/spi/spi.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -737,6 +737,7 @@ deps_drivers/spi/spi.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -787,6 +788,8 @@ deps_drivers/spi/spi.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -939,8 +942,6 @@ deps_drivers/spi/spi.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1001,6 +1002,7 @@ deps_drivers/spi/spi.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1166,7 +1168,6 @@ deps_drivers/spi/spi.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1366,7 +1367,6 @@ deps_drivers/spi/spi.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1457,6 +1457,7 @@ deps_drivers/spi/spi.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1560,45 +1561,45 @@ drivers/spi/spi.o: $(deps_drivers/spi/spi.o)
 
 $(deps_drivers/spi/spi.o):
 #SYMVER __tracepoint_spi_transfer_start 0x1d794855
-#SYMVER __traceiter_spi_transfer_start 0xc17d161c
+#SYMVER __traceiter_spi_transfer_start 0x0c8706dc
 #SYMVER __SCK__tp_func_spi_transfer_start 0xec33c668
 #SYMVER __tracepoint_spi_transfer_stop 0x959c9b73
-#SYMVER __traceiter_spi_transfer_stop 0xeee8ee7e
+#SYMVER __traceiter_spi_transfer_stop 0x5069a973
 #SYMVER __SCK__tp_func_spi_transfer_stop 0x0bf0e4a2
-#SYMVER spi_get_device_id 0xf5834f72
-#SYMVER spi_get_device_match_data 0xbc9624f8
-#SYMVER spi_bus_type 0x44c6a979
-#SYMVER __spi_register_driver 0x098d3ecc
-#SYMVER spi_alloc_device 0xf263eddf
-#SYMVER spi_add_device 0xaf5f9f29
-#SYMVER spi_new_device 0x7b632d10
-#SYMVER spi_unregister_device 0x8aff5185
+#SYMVER spi_get_device_id 0x32b3dc91
+#SYMVER spi_get_device_match_data 0x8957f11b
+#SYMVER spi_bus_type 0xda74cc1f
+#SYMVER __spi_register_driver 0x5b117c54
+#SYMVER spi_alloc_device 0x651929e2
+#SYMVER spi_add_device 0x2068e806
+#SYMVER spi_new_device 0x394c9755
+#SYMVER spi_unregister_device 0xebee3556
 #SYMVER spi_delay_to_ns 0xfb292cd4
 #SYMVER spi_delay_exec 0x299f2196
-#SYMVER spi_transfer_cs_change_delay_exec 0x31f6ffca
-#SYMVER spi_finalize_current_transfer 0x700b27fc
-#SYMVER spi_take_timestamp_pre 0xb39b4a22
-#SYMVER spi_take_timestamp_post 0x46609ee9
-#SYMVER spi_get_next_queued_message 0xc838067c
-#SYMVER spi_finalize_current_message 0x7398cce2
-#SYMVER spi_new_ancillary_device 0x2416e698
-#SYMVER spi_target_abort 0xe4743a3c
-#SYMVER __spi_alloc_controller 0x958e4a91
-#SYMVER __devm_spi_alloc_controller 0xb6e264bf
-#SYMVER spi_register_controller 0xc8c36c21
-#SYMVER devm_spi_register_controller 0x0bf52de5
-#SYMVER spi_unregister_controller 0x1d76a19d
-#SYMVER spi_controller_suspend 0xd7af8fec
-#SYMVER spi_controller_resume 0x740d9012
-#SYMVER spi_split_transfers_maxsize 0xdf72d664
-#SYMVER spi_split_transfers_maxwords 0x1e2c5f0c
-#SYMVER spi_setup 0x0933ca24
-#SYMVER spi_optimize_message 0x6056cf1d
-#SYMVER spi_unoptimize_message 0x0ed7c068
-#SYMVER devm_spi_optimize_message 0xb73231c3
-#SYMVER spi_async 0xc0ecaca1
-#SYMVER spi_sync 0x5f3c9b8c
-#SYMVER spi_sync_locked 0x1bfa6a8d
-#SYMVER spi_bus_lock 0x4948c71d
-#SYMVER spi_bus_unlock 0xf4779a19
-#SYMVER spi_write_then_read 0x545bcca8
+#SYMVER spi_transfer_cs_change_delay_exec 0x5632e979
+#SYMVER spi_finalize_current_transfer 0xd6cddbf9
+#SYMVER spi_take_timestamp_pre 0x37844c3a
+#SYMVER spi_take_timestamp_post 0x2a7613a9
+#SYMVER spi_get_next_queued_message 0xd64debf3
+#SYMVER spi_finalize_current_message 0x487b07f0
+#SYMVER spi_new_ancillary_device 0x4dff214e
+#SYMVER spi_target_abort 0x36738a12
+#SYMVER __spi_alloc_controller 0x5c6fa079
+#SYMVER __devm_spi_alloc_controller 0xa59c9f6d
+#SYMVER spi_register_controller 0xb7f1e0f1
+#SYMVER devm_spi_register_controller 0x2d44990c
+#SYMVER spi_unregister_controller 0xa3d54284
+#SYMVER spi_controller_suspend 0xbe005e34
+#SYMVER spi_controller_resume 0x614eeaec
+#SYMVER spi_split_transfers_maxsize 0xd7145718
+#SYMVER spi_split_transfers_maxwords 0x32af7d27
+#SYMVER spi_setup 0xf82cfe92
+#SYMVER spi_optimize_message 0x7786b28c
+#SYMVER spi_unoptimize_message 0x62799e72
+#SYMVER devm_spi_optimize_message 0xf4e88f3a
+#SYMVER spi_async 0x7cd43ec5
+#SYMVER spi_sync 0x350a7035
+#SYMVER spi_sync_locked 0x106df9fe
+#SYMVER spi_bus_lock 0x67f756d7
+#SYMVER spi_bus_unlock 0x13e14d50
+#SYMVER spi_write_then_read 0x21b64f52

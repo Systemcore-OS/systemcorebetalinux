@@ -32,7 +32,7 @@ dwc_common_port/dwc_crypto.o/
 dwc_common_port/dwc_notifier.o/
 dwc_common_port/dwc_common_linux.o/
 dwc_common_port/dwc_mem.o/
-/0              0           0     0     644     13440     `
+/0              0           0     0     644     13512     `
 /14             0           0     0     644     99616     `
 /22             0           0     0     644     40280     `
 /34             0           0     0     644     5224      `

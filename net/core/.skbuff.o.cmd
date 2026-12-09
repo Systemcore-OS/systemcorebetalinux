@@ -1,4 +1,4 @@
-savedcmd_net/core/skbuff.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.skbuff.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/skbuff"' -DKBUILD_BASENAME='"skbuff"' -DKBUILD_MODNAME='"skbuff"' -D__KBUILD_MODNAME=kmod_skbuff -c -o net/core/skbuff.o net/core/skbuff.c  
+savedcmd_net/core/skbuff.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.skbuff.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/skbuff"' -DKBUILD_BASENAME='"skbuff"' -DKBUILD_MODNAME='"skbuff"' -D__KBUILD_MODNAME=kmod_skbuff -c -o net/core/skbuff.o net/core/skbuff.c  
 
 source_net/core/skbuff.o := net/core/skbuff.c
 
@@ -228,6 +228,7 @@ deps_net/core/skbuff.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -287,6 +288,7 @@ deps_net/core/skbuff.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -294,7 +296,6 @@ deps_net/core/skbuff.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -335,7 +336,6 @@ deps_net/core/skbuff.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -604,6 +604,7 @@ deps_net/core/skbuff.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -794,6 +795,8 @@ deps_net/core/skbuff.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -843,8 +846,6 @@ deps_net/core/skbuff.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -918,6 +919,7 @@ deps_net/core/skbuff.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1051,7 +1053,6 @@ deps_net/core/skbuff.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1138,7 +1139,6 @@ deps_net/core/skbuff.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/IP_VS) \
@@ -1238,7 +1238,6 @@ deps_net/core/skbuff.o := \
     $(wildcard include/config/IPV6_NDISC_NODETYPE) \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/DEBUG_NET) \
     $(wildcard include/config/NETWORK_PHY_TIMESTAMPING) \
@@ -1729,119 +1728,119 @@ $(deps_net/core/skbuff.o):
 #SYMVER drop_reasons_unregister_subsys 0xff2d565c
 #SYMVER __napi_alloc_frag_align 0x99f9638f
 #SYMVER __netdev_alloc_frag_align 0x91a488ac
-#SYMVER slab_build_skb 0xb42a59fb
-#SYMVER build_skb 0x11d4a8b5
-#SYMVER build_skb_around 0x23d65407
-#SYMVER napi_build_skb 0x98542928
-#SYMVER __alloc_skb 0x87f59ac9
-#SYMVER __netdev_alloc_skb 0x80b23dd8
-#SYMVER napi_alloc_skb 0xe855def7
-#SYMVER skb_add_rx_frag_netmem 0x7143b914
-#SYMVER skb_coalesce_rx_frag 0x958c3dd4
-#SYMVER skb_pp_cow_data 0x686ac157
-#SYMVER skb_cow_data_for_xdp 0x8c44b3b8
+#SYMVER slab_build_skb 0x7a8f0b5a
+#SYMVER build_skb 0x7565ad94
+#SYMVER build_skb_around 0x5f7a3de5
+#SYMVER napi_build_skb 0x9626e52a
+#SYMVER __alloc_skb 0x37b77ae0
+#SYMVER __netdev_alloc_skb 0xe0c38a36
+#SYMVER napi_alloc_skb 0x14612370
+#SYMVER skb_add_rx_frag_netmem 0xfa48ab60
+#SYMVER skb_coalesce_rx_frag 0x2526ae95
+#SYMVER skb_pp_cow_data 0x106e7166
+#SYMVER skb_cow_data_for_xdp 0x603bd781
 #SYMVER napi_pp_put_page 0xe229fc1c
-#SYMVER __kfree_skb 0x833054fe
-#SYMVER sk_skb_reason_drop 0x454344de
-#SYMVER kfree_skb_list_reason 0x3feefca6
-#SYMVER skb_dump 0xb8e1bd0d
-#SYMVER skb_tx_error 0x78c8cf0b
-#SYMVER consume_skb 0x7bf567c1
-#SYMVER napi_consume_skb 0x98d414ec
-#SYMVER alloc_skb_for_msg 0xe514983b
-#SYMVER skb_morph 0x5ab7913c
-#SYMVER mm_account_pinned_pages 0x830e1ce4
-#SYMVER mm_unaccount_pinned_pages 0x574f2b8a
-#SYMVER msg_zerocopy_realloc 0x64534b5b
-#SYMVER msg_zerocopy_put_abort 0x2f93e39b
-#SYMVER msg_zerocopy_ubuf_ops 0x806d9e88
-#SYMVER skb_zerocopy_iter_stream 0x138de4a0
-#SYMVER __skb_zcopy_downgrade_managed 0x69478826
-#SYMVER skb_copy_ubufs 0x50e4060e
-#SYMVER skb_clone 0x16fa251c
-#SYMVER skb_headers_offset_update 0xf3c25835
-#SYMVER skb_copy_header 0x0b9d13f8
-#SYMVER skb_copy 0xfa59a521
-#SYMVER __pskb_copy_fclone 0xa35ab98c
-#SYMVER pskb_expand_head 0xd8da9510
-#SYMVER skb_realloc_headroom 0xc7f31e9a
-#SYMVER skb_expand_head 0x949f8dbd
-#SYMVER skb_copy_expand 0x1532e950
-#SYMVER __skb_pad 0xc12e520a
-#SYMVER pskb_put 0xc5fdb265
-#SYMVER skb_put 0xa85f53e5
-#SYMVER skb_push 0x5a35dd3a
-#SYMVER skb_pull 0x54a1447c
-#SYMVER skb_pull_data 0xb6ba3288
-#SYMVER skb_trim 0x497653b1
-#SYMVER ___pskb_trim 0xd45e43ed
-#SYMVER pskb_trim_rcsum_slow 0x06cd3fc6
-#SYMVER __pskb_pull_tail 0x15109b22
-#SYMVER skb_copy_bits 0x98812fa8
-#SYMVER skb_splice_bits 0x8d4f112e
-#SYMVER skb_send_sock_locked 0x0e0efd91
-#SYMVER skb_store_bits 0xaf046de0
-#SYMVER __skb_checksum 0x778baa38
-#SYMVER skb_checksum 0x7889a993
-#SYMVER skb_copy_and_csum_bits 0xc192818d
-#SYMVER __skb_checksum_complete_head 0x1762b2b0
-#SYMVER __skb_checksum_complete 0xef591126
+#SYMVER __kfree_skb 0x0299f42e
+#SYMVER sk_skb_reason_drop 0xbd7a5cf3
+#SYMVER kfree_skb_list_reason 0x4f2e709d
+#SYMVER skb_dump 0xce089b78
+#SYMVER skb_tx_error 0x8c777a44
+#SYMVER consume_skb 0x6480c309
+#SYMVER napi_consume_skb 0x004d6b64
+#SYMVER alloc_skb_for_msg 0x1d8ac3d7
+#SYMVER skb_morph 0x18b54bb0
+#SYMVER mm_account_pinned_pages 0xb1fba745
+#SYMVER mm_unaccount_pinned_pages 0x926811ce
+#SYMVER msg_zerocopy_realloc 0x93c58da2
+#SYMVER msg_zerocopy_put_abort 0xb766eba6
+#SYMVER msg_zerocopy_ubuf_ops 0x1fdc5e1c
+#SYMVER skb_zerocopy_iter_stream 0xced03817
+#SYMVER __skb_zcopy_downgrade_managed 0x8fd78944
+#SYMVER skb_copy_ubufs 0xb912e944
+#SYMVER skb_clone 0xee647ef0
+#SYMVER skb_headers_offset_update 0x49c2074f
+#SYMVER skb_copy_header 0xfc5206a9
+#SYMVER skb_copy 0x2099f913
+#SYMVER __pskb_copy_fclone 0xd3dcec42
+#SYMVER pskb_expand_head 0xbc8a6e2a
+#SYMVER skb_realloc_headroom 0x703d6283
+#SYMVER skb_expand_head 0x65af2332
+#SYMVER skb_copy_expand 0x5b4ac66d
+#SYMVER __skb_pad 0xdf9a5d9a
+#SYMVER pskb_put 0x0e463343
+#SYMVER skb_put 0x93e8b8b0
+#SYMVER skb_push 0xf1a73cd7
+#SYMVER skb_pull 0xce2a7fd4
+#SYMVER skb_pull_data 0x572a1aa6
+#SYMVER skb_trim 0x7a48c5c9
+#SYMVER ___pskb_trim 0xf18c17cd
+#SYMVER pskb_trim_rcsum_slow 0x148823be
+#SYMVER __pskb_pull_tail 0x24dde434
+#SYMVER skb_copy_bits 0xb699fae0
+#SYMVER skb_splice_bits 0xcf510775
+#SYMVER skb_send_sock_locked 0x2b217601
+#SYMVER skb_store_bits 0x957017b4
+#SYMVER __skb_checksum 0x7761d29f
+#SYMVER skb_checksum 0xedaa6fc8
+#SYMVER skb_copy_and_csum_bits 0x21070da3
+#SYMVER __skb_checksum_complete_head 0x65937fe0
+#SYMVER __skb_checksum_complete 0xd311f818
 #SYMVER crc32c_csum_stub 0x5be63c5b
-#SYMVER skb_zerocopy_headlen 0x1118fa98
-#SYMVER skb_zerocopy 0x313f0e39
-#SYMVER skb_copy_and_csum_dev 0xf8aba29b
-#SYMVER skb_dequeue 0x29a1d670
-#SYMVER skb_dequeue_tail 0x7002cb3f
-#SYMVER skb_queue_purge_reason 0x1c555ebc
-#SYMVER skb_errqueue_purge 0xda32fd29
-#SYMVER skb_queue_head 0x43f3690b
-#SYMVER skb_queue_tail 0x2031e377
-#SYMVER skb_unlink 0xb82f7a93
-#SYMVER skb_append 0xbd6bb137
-#SYMVER skb_split 0xba2969a1
-#SYMVER skb_prepare_seq_read 0xcfdd9076
-#SYMVER skb_seq_read 0x7da7e357
-#SYMVER skb_abort_seq_read 0x81fad98c
-#SYMVER skb_copy_seq_read 0x3bfdb45d
-#SYMVER skb_find_text 0x0a898fe9
-#SYMVER skb_append_pagefrags 0x8dbe0182
-#SYMVER skb_pull_rcsum 0x8c984295
-#SYMVER skb_segment_list 0xea9bbb79
-#SYMVER skb_segment 0x5222c83c
-#SYMVER skb_to_sgvec 0x0c8425ae
-#SYMVER skb_to_sgvec_nomark 0x051c4989
-#SYMVER skb_cow_data 0xd177638a
-#SYMVER sock_queue_err_skb 0xc196c554
-#SYMVER sock_dequeue_err_skb 0x281ac3eb
-#SYMVER skb_clone_sk 0xc7c68618
-#SYMVER skb_complete_tx_timestamp 0xc30b972f
-#SYMVER __skb_tstamp_tx 0x7247275a
-#SYMVER skb_tstamp_tx 0x3c5dfda8
-#SYMVER skb_complete_wifi_ack 0x6b64725a
-#SYMVER skb_partial_csum_set 0x5954c9f1
-#SYMVER skb_checksum_setup 0x5dfb6425
-#SYMVER skb_checksum_trimmed 0xa358d7f8
-#SYMVER __skb_warn_lro_forwarding 0x506960d2
-#SYMVER kfree_skb_partial 0xc21b33dd
-#SYMVER skb_try_coalesce 0xc51cfa85
-#SYMVER skb_scrub_packet 0xb832b05d
-#SYMVER skb_vlan_untag 0x0ce9597b
-#SYMVER skb_ensure_writable 0x85ba246f
-#SYMVER skb_ensure_writable_head_tail 0xf65b876b
-#SYMVER __skb_vlan_pop 0x0dcdcf9f
-#SYMVER skb_vlan_pop 0xa7bfa821
-#SYMVER skb_vlan_push 0x984cff17
-#SYMVER skb_eth_pop 0x4c3014f6
-#SYMVER skb_eth_push 0x5fc7949d
-#SYMVER skb_mpls_push 0xd28fb73e
-#SYMVER skb_mpls_pop 0x20764c09
-#SYMVER skb_mpls_update_lse 0x4219da42
-#SYMVER skb_mpls_dec_ttl 0x230c5e30
-#SYMVER alloc_skb_with_frags 0xd0a0b3d0
-#SYMVER pskb_extract 0x6b9810ad
-#SYMVER skb_condense 0x17e28956
-#SYMVER skb_ext_add 0x8910c727
-#SYMVER __skb_ext_del 0x99c3ac0e
+#SYMVER skb_zerocopy_headlen 0xd2854b1f
+#SYMVER skb_zerocopy 0x865cbc53
+#SYMVER skb_copy_and_csum_dev 0xe74671cf
+#SYMVER skb_dequeue 0xd55453ad
+#SYMVER skb_dequeue_tail 0xd0e62954
+#SYMVER skb_queue_purge_reason 0x2a108ce4
+#SYMVER skb_errqueue_purge 0x2a0c8c81
+#SYMVER skb_queue_head 0x7dcc7b8a
+#SYMVER skb_queue_tail 0x91a08f10
+#SYMVER skb_unlink 0xf5aae600
+#SYMVER skb_append 0xf4007a01
+#SYMVER skb_split 0x24e20fdd
+#SYMVER skb_prepare_seq_read 0x56219de9
+#SYMVER skb_seq_read 0x4bc17fa0
+#SYMVER skb_abort_seq_read 0x8cca31e5
+#SYMVER skb_copy_seq_read 0xcaa2b00c
+#SYMVER skb_find_text 0x170e94de
+#SYMVER skb_append_pagefrags 0x046ec8f2
+#SYMVER skb_pull_rcsum 0x676e0720
+#SYMVER skb_segment_list 0x415f7b82
+#SYMVER skb_segment 0x2fd46623
+#SYMVER skb_to_sgvec 0x36c11319
+#SYMVER skb_to_sgvec_nomark 0xd7393969
+#SYMVER skb_cow_data 0x6da4287e
+#SYMVER sock_queue_err_skb 0x56512537
+#SYMVER sock_dequeue_err_skb 0xd0849807
+#SYMVER skb_clone_sk 0x0a9f4f73
+#SYMVER skb_complete_tx_timestamp 0xc8424e55
+#SYMVER __skb_tstamp_tx 0xf5460a9d
+#SYMVER skb_tstamp_tx 0xc00f0173
+#SYMVER skb_complete_wifi_ack 0x2d3f9f9a
+#SYMVER skb_partial_csum_set 0xb0350bb8
+#SYMVER skb_checksum_setup 0x19a6956a
+#SYMVER skb_checksum_trimmed 0x2c9bc338
+#SYMVER __skb_warn_lro_forwarding 0x0839c8c8
+#SYMVER kfree_skb_partial 0x5d127fbb
+#SYMVER skb_try_coalesce 0xf6c9a334
+#SYMVER skb_scrub_packet 0x7959e95f
+#SYMVER skb_vlan_untag 0x68585c5a
+#SYMVER skb_ensure_writable 0xff6eae03
+#SYMVER skb_ensure_writable_head_tail 0x64ff19a8
+#SYMVER __skb_vlan_pop 0xda567106
+#SYMVER skb_vlan_pop 0xd9f17790
+#SYMVER skb_vlan_push 0x2ece843a
+#SYMVER skb_eth_pop 0x7d74dc04
+#SYMVER skb_eth_push 0x97f0256c
+#SYMVER skb_mpls_push 0x0e1dc42f
+#SYMVER skb_mpls_pop 0x93d89b41
+#SYMVER skb_mpls_update_lse 0x52169271
+#SYMVER skb_mpls_dec_ttl 0x18bb160b
+#SYMVER alloc_skb_with_frags 0xfefadc1c
+#SYMVER pskb_extract 0xe6edebf6
+#SYMVER skb_condense 0x0beb2504
+#SYMVER skb_ext_add 0x0f5db689
+#SYMVER __skb_ext_del 0x105490ba
 #SYMVER __skb_ext_put 0x7aa9285d
-#SYMVER skb_splice_from_iter 0x45320bff
-#SYMVER csum_and_copy_from_iter_full 0x0a552efa
+#SYMVER skb_splice_from_iter 0x0f85205b
+#SYMVER csum_and_copy_from_iter_full 0x2c49f0bf

@@ -1,4 +1,4 @@
-savedcmd_sound/soc/soc-component.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-component.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"soc_component"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-component.o sound/soc/soc-component.c  
+savedcmd_sound/soc/soc-component.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-component.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"soc_component"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-component.o sound/soc/soc-component.c  
 
 source_sound/soc/soc-component.o := sound/soc/soc-component.c
 
@@ -211,6 +211,7 @@ deps_sound/soc/soc-component.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -270,6 +271,7 @@ deps_sound/soc/soc-component.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +279,6 @@ deps_sound/soc/soc-component.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -318,7 +319,6 @@ deps_sound/soc/soc-component.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -587,6 +587,7 @@ deps_sound/soc/soc-component.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -777,6 +778,8 @@ deps_sound/soc/soc-component.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -826,8 +829,6 @@ deps_sound/soc/soc-component.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_sound/soc/soc-component.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1125,6 +1127,15 @@ deps_sound/soc/soc-component.o := \
     $(wildcard include/config/SND_DEBUG) \
     $(wildcard include/config/X86) \
     $(wildcard include/config/PPC) \
+  include/sound/core.h \
+    $(wildcard include/config/SND_MAX_CARDS) \
+    $(wildcard include/config/SND_MAJOR) \
+    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
+    $(wildcard include/config/SND_MIXER_OSS) \
+    $(wildcard include/config/SND_OSSEMUL) \
+    $(wildcard include/config/ISA_DMA_API) \
+    $(wildcard include/config/GAMEPORT) \
+    $(wildcard include/config/SND_DEBUG_VERBOSE) \
   include/sound/asound.h \
   include/uapi/sound/asound.h \
   include/sound/memalloc.h \
@@ -1133,7 +1144,6 @@ deps_sound/soc/soc-component.o := \
     $(wildcard include/config/HAS_DMA) \
   include/linux/dma-direction.h \
   include/sound/minors.h \
-    $(wildcard include/config/SND_OSSEMUL) \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
   arch/arm64/include/generated/uapi/asm/poll.h \
@@ -1180,7 +1190,6 @@ deps_sound/soc/soc-component.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1206,14 +1215,6 @@ deps_sound/soc/soc-component.o := \
   include/linux/string_helpers.h \
   include/linux/ctype.h \
   include/linux/string_choices.h \
-  include/sound/core.h \
-    $(wildcard include/config/SND_MAX_CARDS) \
-    $(wildcard include/config/SND_MAJOR) \
-    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
-    $(wildcard include/config/SND_MIXER_OSS) \
-    $(wildcard include/config/ISA_DMA_API) \
-    $(wildcard include/config/GAMEPORT) \
-    $(wildcard include/config/SND_DEBUG_VERBOSE) \
   include/sound/compress_driver.h \
   include/uapi/sound/compress_offload.h \
   include/uapi/sound/compress_params.h \
@@ -1239,40 +1240,40 @@ deps_sound/soc/soc-component.o := \
 sound/soc/soc-component.o: $(deps_sound/soc/soc-component.o)
 
 $(deps_sound/soc/soc-component.o):
-#SYMVER snd_soc_component_set_sysclk 0x68f469cd
-#SYMVER snd_soc_component_set_pll 0x264ae713
-#SYMVER snd_soc_component_enable_pin 0x5ba4f3a6
-#SYMVER snd_soc_component_enable_pin_unlocked 0xc201ac44
-#SYMVER snd_soc_component_disable_pin 0x76e728be
-#SYMVER snd_soc_component_disable_pin_unlocked 0x40bf5f6b
-#SYMVER snd_soc_component_nc_pin 0xc8be2a8a
-#SYMVER snd_soc_component_nc_pin_unlocked 0xe7ca17a9
-#SYMVER snd_soc_component_get_pin_status 0x746157a9
-#SYMVER snd_soc_component_force_enable_pin 0x497dcc4a
-#SYMVER snd_soc_component_force_enable_pin_unlocked 0x32ab7a6c
-#SYMVER snd_soc_component_get_kcontrol 0xe205f903
-#SYMVER snd_soc_component_notify_control 0xd8e1f1ef
-#SYMVER snd_soc_component_set_jack 0x3b10ac4d
-#SYMVER snd_soc_component_get_jack_type 0x9c34779c
-#SYMVER snd_soc_component_init_regmap 0x308524fb
-#SYMVER snd_soc_component_exit_regmap 0x27589dec
-#SYMVER snd_soc_component_compr_open 0x6638257e
-#SYMVER snd_soc_component_compr_free 0x86287ad5
-#SYMVER snd_soc_component_compr_trigger 0xd9b9b0f6
-#SYMVER snd_soc_component_compr_set_params 0xb9990f0b
-#SYMVER snd_soc_component_compr_get_params 0x2d275868
-#SYMVER snd_soc_component_compr_get_caps 0x29bc8676
-#SYMVER snd_soc_component_compr_get_codec_caps 0xbd84a097
-#SYMVER snd_soc_component_compr_ack 0x2c5e4b89
-#SYMVER snd_soc_component_compr_pointer 0x620131ea
-#SYMVER snd_soc_component_compr_copy 0xef4b1f19
-#SYMVER snd_soc_component_compr_set_metadata 0xa8c2d8a8
-#SYMVER snd_soc_component_compr_get_metadata 0x0f37e41d
-#SYMVER snd_soc_component_read 0x1d1c7710
-#SYMVER snd_soc_component_write 0x4508fb8c
-#SYMVER snd_soc_component_update_bits 0x207675a9
-#SYMVER snd_soc_component_update_bits_async 0xb45a8524
-#SYMVER snd_soc_component_read_field 0xb3ff9cdb
-#SYMVER snd_soc_component_write_field 0x80fd2156
-#SYMVER snd_soc_component_async_complete 0xdbd98f4e
-#SYMVER snd_soc_component_test_bits 0x7279fd76
+#SYMVER snd_soc_component_set_sysclk 0x6bfa743c
+#SYMVER snd_soc_component_set_pll 0xf74905cf
+#SYMVER snd_soc_component_enable_pin 0x6c016a28
+#SYMVER snd_soc_component_enable_pin_unlocked 0x8fd543b8
+#SYMVER snd_soc_component_disable_pin 0x8d92bf78
+#SYMVER snd_soc_component_disable_pin_unlocked 0xb042de30
+#SYMVER snd_soc_component_nc_pin 0x5d61e8f1
+#SYMVER snd_soc_component_nc_pin_unlocked 0x62ffae90
+#SYMVER snd_soc_component_get_pin_status 0x6b79559a
+#SYMVER snd_soc_component_force_enable_pin 0x51323d0e
+#SYMVER snd_soc_component_force_enable_pin_unlocked 0x00b2e9f2
+#SYMVER snd_soc_component_get_kcontrol 0x0c25b0a4
+#SYMVER snd_soc_component_notify_control 0x475c71fd
+#SYMVER snd_soc_component_set_jack 0x52932fae
+#SYMVER snd_soc_component_get_jack_type 0x1f78c00b
+#SYMVER snd_soc_component_init_regmap 0x409e7823
+#SYMVER snd_soc_component_exit_regmap 0x2a16a49a
+#SYMVER snd_soc_component_compr_open 0xd1cdee2f
+#SYMVER snd_soc_component_compr_free 0xba50f6f3
+#SYMVER snd_soc_component_compr_trigger 0x51bba895
+#SYMVER snd_soc_component_compr_set_params 0x90c6eefa
+#SYMVER snd_soc_component_compr_get_params 0xfa807975
+#SYMVER snd_soc_component_compr_get_caps 0x0ae7c411
+#SYMVER snd_soc_component_compr_get_codec_caps 0x63939a84
+#SYMVER snd_soc_component_compr_ack 0xd904ad51
+#SYMVER snd_soc_component_compr_pointer 0xa178c0d8
+#SYMVER snd_soc_component_compr_copy 0xc9dc415a
+#SYMVER snd_soc_component_compr_set_metadata 0xd85e6fd5
+#SYMVER snd_soc_component_compr_get_metadata 0xdf2030c0
+#SYMVER snd_soc_component_read 0x18656eb1
+#SYMVER snd_soc_component_write 0xf9af2316
+#SYMVER snd_soc_component_update_bits 0xdf2f55a0
+#SYMVER snd_soc_component_update_bits_async 0x8a7bbf0b
+#SYMVER snd_soc_component_read_field 0xd7669774
+#SYMVER snd_soc_component_write_field 0x26bc238b
+#SYMVER snd_soc_component_async_complete 0x1ce0abff
+#SYMVER snd_soc_component_test_bits 0x5bcbb307

@@ -1,4 +1,4 @@
-savedcmd_drivers/i2c/i2c-core-base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/i2c/.i2c-core-base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/i2c/i2c-core"' -DKBUILD_BASENAME='"i2c_core_base"' -DKBUILD_MODNAME='"i2c_core"' -D__KBUILD_MODNAME=kmod_i2c_core -c -o drivers/i2c/i2c-core-base.o drivers/i2c/i2c-core-base.c  
+savedcmd_drivers/i2c/i2c-core-base.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/i2c/.i2c-core-base.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/i2c/i2c-core"' -DKBUILD_BASENAME='"i2c_core_base"' -DKBUILD_MODNAME='"i2c_core"' -D__KBUILD_MODNAME=kmod_i2c_core -c -o drivers/i2c/i2c-core-base.o drivers/i2c/i2c-core-base.c  
 
 source_drivers/i2c/i2c-core-base.o := drivers/i2c/i2c-core-base.c
 
@@ -185,6 +185,7 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -192,7 +193,6 @@ deps_drivers/i2c/i2c-core-base.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -277,6 +277,7 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -333,7 +334,6 @@ deps_drivers/i2c/i2c-core-base.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -553,6 +553,7 @@ deps_drivers/i2c/i2c-core-base.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -680,7 +681,6 @@ deps_drivers/i2c/i2c-core-base.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -734,6 +734,7 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -784,6 +785,8 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -937,8 +940,6 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -999,6 +1000,7 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1272,7 +1274,6 @@ deps_drivers/i2c/i2c-core-base.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1453,6 +1454,7 @@ deps_drivers/i2c/i2c-core-base.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1510,42 +1512,42 @@ drivers/i2c/i2c-core-base.o: $(deps_drivers/i2c/i2c-core-base.o)
 
 $(deps_drivers/i2c/i2c-core-base.o):
 #SYMVER i2c_freq_mode_string 0x550f3e05
-#SYMVER i2c_match_id 0xf3ba6086
-#SYMVER i2c_get_match_data 0x39da0963
-#SYMVER i2c_generic_scl_recovery 0x9e7ea1d1
-#SYMVER i2c_recover_bus 0xaad08123
-#SYMVER i2c_bus_type 0x0497f825
-#SYMVER i2c_client_type 0xb7089292
-#SYMVER i2c_verify_client 0x1eea215f
-#SYMVER i2c_new_client_device 0xf7ee09fd
-#SYMVER i2c_unregister_device 0x7d30c58d
-#SYMVER i2c_find_device_by_fwnode 0x0015a20b
-#SYMVER i2c_new_dummy_device 0x4e2c677d
-#SYMVER devm_i2c_new_dummy_device 0xb1d160c3
-#SYMVER i2c_new_ancillary_device 0xfad0ef02
-#SYMVER i2c_adapter_depth 0x8065b47c
-#SYMVER i2c_adapter_type 0xb24b58f0
-#SYMVER i2c_verify_adapter 0xb57cd330
-#SYMVER i2c_handle_smbus_host_notify 0x35030b2f
-#SYMVER i2c_add_adapter 0xb306c840
-#SYMVER i2c_add_numbered_adapter 0xb3390c54
-#SYMVER i2c_del_adapter 0xf73aabab
-#SYMVER devm_i2c_add_adapter 0x2ecd62c4
-#SYMVER i2c_find_adapter_by_fwnode 0x2769e621
-#SYMVER i2c_get_adapter_by_fwnode 0x59ae59db
-#SYMVER i2c_parse_fw_timings 0xb60dbaf2
-#SYMVER i2c_for_each_dev 0x303374ff
-#SYMVER i2c_register_driver 0xc54e4aca
-#SYMVER i2c_del_driver 0x2a881864
-#SYMVER i2c_clients_command 0xca9dec48
-#SYMVER __i2c_transfer 0xd603d733
-#SYMVER i2c_transfer 0xe4f10cfc
-#SYMVER i2c_transfer_buffer_flags 0x027f1c01
-#SYMVER i2c_get_device_id 0x281fe8d9
-#SYMVER i2c_client_get_device_id 0x5bb13679
-#SYMVER i2c_probe_func_quick_read 0x09fed039
-#SYMVER i2c_new_scanned_device 0x2a461b85
-#SYMVER i2c_get_adapter 0xe39339d0
-#SYMVER i2c_put_adapter 0xe9de0cd4
+#SYMVER i2c_match_id 0xc9c5edca
+#SYMVER i2c_get_match_data 0x86b54a82
+#SYMVER i2c_generic_scl_recovery 0x971d0fdb
+#SYMVER i2c_recover_bus 0x08eceaeb
+#SYMVER i2c_bus_type 0xa37cb42b
+#SYMVER i2c_client_type 0xc70b3bcb
+#SYMVER i2c_verify_client 0x4ed178d2
+#SYMVER i2c_new_client_device 0x4bbc71b0
+#SYMVER i2c_unregister_device 0xcb8ede15
+#SYMVER i2c_find_device_by_fwnode 0xe70a1ce1
+#SYMVER i2c_new_dummy_device 0xe9bf8a73
+#SYMVER devm_i2c_new_dummy_device 0x3154cb8c
+#SYMVER i2c_new_ancillary_device 0xf67b64d8
+#SYMVER i2c_adapter_depth 0x980022a1
+#SYMVER i2c_adapter_type 0xa08cb209
+#SYMVER i2c_verify_adapter 0x6c87fb74
+#SYMVER i2c_handle_smbus_host_notify 0xdeacc22e
+#SYMVER i2c_add_adapter 0x81c6f241
+#SYMVER i2c_add_numbered_adapter 0xbd25fc2b
+#SYMVER i2c_del_adapter 0xc0f15472
+#SYMVER devm_i2c_add_adapter 0x681aa826
+#SYMVER i2c_find_adapter_by_fwnode 0xa591779c
+#SYMVER i2c_get_adapter_by_fwnode 0xa9cb258d
+#SYMVER i2c_parse_fw_timings 0x9cf59881
+#SYMVER i2c_for_each_dev 0x98d108f2
+#SYMVER i2c_register_driver 0xbd02dfd6
+#SYMVER i2c_del_driver 0x20781076
+#SYMVER i2c_clients_command 0xbe4370e8
+#SYMVER __i2c_transfer 0xb1dcd7b0
+#SYMVER i2c_transfer 0xb1c1a460
+#SYMVER i2c_transfer_buffer_flags 0xc988e3b2
+#SYMVER i2c_get_device_id 0x305c364b
+#SYMVER i2c_client_get_device_id 0x5a20ca1b
+#SYMVER i2c_probe_func_quick_read 0xe6af0df3
+#SYMVER i2c_new_scanned_device 0xbcab7ad5
+#SYMVER i2c_get_adapter 0xbde44d59
+#SYMVER i2c_put_adapter 0x896fcfb3
 #SYMVER i2c_get_dma_safe_msg_buf 0x42041512
 #SYMVER i2c_put_dma_safe_msg_buf 0x4dae16e4

@@ -1,4 +1,4 @@
-savedcmd_fs/super.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.super.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/super"' -DKBUILD_BASENAME='"super"' -DKBUILD_MODNAME='"super"' -D__KBUILD_MODNAME=kmod_super -c -o fs/super.o fs/super.c  
+savedcmd_fs/super.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.super.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/super"' -DKBUILD_BASENAME='"super"' -DKBUILD_MODNAME='"super"' -D__KBUILD_MODNAME=kmod_super -c -o fs/super.o fs/super.c  
 
 source_fs/super.o := fs/super.c
 
@@ -104,6 +104,7 @@ deps_fs/super.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -112,7 +113,6 @@ deps_fs/super.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -228,6 +228,7 @@ deps_fs/super.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -284,7 +285,6 @@ deps_fs/super.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -516,6 +516,7 @@ deps_fs/super.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -643,7 +644,6 @@ deps_fs/super.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -697,6 +697,7 @@ deps_fs/super.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -748,6 +749,8 @@ deps_fs/super.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -803,8 +806,6 @@ deps_fs/super.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -895,6 +896,7 @@ deps_fs/super.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1108,7 +1110,6 @@ deps_fs/super.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1374,36 +1375,36 @@ deps_fs/super.o := \
 fs/super.o: $(deps_fs/super.o)
 
 $(deps_fs/super.o):
-#SYMVER deactivate_locked_super 0xffe3146a
-#SYMVER deactivate_super 0x70f3f6bf
-#SYMVER retire_super 0x6211d8b0
-#SYMVER generic_shutdown_super 0x4fa58f8e
-#SYMVER sget_fc 0x61dfdc3c
-#SYMVER sget 0x6142645f
-#SYMVER drop_super 0xce83829d
-#SYMVER drop_super_exclusive 0x9509db6a
-#SYMVER iterate_supers_type 0xde964932
+#SYMVER deactivate_locked_super 0x4aa88ac3
+#SYMVER deactivate_super 0xbd8a8a90
+#SYMVER retire_super 0x776899d2
+#SYMVER generic_shutdown_super 0x1e55fd99
+#SYMVER sget_fc 0xdee402fe
+#SYMVER sget 0xd16d9bba
+#SYMVER drop_super 0x7d9dd150
+#SYMVER drop_super_exclusive 0xc15be816
+#SYMVER iterate_supers_type 0xcf38a5e7
 #SYMVER get_anon_bdev 0x0d07f543
 #SYMVER free_anon_bdev 0x47709e42
-#SYMVER set_anon_super 0x8fb844b6
-#SYMVER kill_anon_super 0x760b11df
-#SYMVER kill_litter_super 0x091ed201
-#SYMVER set_anon_super_fc 0x0b2b093f
-#SYMVER get_tree_nodev 0x1a605c77
-#SYMVER get_tree_single 0x62c0098e
-#SYMVER get_tree_keyed 0x5dde6ec0
-#SYMVER sget_dev 0x9e1272f4
-#SYMVER fs_holder_ops 0xb9034dcf
-#SYMVER setup_bdev_super 0x257d30f8
-#SYMVER get_tree_bdev_flags 0x90aaa9c5
-#SYMVER get_tree_bdev 0x7e05eb77
-#SYMVER mount_bdev 0x2185b552
-#SYMVER kill_block_super 0xb178c776
-#SYMVER mount_nodev 0x2fefa086
-#SYMVER mount_single 0x69d94ad4
-#SYMVER vfs_get_tree 0x1074b81b
-#SYMVER super_setup_bdi_name 0xdc52cd78
-#SYMVER super_setup_bdi 0x80457c73
-#SYMVER freeze_super 0x1015cd9c
-#SYMVER thaw_super 0xc3e1e557
-#SYMVER sb_init_dio_done_wq 0x0c772a14
+#SYMVER set_anon_super 0x86be157e
+#SYMVER kill_anon_super 0x527a94c2
+#SYMVER kill_litter_super 0x78183fd6
+#SYMVER set_anon_super_fc 0xcd1a094b
+#SYMVER get_tree_nodev 0x76740cc6
+#SYMVER get_tree_single 0xa6ed7a04
+#SYMVER get_tree_keyed 0x722fcd65
+#SYMVER sget_dev 0x42c9b7c4
+#SYMVER fs_holder_ops 0x612a6156
+#SYMVER setup_bdev_super 0x7d8e3892
+#SYMVER get_tree_bdev_flags 0x1727cbc9
+#SYMVER get_tree_bdev 0xecd8332b
+#SYMVER mount_bdev 0x74f58a81
+#SYMVER kill_block_super 0xad87e386
+#SYMVER mount_nodev 0x12ea72aa
+#SYMVER mount_single 0x5b3c23e5
+#SYMVER vfs_get_tree 0xe604a9a1
+#SYMVER super_setup_bdi_name 0x43fe82e2
+#SYMVER super_setup_bdi 0xfc9c4448
+#SYMVER freeze_super 0xf468bd9f
+#SYMVER thaw_super 0xdaaabdcd
+#SYMVER sb_init_dio_done_wq 0x1253a7cd

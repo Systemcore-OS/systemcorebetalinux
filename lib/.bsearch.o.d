@@ -137,11 +137,12 @@ bsearch.o: lib/bsearch.c include/linux/compiler-version.h \
  include/linux/spinlock_api_smp.h include/linux/spinlock_rt.h \
  include/linux/rwlock_rt.h include/linux/srcu.h include/linux/rcupdate.h \
  include/linux/context_tracking_irq.h include/linux/rcutree.h \
- include/linux/workqueue.h include/linux/timer.h include/linux/ktime.h \
- include/linux/jiffies.h include/linux/math64.h include/vdso/math64.h \
- include/linux/time.h include/linux/time64.h include/vdso/time64.h \
- include/uapi/linux/time.h include/uapi/linux/time_types.h \
- include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
+ include/linux/rculist.h include/linux/workqueue.h include/linux/timer.h \
+ include/linux/ktime.h include/linux/jiffies.h include/linux/math64.h \
+ include/vdso/math64.h include/linux/time.h include/linux/time64.h \
+ include/vdso/time64.h include/uapi/linux/time.h \
+ include/uapi/linux/time_types.h include/linux/time32.h \
+ include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  include/linux/percpu.h include/linux/alloc_tag.h include/linux/codetag.h \
  include/linux/sched.h include/uapi/linux/sched.h \
@@ -242,10 +243,9 @@ bsearch.o: lib/bsearch.c include/linux/compiler-version.h \
  include/linux/memremap.h include/linux/ioport.h include/linux/huge_mm.h \
  include/linux/fs.h include/linux/wait_bit.h include/linux/kdev_t.h \
  include/uapi/linux/kdev_t.h include/linux/dcache.h \
- include/linux/rculist.h include/linux/rculist_bl.h \
- include/linux/list_bl.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/path.h include/linux/list_lru.h \
- include/linux/pid.h include/linux/capability.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/path.h \
+ include/linux/list_lru.h include/linux/pid.h include/linux/capability.h \
  include/uapi/linux/capability.h include/linux/semaphore.h \
  include/linux/fcntl.h include/uapi/linux/fcntl.h \
  arch/arm64/include/uapi/asm/fcntl.h include/uapi/asm-generic/fcntl.h \

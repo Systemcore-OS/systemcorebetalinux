@@ -36,8 +36,8 @@ dma-fence-chain.o: drivers/dma-buf/dma-fence-chain.c \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -178,7 +178,8 @@ dma-fence-chain.o: drivers/dma-buf/dma-fence-chain.c \
  include/clocksource/arm_arch_timer.h include/linux/timecounter.h \
  include/asm-generic/timex.h include/vdso/time32.h include/vdso/time.h \
  include/vdso/jiffies.h include/generated/timeconst.h \
- include/vdso/ktime.h include/linux/irq_work.h include/linux/rcuwait.h \
+ include/vdso/ktime.h include/linux/irq_work.h \
+ include/linux/irq_work_types.h include/linux/rcuwait.h \
  include/linux/sched/signal.h include/linux/rculist.h \
  include/linux/signal.h include/linux/sched/jobctl.h \
  include/linux/sched/task.h include/linux/uaccess.h \

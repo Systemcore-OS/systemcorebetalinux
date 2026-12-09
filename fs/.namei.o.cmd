@@ -1,4 +1,4 @@
-savedcmd_fs/namei.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.namei.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/namei"' -DKBUILD_BASENAME='"namei"' -DKBUILD_MODNAME='"namei"' -D__KBUILD_MODNAME=kmod_namei -c -o fs/namei.o fs/namei.c  
+savedcmd_fs/namei.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.namei.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/namei"' -DKBUILD_BASENAME='"namei"' -DKBUILD_MODNAME='"namei"' -D__KBUILD_MODNAME=kmod_namei -c -o fs/namei.o fs/namei.c  
 
 source_fs/namei.o := fs/namei.c
 
@@ -112,6 +112,7 @@ deps_fs/namei.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -120,7 +121,6 @@ deps_fs/namei.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/bits.h \
@@ -232,6 +232,7 @@ deps_fs/namei.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -288,7 +289,6 @@ deps_fs/namei.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -520,6 +520,7 @@ deps_fs/namei.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -647,7 +648,6 @@ deps_fs/namei.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -701,6 +701,7 @@ deps_fs/namei.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -752,6 +753,8 @@ deps_fs/namei.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -793,8 +796,6 @@ deps_fs/namei.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -883,6 +884,7 @@ deps_fs/namei.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1002,7 +1004,6 @@ deps_fs/namei.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1397,6 +1398,7 @@ deps_fs/namei.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1420,7 +1422,6 @@ deps_fs/namei.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/IP_VS) \
@@ -1519,7 +1520,6 @@ deps_fs/namei.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1563,50 +1563,50 @@ fs/namei.o: $(deps_fs/namei.o)
 $(deps_fs/namei.o):
 #SYMVER getname_kernel 0x22694647
 #SYMVER putname 0x95cb3de8
-#SYMVER generic_permission 0x7d2488ba
-#SYMVER inode_permission 0x452b69fd
-#SYMVER path_get 0xf1402957
-#SYMVER path_put 0xc4401639
-#SYMVER follow_up 0x729d2fda
-#SYMVER follow_down_one 0xd8267b23
-#SYMVER follow_down 0x83371a84
-#SYMVER lookup_one_qstr_excl 0xba6978f4
+#SYMVER generic_permission 0x8a5caea4
+#SYMVER inode_permission 0x3081b163
+#SYMVER path_get 0x682dcdc3
+#SYMVER path_put 0xfe762bdb
+#SYMVER follow_up 0x14ca34d7
+#SYMVER follow_down_one 0x0306f628
+#SYMVER follow_down 0x9d278afe
+#SYMVER lookup_one_qstr_excl 0x0bcdd919
 #SYMVER full_name_hash 0xd6eaaea1
 #SYMVER hashlen_string 0x162893fd
-#SYMVER user_path_locked_at 0x4814da58
-#SYMVER kern_path 0x389ba715
-#SYMVER vfs_path_parent_lookup 0x3ccaab5b
-#SYMVER vfs_path_lookup 0x3ac3c149
-#SYMVER try_lookup_one_len 0x940e4f16
-#SYMVER lookup_one_len 0x77d7ae54
-#SYMVER lookup_one 0xfb866f27
-#SYMVER lookup_one_unlocked 0x453c39fb
-#SYMVER lookup_one_positive_unlocked 0x9433300a
-#SYMVER lookup_one_len_unlocked 0xe032c234
-#SYMVER lookup_positive_unlocked 0xdeb308d3
-#SYMVER user_path_at 0xd1695594
-#SYMVER __check_sticky 0xbdc7fcc2
-#SYMVER lock_rename 0xb7dd0b7c
-#SYMVER lock_rename_child 0x344d3d9c
-#SYMVER unlock_rename 0x92c75d43
-#SYMVER vfs_create 0xa2bcc7f0
-#SYMVER vfs_mkobj 0x4030e656
-#SYMVER kernel_tmpfile_open 0xc53b17b3
-#SYMVER kern_path_create 0x1f773846
-#SYMVER done_path_create 0xb34e4d2a
-#SYMVER user_path_create 0xd3bc7e75
-#SYMVER vfs_mknod 0x8fe3973e
-#SYMVER vfs_mkdir 0x2793b60b
-#SYMVER vfs_rmdir 0x42ad5682
-#SYMVER vfs_unlink 0xee209748
-#SYMVER vfs_symlink 0x5fc67dfe
-#SYMVER vfs_link 0x9750d67b
-#SYMVER vfs_rename 0xa1f627c5
-#SYMVER vfs_readlink 0xf206c1b7
-#SYMVER vfs_get_link 0xf2ac000b
-#SYMVER page_get_link_raw 0xfa6d7702
-#SYMVER page_get_link 0xe14146c5
+#SYMVER user_path_locked_at 0xb6558592
+#SYMVER kern_path 0x70e0ba9f
+#SYMVER vfs_path_parent_lookup 0x99a75538
+#SYMVER vfs_path_lookup 0xa0217249
+#SYMVER try_lookup_one_len 0xef4125e7
+#SYMVER lookup_one_len 0x5581030b
+#SYMVER lookup_one 0xb5f2f81e
+#SYMVER lookup_one_unlocked 0xcf9e6dbe
+#SYMVER lookup_one_positive_unlocked 0xbe457e87
+#SYMVER lookup_one_len_unlocked 0x76f0c67e
+#SYMVER lookup_positive_unlocked 0x482c6259
+#SYMVER user_path_at 0xb1edcbc2
+#SYMVER __check_sticky 0x0988bee8
+#SYMVER lock_rename 0x97cc13f1
+#SYMVER lock_rename_child 0x161b90c3
+#SYMVER unlock_rename 0x42fcf25c
+#SYMVER vfs_create 0xe22ad180
+#SYMVER vfs_mkobj 0xb3175f79
+#SYMVER kernel_tmpfile_open 0x3269b1ea
+#SYMVER kern_path_create 0x61ee5543
+#SYMVER done_path_create 0x179b3808
+#SYMVER user_path_create 0xad251370
+#SYMVER vfs_mknod 0xa8f1fbed
+#SYMVER vfs_mkdir 0x33ea0935
+#SYMVER vfs_rmdir 0xfd897042
+#SYMVER vfs_unlink 0x45baa073
+#SYMVER vfs_symlink 0x1f93d5eb
+#SYMVER vfs_link 0xa2a93656
+#SYMVER vfs_rename 0x61219849
+#SYMVER vfs_readlink 0x595439b6
+#SYMVER vfs_get_link 0x63c11a01
+#SYMVER page_get_link_raw 0xed6068f8
+#SYMVER page_get_link 0x22d28b62
 #SYMVER page_put_link 0x3c185c61
-#SYMVER page_readlink 0xe0404963
-#SYMVER page_symlink 0x88d3aa9b
-#SYMVER page_symlink_inode_operations 0x8c49376c
+#SYMVER page_readlink 0x28f123bb
+#SYMVER page_symlink 0x9d1aed95
+#SYMVER page_symlink_inode_operations 0x98fdb27f

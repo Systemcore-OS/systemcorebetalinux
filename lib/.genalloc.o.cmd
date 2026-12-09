@@ -1,4 +1,4 @@
-savedcmd_lib/genalloc.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.genalloc.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"lib/genalloc"' -DKBUILD_BASENAME='"genalloc"' -DKBUILD_MODNAME='"genalloc"' -D__KBUILD_MODNAME=kmod_genalloc -c -o lib/genalloc.o lib/genalloc.c  
+savedcmd_lib/genalloc.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,lib/.genalloc.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"lib/genalloc"' -DKBUILD_BASENAME='"genalloc"' -DKBUILD_MODNAME='"genalloc"' -D__KBUILD_MODNAME=kmod_genalloc -c -o lib/genalloc.o lib/genalloc.c  
 
 source_lib/genalloc.o := lib/genalloc.c
 
@@ -100,6 +100,7 @@ deps_lib/genalloc.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -108,7 +109,6 @@ deps_lib/genalloc.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -229,6 +229,7 @@ deps_lib/genalloc.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -285,7 +286,6 @@ deps_lib/genalloc.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -516,6 +516,7 @@ deps_lib/genalloc.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -643,7 +644,6 @@ deps_lib/genalloc.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -697,6 +697,7 @@ deps_lib/genalloc.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -748,6 +749,8 @@ deps_lib/genalloc.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -771,8 +774,6 @@ deps_lib/genalloc.o := \
   include/linux/kasan.h \
     $(wildcard include/config/KASAN_STACK) \
     $(wildcard include/config/KASAN_VMALLOC) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/interrupt.h \
     $(wildcard include/config/IRQ_FORCED_THREADING) \
     $(wildcard include/config/GENERIC_IRQ_PROBE) \
@@ -1073,6 +1074,7 @@ deps_lib/genalloc.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1121,28 +1123,28 @@ deps_lib/genalloc.o := \
 lib/genalloc.o: $(deps_lib/genalloc.o)
 
 $(deps_lib/genalloc.o):
-#SYMVER gen_pool_create 0x219c24e2
-#SYMVER gen_pool_add_owner 0xe0c11170
-#SYMVER gen_pool_virt_to_phys 0xd9af8d44
-#SYMVER gen_pool_destroy 0x8fc18a31
-#SYMVER gen_pool_alloc_algo_owner 0x7524eb52
-#SYMVER gen_pool_dma_alloc 0x74e1d8f0
-#SYMVER gen_pool_dma_alloc_algo 0xb498e767
-#SYMVER gen_pool_dma_alloc_align 0xe36f9d98
-#SYMVER gen_pool_dma_zalloc 0x604a3e4f
-#SYMVER gen_pool_dma_zalloc_algo 0x70d4194d
-#SYMVER gen_pool_dma_zalloc_align 0x8a01d0b2
-#SYMVER gen_pool_free_owner 0x75b24cd9
-#SYMVER gen_pool_for_each_chunk 0xf9323440
-#SYMVER gen_pool_has_addr 0x3790a5a7
-#SYMVER gen_pool_avail 0xa543c46d
-#SYMVER gen_pool_size 0xf71dd92e
-#SYMVER gen_pool_set_algo 0x9dc020f7
-#SYMVER gen_pool_first_fit 0xe4c634c7
-#SYMVER gen_pool_first_fit_align 0x8a77c65f
-#SYMVER gen_pool_fixed_alloc 0xfbeb92b8
-#SYMVER gen_pool_first_fit_order_align 0x05345a51
-#SYMVER gen_pool_best_fit 0x107e1115
-#SYMVER gen_pool_get 0x4aba4124
-#SYMVER devm_gen_pool_create 0x73401e01
-#SYMVER of_gen_pool_get 0x9e67f304
+#SYMVER gen_pool_create 0xf48201d7
+#SYMVER gen_pool_add_owner 0xdab98a6e
+#SYMVER gen_pool_virt_to_phys 0xb4290ad2
+#SYMVER gen_pool_destroy 0xc06bb81a
+#SYMVER gen_pool_alloc_algo_owner 0xce7efd8f
+#SYMVER gen_pool_dma_alloc 0x0bef80e5
+#SYMVER gen_pool_dma_alloc_algo 0x2798bbe2
+#SYMVER gen_pool_dma_alloc_align 0xbe543809
+#SYMVER gen_pool_dma_zalloc 0xe6b59288
+#SYMVER gen_pool_dma_zalloc_algo 0x763f2797
+#SYMVER gen_pool_dma_zalloc_align 0x9b7c58d8
+#SYMVER gen_pool_free_owner 0xef24b641
+#SYMVER gen_pool_for_each_chunk 0x47545a5e
+#SYMVER gen_pool_has_addr 0x6cf10198
+#SYMVER gen_pool_avail 0x9b35bcc9
+#SYMVER gen_pool_size 0xd0f9f42a
+#SYMVER gen_pool_set_algo 0x9fc4a4bc
+#SYMVER gen_pool_first_fit 0x3e6b9fd0
+#SYMVER gen_pool_first_fit_align 0x9d7f6764
+#SYMVER gen_pool_fixed_alloc 0x5d4dc5cd
+#SYMVER gen_pool_first_fit_order_align 0x2f49987d
+#SYMVER gen_pool_best_fit 0x56471cc5
+#SYMVER gen_pool_get 0x95807fb4
+#SYMVER devm_gen_pool_create 0x6a55ffad
+#SYMVER of_gen_pool_get 0x4698549d

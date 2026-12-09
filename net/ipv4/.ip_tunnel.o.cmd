@@ -1,4 +1,4 @@
-savedcmd_net/ipv4/ip_tunnel.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ipv4/.ip_tunnel.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"ip_tunnel"' -DKBUILD_MODNAME='"ip_tunnel"' -D__KBUILD_MODNAME=kmod_ip_tunnel -c -o net/ipv4/ip_tunnel.o net/ipv4/ip_tunnel.c  
+savedcmd_net/ipv4/ip_tunnel.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ipv4/.ip_tunnel.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"ip_tunnel"' -DKBUILD_MODNAME='"ip_tunnel"' -D__KBUILD_MODNAME=kmod_ip_tunnel -c -o net/ipv4/ip_tunnel.o net/ipv4/ip_tunnel.c  
 
 source_net/ipv4/ip_tunnel.o := net/ipv4/ip_tunnel.c
 
@@ -219,6 +219,7 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -278,6 +279,7 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -285,7 +287,6 @@ deps_net/ipv4/ip_tunnel.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -326,7 +327,6 @@ deps_net/ipv4/ip_tunnel.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -595,6 +595,7 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -829,8 +832,6 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -980,7 +982,6 @@ deps_net/ipv4/ip_tunnel.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1159,7 +1160,6 @@ deps_net/ipv4/ip_tunnel.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1353,7 +1353,6 @@ deps_net/ipv4/ip_tunnel.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1681,27 +1680,27 @@ deps_net/ipv4/ip_tunnel.o := \
 net/ipv4/ip_tunnel.o: $(deps_net/ipv4/ip_tunnel.o)
 
 $(deps_net/ipv4/ip_tunnel.o):
-#SYMVER ip_tunnel_lookup 0x126aa24f
-#SYMVER ip_tunnel_md_udp_encap 0x20ee768b
-#SYMVER ip_tunnel_rcv 0xd0c944d8
-#SYMVER ip_tunnel_encap_add_ops 0xfe1063ec
-#SYMVER ip_tunnel_encap_del_ops 0x5c2bf289
-#SYMVER ip_tunnel_encap_setup 0x2a397009
-#SYMVER ip_md_tunnel_xmit 0x2424e231
-#SYMVER ip_tunnel_xmit 0xd82bc770
-#SYMVER ip_tunnel_ctl 0xf2ef134e
+#SYMVER ip_tunnel_lookup 0x9d74c802
+#SYMVER ip_tunnel_md_udp_encap 0xea0e09d8
+#SYMVER ip_tunnel_rcv 0x62c43811
+#SYMVER ip_tunnel_encap_add_ops 0x590a6759
+#SYMVER ip_tunnel_encap_del_ops 0x654bac29
+#SYMVER ip_tunnel_encap_setup 0xb4a2b8e7
+#SYMVER ip_md_tunnel_xmit 0xe435d0cc
+#SYMVER ip_tunnel_xmit 0x8011da80
+#SYMVER ip_tunnel_ctl 0x6b57f8e9
 #SYMVER ip_tunnel_parm_from_user 0x7f835b87
 #SYMVER ip_tunnel_parm_to_user 0xfca8744d
-#SYMVER ip_tunnel_siocdevprivate 0x3f60be0d
-#SYMVER __ip_tunnel_change_mtu 0x68ecf3b1
-#SYMVER ip_tunnel_change_mtu 0xc228c474
-#SYMVER ip_tunnel_dellink 0x9b589d35
-#SYMVER ip_tunnel_get_link_net 0xa6e9915d
-#SYMVER ip_tunnel_get_iflink 0x4b1e414a
-#SYMVER ip_tunnel_init_net 0x5eae51ba
-#SYMVER ip_tunnel_delete_nets 0x4ad91c66
-#SYMVER ip_tunnel_newlink 0xe885b96a
-#SYMVER ip_tunnel_changelink 0x49d8a672
-#SYMVER ip_tunnel_init 0x5c6667c4
-#SYMVER ip_tunnel_uninit 0xd619a454
-#SYMVER ip_tunnel_setup 0x2e69be3f
+#SYMVER ip_tunnel_siocdevprivate 0x97429a28
+#SYMVER __ip_tunnel_change_mtu 0xb4afe3a7
+#SYMVER ip_tunnel_change_mtu 0x0d79647c
+#SYMVER ip_tunnel_dellink 0x3f2308f4
+#SYMVER ip_tunnel_get_link_net 0x5abe7b6c
+#SYMVER ip_tunnel_get_iflink 0x62f89098
+#SYMVER ip_tunnel_init_net 0x46222b6a
+#SYMVER ip_tunnel_delete_nets 0xdf1a1a45
+#SYMVER ip_tunnel_newlink 0xd761cf26
+#SYMVER ip_tunnel_changelink 0x076682f6
+#SYMVER ip_tunnel_init 0xc6318d20
+#SYMVER ip_tunnel_uninit 0xfad1a036
+#SYMVER ip_tunnel_setup 0x5568aaca

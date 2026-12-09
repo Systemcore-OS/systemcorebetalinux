@@ -1,4 +1,4 @@
-savedcmd_drivers/iommu/iommu.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iommu/.iommu.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/iommu/iommu"' -DKBUILD_BASENAME='"iommu"' -DKBUILD_MODNAME='"iommu"' -D__KBUILD_MODNAME=kmod_iommu -c -o drivers/iommu/iommu.o drivers/iommu/iommu.c  
+savedcmd_drivers/iommu/iommu.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iommu/.iommu.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/iommu/iommu"' -DKBUILD_BASENAME='"iommu"' -DKBUILD_MODNAME='"iommu"' -D__KBUILD_MODNAME=kmod_iommu -c -o drivers/iommu/iommu.o drivers/iommu/iommu.c  
 
 source_drivers/iommu/iommu.o := drivers/iommu/iommu.c
 
@@ -502,6 +502,8 @@ deps_drivers/iommu/iommu.o := \
   include/linux/context_tracking_irq.h \
     $(wildcard include/config/CONTEXT_TRACKING_IDLE) \
   include/linux/rcutree.h \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/workqueue.h \
     $(wildcard include/config/DEBUG_OBJECTS_WORK) \
     $(wildcard include/config/FREEZER) \
@@ -645,6 +647,7 @@ deps_drivers/iommu/iommu.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -910,8 +913,6 @@ deps_drivers/iommu/iommu.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -974,6 +975,7 @@ deps_drivers/iommu/iommu.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1218,7 +1220,6 @@ deps_drivers/iommu/iommu.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1427,65 +1428,65 @@ deps_drivers/iommu/iommu.o := \
 drivers/iommu/iommu.o: $(deps_drivers/iommu/iommu.o)
 
 $(deps_drivers/iommu/iommu.o):
-#SYMVER iommu_device_register 0xaf3c2ff7
-#SYMVER iommu_device_unregister 0xead2b963
-#SYMVER dev_iommu_priv_set 0x1b689809
+#SYMVER iommu_device_register 0x61481d84
+#SYMVER iommu_device_unregister 0xd0ffc494
+#SYMVER dev_iommu_priv_set 0xae1171e5
 #SYMVER iommu_get_group_resv_regions 0x7006586e
 #SYMVER iommu_group_alloc 0x8d22bb58
 #SYMVER iommu_group_get_iommudata 0xd55ad93b
 #SYMVER iommu_group_set_iommudata 0xc66b77b1
 #SYMVER iommu_group_set_name 0xbcdd5b99
-#SYMVER iommu_group_add_device 0xd64251b7
-#SYMVER iommu_group_remove_device 0x5812ccfe
-#SYMVER iommu_group_for_each_dev 0x0354dabc
-#SYMVER iommu_group_get 0x197a7b91
+#SYMVER iommu_group_add_device 0x044fe04c
+#SYMVER iommu_group_remove_device 0x7600363c
+#SYMVER iommu_group_for_each_dev 0x06306e5b
+#SYMVER iommu_group_get 0xb78e8752
 #SYMVER iommu_group_ref_get 0x4d6d0bbc
 #SYMVER iommu_group_put 0x89485687
 #SYMVER iommu_group_id 0x6e7943ec
-#SYMVER generic_device_group 0xfa24bfde
-#SYMVER generic_single_device_group 0x3767597b
-#SYMVER pci_device_group 0xb7c37b44
-#SYMVER fsl_mc_device_group 0xea914573
-#SYMVER iommu_present 0x641c1653
-#SYMVER device_iommu_capable 0x68386e44
+#SYMVER generic_device_group 0x97940009
+#SYMVER generic_single_device_group 0xce914caa
+#SYMVER pci_device_group 0x7a3afa70
+#SYMVER fsl_mc_device_group 0xdbff397f
+#SYMVER iommu_present 0xab3077bd
+#SYMVER device_iommu_capable 0xc51bfcb2
 #SYMVER iommu_group_has_isolated_msi 0x6d49c8ed
-#SYMVER iommu_set_fault_handler 0xda5a0458
-#SYMVER iommu_domain_alloc 0x7bab7603
-#SYMVER iommu_paging_domain_alloc 0x4945e779
-#SYMVER iommu_domain_free 0xc5710f2c
-#SYMVER iommu_attach_device 0x10ecfbba
-#SYMVER iommu_detach_device 0x18f5f960
-#SYMVER iommu_get_domain_for_dev 0xb58b505c
-#SYMVER iommu_attach_group 0xfc1ce7f5
-#SYMVER iommu_group_replace_domain 0xf7f7182d
-#SYMVER iommu_detach_group 0x23aa4b4c
-#SYMVER iommu_iova_to_phys 0x7938ed12
-#SYMVER iommu_map 0xc48db357
-#SYMVER iommu_unmap 0x989987a2
-#SYMVER iommu_unmap_fast 0x9f556c41
-#SYMVER iommu_map_sg 0xbbc88423
-#SYMVER report_iommu_fault 0x6c900e0c
-#SYMVER iommu_enable_nesting 0x84dcdaad
-#SYMVER iommu_set_pgtable_quirks 0x053bf017
-#SYMVER iommu_get_resv_regions 0x3be6ab8e
-#SYMVER iommu_put_resv_regions 0xe776885e
-#SYMVER iommu_alloc_resv_region 0xd04045e7
+#SYMVER iommu_set_fault_handler 0x00e8a3f5
+#SYMVER iommu_domain_alloc 0x4da2d973
+#SYMVER iommu_paging_domain_alloc 0x43a061d3
+#SYMVER iommu_domain_free 0xe5d46d13
+#SYMVER iommu_attach_device 0xbf8f433f
+#SYMVER iommu_detach_device 0xd93c730f
+#SYMVER iommu_get_domain_for_dev 0x50a3ddd2
+#SYMVER iommu_attach_group 0xa9ee9f80
+#SYMVER iommu_group_replace_domain 0x172f64f8
+#SYMVER iommu_detach_group 0x1697bba7
+#SYMVER iommu_iova_to_phys 0x764cf683
+#SYMVER iommu_map 0x1a5a1195
+#SYMVER iommu_unmap 0x831b5052
+#SYMVER iommu_unmap_fast 0x2891d84c
+#SYMVER iommu_map_sg 0xe34a6ca2
+#SYMVER report_iommu_fault 0x5196997f
+#SYMVER iommu_enable_nesting 0x6a922c9e
+#SYMVER iommu_set_pgtable_quirks 0x2a950afb
+#SYMVER iommu_get_resv_regions 0x82fbd590
+#SYMVER iommu_put_resv_regions 0x2ce36636
+#SYMVER iommu_alloc_resv_region 0xe6e9cf0c
 #SYMVER iommu_default_passthrough 0xc3ea5305
-#SYMVER iommu_fwspec_init 0x642c9a46
-#SYMVER iommu_fwspec_free 0xb108915a
-#SYMVER iommu_fwspec_add_ids 0xc2c4c95a
-#SYMVER iommu_dev_enable_feature 0x7264e970
-#SYMVER iommu_dev_disable_feature 0xa4155840
+#SYMVER iommu_fwspec_init 0x49c04167
+#SYMVER iommu_fwspec_free 0x5773719b
+#SYMVER iommu_fwspec_add_ids 0xd48ba93e
+#SYMVER iommu_dev_enable_feature 0xd50fcc5d
+#SYMVER iommu_dev_disable_feature 0x6c22fe28
 #SYMVER iommu_group_claim_dma_owner 0x0cc9d36c
-#SYMVER iommu_device_claim_dma_owner 0xc9a470d5
+#SYMVER iommu_device_claim_dma_owner 0x34289613
 #SYMVER iommu_group_release_dma_owner 0xe3e423ac
-#SYMVER iommu_device_release_dma_owner 0x9c6ec4cd
+#SYMVER iommu_device_release_dma_owner 0xe998d56b
 #SYMVER iommu_group_dma_owner_claimed 0xf5a067bf
-#SYMVER iommu_attach_device_pasid 0xa0c89d23
-#SYMVER iommu_detach_device_pasid 0x780766f6
-#SYMVER iommu_alloc_global_pasid 0x8e706f4b
+#SYMVER iommu_attach_device_pasid 0x5747626f
+#SYMVER iommu_detach_device_pasid 0xcfe6bc19
+#SYMVER iommu_alloc_global_pasid 0xbd826322
 #SYMVER iommu_free_global_pasid 0xfa13f45f
-#SYMVER iommu_attach_handle_get 0xce780736
-#SYMVER iommu_attach_group_handle 0xaf3e4417
-#SYMVER iommu_detach_group_handle 0x7d0fbb0c
-#SYMVER iommu_replace_group_handle 0x136bbca8
+#SYMVER iommu_attach_handle_get 0x822abc0d
+#SYMVER iommu_attach_group_handle 0xa48ee04c
+#SYMVER iommu_detach_group_handle 0x768dc21c
+#SYMVER iommu_replace_group_handle 0xff1c3485

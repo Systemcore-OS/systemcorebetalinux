@@ -328,26 +328,26 @@ libata-eh.o: drivers/ata/libata-eh.c include/linux/compiler-version.h \
  include/linux/scatterlist.h arch/arm64/include/asm/pci.h \
  include/linux/dma-mapping.h include/asm-generic/pci.h \
  include/scsi/scsi.h include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- include/scsi/scsi_host.h include/linux/seq_file.h \
- include/linux/string_helpers.h include/linux/ctype.h \
- include/linux/string_choices.h include/linux/blk-mq.h \
- include/linux/prefetch.h include/scsi/scsi_eh.h include/scsi/scsi_cmnd.h \
- include/linux/t10-pi.h include/scsi/scsi_device.h \
- include/scsi/scsi_dbg.h drivers/ata/../scsi/scsi_transport_api.h \
- include/linux/libata.h include/linux/delay.h \
- arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
- include/linux/ata.h include/linux/acpi.h include/linux/property.h \
- include/linux/node.h include/acpi/acpi.h include/acpi/platform/acenv.h \
- include/acpi/platform/acgcc.h include/acpi/platform/aclinux.h \
- include/acpi/acnames.h include/acpi/actypes.h include/acpi/acexcep.h \
- include/acpi/actbl.h include/acpi/actbl1.h include/acpi/actbl2.h \
- include/acpi/actbl3.h include/acpi/acrestyp.h \
- include/acpi/platform/acenvex.h include/acpi/platform/aclinuxex.h \
- include/acpi/platform/acgccex.h include/acpi/acoutput.h \
- include/acpi/acpiosxf.h include/acpi/acpixf.h include/acpi/acconfig.h \
- include/acpi/acbuffer.h include/acpi/acpi_numa.h include/linux/cdrom.h \
- include/uapi/linux/cdrom.h include/linux/async.h \
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h include/scsi/scsi_host.h \
+ include/linux/seq_file.h include/linux/string_helpers.h \
+ include/linux/ctype.h include/linux/string_choices.h \
+ include/linux/blk-mq.h include/linux/prefetch.h include/scsi/scsi_eh.h \
+ include/scsi/scsi_cmnd.h include/linux/t10-pi.h \
+ include/scsi/scsi_device.h include/scsi/scsi_dbg.h \
+ drivers/ata/../scsi/scsi_transport_api.h include/linux/libata.h \
+ include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
+ include/asm-generic/delay.h include/linux/ata.h include/linux/acpi.h \
+ include/linux/property.h include/linux/node.h include/acpi/acpi.h \
+ include/acpi/platform/acenv.h include/acpi/platform/acgcc.h \
+ include/acpi/platform/aclinux.h include/acpi/acnames.h \
+ include/acpi/actypes.h include/acpi/acexcep.h include/acpi/actbl.h \
+ include/acpi/actbl1.h include/acpi/actbl2.h include/acpi/actbl3.h \
+ include/acpi/acrestyp.h include/acpi/platform/acenvex.h \
+ include/acpi/platform/aclinuxex.h include/acpi/platform/acgccex.h \
+ include/acpi/acoutput.h include/acpi/acpiosxf.h include/acpi/acpixf.h \
+ include/acpi/acconfig.h include/acpi/acbuffer.h include/acpi/acpi_numa.h \
+ include/linux/cdrom.h include/uapi/linux/cdrom.h include/linux/async.h \
  include/trace/events/libata.h include/linux/tracepoint.h \
  include/linux/static_call.h include/linux/cpu.h \
  include/linux/cpuhotplug.h include/linux/cpuhplock.h \

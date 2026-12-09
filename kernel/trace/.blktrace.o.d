@@ -323,8 +323,9 @@ blktrace.o: kernel/trace/blktrace.c include/linux/compiler-version.h \
  include/linux/file.h include/linux/blktrace_api.h include/linux/blk-mq.h \
  include/linux/scatterlist.h include/linux/prefetch.h \
  include/linux/relay.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/poll.h \
- include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/poll.h include/uapi/linux/poll.h \
+ arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/uapi/linux/blktrace_api.h include/linux/debugfs.h \
  include/linux/seq_file.h include/linux/string_helpers.h \

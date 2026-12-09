@@ -1,4 +1,4 @@
-savedcmd_net/sunrpc/svc.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sunrpc/.svc.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"svc"' -DKBUILD_MODNAME='"sunrpc"' -D__KBUILD_MODNAME=kmod_sunrpc -c -o net/sunrpc/svc.o net/sunrpc/svc.c  
+savedcmd_net/sunrpc/svc.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sunrpc/.svc.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"svc"' -DKBUILD_MODNAME='"sunrpc"' -D__KBUILD_MODNAME=kmod_sunrpc -c -o net/sunrpc/svc.o net/sunrpc/svc.c  
 
 source_net/sunrpc/svc.o := net/sunrpc/svc.c
 
@@ -88,6 +88,7 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/AUDIT) \
     $(wildcard include/config/STACK_GROWSUP) \
     $(wildcard include/config/LOCKDEP) \
+  include/linux/cleanup.h \
   include/linux/rculist.h \
     $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/list.h \
@@ -177,7 +178,6 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/TRACE_IRQFLAGS_SUPPORT) \
   include/linux/irqflags_types.h \
   include/linux/typecheck.h \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/irqflags.h \
     $(wildcard include/config/ARM64_DEBUG_PRIORITY_MASKING) \
   arch/arm64/include/asm/ptrace.h \
@@ -258,6 +258,7 @@ deps_net/sunrpc/svc.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -267,7 +268,6 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/uapi/linux/param.h \
@@ -578,6 +578,7 @@ deps_net/sunrpc/svc.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -759,6 +760,7 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1002,7 +1004,6 @@ deps_net/sunrpc/svc.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1011,6 +1012,9 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/MEMORY_BALLOON) \
     $(wildcard include/config/BALLOON_COMPACTION) \
   include/linux/sockptr.h \
+  include/linux/uio.h \
+    $(wildcard include/config/ARCH_HAS_COPY_MC) \
+  include/uapi/linux/uio.h \
   include/uapi/linux/net.h \
   include/linux/socket.h \
   arch/arm64/include/generated/uapi/asm/socket.h \
@@ -1018,9 +1022,6 @@ deps_net/sunrpc/svc.o := \
   arch/arm64/include/generated/uapi/asm/sockios.h \
   include/uapi/asm-generic/sockios.h \
   include/uapi/linux/sockios.h \
-  include/linux/uio.h \
-    $(wildcard include/config/ARCH_HAS_COPY_MC) \
-  include/uapi/linux/uio.h \
   include/uapi/linux/socket.h \
   include/linux/in.h \
   include/uapi/linux/in.h \
@@ -1155,7 +1156,6 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1260,7 +1260,6 @@ deps_net/sunrpc/svc.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1655,18 +1654,19 @@ net/sunrpc/svc.o: $(deps_net/sunrpc/svc.o)
 $(deps_net/sunrpc/svc.o):
 #SYMVER sunrpc_set_pool_mode 0xd6dc268c
 #SYMVER sunrpc_get_pool_mode 0x31ebc8ee
-#SYMVER svc_rpcb_cleanup 0xc8c570be
-#SYMVER svc_bind 0xfe9753b6
-#SYMVER svc_create 0xd578223a
-#SYMVER svc_create_pooled 0xb045ced1
-#SYMVER svc_destroy 0x5fb0b7e7
-#SYMVER svc_pool_wake_idle_thread 0x0e021c6b
-#SYMVER svc_set_num_threads 0x7c2116ff
-#SYMVER svc_rqst_replace_page 0x16403068
-#SYMVER svc_exit_thread 0x0b4ba1ba
-#SYMVER svc_generic_rpcbind_set 0xddeae7dd
-#SYMVER svc_generic_init_request 0x8dd29a71
-#SYMVER svc_max_payload 0x880e2e05
-#SYMVER svc_encode_result_payload 0x425dfd35
-#SYMVER svc_fill_write_vector 0xca74b6e1
-#SYMVER svc_fill_symlink_pathname 0x01c8c26e
+#SYMVER svc_rpcb_cleanup 0xd70de8c6
+#SYMVER svc_bind 0xb6dc1523
+#SYMVER svc_create 0xfa324542
+#SYMVER svc_create_pooled 0xe672162a
+#SYMVER svc_destroy 0xa8f7ed85
+#SYMVER svc_pool_wake_idle_thread 0xb050786a
+#SYMVER svc_set_num_threads 0xe4e98807
+#SYMVER svc_rqst_replace_page 0x340680a4
+#SYMVER svc_exit_thread 0x16a9cd42
+#SYMVER svc_generic_rpcbind_set 0x42f4b77a
+#SYMVER svc_rpcb_failure_count 0x7516140a
+#SYMVER svc_generic_init_request 0x86839ea5
+#SYMVER svc_max_payload 0x42c9154e
+#SYMVER svc_encode_result_payload 0xf777ea0e
+#SYMVER svc_fill_write_vector 0xe2d1a20b
+#SYMVER svc_fill_symlink_pathname 0xe44e3d10

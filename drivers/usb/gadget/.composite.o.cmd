@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/gadget/composite.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/.composite.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"composite"' -DKBUILD_MODNAME='"libcomposite"' -D__KBUILD_MODNAME=kmod_libcomposite -c -o drivers/usb/gadget/composite.o drivers/usb/gadget/composite.c  
+savedcmd_drivers/usb/gadget/composite.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/gadget/.composite.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"composite"' -DKBUILD_MODNAME='"libcomposite"' -D__KBUILD_MODNAME=kmod_libcomposite -c -o drivers/usb/gadget/composite.o drivers/usb/gadget/composite.c  
 
 source_drivers/usb/gadget/composite.o := drivers/usb/gadget/composite.c
 
@@ -550,6 +550,7 @@ deps_drivers/usb/gadget/composite.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -676,7 +677,6 @@ deps_drivers/usb/gadget/composite.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -730,6 +730,7 @@ deps_drivers/usb/gadget/composite.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -782,6 +783,8 @@ deps_drivers/usb/gadget/composite.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -879,8 +882,6 @@ deps_drivers/usb/gadget/composite.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -962,6 +963,7 @@ deps_drivers/usb/gadget/composite.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1004,7 +1006,6 @@ deps_drivers/usb/gadget/composite.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1375,21 +1376,21 @@ deps_drivers/usb/gadget/composite.o := \
 drivers/usb/gadget/composite.o: $(deps_drivers/usb/gadget/composite.o)
 
 $(deps_drivers/usb/gadget/composite.o):
-#SYMVER config_ep_by_speed_and_alt 0xf66ae7c6
-#SYMVER config_ep_by_speed 0xc89f0441
-#SYMVER usb_add_function 0x1bf6bdd6
-#SYMVER usb_remove_function 0x8d91e26d
-#SYMVER usb_function_deactivate 0x589c38c1
-#SYMVER usb_function_activate 0x5056c518
-#SYMVER usb_interface_id 0xb545b183
-#SYMVER usb_func_wakeup 0x16bb2bc5
-#SYMVER usb_add_config_only 0x159ac3ca
-#SYMVER usb_add_config 0x9da6e3ea
-#SYMVER usb_string_id 0x2dd29659
-#SYMVER usb_string_ids_tab 0x7f7681dd
-#SYMVER usb_gstrings_attach 0x822b2eaa
-#SYMVER usb_string_ids_n 0x2e303810
-#SYMVER usb_composite_probe 0x95bbeb27
-#SYMVER usb_composite_unregister 0xfb2e0181
-#SYMVER usb_composite_setup_continue 0x6b3117ac
-#SYMVER usb_composite_overwrite_options 0x0ef13925
+#SYMVER config_ep_by_speed_and_alt 0x0b2d7a5c
+#SYMVER config_ep_by_speed 0x7f3553b4
+#SYMVER usb_add_function 0xb357bd3d
+#SYMVER usb_remove_function 0x0e27ad80
+#SYMVER usb_function_deactivate 0xb94ac479
+#SYMVER usb_function_activate 0x1384bb64
+#SYMVER usb_interface_id 0x46029edb
+#SYMVER usb_func_wakeup 0xf865ebf2
+#SYMVER usb_add_config_only 0x4582e470
+#SYMVER usb_add_config 0xe54a8c43
+#SYMVER usb_string_id 0x3c6daa61
+#SYMVER usb_string_ids_tab 0xc8cd10f0
+#SYMVER usb_gstrings_attach 0x0cd89440
+#SYMVER usb_string_ids_n 0xe8ed99ae
+#SYMVER usb_composite_probe 0xe68e9f3b
+#SYMVER usb_composite_unregister 0xec9a8b8a
+#SYMVER usb_composite_setup_continue 0xcb163d8d
+#SYMVER usb_composite_overwrite_options 0xb03760a9

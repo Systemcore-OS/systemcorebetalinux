@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/marvell/mwifiex/main.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/marvell/mwifiex/.main.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -D__CHECK_ENDIAN  -DMODULE  -DKBUILD_BASENAME='"main"' -DKBUILD_MODNAME='"mwifiex"' -D__KBUILD_MODNAME=kmod_mwifiex -c -o drivers/net/wireless/marvell/mwifiex/main.o drivers/net/wireless/marvell/mwifiex/main.c  
+savedcmd_drivers/net/wireless/marvell/mwifiex/main.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/marvell/mwifiex/.main.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -D__CHECK_ENDIAN  -DMODULE  -DKBUILD_BASENAME='"main"' -DKBUILD_MODNAME='"mwifiex"' -D__KBUILD_MODNAME=kmod_mwifiex -c -o drivers/net/wireless/marvell/mwifiex/main.o drivers/net/wireless/marvell/mwifiex/main.c  
 
 source_drivers/net/wireless/marvell/mwifiex/main.o := drivers/net/wireless/marvell/mwifiex/main.c
 
@@ -145,6 +145,7 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -153,7 +154,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -519,6 +519,7 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -646,7 +647,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -700,6 +700,7 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -752,6 +753,8 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -768,8 +771,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/SOCK_CGROUP_DATA) \
     $(wildcard include/config/CGROUP_DATA) \
     $(wildcard include/config/CGROUP_BPF) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/uapi/linux/cgroupstats.h \
   include/uapi/linux/taskstats.h \
   include/linux/fs.h \
@@ -896,6 +897,7 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1119,7 +1121,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1311,70 +1312,15 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/hugetlb_inline.h \
   include/uapi/linux/mempolicy.h \
   include/linux/freezer.h \
-  drivers/net/wireless/marvell/mwifiex/main.h \
-  include/linux/ip.h \
-  include/linux/skbuff.h \
-    $(wildcard include/config/NF_CONNTRACK) \
-    $(wildcard include/config/BRIDGE_NETFILTER) \
-    $(wildcard include/config/NET_TC_SKB_EXT) \
-    $(wildcard include/config/MAX_SKB_FRAGS) \
-    $(wildcard include/config/NET_SOCK_MSG) \
-    $(wildcard include/config/SKB_EXTENSIONS) \
-    $(wildcard include/config/NET_XGRESS) \
-    $(wildcard include/config/WIRELESS) \
-    $(wildcard include/config/IPV6_NDISC_NODETYPE) \
-    $(wildcard include/config/IP_VS) \
-    $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
-    $(wildcard include/config/NF_TABLES) \
-    $(wildcard include/config/NET_SWITCHDEV) \
-    $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
-    $(wildcard include/config/SKB_DECRYPTED) \
-    $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NET_SCHED) \
+  include/net/sock.h \
+    $(wildcard include/config/IPV6) \
+    $(wildcard include/config/SOCK_RX_QUEUE_MAPPING) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
-    $(wildcard include/config/XPS) \
-    $(wildcard include/config/NETWORK_SECMARK) \
-    $(wildcard include/config/DEBUG_NET) \
-    $(wildcard include/config/HAVE_EFFICIENT_UNALIGNED_ACCESS) \
-    $(wildcard include/config/NETWORK_PHY_TIMESTAMPING) \
     $(wildcard include/config/XFRM) \
+    $(wildcard include/config/SOCK_VALIDATE_XMIT) \
+    $(wildcard include/config/RPS) \
     $(wildcard include/config/MPTCP) \
-    $(wildcard include/config/MCTP_FLOWS) \
-  include/net/checksum.h \
-  arch/arm64/include/asm/checksum.h \
-  include/linux/in6.h \
-  include/uapi/linux/in6.h \
-  include/asm-generic/checksum.h \
-  include/linux/dma-mapping.h \
-    $(wildcard include/config/DMA_API_DEBUG) \
-    $(wildcard include/config/HAS_DMA) \
-    $(wildcard include/config/NEED_DMA_MAP_STATE) \
-  include/linux/scatterlist.h \
-    $(wildcard include/config/NEED_SG_DMA_LENGTH) \
-    $(wildcard include/config/NEED_SG_DMA_FLAGS) \
-    $(wildcard include/config/DEBUG_SG) \
-    $(wildcard include/config/SGL_ALLOC) \
-    $(wildcard include/config/ARCH_NO_SG_CHAIN) \
-    $(wildcard include/config/SG_POOL) \
-  include/linux/netdev_features.h \
-  include/net/flow_dissector.h \
-  include/linux/siphash.h \
-  include/uapi/linux/if_ether.h \
-  include/uapi/linux/pkt_cls.h \
-    $(wildcard include/config/NET_CLS_ACT) \
-  include/uapi/linux/pkt_sched.h \
-  include/uapi/linux/if_packet.h \
-  include/net/flow.h \
-  include/linux/netfilter/nf_conntrack_common.h \
-  include/uapi/linux/netfilter/nf_conntrack_common.h \
-  include/net/net_debug.h \
-  include/net/dropreason-core.h \
-  include/net/netmem.h \
-  include/uapi/linux/ip.h \
-  include/linux/if_arp.h \
-    $(wildcard include/config/FIREWIRE_NET) \
-  include/uapi/linux/if_arp.h \
+    $(wildcard include/config/INET) \
   include/linux/netdevice.h \
     $(wildcard include/config/DCB) \
     $(wildcard include/config/HYPERV_NET) \
@@ -1388,15 +1334,16 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/NETPOLL) \
     $(wildcard include/config/XDP_SOCKETS) \
     $(wildcard include/config/BQL) \
+    $(wildcard include/config/XPS) \
     $(wildcard include/config/RFS_ACCEL) \
     $(wildcard include/config/FCOE) \
     $(wildcard include/config/XFRM_OFFLOAD) \
     $(wildcard include/config/NET_POLL_CONTROLLER) \
     $(wildcard include/config/LIBFCOE) \
     $(wildcard include/config/NETFILTER_EGRESS) \
+    $(wildcard include/config/NET_XGRESS) \
     $(wildcard include/config/WIRELESS_EXT) \
     $(wildcard include/config/NET_L3_MASTER_DEV) \
-    $(wildcard include/config/IPV6) \
     $(wildcard include/config/TLS_DEVICE) \
     $(wildcard include/config/VLAN_8021Q) \
     $(wildcard include/config/NET_DSA) \
@@ -1408,6 +1355,7 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/MPLS_ROUTING) \
     $(wildcard include/config/MCTP) \
     $(wildcard include/config/NETFILTER_INGRESS) \
+    $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/PCPU_DEV_REFCNT) \
     $(wildcard include/config/GARP) \
     $(wildcard include/config/MRP) \
@@ -1415,7 +1363,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/MACSEC) \
     $(wildcard include/config/DPLL) \
     $(wildcard include/config/DIMLIB) \
-    $(wildcard include/config/RPS) \
     $(wildcard include/config/NET_FLOW_LIMIT) \
     $(wildcard include/config/NET_DEV_REFCNT_TRACKER) \
     $(wildcard include/config/ETHTOOL_NETLINK) \
@@ -1425,11 +1372,14 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/prefetch.h \
   include/linux/dynamic_queue_limits.h \
   include/net/net_namespace.h \
+    $(wildcard include/config/NF_CONNTRACK) \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
+    $(wildcard include/config/IP_SCTP) \
+    $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
+    $(wildcard include/config/IP_VS) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
     $(wildcard include/config/CRYPTO_USER) \
@@ -1437,6 +1387,9 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/DEBUG_NET_SMALL_RTNL) \
     $(wildcard include/config/NET_NS) \
     $(wildcard include/config/NET_NS_REFCNT_TRACKER) \
+  include/net/flow.h \
+  include/linux/in6.h \
+  include/uapi/linux/in6.h \
   include/net/netns/core.h \
   include/net/netns/mib.h \
     $(wildcard include/config/XFRM_STATISTICS) \
@@ -1452,6 +1405,9 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/IP_MROUTE) \
     $(wildcard include/config/IP_MROUTE_MULTIPLE_TABLES) \
   include/net/inet_frag.h \
+  include/net/dropreason-core.h \
+  include/linux/siphash.h \
+    $(wildcard include/config/HAVE_EFFICIENT_UNALIGNED_ACCESS) \
   include/net/netns/ipv6.h \
     $(wildcard include/config/IPV6_MULTIPLE_TABLES) \
     $(wildcard include/config/IPV6_SUBTREES) \
@@ -1482,6 +1438,8 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/uapi/linux/netfilter/nf_conntrack_tcp.h \
   include/linux/netfilter/nf_conntrack_dccp.h \
   include/uapi/linux/netfilter/nf_conntrack_tuple_common.h \
+  include/linux/netfilter/nf_conntrack_common.h \
+  include/uapi/linux/netfilter/nf_conntrack_common.h \
   include/linux/netfilter/nf_conntrack_sctp.h \
   include/uapi/linux/netfilter/nf_conntrack_sctp.h \
   include/net/netns/flow_table.h \
@@ -1501,6 +1459,45 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
     $(wildcard include/config/STACKDEPOT) \
     $(wildcard include/config/STACKDEPOT_MAX_FRAMES) \
     $(wildcard include/config/STACKDEPOT_ALWAYS_INIT) \
+  include/linux/skbuff.h \
+    $(wildcard include/config/BRIDGE_NETFILTER) \
+    $(wildcard include/config/NET_TC_SKB_EXT) \
+    $(wildcard include/config/MAX_SKB_FRAGS) \
+    $(wildcard include/config/NET_SOCK_MSG) \
+    $(wildcard include/config/SKB_EXTENSIONS) \
+    $(wildcard include/config/WIRELESS) \
+    $(wildcard include/config/IPV6_NDISC_NODETYPE) \
+    $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
+    $(wildcard include/config/NET_SWITCHDEV) \
+    $(wildcard include/config/NET_REDIRECT) \
+    $(wildcard include/config/SKB_DECRYPTED) \
+    $(wildcard include/config/NETWORK_SECMARK) \
+    $(wildcard include/config/DEBUG_NET) \
+    $(wildcard include/config/NETWORK_PHY_TIMESTAMPING) \
+    $(wildcard include/config/MCTP_FLOWS) \
+  include/net/checksum.h \
+  arch/arm64/include/asm/checksum.h \
+  include/asm-generic/checksum.h \
+  include/linux/dma-mapping.h \
+    $(wildcard include/config/DMA_API_DEBUG) \
+    $(wildcard include/config/HAS_DMA) \
+    $(wildcard include/config/NEED_DMA_MAP_STATE) \
+  include/linux/scatterlist.h \
+    $(wildcard include/config/NEED_SG_DMA_LENGTH) \
+    $(wildcard include/config/NEED_SG_DMA_FLAGS) \
+    $(wildcard include/config/DEBUG_SG) \
+    $(wildcard include/config/SGL_ALLOC) \
+    $(wildcard include/config/ARCH_NO_SG_CHAIN) \
+    $(wildcard include/config/SG_POOL) \
+  include/linux/netdev_features.h \
+  include/net/flow_dissector.h \
+  include/uapi/linux/if_ether.h \
+  include/uapi/linux/pkt_cls.h \
+    $(wildcard include/config/NET_CLS_ACT) \
+  include/uapi/linux/pkt_sched.h \
+  include/uapi/linux/if_packet.h \
+  include/net/net_debug.h \
+  include/net/netmem.h \
   include/linux/seq_file_net.h \
   include/net/netprio_cgroup.h \
   include/uapi/linux/neighbour.h \
@@ -1520,7 +1517,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/linux/bpf.h \
     $(wildcard include/config/FINEIBT) \
     $(wildcard include/config/BPF_JIT_ALWAYS_ON) \
-    $(wildcard include/config/INET) \
   include/uapi/linux/bpf.h \
     $(wildcard include/config/BPF_LIRC_MODE2) \
     $(wildcard include/config/EFFICIENT_UNALIGNED_ACCESS) \
@@ -1562,17 +1558,6 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/uapi/linux/if_bonding.h \
   include/uapi/linux/netdev.h \
   include/linux/hashtable.h \
-  include/linux/etherdevice.h \
-  include/linux/crc32.h \
-  include/linux/bitrev.h \
-    $(wildcard include/config/HAVE_ARCH_BITREVERSE) \
-  arch/arm64/include/asm/bitrev.h \
-  include/linux/unaligned.h \
-  include/linux/unaligned/packed_struct.h \
-  include/vdso/unaligned.h \
-  include/net/sock.h \
-    $(wildcard include/config/SOCK_RX_QUEUE_MAPPING) \
-    $(wildcard include/config/SOCK_VALIDATE_XMIT) \
   include/linux/rculist_nulls.h \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
@@ -1596,6 +1581,20 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
   include/net/fib_rules.h \
   include/uapi/linux/fib_rules.h \
   include/net/fib_notifier.h \
+  drivers/net/wireless/marvell/mwifiex/main.h \
+  include/linux/ip.h \
+  include/uapi/linux/ip.h \
+  include/linux/if_arp.h \
+    $(wildcard include/config/FIREWIRE_NET) \
+  include/uapi/linux/if_arp.h \
+  include/linux/etherdevice.h \
+  include/linux/crc32.h \
+  include/linux/bitrev.h \
+    $(wildcard include/config/HAVE_ARCH_BITREVERSE) \
+  arch/arm64/include/asm/bitrev.h \
+  include/linux/unaligned.h \
+  include/linux/unaligned/packed_struct.h \
+  include/vdso/unaligned.h \
   include/net/lib80211.h \
   include/linux/ieee80211.h \
   include/linux/vmalloc.h \
@@ -1727,14 +1726,14 @@ deps_drivers/net/wireless/marvell/mwifiex/main.o := \
 drivers/net/wireless/marvell/mwifiex/main.o: $(deps_drivers/net/wireless/marvell/mwifiex/main.o)
 
 $(deps_drivers/net/wireless/marvell/mwifiex/main.o):
-#SYMVER mwifiex_queue_main_work 0xde609bb2
-#SYMVER mwifiex_main_process 0xbfdf6be3
-#SYMVER mwifiex_multi_chan_resync 0x2b505855
-#SYMVER mwifiex_upload_device_dump 0x9edc12a9
-#SYMVER mwifiex_drv_info_dump 0xe04ef16e
-#SYMVER mwifiex_prepare_fw_dump_info 0x138b6b7b
-#SYMVER mwifiex_shutdown_sw 0x1aa15bba
-#SYMVER mwifiex_reinit_sw 0xc5f131bc
-#SYMVER mwifiex_add_card 0xdba87356
-#SYMVER mwifiex_remove_card 0xa1bd6208
-#SYMVER _mwifiex_dbg 0x14ad8810
+#SYMVER mwifiex_queue_main_work 0xea2079fc
+#SYMVER mwifiex_main_process 0xef2c569c
+#SYMVER mwifiex_multi_chan_resync 0x9adc06ca
+#SYMVER mwifiex_upload_device_dump 0x4403b4a8
+#SYMVER mwifiex_drv_info_dump 0x03224e57
+#SYMVER mwifiex_prepare_fw_dump_info 0x0634a1f7
+#SYMVER mwifiex_shutdown_sw 0x9667144f
+#SYMVER mwifiex_reinit_sw 0x06e7f117
+#SYMVER mwifiex_add_card 0x9781d0b9
+#SYMVER mwifiex_remove_card 0xada242c9
+#SYMVER _mwifiex_dbg 0xe6135b20

@@ -1,4 +1,4 @@
-savedcmd_fs/jbd2/journal.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/jbd2/.journal.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/jbd2/jbd2"' -DKBUILD_BASENAME='"journal"' -DKBUILD_MODNAME='"jbd2"' -D__KBUILD_MODNAME=kmod_jbd2 -c -o fs/jbd2/journal.o fs/jbd2/journal.c  
+savedcmd_fs/jbd2/journal.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/jbd2/.journal.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/jbd2/jbd2"' -DKBUILD_BASENAME='"journal"' -DKBUILD_MODNAME='"jbd2"' -D__KBUILD_MODNAME=kmod_jbd2 -c -o fs/jbd2/journal.o fs/jbd2/journal.c  
 
 source_fs/jbd2/journal.o := fs/jbd2/journal.c
 
@@ -213,6 +213,7 @@ deps_fs/jbd2/journal.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -272,6 +273,7 @@ deps_fs/jbd2/journal.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -279,7 +281,6 @@ deps_fs/jbd2/journal.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -319,7 +320,6 @@ deps_fs/jbd2/journal.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -588,6 +588,7 @@ deps_fs/jbd2/journal.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_fs/jbd2/journal.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_fs/jbd2/journal.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -901,6 +902,7 @@ deps_fs/jbd2/journal.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1138,7 +1140,6 @@ deps_fs/jbd2/journal.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1360,6 +1361,7 @@ deps_fs/jbd2/journal.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1420,54 +1422,54 @@ deps_fs/jbd2/journal.o := \
 fs/jbd2/journal.o: $(deps_fs/jbd2/journal.o)
 
 $(deps_fs/jbd2/journal.o):
-#SYMVER jbd2_journal_extend 0x5a2408b5
-#SYMVER jbd2_journal_stop 0x6c2019bf
-#SYMVER jbd2_journal_lock_updates 0x7382cb26
-#SYMVER jbd2_journal_unlock_updates 0x8d35e91f
-#SYMVER jbd2_journal_get_write_access 0xd662f8b9
-#SYMVER jbd2_journal_get_create_access 0xd67260b2
-#SYMVER jbd2_journal_get_undo_access 0x2c1694da
-#SYMVER jbd2_journal_set_triggers 0x80ea492f
-#SYMVER jbd2_journal_dirty_metadata 0xf87aed51
-#SYMVER jbd2_journal_forget 0x33ad2742
-#SYMVER jbd2_journal_flush 0xf9cab84a
-#SYMVER jbd2_journal_revoke 0x4b760837
-#SYMVER jbd2_journal_init_dev 0x7d3eae24
-#SYMVER jbd2_journal_init_inode 0x2104c902
-#SYMVER jbd2_journal_check_used_features 0x39724f04
-#SYMVER jbd2_journal_check_available_features 0xfed728a3
-#SYMVER jbd2_journal_set_features 0xfa686df7
-#SYMVER jbd2_journal_load 0x6342d214
-#SYMVER jbd2_journal_destroy 0x3077093f
-#SYMVER jbd2_journal_abort 0x95342848
-#SYMVER jbd2_journal_errno 0x5025ccc0
-#SYMVER jbd2_journal_ack_err 0x4c7fe805
-#SYMVER jbd2_journal_clear_err 0xde8c1c88
-#SYMVER jbd2_log_wait_commit 0xbb8f6b56
-#SYMVER jbd2_journal_start_commit 0xbce67710
-#SYMVER jbd2_journal_force_commit_nested 0x9cad09e3
-#SYMVER jbd2_journal_wipe 0x026a91be
-#SYMVER jbd2_journal_blocks_per_page 0x473455b9
-#SYMVER jbd2_journal_invalidate_folio 0x76fab2d5
-#SYMVER jbd2_journal_try_to_free_buffers 0x156cf1e0
-#SYMVER jbd2_journal_force_commit 0x338579b0
-#SYMVER jbd2_journal_inode_ranged_write 0xec95404c
-#SYMVER jbd2_journal_inode_ranged_wait 0x951e7316
-#SYMVER jbd2_journal_finish_inode_data_buffers 0xab5fa87c
-#SYMVER jbd2_journal_init_jbd_inode 0xc97b8e30
-#SYMVER jbd2_journal_release_jbd_inode 0xcf5ae826
-#SYMVER jbd2_journal_begin_ordered_truncate 0x155eae95
+#SYMVER jbd2_journal_extend 0x090e5444
+#SYMVER jbd2_journal_stop 0x86a96ab3
+#SYMVER jbd2_journal_lock_updates 0x9edff684
+#SYMVER jbd2_journal_unlock_updates 0x4bb44562
+#SYMVER jbd2_journal_get_write_access 0x67d2b4d5
+#SYMVER jbd2_journal_get_create_access 0x2ce5c837
+#SYMVER jbd2_journal_get_undo_access 0xdd87087e
+#SYMVER jbd2_journal_set_triggers 0xc73a65f1
+#SYMVER jbd2_journal_dirty_metadata 0xd6ce49e4
+#SYMVER jbd2_journal_forget 0xd3f2496f
+#SYMVER jbd2_journal_flush 0x4239bb40
+#SYMVER jbd2_journal_revoke 0xf658a3f4
+#SYMVER jbd2_journal_init_dev 0x14c19f74
+#SYMVER jbd2_journal_init_inode 0x406fa9c5
+#SYMVER jbd2_journal_check_used_features 0xb1189b9f
+#SYMVER jbd2_journal_check_available_features 0xad5a35c4
+#SYMVER jbd2_journal_set_features 0x481cc0a0
+#SYMVER jbd2_journal_load 0xbc377ef4
+#SYMVER jbd2_journal_destroy 0x11a58f77
+#SYMVER jbd2_journal_abort 0x68741081
+#SYMVER jbd2_journal_errno 0xea656574
+#SYMVER jbd2_journal_ack_err 0xf2f5e5c5
+#SYMVER jbd2_journal_clear_err 0x4faacf09
+#SYMVER jbd2_log_wait_commit 0x5574c126
+#SYMVER jbd2_journal_start_commit 0xc3c90e35
+#SYMVER jbd2_journal_force_commit_nested 0xaa5599bb
+#SYMVER jbd2_journal_wipe 0xfa4119de
+#SYMVER jbd2_journal_blocks_per_page 0xa358126f
+#SYMVER jbd2_journal_invalidate_folio 0x45edd15a
+#SYMVER jbd2_journal_try_to_free_buffers 0x0512d0c9
+#SYMVER jbd2_journal_force_commit 0x290637bd
+#SYMVER jbd2_journal_inode_ranged_write 0xb5c723f2
+#SYMVER jbd2_journal_inode_ranged_wait 0x23d924ba
+#SYMVER jbd2_journal_finish_inode_data_buffers 0x6c053fbf
+#SYMVER jbd2_journal_init_jbd_inode 0x674f57e1
+#SYMVER jbd2_journal_release_jbd_inode 0x75880e48
+#SYMVER jbd2_journal_begin_ordered_truncate 0xabc82b3c
 #SYMVER jbd2_inode_cache 0xacd81eb3
-#SYMVER jbd2_trans_will_send_data_barrier 0x8a23d20e
-#SYMVER jbd2_fc_begin_commit 0x585b8248
-#SYMVER jbd2_fc_end_commit 0x9a1246ae
-#SYMVER jbd2_fc_end_commit_fallback 0x7d085ea5
-#SYMVER jbd2_transaction_committed 0x8969b0da
-#SYMVER jbd2_complete_transaction 0x748c534c
-#SYMVER jbd2_fc_get_buf 0x683da858
-#SYMVER jbd2_fc_wait_bufs 0x7240e175
-#SYMVER jbd2_fc_release_bufs 0x6b41769b
-#SYMVER jbd2_journal_update_sb_errno 0xe61f70a7
-#SYMVER jbd2_journal_clear_features 0x95babc11
-#SYMVER jbd2_journal_grab_journal_head 0x8cc3f98f
-#SYMVER jbd2_journal_put_journal_head 0x09a7342f
+#SYMVER jbd2_trans_will_send_data_barrier 0xc5ff7f06
+#SYMVER jbd2_fc_begin_commit 0x8030dfee
+#SYMVER jbd2_fc_end_commit 0x9b02de64
+#SYMVER jbd2_fc_end_commit_fallback 0x1fad7a58
+#SYMVER jbd2_transaction_committed 0x860c7fa6
+#SYMVER jbd2_complete_transaction 0xaa28a6e5
+#SYMVER jbd2_fc_get_buf 0x679773d4
+#SYMVER jbd2_fc_wait_bufs 0xeb98e7f8
+#SYMVER jbd2_fc_release_bufs 0x5a718ebc
+#SYMVER jbd2_journal_update_sb_errno 0x8bddc121
+#SYMVER jbd2_journal_clear_features 0x0fda7bea
+#SYMVER jbd2_journal_grab_journal_head 0xdbc95f80
+#SYMVER jbd2_journal_put_journal_head 0x1ec39f71

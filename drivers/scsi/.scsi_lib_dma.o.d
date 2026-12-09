@@ -36,7 +36,7 @@ scsi_lib_dma.o: drivers/scsi/scsi_lib_dma.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -326,9 +326,10 @@ scsi_lib_dma.o: drivers/scsi/scsi_lib_dma.c \
  include/uapi/linux/blkzoned.h include/linux/sbitmap.h \
  include/linux/file.h include/scsi/scsi.h include/scsi/scsi_common.h \
  include/uapi/linux/pr.h include/scsi/scsi_proto.h \
- include/scsi/scsi_status.h include/scsi/scsi_cmnd.h \
- include/linux/dma-mapping.h include/linux/scatterlist.h \
- include/linux/t10-pi.h include/linux/blk-mq.h include/linux/prefetch.h \
+ include/scsi/scsi_sense.h include/scsi/scsi_status.h \
+ include/scsi/scsi_cmnd.h include/linux/dma-mapping.h \
+ include/linux/scatterlist.h include/linux/t10-pi.h \
+ include/linux/blk-mq.h include/linux/prefetch.h \
  include/scsi/scsi_device.h include/scsi/scsi_host.h \
  include/linux/seq_file.h include/linux/string_helpers.h \
  include/linux/ctype.h include/linux/string_choices.h

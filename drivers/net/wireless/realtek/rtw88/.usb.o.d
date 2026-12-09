@@ -3,13 +3,14 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/generated/autoconf.h include/linux/compiler_types.h \
  include/linux/compiler-context-analysis.h \
  include/linux/compiler_attributes.h include/linux/compiler-gcc.h \
- arch/arm64/include/asm/compiler.h include/linux/module.h \
- include/linux/list.h include/linux/container_of.h \
- include/linux/build_bug.h include/linux/compiler.h \
- include/linux/compiler_types.h arch/arm64/include/asm/rwonce.h \
- include/asm-generic/rwonce.h include/linux/kasan-checks.h \
- include/linux/types.h include/uapi/linux/types.h \
- arch/arm64/include/generated/uapi/asm/types.h \
+ arch/arm64/include/asm/compiler.h include/linux/ip.h \
+ include/linux/skbuff.h include/linux/kernel.h include/linux/stdarg.h \
+ include/linux/align.h include/linux/const.h include/vdso/const.h \
+ include/uapi/linux/const.h include/linux/array_size.h \
+ include/linux/compiler.h include/linux/compiler_types.h \
+ arch/arm64/include/asm/rwonce.h include/asm-generic/rwonce.h \
+ include/linux/kasan-checks.h include/linux/types.h \
+ include/uapi/linux/types.h arch/arm64/include/generated/uapi/asm/types.h \
  include/uapi/asm-generic/types.h include/asm-generic/int-ll64.h \
  include/uapi/asm-generic/int-ll64.h \
  arch/arm64/include/uapi/asm/bitsperlong.h \
@@ -17,24 +18,20 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/uapi/linux/posix_types.h include/linux/stddef.h \
  include/uapi/linux/stddef.h arch/arm64/include/uapi/asm/posix_types.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
- include/linux/poison.h include/linux/const.h include/vdso/const.h \
- include/uapi/linux/const.h arch/arm64/include/asm/barrier.h \
- arch/arm64/include/asm/alternative-macros.h include/vdso/bits.h \
+ include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
+ include/linux/linkage.h include/linux/stringify.h include/linux/export.h \
+ arch/arm64/include/asm/linkage.h include/linux/container_of.h \
+ include/linux/build_bug.h include/linux/bitops.h include/linux/bits.h \
+ include/vdso/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
+ include/linux/typecheck.h include/uapi/linux/kernel.h \
+ include/uapi/linux/sysinfo.h \
+ include/asm-generic/bitops/generic-non-atomic.h \
+ arch/arm64/include/asm/barrier.h \
+ arch/arm64/include/asm/alternative-macros.h \
  arch/arm64/include/asm/cpucaps.h \
  arch/arm64/include/generated/asm/cpucap-defs.h \
  arch/arm64/include/asm/insn-def.h arch/arm64/include/asm/brk-imm.h \
- include/linux/stringify.h include/asm-generic/barrier.h \
- include/linux/stat.h arch/arm64/include/asm/stat.h \
- arch/arm64/include/generated/uapi/asm/stat.h \
- include/uapi/asm-generic/stat.h include/linux/time.h \
- include/linux/cache.h include/uapi/linux/kernel.h \
- include/uapi/linux/sysinfo.h arch/arm64/include/asm/cache.h \
- include/linux/bitops.h include/linux/bits.h include/uapi/linux/bits.h \
- include/linux/overflow.h include/linux/limits.h \
- include/uapi/linux/limits.h include/vdso/limits.h \
- include/linux/typecheck.h \
- include/asm-generic/bitops/generic-non-atomic.h \
- arch/arm64/include/asm/bitops.h \
+ include/asm-generic/barrier.h arch/arm64/include/asm/bitops.h \
  include/asm-generic/bitops/builtin-__ffs.h \
  include/asm-generic/bitops/builtin-ffs.h \
  include/asm-generic/bitops/builtin-__fls.h \
@@ -46,9 +43,8 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/asm-generic/bitops/atomic.h include/linux/atomic.h \
  arch/arm64/include/asm/atomic.h arch/arm64/include/asm/cmpxchg.h \
  arch/arm64/include/asm/lse.h arch/arm64/include/asm/atomic_ll_sc.h \
- include/linux/export.h include/linux/linkage.h \
- arch/arm64/include/asm/linkage.h arch/arm64/include/asm/alternative.h \
- include/linux/init.h arch/arm64/include/asm/atomic_lse.h \
+ arch/arm64/include/asm/alternative.h include/linux/init.h \
+ arch/arm64/include/asm/atomic_lse.h \
  include/linux/atomic/atomic-arch-fallback.h \
  include/linux/atomic/atomic-long.h \
  include/linux/atomic/atomic-instrumented.h include/linux/instrumented.h \
@@ -63,39 +59,38 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/uapi/linux/byteorder/little_endian.h include/linux/swab.h \
  include/uapi/linux/swab.h arch/arm64/include/generated/uapi/asm/swab.h \
  include/uapi/asm-generic/swab.h include/linux/byteorder/generic.h \
- include/asm-generic/bitops/ext2-atomic-setbit.h \
- include/linux/kasan-enabled.h include/linux/static_key.h \
- include/linux/jump_label.h arch/arm64/include/asm/jump_label.h \
+ include/asm-generic/bitops/ext2-atomic-setbit.h include/linux/hex.h \
+ include/linux/kstrtox.h include/linux/log2.h include/linux/math.h \
+ arch/arm64/include/generated/asm/div64.h include/asm-generic/div64.h \
+ include/linux/minmax.h include/linux/panic.h include/linux/printk.h \
+ include/linux/kern_levels.h include/linux/ratelimit_types.h \
+ include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
+ include/asm-generic/param.h include/uapi/asm-generic/param.h \
+ include/linux/spinlock_types_raw.h \
+ arch/arm64/include/asm/spinlock_types.h \
+ include/asm-generic/qspinlock_types.h \
+ include/asm-generic/qrwlock_types.h include/linux/lockdep_types.h \
+ include/linux/once_lite.h include/linux/sprintf.h \
+ include/linux/static_call_types.h include/linux/instruction_pointer.h \
+ include/linux/wordpart.h include/linux/time.h include/linux/cache.h \
+ arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
+ include/linux/static_key.h include/linux/jump_label.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
  arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
  arch/arm64/include/asm/sysreg.h include/linux/kasan-tags.h \
  arch/arm64/include/asm/gpr-num.h \
  arch/arm64/include/generated/asm/sysreg-defs.h include/linux/bitfield.h \
  arch/arm64/include/asm/mte-def.h include/linux/math64.h \
- include/linux/math.h arch/arm64/include/generated/asm/div64.h \
- include/asm-generic/div64.h include/vdso/math64.h include/linux/time64.h \
- include/vdso/time64.h include/uapi/linux/time.h \
- include/uapi/linux/time_types.h include/linux/time32.h \
- include/linux/timex.h include/uapi/linux/timex.h \
- include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
- include/asm-generic/param.h include/uapi/asm-generic/param.h \
+ include/vdso/math64.h include/linux/time64.h include/vdso/time64.h \
+ include/uapi/linux/time.h include/uapi/linux/time_types.h \
+ include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  arch/arm64/include/asm/hwcap.h arch/arm64/include/uapi/asm/hwcap.h \
  arch/arm64/include/asm/cpufeature.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/kern_levels.h \
- include/linux/ratelimit_types.h include/linux/spinlock_types_raw.h \
- arch/arm64/include/asm/spinlock_types.h \
- include/asm-generic/qspinlock_types.h \
- include/asm-generic/qrwlock_types.h include/linux/lockdep_types.h \
- include/linux/kernel.h include/linux/align.h include/linux/array_size.h \
- include/linux/hex.h include/linux/kstrtox.h include/linux/log2.h \
- include/linux/minmax.h include/linux/sprintf.h \
- include/linux/static_call_types.h include/linux/instruction_pointer.h \
- include/linux/wordpart.h include/linux/cpumask.h include/linux/cleanup.h \
- include/linux/bitmap.h include/linux/errno.h include/uapi/linux/errno.h \
- arch/arm64/include/generated/uapi/asm/errno.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/errno.h \
+ include/uapi/linux/errno.h arch/arm64/include/generated/uapi/asm/errno.h \
  include/uapi/asm-generic/errno.h include/uapi/asm-generic/errno-base.h \
  include/linux/find.h include/linux/string.h include/linux/args.h \
  include/linux/err.h include/uapi/linux/string.h \
@@ -116,7 +111,8 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  arch/arm64/include/asm/current.h arch/arm64/include/asm/thread_info.h \
  arch/arm64/include/asm/stack_pointer.h arch/arm64/include/asm/percpu.h \
  include/asm-generic/percpu.h include/linux/percpu-defs.h \
- include/linux/smp.h include/linux/smp_types.h include/linux/llist.h \
+ include/linux/smp.h include/linux/list.h include/linux/poison.h \
+ include/linux/smp_types.h include/linux/llist.h \
  arch/arm64/include/asm/smp.h include/linux/irqflags.h \
  include/linux/irqflags_types.h arch/arm64/include/asm/irqflags.h \
  arch/arm64/include/asm/ptrace.h arch/arm64/include/uapi/asm/ptrace.h \
@@ -173,23 +169,31 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/linux/spinlock_api_smp.h include/linux/spinlock_rt.h \
  include/linux/rwlock_rt.h include/clocksource/arm_arch_timer.h \
  include/linux/timecounter.h include/asm-generic/timex.h \
- include/vdso/time32.h include/vdso/time.h \
- arch/arm64/include/asm/compat.h include/asm-generic/compat.h \
- include/linux/sched/task_stack.h include/uapi/linux/magic.h \
- include/linux/refcount.h include/linux/kasan.h include/uapi/linux/stat.h \
- include/linux/uidgid.h include/linux/highuid.h include/linux/buildid.h \
- include/linux/kmod.h include/linux/umh.h include/linux/gfp.h \
- include/linux/mmzone.h include/linux/list_nulls.h include/linux/wait.h \
- include/linux/seqlock.h include/linux/mutex.h \
- include/linux/debug_locks.h include/linux/nodemask.h \
- include/linux/pageblock-flags.h include/linux/page-flags-layout.h \
- include/generated/bounds.h include/linux/mm_types.h \
- include/linux/auxvec.h include/uapi/linux/auxvec.h \
- arch/arm64/include/uapi/asm/auxvec.h include/linux/kref.h \
- include/linux/rbtree.h include/linux/rcupdate.h \
+ include/vdso/time32.h include/vdso/time.h include/linux/bvec.h \
+ include/linux/highmem.h include/linux/fs.h include/linux/wait_bit.h \
+ include/linux/wait.h include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
+ include/linux/dcache.h include/linux/rculist.h include/linux/rcupdate.h \
  include/linux/context_tracking_irq.h include/linux/rcutree.h \
- include/linux/maple_tree.h include/linux/rwsem.h \
- include/linux/completion.h include/linux/swait.h include/linux/uprobes.h \
+ include/linux/rculist_bl.h include/linux/list_bl.h \
+ include/linux/bit_spinlock.h include/linux/seqlock.h \
+ include/linux/mutex.h include/linux/debug_locks.h \
+ include/linux/lockref.h include/generated/bounds.h \
+ include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
+ include/linux/stat.h arch/arm64/include/asm/stat.h \
+ arch/arm64/include/generated/uapi/asm/stat.h \
+ include/uapi/asm-generic/stat.h arch/arm64/include/asm/compat.h \
+ include/asm-generic/compat.h include/linux/sched/task_stack.h \
+ include/uapi/linux/magic.h include/linux/refcount.h \
+ include/linux/kasan.h include/uapi/linux/stat.h include/linux/uidgid.h \
+ include/linux/highuid.h include/linux/list_lru.h \
+ include/linux/nodemask.h include/linux/shrinker.h \
+ include/linux/completion.h include/linux/swait.h include/linux/xarray.h \
+ include/linux/gfp.h include/linux/mmzone.h include/linux/list_nulls.h \
+ include/linux/pageblock-flags.h include/linux/page-flags-layout.h \
+ include/linux/mm_types.h include/linux/auxvec.h \
+ include/uapi/linux/auxvec.h arch/arm64/include/uapi/asm/auxvec.h \
+ include/linux/kref.h include/linux/rbtree.h include/linux/maple_tree.h \
+ include/linux/rwsem.h include/linux/uprobes.h \
  arch/arm64/include/asm/uprobes.h arch/arm64/include/asm/debug-monitors.h \
  arch/arm64/include/asm/esr.h arch/arm64/include/asm/probes.h \
  include/linux/workqueue.h include/linux/timer.h include/linux/ktime.h \
@@ -207,16 +211,6 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/linux/topology.h include/linux/arch_topology.h \
  arch/arm64/include/asm/topology.h arch/arm64/include/asm/numa.h \
  include/asm-generic/numa.h include/asm-generic/topology.h \
- include/linux/sysctl.h include/uapi/linux/sysctl.h include/linux/elf.h \
- arch/arm64/include/asm/elf.h arch/arm64/include/generated/asm/user.h \
- include/asm-generic/user.h include/uapi/linux/elf.h \
- include/uapi/linux/elf-em.h include/linux/fs.h include/linux/wait_bit.h \
- include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/xarray.h \
  include/linux/kconfig.h include/linux/sched/mm.h \
  include/linux/sync_core.h include/linux/sched/coredump.h \
  include/linux/radix-tree.h include/linux/pid.h \
@@ -232,7 +226,8 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mte.h \
  arch/arm64/include/asm/extable.h include/asm-generic/access_ok.h \
- include/linux/cred.h include/linux/key.h include/linux/assoc_array.h \
+ include/linux/cred.h include/linux/key.h include/linux/sysctl.h \
+ include/uapi/linux/sysctl.h include/linux/assoc_array.h \
  include/linux/sched/user.h include/linux/ratelimit.h \
  include/linux/posix-timers.h include/linux/alarmtimer.h \
  include/linux/hrtimer.h include/linux/hrtimer_defs.h \
@@ -247,17 +242,9 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/uapi/linux/dqblk_xfs.h include/linux/dqblk_v1.h \
  include/linux/dqblk_v2.h include/linux/dqblk_qtree.h \
  include/linux/projid.h include/uapi/linux/quota.h \
- include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
- include/linux/idr.h include/linux/kobject_ns.h \
- include/linux/moduleparam.h include/linux/rbtree_latch.h \
- include/linux/error-injection.h include/asm-generic/error-injection.h \
- include/linux/tracepoint-defs.h include/linux/dynamic_debug.h \
- arch/arm64/include/asm/module.h include/asm-generic/module.h \
- include/linux/usb.h include/linux/mod_devicetable.h \
- include/uapi/linux/mei.h include/uapi/linux/mei_uuid.h \
- include/linux/usb/ch9.h include/uapi/linux/usb/ch9.h \
- include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
- include/asm-generic/delay.h include/linux/interrupt.h \
+ include/linux/cacheflush.h arch/arm64/include/asm/cacheflush.h \
+ include/linux/kgdb.h include/linux/kprobes.h include/linux/ftrace.h \
+ include/linux/trace_recursion.h include/linux/interrupt.h \
  include/linux/irqreturn.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/ftrace_irq.h \
  include/linux/vtime.h arch/arm64/include/asm/hardirq.h \
@@ -267,41 +254,38 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  arch/arm64/include/asm/io.h include/linux/pgtable.h \
  arch/arm64/include/asm/pgtable.h arch/arm64/include/asm/proc-fns.h \
  arch/arm64/include/asm/tlbflush.h include/linux/mmu_notifier.h \
- include/linux/mmap_lock.h include/linux/interval_tree.h \
- arch/arm64/include/asm/fixmap.h include/asm-generic/fixmap.h \
- arch/arm64/include/asm/por.h include/linux/page_table_check.h \
- include/asm-generic/pgtable_uffd.h \
+ include/linux/mmap_lock.h include/linux/tracepoint-defs.h \
+ include/linux/interval_tree.h arch/arm64/include/asm/fixmap.h \
+ include/asm-generic/fixmap.h arch/arm64/include/asm/por.h \
+ include/linux/page_table_check.h include/asm-generic/pgtable_uffd.h \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
  include/linux/fwnode.h arch/arm64/include/generated/asm/irq_regs.h \
  include/asm-generic/irq_regs.h include/linux/irqdesc.h \
+ include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
+ include/linux/idr.h include/linux/kobject_ns.h \
  arch/arm64/include/generated/asm/hw_irq.h include/asm-generic/hw_irq.h \
- include/linux/device.h include/linux/dev_printk.h \
- include/linux/energy_model.h include/linux/sched/cpufreq.h \
- include/linux/sched/topology.h include/linux/sched/idle.h \
- include/linux/sched/sd_flags.h include/linux/ioport.h \
- include/linux/klist.h include/linux/pm.h include/linux/device/bus.h \
- include/linux/device/class.h include/linux/device/devres.h \
- include/linux/device/driver.h arch/arm64/include/asm/device.h \
- include/linux/pm_wakeup.h include/linux/pm_runtime.h \
- drivers/net/wireless/realtek/rtw88/main.h include/net/mac80211.h \
- include/linux/if_ether.h include/linux/skbuff.h include/linux/bvec.h \
- include/linux/highmem.h include/linux/cacheflush.h \
- arch/arm64/include/asm/cacheflush.h include/linux/kgdb.h \
- include/linux/kprobes.h include/linux/ftrace.h \
- include/linux/trace_recursion.h include/linux/trace_clock.h \
+ include/linux/trace_clock.h \
  arch/arm64/include/generated/asm/trace_clock.h \
  include/asm-generic/trace_clock.h include/linux/kallsyms.h \
- include/linux/mm.h include/linux/pgalloc_tag.h include/linux/range.h \
- include/linux/page_ext.h include/linux/stacktrace.h \
- include/linux/page_ref.h include/linux/memremap.h \
- include/linux/huge_mm.h include/linux/secretmem.h include/linux/vmstat.h \
- include/linux/vm_event_item.h include/linux/ptrace.h \
- include/linux/pid_namespace.h include/linux/nsproxy.h \
- include/linux/ns_common.h include/uapi/linux/ptrace.h \
- include/linux/seccomp.h include/uapi/linux/seccomp.h \
- arch/arm64/include/asm/seccomp.h \
+ include/linux/buildid.h include/linux/mm.h include/linux/pgalloc_tag.h \
+ include/linux/range.h include/linux/page_ext.h \
+ include/linux/stacktrace.h include/linux/page_ref.h \
+ include/linux/memremap.h include/linux/ioport.h include/linux/huge_mm.h \
+ include/linux/secretmem.h include/linux/vmstat.h \
+ include/linux/vm_event_item.h include/linux/module.h \
+ include/linux/kmod.h include/linux/umh.h include/linux/elf.h \
+ arch/arm64/include/asm/elf.h arch/arm64/include/generated/asm/user.h \
+ include/asm-generic/user.h include/uapi/linux/elf.h \
+ include/uapi/linux/elf-em.h include/linux/moduleparam.h \
+ include/linux/rbtree_latch.h include/linux/error-injection.h \
+ include/asm-generic/error-injection.h include/linux/dynamic_debug.h \
+ arch/arm64/include/asm/module.h include/asm-generic/module.h \
+ include/linux/ptrace.h include/linux/pid_namespace.h \
+ include/linux/nsproxy.h include/linux/ns_common.h \
+ include/uapi/linux/ptrace.h include/linux/seccomp.h \
+ include/uapi/linux/seccomp.h arch/arm64/include/asm/seccomp.h \
  arch/arm64/include/generated/asm/unistd_compat_32.h \
  include/asm-generic/seccomp.h include/uapi/linux/unistd.h \
  arch/arm64/include/asm/unistd.h \
@@ -328,6 +312,13 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/net/checksum.h arch/arm64/include/asm/checksum.h \
  include/linux/in6.h include/uapi/linux/in6.h \
  include/asm-generic/checksum.h include/linux/dma-mapping.h \
+ include/linux/device.h include/linux/dev_printk.h \
+ include/linux/energy_model.h include/linux/sched/cpufreq.h \
+ include/linux/sched/topology.h include/linux/sched/idle.h \
+ include/linux/sched/sd_flags.h include/linux/klist.h include/linux/pm.h \
+ include/linux/device/bus.h include/linux/device/class.h \
+ include/linux/device/devres.h include/linux/device/driver.h \
+ arch/arm64/include/asm/device.h include/linux/pm_wakeup.h \
  include/linux/scatterlist.h include/linux/netdev_features.h \
  include/net/flow_dissector.h include/linux/siphash.h \
  include/uapi/linux/if_ether.h include/uapi/linux/pkt_cls.h \
@@ -335,13 +326,15 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  include/net/flow.h include/linux/netfilter/nf_conntrack_common.h \
  include/uapi/linux/netfilter/nf_conntrack_common.h \
  include/net/net_debug.h include/net/dropreason-core.h \
- include/net/netmem.h include/linux/ieee80211.h \
- include/linux/etherdevice.h include/linux/netdevice.h \
- include/linux/prefetch.h arch/arm64/include/generated/asm/local.h \
- include/asm-generic/local.h include/linux/dynamic_queue_limits.h \
- include/net/net_namespace.h include/net/netns/core.h \
- include/net/netns/mib.h include/net/snmp.h include/uapi/linux/snmp.h \
- include/linux/u64_stats_sync.h \
+ include/net/netmem.h include/uapi/linux/ip.h include/linux/udp.h \
+ include/net/inet_sock.h include/linux/jhash.h \
+ include/linux/unaligned/packed_struct.h include/linux/netdevice.h \
+ include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
+ include/asm-generic/delay.h include/linux/prefetch.h \
+ arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
+ include/linux/dynamic_queue_limits.h include/net/net_namespace.h \
+ include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
+ include/uapi/linux/snmp.h include/linux/u64_stats_sync.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  include/net/netns/unix.h include/net/netns/packet.h \
  include/net/netns/ipv4.h include/net/inet_frag.h \
@@ -390,15 +383,34 @@ usb.o: drivers/net/wireless/realtek/rtw88/usb.c \
  arch/arm64/include/generated/asm/cfi.h include/asm-generic/cfi.h \
  include/linux/bpf_types.h include/uapi/linux/lsm.h include/net/compat.h \
  include/uapi/linux/netlink.h include/uapi/linux/netdevice.h \
- include/linux/if_link.h include/uapi/linux/if_link.h \
- include/uapi/linux/if_bonding.h include/uapi/linux/netdev.h \
- include/linux/hashtable.h include/linux/crc32.h include/linux/bitrev.h \
+ include/linux/if_ether.h include/linux/if_link.h \
+ include/uapi/linux/if_link.h include/uapi/linux/if_bonding.h \
+ include/uapi/linux/netdev.h include/linux/hashtable.h include/net/sock.h \
+ include/linux/rculist_nulls.h include/linux/poll.h \
+ include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
+ include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
+ include/linux/indirect_call_wrapper.h include/net/dst.h \
+ include/linux/rtnetlink.h include/uapi/linux/rtnetlink.h \
+ include/uapi/linux/if_addr.h include/linux/rcuref.h \
+ include/net/neighbour.h include/net/rtnetlink.h include/net/netlink.h \
+ include/net/tcp_states.h include/linux/net_tstamp.h \
+ include/uapi/linux/net_tstamp.h include/net/l3mdev.h \
+ include/net/fib_rules.h include/uapi/linux/fib_rules.h \
+ include/net/fib_notifier.h include/net/request_sock.h \
+ include/net/rstreason.h include/uapi/linux/mptcp.h \
+ include/uapi/linux/mptcp_pm.h include/net/netns/hash.h \
+ include/uapi/linux/udp.h include/linux/usb.h \
+ include/linux/mod_devicetable.h include/uapi/linux/mei.h \
+ include/uapi/linux/mei_uuid.h include/linux/usb/ch9.h \
+ include/uapi/linux/usb/ch9.h include/linux/pm_runtime.h \
+ drivers/net/wireless/realtek/rtw88/main.h include/net/mac80211.h \
+ include/linux/ieee80211.h include/linux/etherdevice.h \
+ include/linux/crc32.h include/linux/bitrev.h \
  arch/arm64/include/asm/bitrev.h include/linux/unaligned.h \
- include/linux/unaligned/packed_struct.h include/vdso/unaligned.h \
- include/net/cfg80211.h include/linux/ethtool.h \
- include/uapi/linux/ethtool.h include/uapi/linux/net_tstamp.h \
- include/uapi/linux/rfkill.h include/linux/debugfs.h \
- include/uapi/linux/nl80211.h include/linux/rfkill.h include/linux/leds.h \
+ include/vdso/unaligned.h include/net/cfg80211.h include/linux/ethtool.h \
+ include/uapi/linux/ethtool.h include/uapi/linux/rfkill.h \
+ include/linux/debugfs.h include/uapi/linux/nl80211.h \
+ include/linux/rfkill.h include/linux/leds.h \
  include/dt-bindings/leds/common.h include/net/regulatory.h \
  include/net/codel.h include/net/ieee80211_radiotap.h \
  include/linux/vmalloc.h arch/arm64/include/asm/vmalloc.h \

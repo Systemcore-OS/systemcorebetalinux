@@ -1,4 +1,4 @@
-savedcmd_drivers/net/wireless/ath/ath9k/hw.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ath/ath9k/.hw.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"hw"' -DKBUILD_MODNAME='"ath9k_hw"' -D__KBUILD_MODNAME=kmod_ath9k_hw -c -o drivers/net/wireless/ath/ath9k/hw.o drivers/net/wireless/ath/ath9k/hw.c  
+savedcmd_drivers/net/wireless/ath/ath9k/hw.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/wireless/ath/ath9k/.hw.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"hw"' -DKBUILD_MODNAME='"ath9k_hw"' -D__KBUILD_MODNAME=kmod_ath9k_hw -c -o drivers/net/wireless/ath/ath9k/hw.o drivers/net/wireless/ath/ath9k/hw.c  
 
 source_drivers/net/wireless/ath/ath9k/hw.o := drivers/net/wireless/ath/ath9k/hw.c
 
@@ -99,6 +99,7 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -108,7 +109,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/linkage.h \
     $(wildcard include/config/ARCH_USE_SYM_ANNOTATIONS) \
@@ -292,6 +292,7 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   include/linux/page-flags.h \
@@ -317,6 +318,7 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -342,7 +344,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -632,7 +633,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -690,6 +690,7 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -740,6 +741,8 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/TREE_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -886,8 +889,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -957,6 +958,7 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1029,7 +1031,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1161,7 +1162,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1356,7 +1356,6 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1639,41 +1638,41 @@ deps_drivers/net/wireless/ath/ath9k/hw.o := \
 drivers/net/wireless/ath/ath9k/hw.o: $(deps_drivers/net/wireless/ath/ath9k/hw.o)
 
 $(deps_drivers/net/wireless/ath/ath9k/hw.o):
-#SYMVER ath9k_hw_wait 0xf956e74f
-#SYMVER ath9k_hw_computetxtime 0x0e9252e0
-#SYMVER ath9k_hw_init 0x0eff6c96
-#SYMVER ar9003_get_pll_sqsum_dvc 0x7a56f2fb
-#SYMVER ath9k_hw_init_global_settings 0xec2969a2
-#SYMVER ath9k_hw_deinit 0x066ab574
-#SYMVER ath9k_hw_check_nav 0xbe97fd62
-#SYMVER ath9k_hw_check_alive 0xfdeacc1b
+#SYMVER ath9k_hw_wait 0x486079ce
+#SYMVER ath9k_hw_computetxtime 0x6967b33d
+#SYMVER ath9k_hw_init 0x172ca965
+#SYMVER ar9003_get_pll_sqsum_dvc 0xd1a07dff
+#SYMVER ath9k_hw_init_global_settings 0x82794733
+#SYMVER ath9k_hw_deinit 0xfa7f3793
+#SYMVER ath9k_hw_check_nav 0xd466013b
+#SYMVER ath9k_hw_check_alive 0xba5febda
 #SYMVER ath9k_hw_get_tsf_offset 0x0f77dafc
-#SYMVER ath9k_hw_reset 0x833ace2c
-#SYMVER ath9k_hw_setpower 0x995c2aaf
-#SYMVER ath9k_hw_beaconinit 0x48d0b363
-#SYMVER ath9k_hw_set_sta_beacon_timers 0x2245eede
-#SYMVER ath9k_hw_gpio_request_in 0x6d2f3637
-#SYMVER ath9k_hw_gpio_request_out 0xdddc559d
-#SYMVER ath9k_hw_gpio_free 0x28b5d4ff
-#SYMVER ath9k_hw_gpio_get 0xec161522
-#SYMVER ath9k_hw_set_gpio 0xefc20964
-#SYMVER ath9k_hw_setantenna 0x2436ebe8
-#SYMVER ath9k_hw_getrxfilter 0xd7b4ba58
-#SYMVER ath9k_hw_setrxfilter 0x9f401f46
-#SYMVER ath9k_hw_phy_disable 0x6afc853e
-#SYMVER ath9k_hw_disable 0x843011ca
-#SYMVER ath9k_hw_set_txpowerlimit 0x598897f6
-#SYMVER ath9k_hw_setopmode 0x64861216
-#SYMVER ath9k_hw_setmcastfilter 0xdf99ac6a
-#SYMVER ath9k_hw_write_associd 0xa1d14c3a
-#SYMVER ath9k_hw_gettsf64 0x676a13c2
-#SYMVER ath9k_hw_settsf64 0xbeac5cfa
-#SYMVER ath9k_hw_reset_tsf 0x871021fc
-#SYMVER ath9k_hw_set_tsfadjust 0x84af4a7c
-#SYMVER ath9k_hw_gettsf32 0xafc047ee
-#SYMVER ath_gen_timer_alloc 0xd7bf6d62
-#SYMVER ath9k_hw_gen_timer_start 0xfe1f3459
-#SYMVER ath9k_hw_gen_timer_stop 0xf0b307c3
-#SYMVER ath_gen_timer_free 0x48cb264f
-#SYMVER ath_gen_timer_isr 0xd65a1bb9
-#SYMVER ath9k_hw_name 0x2749195d
+#SYMVER ath9k_hw_reset 0xc1a27aef
+#SYMVER ath9k_hw_setpower 0xcc791586
+#SYMVER ath9k_hw_beaconinit 0xab0ced7a
+#SYMVER ath9k_hw_set_sta_beacon_timers 0x03531638
+#SYMVER ath9k_hw_gpio_request_in 0xe03f6afa
+#SYMVER ath9k_hw_gpio_request_out 0xb066ee6f
+#SYMVER ath9k_hw_gpio_free 0xfd2c0061
+#SYMVER ath9k_hw_gpio_get 0xb68b0a89
+#SYMVER ath9k_hw_set_gpio 0x0685197b
+#SYMVER ath9k_hw_setantenna 0x535a07c6
+#SYMVER ath9k_hw_getrxfilter 0x0261b2f1
+#SYMVER ath9k_hw_setrxfilter 0x18fc2d26
+#SYMVER ath9k_hw_phy_disable 0x9c52d49b
+#SYMVER ath9k_hw_disable 0x29eb2f51
+#SYMVER ath9k_hw_set_txpowerlimit 0x7784faf7
+#SYMVER ath9k_hw_setopmode 0x0fade611
+#SYMVER ath9k_hw_setmcastfilter 0xf71f8207
+#SYMVER ath9k_hw_write_associd 0xd367df0b
+#SYMVER ath9k_hw_gettsf64 0x0eac308d
+#SYMVER ath9k_hw_settsf64 0xff05b52b
+#SYMVER ath9k_hw_reset_tsf 0xbd8355fc
+#SYMVER ath9k_hw_set_tsfadjust 0x9fc3726f
+#SYMVER ath9k_hw_gettsf32 0xf4b64cbb
+#SYMVER ath_gen_timer_alloc 0x28490791
+#SYMVER ath9k_hw_gen_timer_start 0x799c1c52
+#SYMVER ath9k_hw_gen_timer_stop 0xf0d56825
+#SYMVER ath_gen_timer_free 0xd8065e66
+#SYMVER ath_gen_timer_isr 0x7f84f434
+#SYMVER ath9k_hw_name 0x2bcb4c00

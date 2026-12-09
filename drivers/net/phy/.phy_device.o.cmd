@@ -1,4 +1,4 @@
-savedcmd_drivers/net/phy/phy_device.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy_device.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_device"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy_device.o drivers/net/phy/phy_device.c  
+savedcmd_drivers/net/phy/phy_device.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/net/phy/.phy_device.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/net/phy/libphy"' -DKBUILD_BASENAME='"phy_device"' -DKBUILD_MODNAME='"libphy"' -D__KBUILD_MODNAME=kmod_libphy -c -o drivers/net/phy/phy_device.o drivers/net/phy/phy_device.c  
 
 source_drivers/net/phy/phy_device.o := drivers/net/phy/phy_device.c
 
@@ -187,6 +187,7 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -194,7 +195,6 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -278,6 +278,7 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -334,7 +335,6 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -554,6 +554,7 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -681,7 +682,6 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -735,6 +735,7 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -785,6 +786,8 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -938,8 +941,6 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1000,6 +1001,7 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1094,7 +1096,6 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1267,7 +1268,6 @@ deps_drivers/net/phy/phy_device.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1416,7 +1416,6 @@ deps_drivers/net/phy/phy_device.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1675,85 +1674,85 @@ $(deps_drivers/net/phy/phy_device.o):
 #SYMVER phy_10gbit_full_features 0x004bfa1c
 #SYMVER phy_eee_cap1_features 0x1479a216
 #SYMVER phy_eee_cap2_features 0x0d15dc4b
-#SYMVER phy_device_free 0x44117902
-#SYMVER phy_register_fixup 0x017034d8
-#SYMVER phy_register_fixup_for_uid 0x4b6b8be6
-#SYMVER phy_register_fixup_for_id 0x4ba0ad94
+#SYMVER phy_device_free 0xbb86981a
+#SYMVER phy_register_fixup 0xbee255b8
+#SYMVER phy_register_fixup_for_uid 0x03763b61
+#SYMVER phy_register_fixup_for_id 0x4b9a8547
 #SYMVER phy_unregister_fixup 0xc633d82d
 #SYMVER phy_unregister_fixup_for_uid 0xd738ca1b
 #SYMVER phy_unregister_fixup_for_id 0x3efe1703
-#SYMVER phy_device_create 0x4a83a70d
-#SYMVER fwnode_get_phy_id 0xf31b2ddd
-#SYMVER get_phy_device 0xf2dce990
-#SYMVER phy_device_register 0x1158ecb9
-#SYMVER phy_device_remove 0x2a9c7a4d
-#SYMVER phy_get_c45_ids 0xb0780a25
-#SYMVER phy_find_first 0x50b2ea87
-#SYMVER phy_connect_direct 0xe556ddaf
-#SYMVER phy_connect 0xe8c63a23
-#SYMVER phy_disconnect 0x5bf108cb
-#SYMVER phy_init_hw 0xcbf30802
-#SYMVER phy_attached_info 0x18a4a581
-#SYMVER phy_attached_info_irq 0x73f045ca
-#SYMVER phy_attached_print 0x30fef870
-#SYMVER phy_sfp_connect_phy 0x37c12c38
-#SYMVER phy_sfp_disconnect_phy 0x20011ad7
+#SYMVER phy_device_create 0xd1fc21c6
+#SYMVER fwnode_get_phy_id 0x5bf5442b
+#SYMVER get_phy_device 0x3b5ddbb5
+#SYMVER phy_device_register 0x837b8a8e
+#SYMVER phy_device_remove 0xc8c8cccd
+#SYMVER phy_get_c45_ids 0x2c8edc3c
+#SYMVER phy_find_first 0xcf235be7
+#SYMVER phy_connect_direct 0x17b1f4d0
+#SYMVER phy_connect 0x99d2be65
+#SYMVER phy_disconnect 0x67458c45
+#SYMVER phy_init_hw 0x926e1697
+#SYMVER phy_attached_info 0x1e366f5e
+#SYMVER phy_attached_info_irq 0xfb5e3cd4
+#SYMVER phy_attached_print 0x4517efec
+#SYMVER phy_sfp_connect_phy 0x99433b51
+#SYMVER phy_sfp_disconnect_phy 0x2693831e
 #SYMVER phy_sfp_attach 0x394a1e11
 #SYMVER phy_sfp_detach 0xb6acaa13
-#SYMVER phy_sfp_probe 0x6110ee28
-#SYMVER phy_attach_direct 0x316f0884
-#SYMVER phy_attach 0x880a159a
-#SYMVER phy_driver_is_genphy 0x447a3ec8
-#SYMVER phy_driver_is_genphy_10g 0x12b1a3e9
-#SYMVER phy_package_join 0x65618ca3
-#SYMVER of_phy_package_join 0xb6ebf8e1
-#SYMVER phy_package_leave 0xf2c5645b
-#SYMVER devm_phy_package_join 0xd6925970
-#SYMVER devm_of_phy_package_join 0x890208d6
-#SYMVER phy_detach 0xe9ef5207
-#SYMVER phy_suspend 0x0db08710
-#SYMVER __phy_resume 0x0f1aa6cf
-#SYMVER phy_resume 0x275e49b0
-#SYMVER phy_loopback 0x84bfb3a6
-#SYMVER phy_reset_after_clk_enable 0xb2bab16e
-#SYMVER genphy_config_eee_advert 0xe78f3705
-#SYMVER genphy_setup_forced 0x0d4053c8
-#SYMVER genphy_read_master_slave 0xcd3d4d59
-#SYMVER genphy_restart_aneg 0x82dda1e9
-#SYMVER genphy_check_and_restart_aneg 0x8e899a30
-#SYMVER __genphy_config_aneg 0xf3df0385
-#SYMVER genphy_c37_config_aneg 0x349bede8
-#SYMVER genphy_aneg_done 0x65b1f3dd
-#SYMVER genphy_update_link 0xf282b543
-#SYMVER genphy_read_lpa 0xd053ca05
-#SYMVER genphy_read_status_fixed 0x241f23d0
-#SYMVER genphy_read_status 0xee794d25
-#SYMVER genphy_c37_read_status 0xc03cc5a2
-#SYMVER genphy_soft_reset 0x4ff2c081
-#SYMVER genphy_handle_interrupt_no_ack 0x5fd866b4
-#SYMVER genphy_read_abilities 0x508ecf21
-#SYMVER genphy_read_mmd_unsupported 0xe3faede2
-#SYMVER genphy_write_mmd_unsupported 0xdaa818f7
-#SYMVER genphy_suspend 0x1f7a7aa7
-#SYMVER genphy_resume 0x5a4aaee9
-#SYMVER genphy_loopback 0xf776ce31
-#SYMVER phy_remove_link_mode 0x61376857
-#SYMVER phy_advertise_supported 0x6e723b4e
-#SYMVER phy_advertise_eee_all 0x3768e76f
-#SYMVER phy_support_eee 0xcd2946dd
-#SYMVER phy_disable_eee 0x840ff726
-#SYMVER phy_support_sym_pause 0x70da1b99
-#SYMVER phy_support_asym_pause 0xf5301ae3
-#SYMVER phy_set_sym_pause 0x34313d0a
-#SYMVER phy_set_asym_pause 0xdc9b6f2a
-#SYMVER phy_validate_pause 0xaad47b57
-#SYMVER phy_get_pause 0x483a4c62
-#SYMVER phy_get_internal_delay 0x41d7a9d6
-#SYMVER fwnode_mdio_find_device 0x9931f3ce
-#SYMVER fwnode_phy_find_device 0xd929ef4f
-#SYMVER device_phy_find_device 0x619425c5
-#SYMVER fwnode_get_phy_node 0x410c87e3
-#SYMVER phy_driver_register 0x41fadefd
-#SYMVER phy_drivers_register 0x8a8cd155
-#SYMVER phy_driver_unregister 0xab84e317
-#SYMVER phy_drivers_unregister 0xfc243e85
+#SYMVER phy_sfp_probe 0xfd7c253b
+#SYMVER phy_attach_direct 0x25cb6808
+#SYMVER phy_attach 0x74e774e4
+#SYMVER phy_driver_is_genphy 0x195db102
+#SYMVER phy_driver_is_genphy_10g 0x17ffe269
+#SYMVER phy_package_join 0xfa7e0cb7
+#SYMVER of_phy_package_join 0xd9d96692
+#SYMVER phy_package_leave 0x95e345b5
+#SYMVER devm_phy_package_join 0x696e105a
+#SYMVER devm_of_phy_package_join 0xa99e487d
+#SYMVER phy_detach 0x86cc0dee
+#SYMVER phy_suspend 0xb3863364
+#SYMVER __phy_resume 0x9370a617
+#SYMVER phy_resume 0x9b2f9995
+#SYMVER phy_loopback 0xcd0a1773
+#SYMVER phy_reset_after_clk_enable 0xc941d33b
+#SYMVER genphy_config_eee_advert 0xe3c2bc43
+#SYMVER genphy_setup_forced 0x27c242d2
+#SYMVER genphy_read_master_slave 0x79e6b433
+#SYMVER genphy_restart_aneg 0x3b31331f
+#SYMVER genphy_check_and_restart_aneg 0x29bcc14e
+#SYMVER __genphy_config_aneg 0xed88ea02
+#SYMVER genphy_c37_config_aneg 0xa118b2f0
+#SYMVER genphy_aneg_done 0xfc1bb477
+#SYMVER genphy_update_link 0x5187f508
+#SYMVER genphy_read_lpa 0x9415e04e
+#SYMVER genphy_read_status_fixed 0x313fcb3a
+#SYMVER genphy_read_status 0xcea8f8ce
+#SYMVER genphy_c37_read_status 0x21def17b
+#SYMVER genphy_soft_reset 0x5b5195e2
+#SYMVER genphy_handle_interrupt_no_ack 0x2ae29eab
+#SYMVER genphy_read_abilities 0x6649d781
+#SYMVER genphy_read_mmd_unsupported 0x57eb1b59
+#SYMVER genphy_write_mmd_unsupported 0x8fa50765
+#SYMVER genphy_suspend 0x06f7b29a
+#SYMVER genphy_resume 0x3a615628
+#SYMVER genphy_loopback 0x11d3a94d
+#SYMVER phy_remove_link_mode 0xc233a2b1
+#SYMVER phy_advertise_supported 0x4ae077cd
+#SYMVER phy_advertise_eee_all 0xc4c680b3
+#SYMVER phy_support_eee 0xc90eb9f9
+#SYMVER phy_disable_eee 0x3c648daa
+#SYMVER phy_support_sym_pause 0x37fc5a72
+#SYMVER phy_support_asym_pause 0x7ce9a999
+#SYMVER phy_set_sym_pause 0x83e87bd8
+#SYMVER phy_set_asym_pause 0x6eb0eb06
+#SYMVER phy_validate_pause 0x0fdb694d
+#SYMVER phy_get_pause 0xb01b8efc
+#SYMVER phy_get_internal_delay 0x9a23748f
+#SYMVER fwnode_mdio_find_device 0xc26ecff7
+#SYMVER fwnode_phy_find_device 0x92e4ba3a
+#SYMVER device_phy_find_device 0x32f156a2
+#SYMVER fwnode_get_phy_node 0xb6a39a49
+#SYMVER phy_driver_register 0xae53bffb
+#SYMVER phy_drivers_register 0xb2da5641
+#SYMVER phy_driver_unregister 0x3868bcbc
+#SYMVER phy_drivers_unregister 0xfb3c3366

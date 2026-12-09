@@ -22,8 +22,8 @@ string.o: lib/string.c include/linux/compiler-version.h \
  arch/arm64/include/asm/bug.h include/linux/stringify.h \
  arch/arm64/include/asm/asm-bug.h arch/arm64/include/asm/brk-imm.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/linkage.h include/linux/export.h \
  arch/arm64/include/asm/linkage.h include/linux/ratelimit_types.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -94,10 +94,10 @@ string.o: lib/string.c include/linux/compiler-version.h \
  arch/arm64/include/asm/processor.h include/linux/cache.h \
  arch/arm64/include/asm/cache.h include/linux/kasan-enabled.h \
  include/linux/static_key.h include/linux/jump_label.h \
- arch/arm64/include/asm/jump_label.h arch/arm64/include/asm/insn.h \
- arch/arm64/include/asm/cputype.h arch/arm64/include/asm/mte-def.h \
- include/linux/thread_info.h include/linux/restart_block.h \
- arch/arm64/include/asm/thread_info.h \
+ include/linux/cleanup.h arch/arm64/include/asm/jump_label.h \
+ arch/arm64/include/asm/insn.h arch/arm64/include/asm/cputype.h \
+ arch/arm64/include/asm/mte-def.h include/linux/thread_info.h \
+ include/linux/restart_block.h arch/arm64/include/asm/thread_info.h \
  arch/arm64/include/asm/stack_pointer.h include/vdso/processor.h \
  arch/arm64/include/asm/vdso/processor.h \
  arch/arm64/include/asm/cpufeature.h arch/arm64/include/asm/hwcap.h \
@@ -107,10 +107,9 @@ string.o: lib/string.c include/linux/compiler-version.h \
  arch/arm64/include/generated/asm/div64.h include/asm-generic/div64.h \
  include/linux/sprintf.h include/linux/static_call_types.h \
  include/linux/instruction_pointer.h include/linux/wordpart.h \
- include/linux/cpumask.h include/linux/cleanup.h include/linux/bitmap.h \
- include/linux/find.h include/linux/bitmap-str.h \
- include/linux/cpumask_types.h include/linux/threads.h \
- include/linux/gfp_types.h include/linux/numa.h \
+ include/linux/cpumask.h include/linux/bitmap.h include/linux/find.h \
+ include/linux/bitmap-str.h include/linux/cpumask_types.h \
+ include/linux/threads.h include/linux/gfp_types.h include/linux/numa.h \
  arch/arm64/include/asm/sparsemem.h arch/arm64/include/asm/pgtable-prot.h \
  arch/arm64/include/asm/pgtable-hwdef.h \
  arch/arm64/include/asm/hw_breakpoint.h arch/arm64/include/asm/virt.h \

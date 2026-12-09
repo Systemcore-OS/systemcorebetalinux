@@ -1,4 +1,4 @@
-savedcmd_sound/soc/codecs/arizona.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/codecs/.arizona.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"arizona"' -DKBUILD_MODNAME='"snd_soc_arizona"' -D__KBUILD_MODNAME=kmod_snd_soc_arizona -c -o sound/soc/codecs/arizona.o sound/soc/codecs/arizona.c  
+savedcmd_sound/soc/codecs/arizona.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/codecs/.arizona.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"arizona"' -DKBUILD_MODNAME='"snd_soc_arizona"' -D__KBUILD_MODNAME=kmod_snd_soc_arizona -c -o sound/soc/codecs/arizona.o sound/soc/codecs/arizona.c  
 
 source_sound/soc/codecs/arizona.o := sound/soc/codecs/arizona.c
 
@@ -273,6 +273,7 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -409,7 +410,6 @@ deps_sound/soc/codecs/arizona.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -539,6 +539,7 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -829,8 +832,6 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -904,6 +905,7 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1033,6 +1035,16 @@ deps_sound/soc/codecs/arizona.o := \
     $(wildcard include/config/SND_DEBUG) \
     $(wildcard include/config/X86) \
     $(wildcard include/config/PPC) \
+  include/sound/core.h \
+    $(wildcard include/config/SND_MAX_CARDS) \
+    $(wildcard include/config/SND_MAJOR) \
+    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
+    $(wildcard include/config/SND_MIXER_OSS) \
+    $(wildcard include/config/SND_OSSEMUL) \
+    $(wildcard include/config/ISA_DMA_API) \
+    $(wildcard include/config/GAMEPORT) \
+    $(wildcard include/config/SND_DEBUG_VERBOSE) \
+    $(wildcard include/config/PCI) \
   include/sound/asound.h \
   include/uapi/sound/asound.h \
   include/sound/memalloc.h \
@@ -1041,7 +1053,6 @@ deps_sound/soc/codecs/arizona.o := \
     $(wildcard include/config/HAS_DMA) \
   include/linux/dma-direction.h \
   include/sound/minors.h \
-    $(wildcard include/config/SND_OSSEMUL) \
   include/linux/poll.h \
   include/uapi/linux/poll.h \
   arch/arm64/include/generated/uapi/asm/poll.h \
@@ -1117,7 +1128,6 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1177,7 +1187,6 @@ deps_sound/soc/codecs/arizona.o := \
   include/linux/irqhandler.h \
   include/linux/io.h \
     $(wildcard include/config/HAS_IOPORT_MAP) \
-    $(wildcard include/config/PCI) \
   arch/arm64/include/asm/io.h \
   arch/arm64/include/generated/asm/early_ioremap.h \
   include/asm-generic/early_ioremap.h \
@@ -1387,14 +1396,6 @@ deps_sound/soc/codecs/arizona.o := \
     $(wildcard include/config/SND_CTL_LED) \
   include/sound/info.h \
     $(wildcard include/config/SND_PROC_FS) \
-  include/sound/core.h \
-    $(wildcard include/config/SND_MAX_CARDS) \
-    $(wildcard include/config/SND_MAJOR) \
-    $(wildcard include/config/SND_CTL_FAST_LOOKUP) \
-    $(wildcard include/config/SND_MIXER_OSS) \
-    $(wildcard include/config/ISA_DMA_API) \
-    $(wildcard include/config/GAMEPORT) \
-    $(wildcard include/config/SND_DEBUG_VERBOSE) \
   include/sound/compress_driver.h \
   include/uapi/sound/compress_offload.h \
   include/uapi/sound/compress_params.h \
@@ -1420,13 +1421,13 @@ deps_sound/soc/codecs/arizona.o := \
 sound/soc/codecs/arizona.o: $(deps_sound/soc/codecs/arizona.o)
 
 $(deps_sound/soc/codecs/arizona.o):
-#SYMVER arizona_init_spk 0xda467ee2
-#SYMVER arizona_init_spk_irqs 0xd5775e5e
-#SYMVER arizona_free_spk_irqs 0xd1fdfa44
-#SYMVER arizona_init_mono 0xb1baf55f
-#SYMVER arizona_init_gpio 0x84578c75
-#SYMVER arizona_init_common 0x7fbd772d
-#SYMVER arizona_init_vol_limit 0x3a48b5e8
+#SYMVER arizona_init_spk 0x89cd5660
+#SYMVER arizona_init_spk_irqs 0x158fe76f
+#SYMVER arizona_free_spk_irqs 0xf5cd4e2c
+#SYMVER arizona_init_mono 0x15df481f
+#SYMVER arizona_init_gpio 0xf5ad5d90
+#SYMVER arizona_init_common 0xdcecac74
+#SYMVER arizona_init_vol_limit 0x912c1fec
 #SYMVER arizona_mixer_texts 0x7f26f273
 #SYMVER arizona_mixer_values 0x729a5ef3
 #SYMVER arizona_mixer_tlv 0xc9c29637
@@ -1452,26 +1453,26 @@ $(deps_sound/soc/codecs/arizona.o):
 #SYMVER arizona_anc_input_src 0x0e93f73b
 #SYMVER arizona_anc_ng_enum 0x48e31891
 #SYMVER arizona_output_anc_src 0xb56c878b
-#SYMVER arizona_voice_trigger_switch 0x29395cd6
-#SYMVER arizona_input_analog 0x0f813554
-#SYMVER arizona_in_ev 0x5f3abdc8
-#SYMVER arizona_out_ev 0xffa15441
-#SYMVER arizona_hp_ev 0xf35fd754
-#SYMVER arizona_dvfs_up 0xa7387d9d
-#SYMVER arizona_dvfs_down 0x36d74bef
-#SYMVER arizona_dvfs_sysclk_ev 0xf015f4b9
-#SYMVER arizona_init_dvfs 0x5dfda181
-#SYMVER arizona_anc_ev 0xe72b28ed
-#SYMVER arizona_clk_ev 0x85f8612a
-#SYMVER arizona_set_sysclk 0xb86e8a83
-#SYMVER arizona_dai_ops 0xd336a062
-#SYMVER arizona_simple_dai_ops 0xe5393d5d
-#SYMVER arizona_init_dai 0xdd154135
-#SYMVER arizona_set_fll_refclk 0x37b83687
-#SYMVER arizona_set_fll 0xd1aea49d
-#SYMVER arizona_init_fll 0x9f5e2e65
-#SYMVER arizona_set_output_mode 0x271e12c3
-#SYMVER arizona_adsp2_rate_controls 0xa22ee4e6
-#SYMVER arizona_eq_coeff_put 0x80ca7084
-#SYMVER arizona_lhpf_coeff_put 0x53a491a4
-#SYMVER arizona_of_get_audio_pdata 0x4208b091
+#SYMVER arizona_voice_trigger_switch 0x7afd680a
+#SYMVER arizona_input_analog 0x7e8f9a47
+#SYMVER arizona_in_ev 0xccf0a27a
+#SYMVER arizona_out_ev 0xe40a38e8
+#SYMVER arizona_hp_ev 0xd18e0aa5
+#SYMVER arizona_dvfs_up 0x4fa5b94c
+#SYMVER arizona_dvfs_down 0xfa94a440
+#SYMVER arizona_dvfs_sysclk_ev 0x1e3f7440
+#SYMVER arizona_init_dvfs 0x565e3b76
+#SYMVER arizona_anc_ev 0xb55181c9
+#SYMVER arizona_clk_ev 0x2f5c67fc
+#SYMVER arizona_set_sysclk 0x08181d5b
+#SYMVER arizona_dai_ops 0x97c7e029
+#SYMVER arizona_simple_dai_ops 0xcd4fa035
+#SYMVER arizona_init_dai 0xb293b781
+#SYMVER arizona_set_fll_refclk 0x4580bbc0
+#SYMVER arizona_set_fll 0x7d0f7eeb
+#SYMVER arizona_init_fll 0x0bee9121
+#SYMVER arizona_set_output_mode 0x180760d9
+#SYMVER arizona_adsp2_rate_controls 0xd5890814
+#SYMVER arizona_eq_coeff_put 0x1cb0175e
+#SYMVER arizona_lhpf_coeff_put 0x7a34d08a
+#SYMVER arizona_of_get_audio_pdata 0xaab563e2

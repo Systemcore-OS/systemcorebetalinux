@@ -1,4 +1,4 @@
-savedcmd_net/sched/cls_api.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sched/.cls_api.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/sched/cls_api"' -DKBUILD_BASENAME='"cls_api"' -DKBUILD_MODNAME='"cls_api"' -D__KBUILD_MODNAME=kmod_cls_api -c -o net/sched/cls_api.o net/sched/cls_api.c  
+savedcmd_net/sched/cls_api.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sched/.cls_api.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/sched/cls_api"' -DKBUILD_BASENAME='"cls_api"' -DKBUILD_MODNAME='"cls_api"' -D__KBUILD_MODNAME=kmod_cls_api -c -o net/sched/cls_api.o net/sched/cls_api.c  
 
 source_net/sched/cls_api.o := net/sched/cls_api.c
 
@@ -212,6 +212,7 @@ deps_net/sched/cls_api.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -271,6 +272,7 @@ deps_net/sched/cls_api.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -278,7 +280,6 @@ deps_net/sched/cls_api.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -319,7 +320,6 @@ deps_net/sched/cls_api.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -588,6 +588,7 @@ deps_net/sched/cls_api.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -778,6 +779,8 @@ deps_net/sched/cls_api.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_net/sched/cls_api.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_net/sched/cls_api.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -979,7 +981,6 @@ deps_net/sched/cls_api.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1158,7 +1159,6 @@ deps_net/sched/cls_api.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1304,7 +1304,6 @@ deps_net/sched/cls_api.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1749,38 +1748,38 @@ $(deps_net/sched/cls_api.o):
 #SYMVER tc_skb_ext_tc 0x044154c6
 #SYMVER tc_skb_ext_tc_enable 0x86dd708d
 #SYMVER tc_skb_ext_tc_disable 0x7dc5ffa7
-#SYMVER register_tcf_proto_ops 0x274cfc3a
-#SYMVER unregister_tcf_proto_ops 0xc00373ed
+#SYMVER register_tcf_proto_ops 0x120d9ef5
+#SYMVER unregister_tcf_proto_ops 0xdba96fbe
 #SYMVER tcf_queue_work 0xefaf2e4f
-#SYMVER tcf_chain_get_by_act 0x8833a815
-#SYMVER tcf_chain_put_by_act 0x99f6a493
-#SYMVER tcf_block_lookup 0x5583d5c7
-#SYMVER tcf_get_next_chain 0x97db75e6
-#SYMVER tcf_get_next_proto 0x605cb9d2
-#SYMVER tcf_block_netif_keep_dst 0xc9814c74
-#SYMVER tcf_block_get_ext 0x562c80ea
-#SYMVER tcf_block_get 0x0b2dac73
-#SYMVER tcf_block_put_ext 0x865e3c2b
-#SYMVER tcf_block_put 0x3538b518
-#SYMVER tcf_classify 0x3c6a4971
-#SYMVER tcf_exts_init_ex 0x9c69d4f3
-#SYMVER tcf_exts_destroy 0x7a1685c3
-#SYMVER tcf_exts_validate_ex 0x6f154e0b
-#SYMVER tcf_exts_validate 0xa94e3db7
-#SYMVER tcf_exts_change 0x3e8c4eeb
-#SYMVER tcf_exts_dump 0x0530f126
-#SYMVER tcf_exts_terse_dump 0x3d3b9ed8
-#SYMVER tcf_exts_dump_stats 0xa9e6e567
-#SYMVER tc_setup_cb_call 0x13cb001b
-#SYMVER tc_setup_cb_add 0x6bca3360
-#SYMVER tc_setup_cb_replace 0x8fb77768
-#SYMVER tc_setup_cb_destroy 0x05758fa6
-#SYMVER tc_setup_cb_reoffload 0x67b62eb6
-#SYMVER tc_cleanup_offload_action 0xd5f430a0
-#SYMVER tc_setup_offload_action 0xc28aff81
-#SYMVER tcf_exts_num_actions 0xb7ed01ea
-#SYMVER tcf_qevent_init 0x3c33224d
-#SYMVER tcf_qevent_destroy 0x68a35e8b
-#SYMVER tcf_qevent_validate_change 0x23d330f1
-#SYMVER tcf_qevent_handle 0x2cda8cbb
-#SYMVER tcf_qevent_dump 0x7abbcead
+#SYMVER tcf_chain_get_by_act 0x0997a1bd
+#SYMVER tcf_chain_put_by_act 0xf29bd619
+#SYMVER tcf_block_lookup 0xf6794ea1
+#SYMVER tcf_get_next_chain 0x0b06590d
+#SYMVER tcf_get_next_proto 0xeb705c1e
+#SYMVER tcf_block_netif_keep_dst 0xd5db7d60
+#SYMVER tcf_block_get_ext 0x94ba920c
+#SYMVER tcf_block_get 0x083c0211
+#SYMVER tcf_block_put_ext 0x91b8b5c1
+#SYMVER tcf_block_put 0x359bbed4
+#SYMVER tcf_classify 0xeb3a8d44
+#SYMVER tcf_exts_init_ex 0x64293d93
+#SYMVER tcf_exts_destroy 0x1bdf029c
+#SYMVER tcf_exts_validate_ex 0x5900ee8f
+#SYMVER tcf_exts_validate 0xae70f999
+#SYMVER tcf_exts_change 0xab260180
+#SYMVER tcf_exts_dump 0x117f779f
+#SYMVER tcf_exts_terse_dump 0x6c44a09d
+#SYMVER tcf_exts_dump_stats 0x75a53c45
+#SYMVER tc_setup_cb_call 0x26913abb
+#SYMVER tc_setup_cb_add 0x0783c1b7
+#SYMVER tc_setup_cb_replace 0x54eca151
+#SYMVER tc_setup_cb_destroy 0xb0a2f5bb
+#SYMVER tc_setup_cb_reoffload 0x040d82ba
+#SYMVER tc_cleanup_offload_action 0xdc9764f1
+#SYMVER tc_setup_offload_action 0x9eda8da5
+#SYMVER tcf_exts_num_actions 0xfb16c851
+#SYMVER tcf_qevent_init 0x6fadace5
+#SYMVER tcf_qevent_destroy 0xb594a253
+#SYMVER tcf_qevent_validate_change 0x9617448f
+#SYMVER tcf_qevent_handle 0x682dc1eb
+#SYMVER tcf_qevent_dump 0x69e37095

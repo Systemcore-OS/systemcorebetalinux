@@ -1,4 +1,4 @@
-savedcmd_crypto/skcipher.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,crypto/.skcipher.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"crypto/crypto_skcipher"' -DKBUILD_BASENAME='"skcipher"' -DKBUILD_MODNAME='"crypto_skcipher"' -D__KBUILD_MODNAME=kmod_crypto_skcipher -c -o crypto/skcipher.o crypto/skcipher.c  
+savedcmd_crypto/skcipher.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,crypto/.skcipher.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"crypto/crypto_skcipher"' -DKBUILD_BASENAME='"skcipher"' -DKBUILD_MODNAME='"crypto_skcipher"' -D__KBUILD_MODNAME=kmod_crypto_skcipher -c -o crypto/skcipher.o crypto/skcipher.c  
 
 source_crypto/skcipher.o := crypto/skcipher.c
 
@@ -184,6 +184,7 @@ deps_crypto/skcipher.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -193,7 +194,6 @@ deps_crypto/skcipher.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/bits.h \
@@ -524,6 +524,7 @@ deps_crypto/skcipher.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -647,7 +648,6 @@ deps_crypto/skcipher.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -701,6 +701,7 @@ deps_crypto/skcipher.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -752,6 +753,8 @@ deps_crypto/skcipher.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -805,8 +808,6 @@ deps_crypto/skcipher.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -896,6 +897,7 @@ deps_crypto/skcipher.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1109,7 +1111,6 @@ deps_crypto/skcipher.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1237,7 +1238,6 @@ deps_crypto/skcipher.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1434,24 +1434,24 @@ deps_crypto/skcipher.o := \
 crypto/skcipher.o: $(deps_crypto/skcipher.o)
 
 $(deps_crypto/skcipher.o):
-#SYMVER skcipher_walk_done 0xdd12f75f
-#SYMVER skcipher_walk_complete 0x76611b8a
-#SYMVER skcipher_walk_virt 0xb9798b19
-#SYMVER skcipher_walk_async 0x23b49c02
-#SYMVER skcipher_walk_aead_encrypt 0x8559b047
-#SYMVER skcipher_walk_aead_decrypt 0xf98d4f28
-#SYMVER crypto_skcipher_setkey 0xacb18f83
-#SYMVER crypto_skcipher_encrypt 0x1e4013a3
-#SYMVER crypto_skcipher_decrypt 0x8fbb779b
-#SYMVER crypto_skcipher_export 0x2d2a1cce
-#SYMVER crypto_skcipher_import 0x0e0406ee
-#SYMVER crypto_grab_skcipher 0x62af80ea
-#SYMVER crypto_alloc_skcipher 0x50c4a028
-#SYMVER crypto_alloc_sync_skcipher 0x779e4752
+#SYMVER skcipher_walk_done 0xb8b149ad
+#SYMVER skcipher_walk_complete 0x8eecef67
+#SYMVER skcipher_walk_virt 0x539a3337
+#SYMVER skcipher_walk_async 0xb50acae5
+#SYMVER skcipher_walk_aead_encrypt 0x80f79c46
+#SYMVER skcipher_walk_aead_decrypt 0xa6802c40
+#SYMVER crypto_skcipher_setkey 0xb254c1c4
+#SYMVER crypto_skcipher_encrypt 0x7a08b714
+#SYMVER crypto_skcipher_decrypt 0xa5987dca
+#SYMVER crypto_skcipher_export 0x2a58b409
+#SYMVER crypto_skcipher_import 0x8e5002c7
+#SYMVER crypto_grab_skcipher 0x23227114
+#SYMVER crypto_alloc_skcipher 0x02c49ab4
+#SYMVER crypto_alloc_sync_skcipher 0x3da0e7f1
 #SYMVER crypto_has_skcipher 0x6199ad5d
-#SYMVER crypto_register_skcipher 0x8d4c57b9
-#SYMVER crypto_unregister_skcipher 0x1185b64d
-#SYMVER crypto_register_skciphers 0xba278284
-#SYMVER crypto_unregister_skciphers 0xe49d80df
-#SYMVER skcipher_register_instance 0xf213b3fb
-#SYMVER skcipher_alloc_instance_simple 0x5be6e57f
+#SYMVER crypto_register_skcipher 0xcf843a0a
+#SYMVER crypto_unregister_skcipher 0x4b1a10f4
+#SYMVER crypto_register_skciphers 0xb3779015
+#SYMVER crypto_unregister_skciphers 0x2d0c4fdc
+#SYMVER skcipher_register_instance 0xe99277ea
+#SYMVER skcipher_alloc_instance_simple 0x45280851

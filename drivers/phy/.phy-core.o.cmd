@@ -1,4 +1,4 @@
-savedcmd_drivers/phy/phy-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/phy/.phy-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/phy/phy-core"' -DKBUILD_BASENAME='"phy_core"' -DKBUILD_MODNAME='"phy_core"' -D__KBUILD_MODNAME=kmod_phy_core -c -o drivers/phy/phy-core.o drivers/phy/phy-core.c  
+savedcmd_drivers/phy/phy-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/phy/.phy-core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/phy/phy-core"' -DKBUILD_BASENAME='"phy_core"' -DKBUILD_MODNAME='"phy_core"' -D__KBUILD_MODNAME=kmod_phy_core -c -o drivers/phy/phy-core.o drivers/phy/phy-core.c  
 
 source_drivers/phy/phy-core.o := drivers/phy/phy-core.c
 
@@ -264,6 +264,7 @@ deps_drivers/phy/phy-core.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -317,7 +318,6 @@ deps_drivers/phy/phy-core.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_drivers/phy/phy-core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_drivers/phy/phy-core.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_drivers/phy/phy-core.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_drivers/phy/phy-core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1216,7 +1218,6 @@ deps_drivers/phy/phy-core.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1336,43 +1337,43 @@ deps_drivers/phy/phy-core.o := \
 drivers/phy/phy-core.o: $(deps_drivers/phy/phy-core.o)
 
 $(deps_drivers/phy/phy-core.o):
-#SYMVER phy_create_lookup 0xd58452bd
-#SYMVER phy_remove_lookup 0x70743e4d
-#SYMVER phy_pm_runtime_get 0x99fae4ae
-#SYMVER phy_pm_runtime_get_sync 0x32094d08
-#SYMVER phy_pm_runtime_put 0x571d5557
-#SYMVER phy_pm_runtime_put_sync 0x2b376a3e
-#SYMVER phy_pm_runtime_allow 0x8d1b43d1
-#SYMVER phy_pm_runtime_forbid 0x2d5cc4fa
-#SYMVER phy_init 0x28fda58e
-#SYMVER phy_exit 0xd964b58d
-#SYMVER phy_power_on 0xb0d32c15
-#SYMVER phy_power_off 0xc17ff855
-#SYMVER phy_set_mode_ext 0xb21562b3
-#SYMVER phy_set_media 0x78a04dae
-#SYMVER phy_set_speed 0x356caf15
-#SYMVER phy_reset 0xc32c7b57
-#SYMVER phy_calibrate 0x92162608
-#SYMVER phy_notify_connect 0x72ffd577
-#SYMVER phy_notify_disconnect 0x6d88d86e
-#SYMVER phy_configure 0x74df7451
-#SYMVER phy_validate 0x363a1e58
-#SYMVER of_phy_get 0x1a0a8fa3
-#SYMVER of_phy_put 0x2f3ff2c1
-#SYMVER phy_put 0x73b9d324
-#SYMVER devm_phy_put 0x49782409
-#SYMVER of_phy_simple_xlate 0x46f1865d
-#SYMVER phy_get 0xe3911888
-#SYMVER devm_phy_get 0x65130b0c
-#SYMVER devm_phy_optional_get 0x2bfb8888
-#SYMVER devm_of_phy_get 0x72d45a55
-#SYMVER devm_of_phy_optional_get 0x072d1e5c
-#SYMVER devm_of_phy_get_by_index 0x910f88a2
-#SYMVER phy_create 0x332d45f7
-#SYMVER devm_phy_create 0xd99c651c
-#SYMVER phy_destroy 0x785a6a2d
-#SYMVER devm_phy_destroy 0xf28a5ebe
-#SYMVER __of_phy_provider_register 0x46b82852
-#SYMVER __devm_of_phy_provider_register 0x896b8502
-#SYMVER of_phy_provider_unregister 0xd240bc96
-#SYMVER devm_of_phy_provider_unregister 0xf2cdf45f
+#SYMVER phy_create_lookup 0xe6f3d741
+#SYMVER phy_remove_lookup 0x0107b987
+#SYMVER phy_pm_runtime_get 0x5f6f27a5
+#SYMVER phy_pm_runtime_get_sync 0xef0f1f74
+#SYMVER phy_pm_runtime_put 0xa04a5822
+#SYMVER phy_pm_runtime_put_sync 0x7237ba45
+#SYMVER phy_pm_runtime_allow 0xba3cf231
+#SYMVER phy_pm_runtime_forbid 0xef8c2090
+#SYMVER phy_init 0x1925139a
+#SYMVER phy_exit 0x8d1185ac
+#SYMVER phy_power_on 0xcdee108d
+#SYMVER phy_power_off 0xaee3a4df
+#SYMVER phy_set_mode_ext 0xa3635cab
+#SYMVER phy_set_media 0x9172ec27
+#SYMVER phy_set_speed 0x59d3f381
+#SYMVER phy_reset 0x409b163d
+#SYMVER phy_calibrate 0x26dc8439
+#SYMVER phy_notify_connect 0x96a21b93
+#SYMVER phy_notify_disconnect 0x796fec18
+#SYMVER phy_configure 0xc3930c3e
+#SYMVER phy_validate 0x57150407
+#SYMVER of_phy_get 0xb1f443ae
+#SYMVER of_phy_put 0x4320f0f6
+#SYMVER phy_put 0xf1d23275
+#SYMVER devm_phy_put 0xd1face2a
+#SYMVER of_phy_simple_xlate 0xf8ad40c0
+#SYMVER phy_get 0xe4e4055a
+#SYMVER devm_phy_get 0x292e940b
+#SYMVER devm_phy_optional_get 0x08144d99
+#SYMVER devm_of_phy_get 0x03cde5b5
+#SYMVER devm_of_phy_optional_get 0x00f55cc5
+#SYMVER devm_of_phy_get_by_index 0xe0163742
+#SYMVER phy_create 0x7b3b0cac
+#SYMVER devm_phy_create 0x504896be
+#SYMVER phy_destroy 0x24bdbcfa
+#SYMVER devm_phy_destroy 0xc8cfeec4
+#SYMVER __of_phy_provider_register 0xe86854bb
+#SYMVER __devm_of_phy_provider_register 0x304b9bdf
+#SYMVER of_phy_provider_unregister 0x442c5a89
+#SYMVER devm_of_phy_provider_unregister 0x6242fe5c

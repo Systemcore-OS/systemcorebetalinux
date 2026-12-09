@@ -1,4 +1,4 @@
-savedcmd_drivers/iio/inkern.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iio/.inkern.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"inkern"' -DKBUILD_MODNAME='"industrialio"' -D__KBUILD_MODNAME=kmod_industrialio -c -o drivers/iio/inkern.o drivers/iio/inkern.c  
+savedcmd_drivers/iio/inkern.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/iio/.inkern.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"inkern"' -DKBUILD_MODNAME='"industrialio"' -D__KBUILD_MODNAME=kmod_industrialio -c -o drivers/iio/inkern.o drivers/iio/inkern.c  
 
 source_drivers/iio/inkern.o := drivers/iio/inkern.c
 
@@ -517,6 +517,7 @@ deps_drivers/iio/inkern.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -644,7 +645,6 @@ deps_drivers/iio/inkern.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -698,6 +698,7 @@ deps_drivers/iio/inkern.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -749,6 +750,8 @@ deps_drivers/iio/inkern.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -909,8 +912,6 @@ deps_drivers/iio/inkern.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -971,6 +972,7 @@ deps_drivers/iio/inkern.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1026,33 +1028,33 @@ deps_drivers/iio/inkern.o := \
 drivers/iio/inkern.o: $(deps_drivers/iio/inkern.o)
 
 $(deps_drivers/iio/inkern.o):
-#SYMVER iio_map_array_register 0x53a523ab
-#SYMVER iio_map_array_unregister 0x7ddc863e
-#SYMVER devm_iio_map_array_register 0x23038181
-#SYMVER fwnode_iio_channel_get_by_name 0x3859fe6d
-#SYMVER iio_channel_get 0x01df03a6
-#SYMVER iio_channel_release 0xc51cc086
-#SYMVER devm_iio_channel_get 0x29e0abed
-#SYMVER devm_fwnode_iio_channel_get_by_name 0xfae0c3ef
-#SYMVER iio_channel_get_all 0xa21421f4
-#SYMVER iio_channel_release_all 0x1d4112b9
-#SYMVER devm_iio_channel_get_all 0x98cadc28
-#SYMVER iio_read_channel_raw 0xee46bf20
-#SYMVER iio_read_channel_average_raw 0xb6177d81
-#SYMVER iio_convert_raw_to_processed 0xd405a1fd
-#SYMVER iio_read_channel_attribute 0x1ee4a0f9
-#SYMVER iio_read_channel_offset 0xc6f7458c
-#SYMVER iio_read_channel_processed_scale 0x5c0df96d
-#SYMVER iio_read_channel_processed 0x020e974c
-#SYMVER iio_read_channel_scale 0xc8352d2b
-#SYMVER iio_read_avail_channel_attribute 0xa5869168
-#SYMVER iio_read_avail_channel_raw 0x950f6870
-#SYMVER iio_read_max_channel_raw 0xb9240d6d
-#SYMVER iio_read_min_channel_raw 0x8c8296ec
-#SYMVER iio_get_channel_type 0x70639aa8
-#SYMVER iio_write_channel_attribute 0x99b13c93
-#SYMVER iio_write_channel_raw 0x4fc18293
-#SYMVER iio_get_channel_ext_info_count 0xdbdb6853
-#SYMVER iio_read_channel_ext_info 0xa7daa124
-#SYMVER iio_write_channel_ext_info 0x8c6ee2c0
-#SYMVER iio_read_channel_label 0x6bbabcc0
+#SYMVER iio_map_array_register 0x4d7aa7b8
+#SYMVER iio_map_array_unregister 0x48653c9c
+#SYMVER devm_iio_map_array_register 0x4819b6d3
+#SYMVER fwnode_iio_channel_get_by_name 0x887978d4
+#SYMVER iio_channel_get 0xf7f000d5
+#SYMVER iio_channel_release 0x90106065
+#SYMVER devm_iio_channel_get 0xf4d0d9fa
+#SYMVER devm_fwnode_iio_channel_get_by_name 0x5236573c
+#SYMVER iio_channel_get_all 0x953d582a
+#SYMVER iio_channel_release_all 0x6f764e31
+#SYMVER devm_iio_channel_get_all 0x1fa32f5d
+#SYMVER iio_read_channel_raw 0xa7797368
+#SYMVER iio_read_channel_average_raw 0x1876f586
+#SYMVER iio_convert_raw_to_processed 0x5ef873fb
+#SYMVER iio_read_channel_attribute 0x17c4ac37
+#SYMVER iio_read_channel_offset 0x19dfafd5
+#SYMVER iio_read_channel_processed_scale 0xfa4b2940
+#SYMVER iio_read_channel_processed 0x9900af19
+#SYMVER iio_read_channel_scale 0x0990e17d
+#SYMVER iio_read_avail_channel_attribute 0xa8973dc4
+#SYMVER iio_read_avail_channel_raw 0x4d25e5d9
+#SYMVER iio_read_max_channel_raw 0xb6374404
+#SYMVER iio_read_min_channel_raw 0x125ad2b7
+#SYMVER iio_get_channel_type 0xe8214b28
+#SYMVER iio_write_channel_attribute 0x973d66b5
+#SYMVER iio_write_channel_raw 0xb53d90e9
+#SYMVER iio_get_channel_ext_info_count 0xbd369687
+#SYMVER iio_read_channel_ext_info 0xf2a48b10
+#SYMVER iio_write_channel_ext_info 0x55b201c5
+#SYMVER iio_read_channel_label 0x4efd4cd5

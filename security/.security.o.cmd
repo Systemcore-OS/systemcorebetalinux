@@ -1,4 +1,4 @@
-savedcmd_security/security.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,security/.security.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"security/security"' -DKBUILD_BASENAME='"security"' -DKBUILD_MODNAME='"security"' -D__KBUILD_MODNAME=kmod_security -c -o security/security.o security/security.c  
+savedcmd_security/security.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,security/.security.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"security/security"' -DKBUILD_BASENAME='"security"' -DKBUILD_MODNAME='"security"' -D__KBUILD_MODNAME=kmod_security -c -o security/security.o security/security.c  
 
 source_security/security.o := security/security.c
 
@@ -165,6 +165,7 @@ deps_security/security.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -174,7 +175,6 @@ deps_security/security.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -266,6 +266,7 @@ deps_security/security.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -339,7 +340,6 @@ deps_security/security.o := \
     $(wildcard include/config/FORCE_NR_CPUS) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -603,6 +603,7 @@ deps_security/security.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -804,6 +805,8 @@ deps_security/security.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -853,8 +856,6 @@ deps_security/security.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -925,6 +926,7 @@ deps_security/security.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1060,7 +1062,6 @@ deps_security/security.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1399,6 +1400,7 @@ deps_security/security.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1468,7 +1470,6 @@ deps_security/security.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/IP_VS) \
@@ -1558,7 +1559,6 @@ deps_security/security.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NETWORK_SECMARK) \
     $(wildcard include/config/DEBUG_NET) \
@@ -1635,55 +1635,55 @@ $(deps_security/security.o):
 #SYMVER unregister_blocking_lsm_notifier 0x88822d38
 #SYMVER security_free_mnt_opts 0xf2e5bd87
 #SYMVER security_sb_eat_lsm_opts 0xb48d4d22
-#SYMVER security_sb_mnt_opts_compat 0xafaab069
-#SYMVER security_sb_remount 0x301cdc1d
-#SYMVER security_sb_set_mnt_opts 0xb4cf9acc
-#SYMVER security_sb_clone_mnt_opts 0x88a0db13
-#SYMVER security_dentry_init_security 0x2986a36f
-#SYMVER security_dentry_create_files_as 0x6672cb92
-#SYMVER security_inode_init_security 0x9d23efc1
-#SYMVER security_path_mknod 0xee2d2bc1
-#SYMVER security_path_mkdir 0x292e6655
-#SYMVER security_path_unlink 0x8e0f391e
-#SYMVER security_path_rename 0x1b0a3318
-#SYMVER security_inode_create 0xe77f6f04
-#SYMVER security_inode_mkdir 0x9f5a48b9
-#SYMVER security_inode_setattr 0x97c67aeb
-#SYMVER security_inode_listsecurity 0x23ed3fae
-#SYMVER security_inode_copy_up 0xbb75bce1
-#SYMVER security_inode_copy_up_xattr 0x94b218ca
-#SYMVER security_inode_setintegrity 0xc52c3cbf
-#SYMVER security_file_ioctl 0xe022a572
-#SYMVER security_file_ioctl_compat 0x304bca18
-#SYMVER security_mmap_backing_file 0xf3bc73c2
-#SYMVER security_file_post_open 0x1c31f161
-#SYMVER security_cred_getsecid 0x172260e6
-#SYMVER security_kernel_read_file 0xa6fbeb53
-#SYMVER security_kernel_post_read_file 0x2a4d4b29
+#SYMVER security_sb_mnt_opts_compat 0xe768d643
+#SYMVER security_sb_remount 0x7bce2534
+#SYMVER security_sb_set_mnt_opts 0xc1ce0bda
+#SYMVER security_sb_clone_mnt_opts 0x0767317d
+#SYMVER security_dentry_init_security 0x2c80a1a0
+#SYMVER security_dentry_create_files_as 0x30ae7ab6
+#SYMVER security_inode_init_security 0x72aa8b49
+#SYMVER security_path_mknod 0x215acbc9
+#SYMVER security_path_mkdir 0x41b1324d
+#SYMVER security_path_unlink 0x27118d35
+#SYMVER security_path_rename 0xc24d1829
+#SYMVER security_inode_create 0xdcf2df7b
+#SYMVER security_inode_mkdir 0x05e675f3
+#SYMVER security_inode_setattr 0xf41e0e50
+#SYMVER security_inode_listsecurity 0x27ffb07f
+#SYMVER security_inode_copy_up 0x59dfbe29
+#SYMVER security_inode_copy_up_xattr 0xf8b844f3
+#SYMVER security_inode_setintegrity 0x0bdd3b6c
+#SYMVER security_file_ioctl 0xf690c985
+#SYMVER security_file_ioctl_compat 0x1454a970
+#SYMVER security_mmap_backing_file 0x7d58c3b7
+#SYMVER security_file_post_open 0xa91bef1e
+#SYMVER security_cred_getsecid 0x4861ac89
+#SYMVER security_kernel_read_file 0x241324a4
+#SYMVER security_kernel_post_read_file 0x065b333f
 #SYMVER security_kernel_load_data 0x25bbfa9a
 #SYMVER security_kernel_post_load_data 0xd92ef192
 #SYMVER security_current_getsecid_subj 0x189adfe6
-#SYMVER security_task_getsecid_obj 0x69f9b43a
-#SYMVER security_d_instantiate 0xdaa6dca8
+#SYMVER security_task_getsecid_obj 0x9335dcba
+#SYMVER security_d_instantiate 0x5a62e073
 #SYMVER security_ismaclabel 0xcdc39c9e
 #SYMVER security_secid_to_secctx 0xf44d53da
 #SYMVER security_secctx_to_secid 0xf9c1f9ab
 #SYMVER security_release_secctx 0xed61f6b3
-#SYMVER security_inode_invalidate_secctx 0xa228d647
-#SYMVER security_inode_notifysecctx 0xcd7c5d72
-#SYMVER security_inode_setsecctx 0xccdf389e
-#SYMVER security_inode_getsecctx 0x69b395cc
-#SYMVER security_unix_stream_connect 0x1a622890
-#SYMVER security_unix_may_send 0xab8521d8
-#SYMVER security_socket_socketpair 0xe4feeef2
-#SYMVER security_sock_rcv_skb 0x348087bb
-#SYMVER security_socket_getpeersec_dgram 0xda32e87e
-#SYMVER security_sk_clone 0x24ef3fbf
-#SYMVER security_sk_classify_flow 0x8b907e9b
+#SYMVER security_inode_invalidate_secctx 0x0604e382
+#SYMVER security_inode_notifysecctx 0x8682156e
+#SYMVER security_inode_setsecctx 0xc5ae5ef6
+#SYMVER security_inode_getsecctx 0x162711d7
+#SYMVER security_unix_stream_connect 0xd38363c6
+#SYMVER security_unix_may_send 0x68200b5c
+#SYMVER security_socket_socketpair 0xf62749b0
+#SYMVER security_sock_rcv_skb 0x2dd02cfc
+#SYMVER security_socket_getpeersec_dgram 0x17a34328
+#SYMVER security_sk_clone 0xd78b6f36
+#SYMVER security_sk_classify_flow 0x1b8d6db0
 #SYMVER security_req_classify_flow 0x26e67e99
-#SYMVER security_sock_graft 0x3ef85e40
-#SYMVER security_inet_conn_request 0x9b5c3b25
-#SYMVER security_inet_conn_established 0xf2092fda
+#SYMVER security_sock_graft 0x2756b34c
+#SYMVER security_inet_conn_request 0xb898da80
+#SYMVER security_inet_conn_established 0x5ed501dd
 #SYMVER security_secmark_relabel_packet 0x2c82c36a
 #SYMVER security_secmark_refcount_inc 0x2f03fc4b
 #SYMVER security_secmark_refcount_dec 0x19bd383b
@@ -1691,13 +1691,13 @@ $(deps_security/security.o):
 #SYMVER security_tun_dev_free_security 0x50097088
 #SYMVER security_tun_dev_create 0x4f1cd128
 #SYMVER security_tun_dev_attach_queue 0x34f3484e
-#SYMVER security_tun_dev_attach 0xc810c825
+#SYMVER security_tun_dev_attach 0x2f7a089a
 #SYMVER security_tun_dev_open 0xda3d10a8
-#SYMVER security_sctp_assoc_request 0x0b0dbbbb
-#SYMVER security_sctp_bind_connect 0x815068bb
-#SYMVER security_sctp_sk_clone 0x0b4d6f95
-#SYMVER security_sctp_assoc_established 0x6507151c
+#SYMVER security_sctp_assoc_request 0x05ab3058
+#SYMVER security_sctp_bind_connect 0xac0d777b
+#SYMVER security_sctp_sk_clone 0x1559808a
+#SYMVER security_sctp_assoc_established 0x7f04b31d
 #SYMVER security_locked_down 0x54a830a5
-#SYMVER security_bdev_alloc 0xe49efddf
-#SYMVER security_bdev_free 0xca647398
-#SYMVER security_bdev_setintegrity 0x56e44e83
+#SYMVER security_bdev_alloc 0x9a5db502
+#SYMVER security_bdev_free 0x98bbae2e
+#SYMVER security_bdev_setintegrity 0xf1a48bd7

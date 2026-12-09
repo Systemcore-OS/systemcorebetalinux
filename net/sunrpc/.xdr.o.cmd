@@ -1,4 +1,4 @@
-savedcmd_net/sunrpc/xdr.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sunrpc/.xdr.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"xdr"' -DKBUILD_MODNAME='"sunrpc"' -D__KBUILD_MODNAME=kmod_sunrpc -c -o net/sunrpc/xdr.o net/sunrpc/xdr.c  
+savedcmd_net/sunrpc/xdr.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/sunrpc/.xdr.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"xdr"' -DKBUILD_MODNAME='"sunrpc"' -D__KBUILD_MODNAME=kmod_sunrpc -c -o net/sunrpc/xdr.o net/sunrpc/xdr.c  
 
 source_net/sunrpc/xdr.o := net/sunrpc/xdr.c
 
@@ -210,6 +210,7 @@ deps_net/sunrpc/xdr.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -269,6 +270,7 @@ deps_net/sunrpc/xdr.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -276,7 +278,6 @@ deps_net/sunrpc/xdr.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -317,7 +318,6 @@ deps_net/sunrpc/xdr.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -586,6 +586,7 @@ deps_net/sunrpc/xdr.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_net/sunrpc/xdr.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_net/sunrpc/xdr.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_net/sunrpc/xdr.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1036,7 +1038,6 @@ deps_net/sunrpc/xdr.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1216,7 +1217,6 @@ deps_net/sunrpc/xdr.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1323,7 +1323,6 @@ deps_net/sunrpc/xdr.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1652,45 +1651,45 @@ $(deps_net/sunrpc/xdr.o):
 #SYMVER xdr_encode_opaque 0xe5919cb1
 #SYMVER xdr_encode_string 0x05e807a9
 #SYMVER xdr_decode_string_inplace 0x2919b156
-#SYMVER xdr_terminate_string 0xd4fb6d3b
-#SYMVER xdr_buf_to_sg 0x9f966a01
-#SYMVER xdr_buf_to_sg_alloc 0x3f4efb92
-#SYMVER xdr_inline_pages 0x744fade5
-#SYMVER _copy_from_pages 0x3553ba1f
-#SYMVER xdr_stream_pos 0xa7dad1db
-#SYMVER xdr_page_pos 0x87dad28f
-#SYMVER xdr_init_encode 0x7732afad
-#SYMVER xdr_init_encode_pages 0x79ac7484
-#SYMVER __xdr_commit_encode 0xbc70ddc4
-#SYMVER xdr_reserve_space 0x09811e76
-#SYMVER xdr_reserve_space_vec 0x868f6eae
-#SYMVER xdr_truncate_encode 0x46f00226
-#SYMVER xdr_truncate_decode 0xe68c8c1a
-#SYMVER xdr_restrict_buflen 0x1320939d
-#SYMVER xdr_write_pages 0x4305976a
-#SYMVER xdr_init_decode 0x394889ac
-#SYMVER xdr_init_decode_pages 0x91ed862f
-#SYMVER xdr_finish_decode 0x3c5c2bff
-#SYMVER xdr_inline_decode 0xbc69f188
-#SYMVER xdr_read_pages 0x0e6aec82
-#SYMVER xdr_set_pagelen 0x2d307424
-#SYMVER xdr_enter_page 0x4d498f81
-#SYMVER xdr_buf_from_iov 0x0f376a01
-#SYMVER xdr_buf_subsegment 0x41e01f70
-#SYMVER xdr_stream_subsegment 0x1da5491a
-#SYMVER xdr_stream_move_subsegment 0x752e00fe
-#SYMVER xdr_stream_zero 0xadbef82b
-#SYMVER xdr_buf_trim 0xa71587d4
-#SYMVER read_bytes_from_xdr_buf 0x75738a3e
-#SYMVER write_bytes_to_xdr_buf 0x08ad9c3f
-#SYMVER xdr_decode_word 0xcf1c8ba2
-#SYMVER xdr_encode_word 0xcee32476
-#SYMVER xdr_decode_array2 0x2ce9073e
-#SYMVER xdr_encode_array2 0xda4a7225
-#SYMVER xdr_process_buf 0xc3b963ec
-#SYMVER xdr_stream_decode_opaque 0xb64b7d6a
-#SYMVER xdr_stream_decode_opaque_dup 0xfb72d03f
-#SYMVER xdr_stream_decode_string 0xa58a6d2b
-#SYMVER xdr_stream_decode_string_dup 0x5dba065f
-#SYMVER xdr_stream_decode_opaque_auth 0x45441a1a
-#SYMVER xdr_stream_encode_opaque_auth 0x2cdc654c
+#SYMVER xdr_terminate_string 0x9b874e6f
+#SYMVER xdr_buf_to_sg 0x5d5e71d7
+#SYMVER xdr_buf_to_sg_alloc 0x0692d294
+#SYMVER xdr_inline_pages 0x8ce7aaa4
+#SYMVER _copy_from_pages 0x2f1b1c99
+#SYMVER xdr_stream_pos 0x6724546a
+#SYMVER xdr_page_pos 0x5878bc0b
+#SYMVER xdr_init_encode 0x0240e206
+#SYMVER xdr_init_encode_pages 0xb2c11f44
+#SYMVER __xdr_commit_encode 0x3a9cdbb2
+#SYMVER xdr_reserve_space 0x1345e2c9
+#SYMVER xdr_reserve_space_vec 0x606083cb
+#SYMVER xdr_truncate_encode 0xfd879cf8
+#SYMVER xdr_truncate_decode 0xda571a1f
+#SYMVER xdr_restrict_buflen 0x941b38be
+#SYMVER xdr_write_pages 0xbc999f6e
+#SYMVER xdr_init_decode 0xca99505c
+#SYMVER xdr_init_decode_pages 0xe343ccfd
+#SYMVER xdr_finish_decode 0xd1b71aa8
+#SYMVER xdr_inline_decode 0x8fce1dfd
+#SYMVER xdr_read_pages 0x62e8461e
+#SYMVER xdr_set_pagelen 0x958bf357
+#SYMVER xdr_enter_page 0x106abee5
+#SYMVER xdr_buf_from_iov 0x8219cced
+#SYMVER xdr_buf_subsegment 0x33b77a9e
+#SYMVER xdr_stream_subsegment 0x90e4aedb
+#SYMVER xdr_stream_move_subsegment 0xaf7fc53f
+#SYMVER xdr_stream_zero 0x9998b031
+#SYMVER xdr_buf_trim 0xe92773db
+#SYMVER read_bytes_from_xdr_buf 0x8b210a79
+#SYMVER write_bytes_to_xdr_buf 0x738275a0
+#SYMVER xdr_decode_word 0xbd73e00f
+#SYMVER xdr_encode_word 0x0121dae9
+#SYMVER xdr_decode_array2 0xf42f7d2b
+#SYMVER xdr_encode_array2 0xb7eeaa92
+#SYMVER xdr_process_buf 0xadcfb1dd
+#SYMVER xdr_stream_decode_opaque 0x5ffffab3
+#SYMVER xdr_stream_decode_opaque_dup 0xa082efd6
+#SYMVER xdr_stream_decode_string 0x7f27126b
+#SYMVER xdr_stream_decode_string_dup 0x2d7965f6
+#SYMVER xdr_stream_decode_opaque_auth 0x5f9358d5
+#SYMVER xdr_stream_encode_opaque_auth 0x3b51d775

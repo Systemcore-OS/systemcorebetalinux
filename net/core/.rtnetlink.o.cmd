@@ -1,4 +1,4 @@
-savedcmd_net/core/rtnetlink.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.rtnetlink.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/rtnetlink"' -DKBUILD_BASENAME='"rtnetlink"' -DKBUILD_MODNAME='"rtnetlink"' -D__KBUILD_MODNAME=kmod_rtnetlink -c -o net/core/rtnetlink.o net/core/rtnetlink.c  
+savedcmd_net/core/rtnetlink.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.rtnetlink.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/rtnetlink"' -DKBUILD_BASENAME='"rtnetlink"' -DKBUILD_MODNAME='"rtnetlink"' -D__KBUILD_MODNAME=kmod_rtnetlink -c -o net/core/rtnetlink.o net/core/rtnetlink.c  
 
 source_net/core/rtnetlink.o := net/core/rtnetlink.c
 
@@ -219,6 +219,7 @@ deps_net/core/rtnetlink.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -278,6 +279,7 @@ deps_net/core/rtnetlink.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -285,7 +287,6 @@ deps_net/core/rtnetlink.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -325,7 +326,6 @@ deps_net/core/rtnetlink.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/string.h \
@@ -589,6 +589,7 @@ deps_net/core/rtnetlink.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -779,6 +780,8 @@ deps_net/core/rtnetlink.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -828,8 +831,6 @@ deps_net/core/rtnetlink.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -903,6 +904,7 @@ deps_net/core/rtnetlink.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1049,7 +1051,6 @@ deps_net/core/rtnetlink.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1133,7 +1134,6 @@ deps_net/core/rtnetlink.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1467,7 +1467,6 @@ deps_net/core/rtnetlink.o := \
   include/net/net_namespace.h \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1741,37 +1740,37 @@ net/core/rtnetlink.o: $(deps_net/core/rtnetlink.o)
 $(deps_net/core/rtnetlink.o):
 #SYMVER rtnl_lock 0xc7a4fbed
 #SYMVER rtnl_lock_killable 0x6b55acd0
-#SYMVER rtnl_kfree_skbs 0xa5ef5499
+#SYMVER rtnl_kfree_skbs 0x4bd136dd
 #SYMVER rtnl_unlock 0x6e720ff2
 #SYMVER rtnl_trylock 0xf4f14de6
 #SYMVER rtnl_is_locked 0x85670f1d
 #SYMVER refcount_dec_and_rtnl_lock 0xa74c9877
-#SYMVER rtnl_register_module 0x67678b60
+#SYMVER rtnl_register_module 0x79f4645d
 #SYMVER rtnl_unregister 0x07b52e38
 #SYMVER rtnl_unregister_all 0x579e0bf5
-#SYMVER __rtnl_register_many 0x6b228fd7
-#SYMVER __rtnl_unregister_many 0x5dc2c08d
-#SYMVER __rtnl_link_register 0x68ecaf6f
-#SYMVER rtnl_link_register 0x79c0a81d
-#SYMVER __rtnl_link_unregister 0xfae6ec63
-#SYMVER rtnl_link_unregister 0x6399ac0a
-#SYMVER rtnl_af_register 0x7f4b29d7
-#SYMVER rtnl_af_unregister 0xbc591e2b
-#SYMVER rtnl_unicast 0x26b2c4de
-#SYMVER rtnl_notify 0x7152408e
-#SYMVER rtnl_set_sk_err 0x9fd92a8d
-#SYMVER rtnetlink_put_metrics 0x557e3b1d
-#SYMVER rtnl_put_cacheinfo 0xf29441f2
-#SYMVER netdev_set_operstate 0x8ad40d10
-#SYMVER rtnl_get_net_ns_capable 0x2de7ea03
-#SYMVER rtnl_dev_link_net_capable 0x380b1a97
+#SYMVER __rtnl_register_many 0xbf19c45d
+#SYMVER __rtnl_unregister_many 0xbfc560c7
+#SYMVER __rtnl_link_register 0xb3f12f4d
+#SYMVER rtnl_link_register 0x1d3c8810
+#SYMVER __rtnl_link_unregister 0xd9d22ab2
+#SYMVER rtnl_link_unregister 0x007c27b0
+#SYMVER rtnl_af_register 0x2771491f
+#SYMVER rtnl_af_unregister 0xb88245cf
+#SYMVER rtnl_unicast 0x9a0a058b
+#SYMVER rtnl_notify 0x40d67ec6
+#SYMVER rtnl_set_sk_err 0x02f818a4
+#SYMVER rtnetlink_put_metrics 0x8671136b
+#SYMVER rtnl_put_cacheinfo 0xd33d5b6e
+#SYMVER netdev_set_operstate 0xa7023425
+#SYMVER rtnl_get_net_ns_capable 0x037d4c2e
+#SYMVER rtnl_dev_link_net_capable 0xf26759a5
 #SYMVER rtnl_nla_parse_ifinfomsg 0xef5f7e8b
-#SYMVER rtnl_link_get_net 0x64243cd4
-#SYMVER rtnl_delete_link 0x1b60c71d
-#SYMVER rtnl_configure_link 0xd4b6b38d
-#SYMVER rtnl_create_link 0xeea25ad9
-#SYMVER ndo_dflt_fdb_add 0x8e8ab83f
-#SYMVER ndo_dflt_fdb_del 0x98763ca3
-#SYMVER ndo_dflt_fdb_dump 0x2bafeee3
-#SYMVER ndo_dflt_bridge_getlink 0xbd9c04f1
-#SYMVER rtnl_offload_xstats_notify 0xabe51dcc
+#SYMVER rtnl_link_get_net 0x0da6fa1f
+#SYMVER rtnl_delete_link 0xd79a1d4b
+#SYMVER rtnl_configure_link 0x1b112575
+#SYMVER rtnl_create_link 0x36ed02da
+#SYMVER ndo_dflt_fdb_add 0x9eee614d
+#SYMVER ndo_dflt_fdb_del 0x641bd00a
+#SYMVER ndo_dflt_fdb_dump 0xb4bd57e6
+#SYMVER ndo_dflt_bridge_getlink 0x17957eff
+#SYMVER rtnl_offload_xstats_notify 0x17e441da

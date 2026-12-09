@@ -36,7 +36,7 @@ nfs4trace.o: fs/nfs/nfs4trace.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -445,9 +445,9 @@ nfs4trace.o: fs/nfs/nfs4trace.c include/linux/compiler-version.h \
  include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/perf_regs.h \
- arch/arm64/include/uapi/asm/perf_regs.h include/trace/stages/init.h \
- include/trace/stages/stage1_struct_define.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
+ include/trace/stages/init.h include/trace/stages/stage1_struct_define.h \
  include/trace/stages/stage2_data_offsets.h \
  include/trace/stages/stage3_trace_output.h \
  include/trace/stages/stage4_event_fields.h \

@@ -34,7 +34,7 @@ fscache_io.o: fs/netfs/fscache_io.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -315,29 +315,30 @@ fscache_io.o: fs/netfs/fscache_io.c include/linux/compiler-version.h \
  include/asm-generic/kprobes.h arch/arm64/include/asm/kgdb.h \
  include/asm-generic/cacheflush.h include/linux/kmsan.h \
  include/linux/dma-direction.h include/linux/highmem-internal.h \
- include/linux/hugetlb_inline.h include/linux/writeback.h \
- include/linux/flex_proportions.h include/linux/backing-dev-defs.h \
- include/linux/blk_types.h include/linux/bvec.h include/linux/device.h \
- include/linux/dev_printk.h include/linux/energy_model.h \
- include/linux/sched/cpufreq.h include/linux/sched/topology.h \
- include/linux/sched/idle.h include/linux/sched/sd_flags.h \
- include/linux/klist.h include/linux/pm.h include/linux/device/bus.h \
- include/linux/device/class.h include/linux/device/devres.h \
- include/linux/device/driver.h arch/arm64/include/asm/device.h \
- include/linux/pm_wakeup.h include/linux/pagevec.h include/linux/cgroup.h \
- include/uapi/linux/cgroupstats.h include/uapi/linux/taskstats.h \
- include/linux/seq_file.h include/linux/string_helpers.h \
- include/linux/ctype.h include/linux/string_choices.h \
- include/linux/user_namespace.h include/linux/kernel_stat.h \
- include/linux/cgroup-defs.h include/linux/u64_stats_sync.h \
+ include/linux/hugetlb_inline.h include/linux/rolling_buffer.h \
+ include/linux/folio_queue.h include/linux/pagevec.h \
+ include/linux/writeback.h include/linux/flex_proportions.h \
+ include/linux/backing-dev-defs.h include/linux/blk_types.h \
+ include/linux/bvec.h include/linux/device.h include/linux/dev_printk.h \
+ include/linux/energy_model.h include/linux/sched/cpufreq.h \
+ include/linux/sched/topology.h include/linux/sched/idle.h \
+ include/linux/sched/sd_flags.h include/linux/klist.h include/linux/pm.h \
+ include/linux/device/bus.h include/linux/device/class.h \
+ include/linux/device/devres.h include/linux/device/driver.h \
+ arch/arm64/include/asm/device.h include/linux/pm_wakeup.h \
+ include/linux/cgroup.h include/uapi/linux/cgroupstats.h \
+ include/uapi/linux/taskstats.h include/linux/seq_file.h \
+ include/linux/string_helpers.h include/linux/ctype.h \
+ include/linux/string_choices.h include/linux/user_namespace.h \
+ include/linux/kernel_stat.h include/linux/cgroup-defs.h \
+ include/linux/u64_stats_sync.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
  include/linux/bpf-cgroup-defs.h include/linux/psi_types.h \
  include/linux/kthread.h include/linux/cgroup_subsys.h \
  include/linux/cgroup_refcnt.h include/linux/bio.h \
- include/linux/mempool.h fs/netfs/internal.h include/linux/folio_queue.h \
- include/trace/events/netfs.h include/linux/tracepoint.h \
- include/linux/static_call.h include/linux/cpu.h include/linux/node.h \
- include/linux/cpuhotplug.h include/linux/cpuhplock.h \
- include/linux/cpu_smt.h include/trace/define_trace.h \
- include/trace/events/fscache.h
+ include/linux/mempool.h fs/netfs/internal.h include/trace/events/netfs.h \
+ include/linux/tracepoint.h include/linux/static_call.h \
+ include/linux/cpu.h include/linux/node.h include/linux/cpuhotplug.h \
+ include/linux/cpuhplock.h include/linux/cpu_smt.h \
+ include/trace/define_trace.h include/trace/events/fscache.h

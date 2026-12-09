@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_gem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_gem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_gem"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_gem.o drivers/gpu/drm/drm_gem.c  
+savedcmd_drivers/gpu/drm/drm_gem.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_gem.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_gem"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_gem.o drivers/gpu/drm/drm_gem.c  
 
 source_drivers/gpu/drm/drm_gem.o := drivers/gpu/drm/drm_gem.c
 
@@ -101,6 +101,7 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -110,7 +111,6 @@ deps_drivers/gpu/drm/drm_gem.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/linkage.h \
     $(wildcard include/config/ARCH_USE_SYM_ANNOTATIONS) \
@@ -294,6 +294,7 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   include/linux/page-flags.h \
@@ -319,6 +320,7 @@ deps_drivers/gpu/drm/drm_gem.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -344,7 +346,6 @@ deps_drivers/gpu/drm/drm_gem.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -634,7 +635,6 @@ deps_drivers/gpu/drm/drm_gem.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -692,6 +692,7 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -742,6 +743,8 @@ deps_drivers/gpu/drm/drm_gem.o := \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/TREE_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -901,8 +904,6 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -984,6 +985,7 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1026,7 +1028,6 @@ deps_drivers/gpu/drm/drm_gem.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1431,38 +1432,38 @@ deps_drivers/gpu/drm/drm_gem.o := \
 drivers/gpu/drm/drm_gem.o: $(deps_drivers/gpu/drm/drm_gem.o)
 
 $(deps_drivers/gpu/drm/drm_gem.o):
-#SYMVER drm_gem_object_init_with_mnt 0x084ef9cd
-#SYMVER drm_gem_object_init 0xa187c3eb
-#SYMVER drm_gem_private_object_init 0xf4c91a26
-#SYMVER drm_gem_private_object_fini 0xab13540c
-#SYMVER drm_gem_handle_delete 0x26edd6a0
-#SYMVER drm_gem_dumb_map_offset 0x339d8366
-#SYMVER drm_gem_handle_create 0x96125e81
-#SYMVER drm_gem_free_mmap_offset 0x5ac3546f
-#SYMVER drm_gem_create_mmap_offset_size 0x4638d2c2
-#SYMVER drm_gem_create_mmap_offset 0x3d05f875
-#SYMVER drm_gem_get_pages 0x1e77dc30
-#SYMVER drm_gem_put_pages 0x107b6e90
-#SYMVER drm_gem_objects_lookup 0x0bf76413
-#SYMVER drm_gem_object_lookup 0xf1b06c49
-#SYMVER drm_gem_dma_resv_wait 0x98ecdb80
-#SYMVER drm_gem_object_release 0x98e7dde8
+#SYMVER drm_gem_object_init_with_mnt 0x148ac4d8
+#SYMVER drm_gem_object_init 0x363fceba
+#SYMVER drm_gem_private_object_init 0x4e48279b
+#SYMVER drm_gem_private_object_fini 0x86f396c1
+#SYMVER drm_gem_handle_delete 0x1a9ba150
+#SYMVER drm_gem_dumb_map_offset 0x471e10a2
+#SYMVER drm_gem_handle_create 0xa00a5e81
+#SYMVER drm_gem_free_mmap_offset 0xd456b0ef
+#SYMVER drm_gem_create_mmap_offset_size 0x44b1fb22
+#SYMVER drm_gem_create_mmap_offset 0xdedba57d
+#SYMVER drm_gem_get_pages 0xb3c08f8e
+#SYMVER drm_gem_put_pages 0xaf092ed0
+#SYMVER drm_gem_objects_lookup 0x8b80f381
+#SYMVER drm_gem_object_lookup 0xb43424e3
+#SYMVER drm_gem_dma_resv_wait 0x07a61576
+#SYMVER drm_gem_object_release 0x26151989
 #SYMVER drm_gem_object_free 0xd680a377
-#SYMVER drm_gem_vm_open 0xe5bcff1e
-#SYMVER drm_gem_vm_close 0x595f3baa
-#SYMVER drm_gem_mmap_obj 0xa7c3d1c8
-#SYMVER drm_gem_mmap 0xa6514271
-#SYMVER drm_gem_vmap 0x4ee0fbc1
-#SYMVER drm_gem_vunmap 0x7bc7d528
-#SYMVER drm_gem_lock 0x827e432e
-#SYMVER drm_gem_unlock 0x580b7c67
-#SYMVER drm_gem_vmap_unlocked 0x73a0cb90
-#SYMVER drm_gem_vunmap_unlocked 0x57641d48
-#SYMVER drm_gem_lock_reservations 0xfcf56df2
-#SYMVER drm_gem_unlock_reservations 0x56e0d19c
-#SYMVER drm_gem_lru_init 0x31b96455
-#SYMVER drm_gem_lru_remove 0x5d5f249d
-#SYMVER drm_gem_lru_move_tail_locked 0x5be22d99
-#SYMVER drm_gem_lru_move_tail 0x9c1966e0
-#SYMVER drm_gem_lru_scan 0x1214a041
-#SYMVER drm_gem_evict 0x16c97a47
+#SYMVER drm_gem_vm_open 0x53cba761
+#SYMVER drm_gem_vm_close 0x8b77d1b9
+#SYMVER drm_gem_mmap_obj 0x3f682cc7
+#SYMVER drm_gem_mmap 0x45a9bf69
+#SYMVER drm_gem_vmap 0x2f0e95e6
+#SYMVER drm_gem_vunmap 0xcc2c16c5
+#SYMVER drm_gem_lock 0xac8445e9
+#SYMVER drm_gem_unlock 0x9a7575ac
+#SYMVER drm_gem_vmap_unlocked 0x189ce9ea
+#SYMVER drm_gem_vunmap_unlocked 0xb6a6942c
+#SYMVER drm_gem_lock_reservations 0xc44c1bdc
+#SYMVER drm_gem_unlock_reservations 0xec0bded4
+#SYMVER drm_gem_lru_init 0x9f716fd1
+#SYMVER drm_gem_lru_remove 0xff526a6a
+#SYMVER drm_gem_lru_move_tail_locked 0xdab56dd9
+#SYMVER drm_gem_lru_move_tail 0x9290033e
+#SYMVER drm_gem_lru_scan 0xba107f4b
+#SYMVER drm_gem_evict 0x509b95c2

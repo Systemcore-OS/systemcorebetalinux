@@ -1,4 +1,4 @@
-savedcmd_drivers/gpu/drm/drm_modes.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_modes.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_modes"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_modes.o drivers/gpu/drm/drm_modes.c  
+savedcmd_drivers/gpu/drm/drm_modes.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/gpu/drm/.drm_modes.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464 -Wextra -Wunused -Wno-unused-parameter -Wrestrict -Wmissing-format-attribute -Wold-style-definition -Wmissing-include-dirs -Wunused-but-set-variable -Wunused-const-variable -Wpacked-not-aligned -Wformat-overflow -Wstringop-truncation -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-sign-compare  -DMODULE  -DKBUILD_BASENAME='"drm_modes"' -DKBUILD_MODNAME='"drm"' -D__KBUILD_MODNAME=kmod_drm -c -o drivers/gpu/drm/drm_modes.o drivers/gpu/drm/drm_modes.c  
 
 source_drivers/gpu/drm/drm_modes.o := drivers/gpu/drm/drm_modes.c
 
@@ -208,6 +208,7 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -215,7 +216,6 @@ deps_drivers/gpu/drm/drm_modes.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
   include/linux/kern_levels.h \
@@ -295,6 +295,7 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -351,7 +352,6 @@ deps_drivers/gpu/drm/drm_modes.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -571,6 +571,7 @@ deps_drivers/gpu/drm/drm_modes.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -698,7 +699,6 @@ deps_drivers/gpu/drm/drm_modes.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -752,6 +752,7 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -802,6 +803,8 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -954,8 +957,6 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -1016,6 +1017,7 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/posix-timers.h \
   include/linux/alarmtimer.h \
@@ -1274,7 +1276,6 @@ deps_drivers/gpu/drm/drm_modes.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
   include/linux/writeback.h \
@@ -1441,38 +1442,38 @@ drivers/gpu/drm/drm_modes.o: $(deps_drivers/gpu/drm/drm_modes.o)
 
 $(deps_drivers/gpu/drm/drm_modes.o):
 #SYMVER drm_mode_debug_printmodeline 0x2ed3c600
-#SYMVER drm_mode_create 0xfe48c639
-#SYMVER drm_mode_destroy 0x59e51cf2
-#SYMVER drm_mode_probed_add 0x1086fd69
-#SYMVER drm_analog_tv_mode 0xa9c55412
-#SYMVER drm_cvt_mode 0x2ecf2bbf
-#SYMVER drm_gtf_mode_complex 0x81181ee7
-#SYMVER drm_gtf_mode 0xb5e0d857
+#SYMVER drm_mode_create 0x2981faf4
+#SYMVER drm_mode_destroy 0xbdc55396
+#SYMVER drm_mode_probed_add 0x083a9e67
+#SYMVER drm_analog_tv_mode 0xefede909
+#SYMVER drm_cvt_mode 0xc3f72b3b
+#SYMVER drm_gtf_mode_complex 0x269269ec
+#SYMVER drm_gtf_mode 0xd24c1ec7
 #SYMVER drm_display_mode_from_videomode 0x66cf2f64
 #SYMVER drm_display_mode_to_videomode 0xfe9f72f3
 #SYMVER drm_bus_flags_from_videomode 0xad885165
-#SYMVER of_get_drm_display_mode 0xc25f93e5
-#SYMVER of_get_drm_panel_display_mode 0xf40feefe
+#SYMVER of_get_drm_display_mode 0x0797e526
+#SYMVER of_get_drm_panel_display_mode 0x80930569
 #SYMVER drm_mode_set_name 0x4a35d30d
 #SYMVER drm_mode_vrefresh 0xf1b5340a
 #SYMVER drm_mode_get_hv_timing 0x4403a9c3
 #SYMVER drm_mode_set_crtcinfo 0x4575a0ca
 #SYMVER drm_mode_copy 0x9ce050be
 #SYMVER drm_mode_init 0xcdb99cc9
-#SYMVER drm_mode_duplicate 0x4b24d78a
+#SYMVER drm_mode_duplicate 0x041ff333
 #SYMVER drm_mode_match 0x9b95c885
 #SYMVER drm_mode_equal 0x0d9b4753
 #SYMVER drm_mode_equal_no_clocks 0x3ab87110
 #SYMVER drm_mode_equal_no_clocks_no_stereo 0x24d124ac
-#SYMVER drm_mode_validate_driver 0xef6dc271
+#SYMVER drm_mode_validate_driver 0x0a8e6f6d
 #SYMVER drm_mode_validate_size 0xd7a9cf42
-#SYMVER drm_mode_validate_ycbcr420 0x4c86e125
-#SYMVER drm_mode_prune_invalid 0x404429d0
+#SYMVER drm_mode_validate_ycbcr420 0x53548576
+#SYMVER drm_mode_prune_invalid 0x4be794a8
 #SYMVER drm_mode_sort 0xf1421d13
-#SYMVER drm_connector_list_update 0x52be759a
-#SYMVER drm_mode_parse_command_line_for_connector 0xff45feab
-#SYMVER drm_mode_create_from_cmdline_mode 0xa15213fe
+#SYMVER drm_connector_list_update 0x5047aa31
+#SYMVER drm_mode_parse_command_line_for_connector 0xe92eabd1
+#SYMVER drm_mode_create_from_cmdline_mode 0xa1113ddf
 #SYMVER drm_mode_is_420_only 0xe7a9ecea
 #SYMVER drm_mode_is_420_also 0xace169b3
 #SYMVER drm_mode_is_420 0x784d6883
-#SYMVER drm_set_preferred_mode 0x745b90c3
+#SYMVER drm_set_preferred_mode 0xe74eabb3

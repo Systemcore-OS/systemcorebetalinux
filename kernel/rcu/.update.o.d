@@ -198,7 +198,7 @@ update.o: kernel/rcu/update.c include/linux/compiler-version.h \
  arch/arm64/include/asm/mmu.h include/linux/page-flags.h \
  include/linux/local_lock.h include/linux/local_lock_internal.h \
  include/linux/zswap.h include/linux/memory_hotplug.h \
- include/linux/notifier.h include/linux/srcu.h \
+ include/linux/notifier.h include/linux/srcu.h include/linux/rculist.h \
  include/linux/rcu_segcblist.h include/linux/srcutree.h \
  include/linux/rcu_node_tree.h arch/arm64/include/generated/asm/mmzone.h \
  include/asm-generic/mmzone.h arch/arm64/include/asm/topology.h \
@@ -233,11 +233,10 @@ update.o: kernel/rcu/update.c include/linux/compiler-version.h \
  arch/arm64/include/generated/asm/hw_irq.h include/asm-generic/hw_irq.h \
  include/linux/hrtimer.h include/linux/hrtimer_defs.h \
  include/linux/timerqueue.h include/linux/sched/signal.h \
- include/linux/rculist.h include/linux/signal.h \
- include/linux/sched/jobctl.h include/linux/sched/task.h \
- include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
- include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
- arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/signal.h include/linux/sched/jobctl.h \
+ include/linux/sched/task.h include/linux/uaccess.h \
+ include/linux/fault-inject-usercopy.h include/linux/nospec.h \
+ arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/extable.h \
  include/asm-generic/access_ok.h include/linux/cred.h \
  include/linux/capability.h include/uapi/linux/capability.h \
@@ -332,9 +331,9 @@ update.o: kernel/rcu/update.c include/linux/compiler-version.h \
  arch/arm64/include/asm/arch_gicv3.h \
  include/linux/irqchip/arm-gic-common.h \
  include/linux/irqchip/arm-vgic-info.h include/asm-generic/mmu_context.h \
- include/linux/irq_work.h arch/arm64/include/asm/irq_work.h \
- include/linux/rcupdate_trace.h kernel/rcu/rcu.h \
- include/trace/events/rcu.h include/linux/tracepoint.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ arch/arm64/include/asm/irq_work.h include/linux/rcupdate_trace.h \
+ kernel/rcu/rcu.h include/trace/events/rcu.h include/linux/tracepoint.h \
  include/linux/static_call.h include/trace/define_trace.h \
  include/trace/trace_events.h include/linux/trace_events.h \
  include/linux/ring_buffer.h include/linux/seq_file.h \

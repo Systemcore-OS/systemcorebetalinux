@@ -1,4 +1,4 @@
-savedcmd_mm/gup.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.gup.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"mm/gup"' -DKBUILD_BASENAME='"gup"' -DKBUILD_MODNAME='"gup"' -D__KBUILD_MODNAME=kmod_gup -c -o mm/gup.o mm/gup.c  
+savedcmd_mm/gup.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,mm/.gup.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"mm/gup"' -DKBUILD_BASENAME='"gup"' -DKBUILD_MODNAME='"gup"' -D__KBUILD_MODNAME=kmod_gup -c -o mm/gup.o mm/gup.c  
 
 source_mm/gup.o := mm/gup.c
 
@@ -548,6 +548,7 @@ deps_mm/gup.o := \
     $(wildcard include/config/USERFAULTFD) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/ARCH_WANT_BATCHED_UNMAP_TLB_FLUSH) \
@@ -674,7 +675,6 @@ deps_mm/gup.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -728,6 +728,7 @@ deps_mm/gup.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -780,6 +781,8 @@ deps_mm/gup.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -875,8 +878,6 @@ deps_mm/gup.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/lockref.h \
@@ -1395,25 +1396,25 @@ deps_mm/gup.o := \
 mm/gup.o: $(deps_mm/gup.o)
 
 $(deps_mm/gup.o):
-#SYMVER unpin_user_page 0x97fc413c
-#SYMVER unpin_folio 0x3484769a
-#SYMVER unpin_user_pages_dirty_lock 0x9a18d187
-#SYMVER unpin_user_page_range_dirty_lock 0xa31e1b07
-#SYMVER unpin_user_pages 0xbe767a01
-#SYMVER unpin_user_folio 0x4f738871
-#SYMVER unpin_folios 0x62d94e1b
-#SYMVER fixup_user_fault 0xaf3f3a62
+#SYMVER unpin_user_page 0xe4c6ac3e
+#SYMVER unpin_folio 0x5ae88596
+#SYMVER unpin_user_pages_dirty_lock 0x601cd6c0
+#SYMVER unpin_user_page_range_dirty_lock 0xfb1aa776
+#SYMVER unpin_user_pages 0x0cf30be0
+#SYMVER unpin_user_folio 0x54177d0a
+#SYMVER unpin_folios 0x5a5d0064
+#SYMVER fixup_user_fault 0x1627b7ea
 #SYMVER fault_in_writeable 0xc0364007
 #SYMVER fault_in_subpage_writeable 0x1d9672bd
 #SYMVER fault_in_safe_writeable 0xfb348fea
 #SYMVER fault_in_readable 0x8e3e0f7d
-#SYMVER get_user_pages_remote 0x77172c66
-#SYMVER get_user_pages 0xb5b226b8
-#SYMVER get_user_pages_unlocked 0x8f62f7d9
-#SYMVER get_user_pages_fast_only 0x654e90da
-#SYMVER get_user_pages_fast 0xb7a06cf0
-#SYMVER pin_user_pages_fast 0x98325360
-#SYMVER pin_user_pages_remote 0x28a78f02
-#SYMVER pin_user_pages 0x2077bdac
-#SYMVER pin_user_pages_unlocked 0xdf2a7bdf
-#SYMVER memfd_pin_folios 0xa82382b0
+#SYMVER get_user_pages_remote 0xcbe1888a
+#SYMVER get_user_pages 0x847ed9da
+#SYMVER get_user_pages_unlocked 0xb4ad1dd0
+#SYMVER get_user_pages_fast_only 0x48ffcf26
+#SYMVER get_user_pages_fast 0x8a04be44
+#SYMVER pin_user_pages_fast 0x8101193f
+#SYMVER pin_user_pages_remote 0x0d5d208e
+#SYMVER pin_user_pages 0x3fff3298
+#SYMVER pin_user_pages_unlocked 0xc41f0d96
+#SYMVER memfd_pin_folios 0x12baab6a

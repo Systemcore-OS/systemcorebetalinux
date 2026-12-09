@@ -137,11 +137,12 @@ cs42xx8.o: sound/soc/codecs/cs42xx8.c include/linux/compiler-version.h \
  include/linux/spinlock_api_smp.h include/linux/spinlock_rt.h \
  include/linux/rwlock_rt.h include/linux/srcu.h include/linux/rcupdate.h \
  include/linux/context_tracking_irq.h include/linux/rcutree.h \
- include/linux/workqueue.h include/linux/timer.h include/linux/ktime.h \
- include/linux/jiffies.h include/linux/math64.h include/vdso/math64.h \
- include/linux/time.h include/linux/time64.h include/vdso/time64.h \
- include/uapi/linux/time.h include/uapi/linux/time_types.h \
- include/linux/time32.h include/linux/timex.h include/uapi/linux/timex.h \
+ include/linux/rculist.h include/linux/workqueue.h include/linux/timer.h \
+ include/linux/ktime.h include/linux/jiffies.h include/linux/math64.h \
+ include/vdso/math64.h include/linux/time.h include/linux/time64.h \
+ include/vdso/time64.h include/uapi/linux/time.h \
+ include/uapi/linux/time_types.h include/linux/time32.h \
+ include/linux/timex.h include/uapi/linux/timex.h \
  arch/arm64/include/asm/timex.h arch/arm64/include/asm/arch_timer.h \
  include/linux/percpu.h include/linux/alloc_tag.h include/linux/codetag.h \
  include/linux/sched.h include/uapi/linux/sched.h \
@@ -211,12 +212,11 @@ cs42xx8.o: sound/soc/codecs/cs42xx8.c include/linux/compiler-version.h \
  include/asm-generic/user.h include/uapi/linux/elf.h \
  include/uapi/linux/elf-em.h include/linux/fs.h include/linux/wait_bit.h \
  include/linux/kdev_t.h include/uapi/linux/kdev_t.h \
- include/linux/dcache.h include/linux/rculist.h \
- include/linux/rculist_bl.h include/linux/list_bl.h \
- include/linux/bit_spinlock.h include/linux/lockref.h \
- include/linux/stringhash.h include/linux/hash.h include/linux/path.h \
- include/linux/list_lru.h include/linux/shrinker.h include/linux/xarray.h \
- include/linux/kconfig.h include/linux/sched/mm.h \
+ include/linux/dcache.h include/linux/rculist_bl.h \
+ include/linux/list_bl.h include/linux/bit_spinlock.h \
+ include/linux/lockref.h include/linux/stringhash.h include/linux/hash.h \
+ include/linux/path.h include/linux/list_lru.h include/linux/shrinker.h \
+ include/linux/xarray.h include/linux/kconfig.h include/linux/sched/mm.h \
  include/linux/sync_core.h include/linux/sched/coredump.h \
  include/linux/radix-tree.h include/linux/pid.h \
  include/linux/capability.h include/uapi/linux/capability.h \
@@ -337,18 +337,17 @@ cs42xx8.o: sound/soc/codecs/cs42xx8.c include/linux/compiler-version.h \
  include/linux/node.h include/linux/pagemap.h \
  include/linux/hugetlb_inline.h include/uapi/linux/mempolicy.h \
  include/linux/freezer.h include/uapi/regulator/regulator.h \
- include/sound/pcm_params.h include/sound/pcm.h include/sound/asound.h \
- include/uapi/sound/asound.h include/sound/memalloc.h \
- include/sound/minors.h include/linux/poll.h include/uapi/linux/poll.h \
- arch/arm64/include/generated/uapi/asm/poll.h \
+ include/sound/pcm_params.h include/sound/pcm.h include/sound/core.h \
+ include/sound/asound.h include/uapi/sound/asound.h \
+ include/sound/memalloc.h include/sound/minors.h include/linux/poll.h \
+ include/uapi/linux/poll.h arch/arm64/include/generated/uapi/asm/poll.h \
  include/uapi/asm-generic/poll.h include/uapi/linux/eventpoll.h \
  include/linux/pm_qos.h include/linux/plist.h include/sound/pcm_oss.h \
  include/sound/soc.h include/linux/of.h include/linux/mod_devicetable.h \
  include/uapi/linux/mei.h include/uapi/linux/mei_uuid.h \
  include/linux/property.h include/sound/ac97_codec.h \
  include/sound/ac97/regs.h include/sound/control.h include/sound/info.h \
- include/sound/core.h include/sound/compress_driver.h \
- include/uapi/sound/compress_offload.h \
+ include/sound/compress_driver.h include/uapi/sound/compress_offload.h \
  include/uapi/sound/compress_params.h include/linux/platform_device.h \
  include/linux/regmap.h include/linux/iopoll.h include/sound/soc-dapm.h \
  include/sound/soc-topology.h include/uapi/sound/asoc.h \

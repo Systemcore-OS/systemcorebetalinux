@@ -1,4 +1,4 @@
-savedcmd_drivers/usb/serial/generic.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/serial/.generic.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"generic"' -DKBUILD_MODNAME='"usbserial"' -D__KBUILD_MODNAME=kmod_usbserial -c -o drivers/usb/serial/generic.o drivers/usb/serial/generic.c  
+savedcmd_drivers/usb/serial/generic.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/usb/serial/.generic.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"generic"' -DKBUILD_MODNAME='"usbserial"' -D__KBUILD_MODNAME=kmod_usbserial -c -o drivers/usb/serial/generic.o drivers/usb/serial/generic.c  
 
 source_drivers/usb/serial/generic.o := drivers/usb/serial/generic.c
 
@@ -234,6 +234,7 @@ deps_drivers/usb/serial/generic.o := \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/AUDIT) \
     $(wildcard include/config/STACK_GROWSUP) \
+  include/linux/cleanup.h \
   include/linux/rculist.h \
     $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/list.h \
@@ -268,7 +269,6 @@ deps_drivers/usb/serial/generic.o := \
     $(wildcard include/config/DEBUG_IRQFLAGS) \
     $(wildcard include/config/TRACE_IRQFLAGS_SUPPORT) \
   include/linux/irqflags_types.h \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/irqflags.h \
     $(wildcard include/config/ARM64_DEBUG_PRIORITY_MASKING) \
   arch/arm64/include/asm/ptrace.h \
@@ -577,6 +577,7 @@ deps_drivers/usb/serial/generic.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -758,6 +759,7 @@ deps_drivers/usb/serial/generic.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1144,19 +1146,19 @@ deps_drivers/usb/serial/generic.o := \
 drivers/usb/serial/generic.o: $(deps_drivers/usb/serial/generic.o)
 
 $(deps_drivers/usb/serial/generic.o):
-#SYMVER usb_serial_generic_open 0x278a4121
-#SYMVER usb_serial_generic_close 0x8ce675e7
-#SYMVER usb_serial_generic_write_start 0x45ef48ec
-#SYMVER usb_serial_generic_write 0x23143e60
-#SYMVER usb_serial_generic_chars_in_buffer 0xebd9a154
-#SYMVER usb_serial_generic_wait_until_sent 0x9ca889d2
-#SYMVER usb_serial_generic_submit_read_urbs 0xcbe14eb8
-#SYMVER usb_serial_generic_process_read_urb 0x9c13bac9
-#SYMVER usb_serial_generic_read_bulk_callback 0x9c12aea7
-#SYMVER usb_serial_generic_write_bulk_callback 0xf5e2cf79
-#SYMVER usb_serial_generic_throttle 0x551df5df
-#SYMVER usb_serial_generic_unthrottle 0x4b57df25
-#SYMVER usb_serial_generic_tiocmiwait 0x68ee1738
-#SYMVER usb_serial_generic_get_icount 0x48ada54d
-#SYMVER usb_serial_handle_dcd_change 0xbbcc5018
-#SYMVER usb_serial_generic_resume 0xdf77dfd3
+#SYMVER usb_serial_generic_open 0x09df776f
+#SYMVER usb_serial_generic_close 0x1f29a3ec
+#SYMVER usb_serial_generic_write_start 0x2be362fe
+#SYMVER usb_serial_generic_write 0xce2574a3
+#SYMVER usb_serial_generic_chars_in_buffer 0x0792d1fc
+#SYMVER usb_serial_generic_wait_until_sent 0xbb693304
+#SYMVER usb_serial_generic_submit_read_urbs 0xf85e6e95
+#SYMVER usb_serial_generic_process_read_urb 0x28f7b6c4
+#SYMVER usb_serial_generic_read_bulk_callback 0xa02cf340
+#SYMVER usb_serial_generic_write_bulk_callback 0x498a260a
+#SYMVER usb_serial_generic_throttle 0xe77df70c
+#SYMVER usb_serial_generic_unthrottle 0x39b0067d
+#SYMVER usb_serial_generic_tiocmiwait 0x17e3dbc2
+#SYMVER usb_serial_generic_get_icount 0x8140cdf3
+#SYMVER usb_serial_handle_dcd_change 0x340e7e16
+#SYMVER usb_serial_generic_resume 0xf6d5ab84

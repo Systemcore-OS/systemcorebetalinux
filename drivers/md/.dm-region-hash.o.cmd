@@ -1,4 +1,4 @@
-savedcmd_drivers/md/dm-region-hash.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/.dm-region-hash.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"dm_region_hash"' -DKBUILD_MODNAME='"dm_region_hash"' -D__KBUILD_MODNAME=kmod_dm_region_hash -c -o drivers/md/dm-region-hash.o drivers/md/dm-region-hash.c  
+savedcmd_drivers/md/dm-region-hash.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/.dm-region-hash.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"dm_region_hash"' -DKBUILD_MODNAME='"dm_region_hash"' -D__KBUILD_MODNAME=kmod_dm_region_hash -c -o drivers/md/dm-region-hash.o drivers/md/dm-region-hash.c  
 
 source_drivers/md/dm-region-hash.o := drivers/md/dm-region-hash.c
 
@@ -58,6 +58,8 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/device-mapper.h \
     $(wildcard include/config/BLK_DEV_ZONED) \
   include/linux/bio.h \
+    $(wildcard include/config/PREEMPTION) \
+    $(wildcard include/config/PREEMPT_COUNT) \
     $(wildcard include/config/BLK_CGROUP) \
     $(wildcard include/config/BLK_DEV_INTEGRITY) \
   include/linux/mempool.h \
@@ -148,7 +150,6 @@ deps_drivers/md/dm-region-hash.o := \
     $(wildcard include/config/ARCH_HAS_PARANOID_L1D_FLUSH) \
     $(wildcard include/config/RV) \
     $(wildcard include/config/USER_EVENTS) \
-    $(wildcard include/config/PREEMPTION) \
     $(wildcard include/config/PREEMPT_DYNAMIC) \
     $(wildcard include/config/HAVE_PREEMPT_DYNAMIC_CALL) \
     $(wildcard include/config/HAVE_PREEMPT_DYNAMIC_KEY) \
@@ -275,6 +276,7 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -414,7 +416,6 @@ deps_drivers/md/dm-region-hash.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -474,7 +475,6 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/llist.h \
     $(wildcard include/config/ARCH_HAVE_NMI_SAFE_CMPXCHG) \
   include/linux/preempt.h \
-    $(wildcard include/config/PREEMPT_COUNT) \
     $(wildcard include/config/TRACE_PREEMPT_TOGGLE) \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
@@ -544,6 +544,7 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -885,6 +886,7 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1106,7 +1108,6 @@ deps_drivers/md/dm-region-hash.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1316,23 +1317,23 @@ drivers/md/dm-region-hash.o: $(deps_drivers/md/dm-region-hash.o)
 
 $(deps_drivers/md/dm-region-hash.o):
 #SYMVER dm_rh_region_to_sector 0x38972f23
-#SYMVER dm_rh_bio_to_region 0xe94c808b
+#SYMVER dm_rh_bio_to_region 0x1cde36af
 #SYMVER dm_rh_region_context 0xd8aa4284
 #SYMVER dm_rh_get_region_key 0x7d5e1815
 #SYMVER dm_rh_get_region_size 0xf92b8a3d
-#SYMVER dm_region_hash_create 0x94a42ee4
+#SYMVER dm_region_hash_create 0x63e6f26f
 #SYMVER dm_region_hash_destroy 0x38efaf5a
-#SYMVER dm_rh_dirty_log 0xd997c639
+#SYMVER dm_rh_dirty_log 0x53d982d6
 #SYMVER dm_rh_get_state 0x57e16c3e
-#SYMVER dm_rh_mark_nosync 0x1ce9f58c
+#SYMVER dm_rh_mark_nosync 0xf5b3f890
 #SYMVER dm_rh_update_states 0x3a18389a
-#SYMVER dm_rh_inc_pending 0x354c48bf
+#SYMVER dm_rh_inc_pending 0x1b86d13b
 #SYMVER dm_rh_dec 0x5f4a6e61
 #SYMVER dm_rh_recovery_prepare 0xbe38a431
 #SYMVER dm_rh_recovery_start 0x01d2f9ac
 #SYMVER dm_rh_recovery_end 0xa83588eb
 #SYMVER dm_rh_recovery_in_flight 0xfd93482e
 #SYMVER dm_rh_flush 0xa53387c7
-#SYMVER dm_rh_delay 0x22ca5719
+#SYMVER dm_rh_delay 0x9ae32a5b
 #SYMVER dm_rh_stop_recovery 0x7774620f
 #SYMVER dm_rh_start_recovery 0x7d053fc5

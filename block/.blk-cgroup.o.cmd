@@ -1,4 +1,4 @@
-savedcmd_block/blk-cgroup.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.blk-cgroup.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"block/blk-cgroup"' -DKBUILD_BASENAME='"blk_cgroup"' -DKBUILD_MODNAME='"blk_cgroup"' -D__KBUILD_MODNAME=kmod_blk_cgroup -c -o block/blk-cgroup.o block/blk-cgroup.c  
+savedcmd_block/blk-cgroup.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,block/.blk-cgroup.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"block/blk-cgroup"' -DKBUILD_BASENAME='"blk_cgroup"' -DKBUILD_MODNAME='"blk_cgroup"' -D__KBUILD_MODNAME=kmod_blk_cgroup -c -o block/blk-cgroup.o block/blk-cgroup.c  
 
 source_block/blk-cgroup.o := block/blk-cgroup.c
 
@@ -273,6 +273,7 @@ deps_block/blk-cgroup.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -412,7 +413,6 @@ deps_block/blk-cgroup.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -542,6 +542,7 @@ deps_block/blk-cgroup.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -750,6 +751,8 @@ deps_block/blk-cgroup.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -842,8 +845,6 @@ deps_block/blk-cgroup.o := \
     $(wildcard include/config/FS_DAX) \
   include/linux/wait_bit.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -906,6 +907,7 @@ deps_block/blk-cgroup.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1142,7 +1144,6 @@ deps_block/blk-cgroup.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1367,20 +1368,20 @@ deps_block/blk-cgroup.o := \
 block/blk-cgroup.o: $(deps_block/blk-cgroup.o)
 
 $(deps_block/blk-cgroup.o):
-#SYMVER blkcg_root 0xb9dd94e6
-#SYMVER blkcg_root_css 0x68bf5a7c
-#SYMVER blkcg_punt_bio_submit 0x342a7046
-#SYMVER bio_blkcg_css 0xa232e6c5
-#SYMVER blkcg_print_blkgs 0x6bcffc7c
-#SYMVER __blkg_prfill_u64 0x0c8204ae
-#SYMVER blkg_conf_init 0xd41b2d74
-#SYMVER blkg_conf_prep 0x832d11f2
-#SYMVER blkg_conf_exit 0x63217ca5
-#SYMVER io_cgrp_subsys 0x51b6836e
-#SYMVER blkcg_activate_policy 0xb28d4634
-#SYMVER blkcg_deactivate_policy 0x500bda2c
-#SYMVER blkcg_policy_register 0x01717663
-#SYMVER blkcg_policy_unregister 0x7b3f5cc1
-#SYMVER bio_associate_blkg_from_css 0xb9fbeb7e
-#SYMVER bio_associate_blkg 0xa1068927
-#SYMVER bio_clone_blkg_association 0x4c98b1dc
+#SYMVER blkcg_root 0x2d09c502
+#SYMVER blkcg_root_css 0x11c62487
+#SYMVER blkcg_punt_bio_submit 0x3fc6d7e8
+#SYMVER bio_blkcg_css 0xb81096af
+#SYMVER blkcg_print_blkgs 0xc8b0b4e7
+#SYMVER __blkg_prfill_u64 0xbc464a4c
+#SYMVER blkg_conf_init 0xc7b84fed
+#SYMVER blkg_conf_prep 0x350b7e0d
+#SYMVER blkg_conf_exit 0x11cdff4c
+#SYMVER io_cgrp_subsys 0x3d7bf4db
+#SYMVER blkcg_activate_policy 0x9b520866
+#SYMVER blkcg_deactivate_policy 0xb90c92b8
+#SYMVER blkcg_policy_register 0xd105ffc2
+#SYMVER blkcg_policy_unregister 0x5d2f5020
+#SYMVER bio_associate_blkg_from_css 0x4af0bd8b
+#SYMVER bio_associate_blkg 0xc0b82539
+#SYMVER bio_clone_blkg_association 0xe6259339

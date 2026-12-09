@@ -1,4 +1,4 @@
-savedcmd_drivers/md/md.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/.md.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"md"' -DKBUILD_MODNAME='"md_mod"' -D__KBUILD_MODNAME=kmod_md_mod -c -o drivers/md/md.o drivers/md/md.c  
+savedcmd_drivers/md/md.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/md/.md.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"md"' -DKBUILD_MODNAME='"md_mod"' -D__KBUILD_MODNAME=kmod_md_mod -c -o drivers/md/md.o drivers/md/md.c  
 
 source_drivers/md/md.o := drivers/md/md.c
 
@@ -328,6 +328,7 @@ deps_drivers/md/md.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -414,7 +415,6 @@ deps_drivers/md/md.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -544,6 +544,7 @@ deps_drivers/md/md.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -745,6 +746,8 @@ deps_drivers/md/md.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -772,8 +775,6 @@ deps_drivers/md/md.o := \
     $(wildcard include/config/BSD_PROCESS_ACCT) \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/STACK_GROWSUP) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/signal.h \
     $(wildcard include/config/DYNAMIC_SIGFRAME) \
     $(wildcard include/config/PROC_FS) \
@@ -816,6 +817,7 @@ deps_drivers/md/md.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1111,7 +1113,6 @@ deps_drivers/md/md.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1345,6 +1346,7 @@ deps_drivers/md/md.o := \
     $(wildcard include/config/RELAY) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/uapi/linux/blktrace_api.h \
   include/linux/buffer_head.h \
@@ -1374,56 +1376,56 @@ deps_drivers/md/md.o := \
 drivers/md/md.o: $(deps_drivers/md/md.o)
 
 $(deps_drivers/md/md.o):
-#SYMVER md_cluster_ops 0x4b6537cf
+#SYMVER md_cluster_ops 0xdcb24061
 #SYMVER md_new_event 0xe6e6b684
-#SYMVER md_handle_request 0x0067c97d
-#SYMVER mddev_suspend 0xd3d1dfaf
-#SYMVER mddev_resume 0x1c4f9aed
-#SYMVER md_flush_request 0x10a66a72
-#SYMVER mddev_init 0x6122f17a
-#SYMVER mddev_destroy 0x2f48aa11
-#SYMVER mddev_unlock 0x893e8e10
-#SYMVER md_find_rdev_nr_rcu 0x502990d3
-#SYMVER md_find_rdev_rcu 0xf700d8ab
-#SYMVER md_rdev_clear 0xa86bad1a
-#SYMVER sync_page_io 0xb52f6559
-#SYMVER md_check_no_bitmap 0x4378b184
-#SYMVER md_integrity_register 0xfe63105e
-#SYMVER md_update_sb 0xd77adab3
-#SYMVER md_rdev_init 0x19d05a5d
-#SYMVER md_idle_sync_thread 0x9d297095
-#SYMVER md_frozen_sync_thread 0xb3ef038e
-#SYMVER md_unfrozen_sync_thread 0x8caf2c98
-#SYMVER mddev_stack_rdev_limits 0xe482f7a0
-#SYMVER mddev_stack_new_rdev 0x4e0caff5
-#SYMVER mddev_update_io_opt 0x2370c7a7
+#SYMVER md_handle_request 0x6066a0a1
+#SYMVER mddev_suspend 0x97e615c3
+#SYMVER mddev_resume 0x67376427
+#SYMVER md_flush_request 0x42a2ca19
+#SYMVER mddev_init 0x4f9cd50c
+#SYMVER mddev_destroy 0x03063123
+#SYMVER mddev_unlock 0xa1620671
+#SYMVER md_find_rdev_nr_rcu 0x7e66b27c
+#SYMVER md_find_rdev_rcu 0x0c2ff6d6
+#SYMVER md_rdev_clear 0x71655958
+#SYMVER sync_page_io 0x9d775ac7
+#SYMVER md_check_no_bitmap 0x6c76e24d
+#SYMVER md_integrity_register 0x3a0354ed
+#SYMVER md_update_sb 0xe8f4aab4
+#SYMVER md_rdev_init 0x38b10f86
+#SYMVER md_idle_sync_thread 0x4cb9538c
+#SYMVER md_frozen_sync_thread 0x5afc8da9
+#SYMVER md_unfrozen_sync_thread 0xef3563f7
+#SYMVER mddev_stack_rdev_limits 0x86fc117e
+#SYMVER mddev_stack_new_rdev 0x9c88200a
+#SYMVER mddev_update_io_opt 0x5bbff1da
 #SYMVER md_init_stacking_limits 0x36370808
-#SYMVER md_run 0xef480952
-#SYMVER md_start 0xaac36fbc
-#SYMVER md_stop_writes 0x31c9a97f
-#SYMVER md_stop 0x1a8af300
-#SYMVER md_set_array_sectors 0x8eb641ab
-#SYMVER __md_wakeup_thread 0x064eaef5
-#SYMVER md_register_thread 0x67a5eb5c
-#SYMVER md_unregister_thread 0x42675af8
-#SYMVER md_error 0x41344b5d
-#SYMVER register_md_personality 0x4c7c74d0
-#SYMVER unregister_md_personality 0x20a10672
-#SYMVER register_md_cluster_operations 0x01bf6390
+#SYMVER md_run 0xb2587608
+#SYMVER md_start 0x795f6b42
+#SYMVER md_stop_writes 0x7ef9a2d2
+#SYMVER md_stop 0x000ba8a6
+#SYMVER md_set_array_sectors 0x5cb32c9b
+#SYMVER __md_wakeup_thread 0xf6467984
+#SYMVER md_register_thread 0x4d284674
+#SYMVER md_unregister_thread 0x26838296
+#SYMVER md_error 0x4a2f8832
+#SYMVER register_md_personality 0x860db3e4
+#SYMVER unregister_md_personality 0xef009fd2
+#SYMVER register_md_cluster_operations 0x7f71217c
 #SYMVER unregister_md_cluster_operations 0x15bafe29
-#SYMVER md_done_sync 0xc9167fc5
-#SYMVER md_write_start 0x7b56564d
-#SYMVER md_write_inc 0xdfecc40c
-#SYMVER md_write_end 0x18f6ecf3
-#SYMVER md_submit_discard_bio 0x3f1f1679
-#SYMVER md_account_bio 0x3c294053
-#SYMVER md_free_cloned_bio 0xb3678f8d
-#SYMVER md_allow_write 0xd27e81e8
-#SYMVER md_do_sync 0x528b093c
-#SYMVER md_check_recovery 0x932b7d1e
-#SYMVER md_reap_sync_thread 0xf19583ce
-#SYMVER md_wait_for_blocked_rdev 0xe2fac1b3
-#SYMVER md_finish_reshape 0x193854fd
-#SYMVER rdev_set_badblocks 0xa37975aa
-#SYMVER rdev_clear_badblocks 0x343b0839
-#SYMVER md_reload_sb 0x52769b93
+#SYMVER md_done_sync 0x628745ca
+#SYMVER md_write_start 0x81f008f0
+#SYMVER md_write_inc 0x3795fc50
+#SYMVER md_write_end 0xa06f4bdd
+#SYMVER md_submit_discard_bio 0xb2c61abc
+#SYMVER md_account_bio 0x8433e53c
+#SYMVER md_free_cloned_bio 0xc12ec4ed
+#SYMVER md_allow_write 0x169b01cc
+#SYMVER md_do_sync 0x3521b597
+#SYMVER md_check_recovery 0x0ac624a2
+#SYMVER md_reap_sync_thread 0xaab9dafc
+#SYMVER md_wait_for_blocked_rdev 0x2931db9e
+#SYMVER md_finish_reshape 0x70bece0a
+#SYMVER rdev_set_badblocks 0x2987d8c6
+#SYMVER rdev_clear_badblocks 0x413e8c4f
+#SYMVER md_reload_sb 0x026209b1

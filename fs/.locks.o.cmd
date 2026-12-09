@@ -1,4 +1,4 @@
-savedcmd_fs/locks.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.locks.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/locks"' -DKBUILD_BASENAME='"locks"' -DKBUILD_MODNAME='"locks"' -D__KBUILD_MODNAME=kmod_locks -c -o fs/locks.o fs/locks.c  
+savedcmd_fs/locks.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.locks.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/locks"' -DKBUILD_BASENAME='"locks"' -DKBUILD_MODNAME='"locks"' -D__KBUILD_MODNAME=kmod_locks -c -o fs/locks.o fs/locks.c  
 
 source_fs/locks.o := fs/locks.c
 
@@ -149,6 +149,7 @@ deps_fs/locks.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -158,7 +159,6 @@ deps_fs/locks.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -665,6 +665,7 @@ deps_fs/locks.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -875,6 +876,7 @@ deps_fs/locks.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1008,7 +1010,6 @@ deps_fs/locks.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1385,6 +1386,7 @@ deps_fs/locks.o := \
   arch/arm64/include/asm/perf_event.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1410,30 +1412,30 @@ deps_fs/locks.o := \
 fs/locks.o: $(deps_fs/locks.o)
 
 $(deps_fs/locks.o):
-#SYMVER locks_alloc_lock 0x0b482122
-#SYMVER locks_alloc_lease 0xde7d7a17
-#SYMVER locks_release_private 0x1e3399e3
-#SYMVER locks_owner_has_blockers 0x9678fe1a
-#SYMVER locks_free_lock 0xe141aeb5
-#SYMVER locks_free_lease 0xa3b6be45
-#SYMVER locks_init_lock 0xbbc0cf8c
-#SYMVER locks_init_lease 0x978738b0
-#SYMVER locks_copy_conflock 0xab91509c
-#SYMVER locks_copy_lock 0xc6d721b7
-#SYMVER locks_delete_block 0x3cf828a7
-#SYMVER posix_test_lock 0x2de9de48
-#SYMVER posix_lock_file 0x3289270e
-#SYMVER lease_modify 0x60e17451
-#SYMVER __break_lease 0x69cc81f9
-#SYMVER lease_get_mtime 0x355f1e9a
-#SYMVER generic_setlease 0x926a82e5
+#SYMVER locks_alloc_lock 0xed7dd020
+#SYMVER locks_alloc_lease 0x7e8c1841
+#SYMVER locks_release_private 0xb873f6fc
+#SYMVER locks_owner_has_blockers 0x50d12403
+#SYMVER locks_free_lock 0x5091a482
+#SYMVER locks_free_lease 0xe0b1f0d6
+#SYMVER locks_init_lock 0xdc1e6565
+#SYMVER locks_init_lease 0x1dedeb54
+#SYMVER locks_copy_conflock 0xf1dba857
+#SYMVER locks_copy_lock 0x16e13b86
+#SYMVER locks_delete_block 0x0841ec63
+#SYMVER posix_test_lock 0xfe1283ea
+#SYMVER posix_lock_file 0x89ef7501
+#SYMVER lease_modify 0xf85d35ac
+#SYMVER __break_lease 0x0390b094
+#SYMVER lease_get_mtime 0xc0d30bf2
+#SYMVER generic_setlease 0x11ef22e4
 #SYMVER lease_register_notifier 0x43aa319e
 #SYMVER lease_unregister_notifier 0x985453e1
-#SYMVER kernel_setlease 0xd2b08dee
-#SYMVER vfs_setlease 0x582be241
-#SYMVER locks_lock_inode_wait 0x2b795baa
-#SYMVER vfs_test_lock 0x074a232d
-#SYMVER vfs_lock_file 0x565ad0a9
-#SYMVER locks_remove_posix 0xb7e4fd64
-#SYMVER vfs_cancel_lock 0x820e80a0
-#SYMVER vfs_inode_has_locks 0x3d4cb569
+#SYMVER kernel_setlease 0x1a1ee306
+#SYMVER vfs_setlease 0x12ba4636
+#SYMVER locks_lock_inode_wait 0xaa7c4a83
+#SYMVER vfs_test_lock 0x1971c69b
+#SYMVER vfs_lock_file 0x0e78d3fb
+#SYMVER locks_remove_posix 0xfb8507d6
+#SYMVER vfs_cancel_lock 0x588a75ab
+#SYMVER vfs_inode_has_locks 0xaf973514

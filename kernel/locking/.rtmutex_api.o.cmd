@@ -1,4 +1,4 @@
-savedcmd_kernel/locking/rtmutex_api.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/locking/.rtmutex_api.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"kernel/locking/rtmutex_api"' -DKBUILD_BASENAME='"rtmutex_api"' -DKBUILD_MODNAME='"rtmutex_api"' -D__KBUILD_MODNAME=kmod_rtmutex_api -c -o kernel/locking/rtmutex_api.o kernel/locking/rtmutex_api.c  
+savedcmd_kernel/locking/rtmutex_api.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,kernel/locking/.rtmutex_api.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"kernel/locking/rtmutex_api"' -DKBUILD_BASENAME='"rtmutex_api"' -DKBUILD_MODNAME='"rtmutex_api"' -D__KBUILD_MODNAME=kmod_rtmutex_api -c -o kernel/locking/rtmutex_api.o kernel/locking/rtmutex_api.c  
 
 source_kernel/locking/rtmutex_api.o := kernel/locking/rtmutex_api.c
 
@@ -125,6 +125,7 @@ deps_kernel/locking/rtmutex_api.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -134,7 +135,6 @@ deps_kernel/locking/rtmutex_api.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -571,6 +571,7 @@ deps_kernel/locking/rtmutex_api.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -759,6 +760,7 @@ deps_kernel/locking/rtmutex_api.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1038,17 +1040,17 @@ deps_kernel/locking/rtmutex_api.o := \
 kernel/locking/rtmutex_api.o: $(deps_kernel/locking/rtmutex_api.o)
 
 $(deps_kernel/locking/rtmutex_api.o):
-#SYMVER rt_mutex_base_init 0xdef7e37e
-#SYMVER rt_mutex_lock 0x7e7b8969
-#SYMVER rt_mutex_lock_interruptible 0xdd9113b5
-#SYMVER rt_mutex_lock_killable 0xe33a555e
-#SYMVER rt_mutex_trylock 0x480a8a9f
-#SYMVER rt_mutex_unlock 0x1406d978
-#SYMVER __rt_mutex_init 0xf117d314
-#SYMVER __mutex_rt_init 0xf5e1b76e
-#SYMVER mutex_lock 0x1fded945
-#SYMVER mutex_lock_interruptible 0x96d41dfc
-#SYMVER mutex_lock_killable 0x659a1dea
-#SYMVER mutex_lock_io 0xecab4d9b
-#SYMVER mutex_trylock 0x7fbd4c63
-#SYMVER mutex_unlock 0x22880b60
+#SYMVER rt_mutex_base_init 0x8470d025
+#SYMVER rt_mutex_lock 0xa55e6894
+#SYMVER rt_mutex_lock_interruptible 0xc55984a6
+#SYMVER rt_mutex_lock_killable 0x5538c4bd
+#SYMVER rt_mutex_trylock 0x6c2a4059
+#SYMVER rt_mutex_unlock 0x97c42a86
+#SYMVER __rt_mutex_init 0x45b6e971
+#SYMVER __mutex_rt_init 0xa01eebd5
+#SYMVER mutex_lock 0xaffc600d
+#SYMVER mutex_lock_interruptible 0x440cd3de
+#SYMVER mutex_lock_killable 0xdab1824c
+#SYMVER mutex_lock_io 0xd008d3ff
+#SYMVER mutex_trylock 0x34149d2a
+#SYMVER mutex_unlock 0x0f0f4a86

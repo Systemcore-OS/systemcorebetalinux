@@ -41,7 +41,7 @@ auditsc.o: kernel/auditsc.c include/linux/compiler-version.h \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/kern_levels.h include/linux/ratelimit_types.h \
  include/linux/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -373,12 +373,12 @@ auditsc.o: kernel/auditsc.c include/linux/compiler-version.h \
  include/uapi/linux/perf_event.h include/uapi/linux/bpf_perf_event.h \
  arch/arm64/include/uapi/asm/bpf_perf_event.h \
  arch/arm64/include/asm/perf_event.h include/linux/irq_work.h \
- arch/arm64/include/asm/irq_work.h include/linux/jump_label_ratelimit.h \
- include/linux/perf_regs.h arch/arm64/include/uapi/asm/perf_regs.h \
- include/linux/fs_struct.h include/linux/fsnotify_backend.h \
- include/uapi/linux/openat2.h kernel/audit.h include/uapi/linux/mqueue.h \
- include/linux/tty.h include/uapi/linux/major.h \
- include/uapi/linux/termios.h \
+ include/linux/irq_work_types.h arch/arm64/include/asm/irq_work.h \
+ include/linux/jump_label_ratelimit.h include/linux/perf_regs.h \
+ arch/arm64/include/uapi/asm/perf_regs.h include/linux/fs_struct.h \
+ include/linux/fsnotify_backend.h include/uapi/linux/openat2.h \
+ kernel/audit.h include/uapi/linux/mqueue.h include/linux/tty.h \
+ include/uapi/linux/major.h include/uapi/linux/termios.h \
  arch/arm64/include/generated/uapi/asm/termios.h \
  include/uapi/asm-generic/termios.h \
  arch/arm64/include/generated/uapi/asm/termbits.h \

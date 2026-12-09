@@ -1,4 +1,4 @@
-savedcmd_drivers/tty/vt/vt.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/vt/.vt.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/tty/vt/vt"' -DKBUILD_BASENAME='"vt"' -DKBUILD_MODNAME='"vt"' -D__KBUILD_MODNAME=kmod_vt -c -o drivers/tty/vt/vt.o drivers/tty/vt/vt.c  
+savedcmd_drivers/tty/vt/vt.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/tty/vt/.vt.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/tty/vt/vt"' -DKBUILD_BASENAME='"vt"' -DKBUILD_MODNAME='"vt"' -D__KBUILD_MODNAME=kmod_vt -c -o drivers/tty/vt/vt.o drivers/tty/vt/vt.c  
 
 source_drivers/tty/vt/vt.o := drivers/tty/vt/vt.c
 
@@ -215,6 +215,7 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -274,6 +275,7 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -281,7 +283,6 @@ deps_drivers/tty/vt/vt.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -322,7 +323,6 @@ deps_drivers/tty/vt/vt.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/errno.h \
   include/uapi/linux/errno.h \
@@ -591,6 +591,7 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -781,6 +782,8 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -830,8 +833,6 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -905,6 +906,7 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1114,7 +1116,6 @@ deps_drivers/tty/vt/vt.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1127,6 +1128,7 @@ deps_drivers/tty/vt/vt.o := \
     $(wildcard include/config/VT) \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/uapi/linux/vesa.h \
   include/linux/vt_kern.h \
@@ -1206,30 +1208,30 @@ deps_drivers/tty/vt/vt.o := \
 drivers/tty/vt/vt.o: $(deps_drivers/tty/vt/vt.o)
 
 $(deps_drivers/tty/vt/vt.o):
-#SYMVER vc_cons 0x07621baf
+#SYMVER vc_cons 0xf8092e66
 #SYMVER global_cursor_default 0xf3916987
 #SYMVER console_blanked 0xb423dba1
 #SYMVER fg_console 0x4e6e8ea7
 #SYMVER console_blank_hook 0xd25d4f74
 #SYMVER register_vt_notifier 0xbf041102
 #SYMVER unregister_vt_notifier 0x55417264
-#SYMVER update_region 0x6cb0a180
-#SYMVER redraw_screen 0xcb2aef58
-#SYMVER __vc_resize 0xce6c24f6
+#SYMVER update_region 0xc507f1f6
+#SYMVER redraw_screen 0x22322752
+#SYMVER __vc_resize 0xcae79f02
 #SYMVER color_table 0x863a276a
 #SYMVER default_red 0x45006cee
 #SYMVER default_grn 0x72b9d287
 #SYMVER default_blu 0x64a9c928
-#SYMVER do_unbind_con_driver 0x98cd4543
-#SYMVER con_is_bound 0x997f90dd
-#SYMVER con_is_visible 0xfb0335f7
-#SYMVER con_debug_enter 0xec6f6021
+#SYMVER do_unbind_con_driver 0x5d9969de
+#SYMVER con_is_bound 0x6c37acd5
+#SYMVER con_is_visible 0x02726276
+#SYMVER con_debug_enter 0xdac45761
 #SYMVER con_debug_leave 0xf1dde242
-#SYMVER do_unregister_con_driver 0x7d951a8b
-#SYMVER do_take_over_console 0x8ed1efea
-#SYMVER give_up_console 0x3b1a6669
+#SYMVER do_unregister_con_driver 0x36798b91
+#SYMVER do_take_over_console 0x4fd450af
+#SYMVER give_up_console 0x0f1040e4
 #SYMVER do_blank_screen 0xe5c78a99
 #SYMVER do_unblank_screen 0x600683d3
-#SYMVER screen_glyph 0x836063b0
-#SYMVER screen_glyph_unicode 0xf2207c98
-#SYMVER screen_pos 0x8e620f53
+#SYMVER screen_glyph 0x92a82838
+#SYMVER screen_glyph_unicode 0xf6002ba2
+#SYMVER screen_pos 0x104ce65c

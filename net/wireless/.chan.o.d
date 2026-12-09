@@ -16,7 +16,8 @@ chan.o: net/wireless/chan.c include/linux/compiler-version.h \
  include/uapi/asm-generic/posix_types.h include/linux/kcsan-checks.h \
  include/linux/linkage.h include/linux/stringify.h \
  arch/arm64/include/asm/linkage.h include/linux/bitfield.h \
- include/linux/build_bug.h arch/arm64/include/uapi/asm/byteorder.h \
+ include/linux/build_bug.h include/linux/typecheck.h \
+ arch/arm64/include/uapi/asm/byteorder.h \
  include/linux/byteorder/little_endian.h \
  include/uapi/linux/byteorder/little_endian.h include/linux/swab.h \
  include/uapi/linux/swab.h arch/arm64/include/generated/uapi/asm/swab.h \
@@ -26,8 +27,7 @@ chan.o: net/wireless/chan.c include/linux/compiler-version.h \
  include/uapi/linux/const.h include/linux/bitops.h include/linux/bits.h \
  include/vdso/bits.h include/uapi/linux/bits.h include/linux/overflow.h \
  include/linux/limits.h include/uapi/linux/limits.h include/vdso/limits.h \
- include/linux/typecheck.h include/uapi/linux/kernel.h \
- include/uapi/linux/sysinfo.h \
+ include/uapi/linux/kernel.h include/uapi/linux/sysinfo.h \
  include/asm-generic/bitops/generic-non-atomic.h \
  arch/arm64/include/asm/barrier.h \
  arch/arm64/include/asm/alternative-macros.h \

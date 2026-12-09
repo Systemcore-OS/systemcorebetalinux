@@ -35,7 +35,7 @@ mcu.o: drivers/net/wireless/mediatek/mt76/mt7921/mcu.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -247,7 +247,11 @@ mcu.o: drivers/net/wireless/mediatek/mt76/mt7921/mcu.c \
  include/uapi/linux/dqblk_xfs.h include/linux/dqblk_v1.h \
  include/linux/dqblk_v2.h include/linux/dqblk_qtree.h \
  include/linux/projid.h include/uapi/linux/quota.h \
- include/linux/firmware.h \
+ include/linux/firmware.h include/linux/of.h include/linux/kobject.h \
+ include/linux/sysfs.h include/linux/kernfs.h include/linux/idr.h \
+ include/linux/kobject_ns.h include/linux/mod_devicetable.h \
+ include/uapi/linux/mei.h include/uapi/linux/mei_uuid.h \
+ include/linux/property.h include/linux/fwnode.h \
  drivers/net/wireless/mediatek/mt76/mt7921/mt7921.h \
  drivers/net/wireless/mediatek/mt76/mt7921/../mt792x.h \
  include/linux/interrupt.h include/linux/irqreturn.h \
@@ -267,10 +271,8 @@ mcu.o: drivers/net/wireless/mediatek/mt76/mt7921/mcu.c \
  arch/arm64/include/generated/asm/early_ioremap.h \
  include/asm-generic/early_ioremap.h include/asm-generic/io.h \
  include/asm-generic/pci_iomap.h include/linux/logic_pio.h \
- include/linux/fwnode.h arch/arm64/include/generated/asm/irq_regs.h \
+ arch/arm64/include/generated/asm/irq_regs.h \
  include/asm-generic/irq_regs.h include/linux/irqdesc.h \
- include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
- include/linux/idr.h include/linux/kobject_ns.h \
  arch/arm64/include/generated/asm/hw_irq.h include/asm-generic/hw_irq.h \
  drivers/net/wireless/mediatek/mt76/mt7921/../mt76_connac_mcu.h \
  drivers/net/wireless/mediatek/mt76/mt7921/../mt76_connac.h \
@@ -340,22 +342,20 @@ mcu.o: drivers/net/wireless/mediatek/mt76/mt7921/mcu.c \
  include/net/net_debug.h include/net/dropreason-core.h \
  include/net/netmem.h include/linux/leds.h \
  include/dt-bindings/leds/common.h include/linux/usb.h \
- include/linux/mod_devicetable.h include/uapi/linux/mei.h \
- include/uapi/linux/mei_uuid.h include/linux/usb/ch9.h \
- include/uapi/linux/usb/ch9.h include/linux/delay.h \
- arch/arm64/include/generated/asm/delay.h include/asm-generic/delay.h \
- include/linux/pm_runtime.h include/linux/average.h \
- include/linux/soc/mediatek/mtk_wed.h include/linux/regmap.h \
- include/linux/iopoll.h include/linux/pci.h include/linux/resource_ext.h \
- include/linux/msi_api.h include/uapi/linux/pci.h \
- include/uapi/linux/pci_regs.h include/linux/pci_ids.h \
- include/linux/dmapool.h arch/arm64/include/asm/pci.h \
- include/asm-generic/pci.h include/linux/netdevice.h \
- include/linux/prefetch.h arch/arm64/include/generated/asm/local.h \
- include/asm-generic/local.h include/linux/dynamic_queue_limits.h \
- include/net/net_namespace.h include/net/netns/core.h \
- include/net/netns/mib.h include/net/snmp.h include/uapi/linux/snmp.h \
- include/linux/u64_stats_sync.h \
+ include/linux/usb/ch9.h include/uapi/linux/usb/ch9.h \
+ include/linux/delay.h arch/arm64/include/generated/asm/delay.h \
+ include/asm-generic/delay.h include/linux/pm_runtime.h \
+ include/linux/average.h include/linux/soc/mediatek/mtk_wed.h \
+ include/linux/regmap.h include/linux/iopoll.h include/linux/pci.h \
+ include/linux/resource_ext.h include/linux/msi_api.h \
+ include/uapi/linux/pci.h include/uapi/linux/pci_regs.h \
+ include/linux/pci_ids.h include/linux/dmapool.h \
+ arch/arm64/include/asm/pci.h include/asm-generic/pci.h \
+ include/linux/netdevice.h include/linux/prefetch.h \
+ arch/arm64/include/generated/asm/local.h include/asm-generic/local.h \
+ include/linux/dynamic_queue_limits.h include/net/net_namespace.h \
+ include/net/netns/core.h include/net/netns/mib.h include/net/snmp.h \
+ include/uapi/linux/snmp.h include/linux/u64_stats_sync.h \
  arch/arm64/include/generated/asm/local64.h include/asm-generic/local64.h \
  include/net/netns/unix.h include/net/netns/packet.h \
  include/net/netns/ipv4.h include/net/inet_frag.h \

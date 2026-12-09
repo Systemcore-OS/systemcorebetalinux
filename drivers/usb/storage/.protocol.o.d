@@ -35,7 +35,7 @@ protocol.o: drivers/usb/storage/protocol.c \
  include/linux/bug.h arch/arm64/include/asm/bug.h \
  arch/arm64/include/asm/asm-bug.h include/asm-generic/bug.h \
  include/linux/instrumentation.h include/linux/once_lite.h \
- include/linux/panic.h include/linux/printk.h include/linux/stdarg.h \
+ include/linux/panic.h include/linux/stdarg.h include/linux/printk.h \
  include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
@@ -315,21 +315,22 @@ protocol.o: drivers/usb/storage/protocol.c \
  include/asm-generic/cacheflush.h include/linux/kmsan.h \
  include/linux/dma-direction.h include/linux/highmem-internal.h \
  include/scsi/scsi.h include/scsi/scsi_common.h include/uapi/linux/pr.h \
- include/scsi/scsi_proto.h include/scsi/scsi_status.h \
- include/scsi/scsi_cmnd.h include/linux/dma-mapping.h \
- include/linux/device.h include/linux/dev_printk.h \
- include/linux/energy_model.h include/linux/sched/cpufreq.h \
- include/linux/sched/topology.h include/linux/sched/idle.h \
- include/linux/sched/sd_flags.h include/linux/klist.h include/linux/pm.h \
- include/linux/device/bus.h include/linux/device/class.h \
- include/linux/device/devres.h include/linux/device/driver.h \
- arch/arm64/include/asm/device.h include/linux/pm_wakeup.h \
- include/linux/scatterlist.h include/linux/blkdev.h \
- include/linux/blk_types.h include/linux/bvec.h include/linux/bio.h \
- include/linux/mempool.h include/uapi/linux/blkzoned.h \
- include/linux/sbitmap.h include/linux/file.h include/linux/t10-pi.h \
- include/linux/blk-mq.h include/linux/prefetch.h \
- include/scsi/scsi_device.h drivers/usb/storage/usb.h include/linux/usb.h \
+ include/scsi/scsi_proto.h include/scsi/scsi_sense.h \
+ include/scsi/scsi_status.h include/scsi/scsi_cmnd.h \
+ include/linux/dma-mapping.h include/linux/device.h \
+ include/linux/dev_printk.h include/linux/energy_model.h \
+ include/linux/sched/cpufreq.h include/linux/sched/topology.h \
+ include/linux/sched/idle.h include/linux/sched/sd_flags.h \
+ include/linux/klist.h include/linux/pm.h include/linux/device/bus.h \
+ include/linux/device/class.h include/linux/device/devres.h \
+ include/linux/device/driver.h arch/arm64/include/asm/device.h \
+ include/linux/pm_wakeup.h include/linux/scatterlist.h \
+ include/linux/blkdev.h include/linux/blk_types.h include/linux/bvec.h \
+ include/linux/bio.h include/linux/mempool.h \
+ include/uapi/linux/blkzoned.h include/linux/sbitmap.h \
+ include/linux/file.h include/linux/t10-pi.h include/linux/blk-mq.h \
+ include/linux/prefetch.h include/scsi/scsi_device.h \
+ drivers/usb/storage/usb.h include/linux/usb.h \
  include/linux/mod_devicetable.h include/uapi/linux/mei.h \
  include/uapi/linux/mei_uuid.h include/linux/usb/ch9.h \
  include/uapi/linux/usb/ch9.h include/linux/delay.h \

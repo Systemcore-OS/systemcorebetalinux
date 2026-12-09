@@ -1,4 +1,4 @@
-savedcmd_drivers/scsi/libiscsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/scsi/.libiscsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"libiscsi"' -DKBUILD_MODNAME='"libiscsi"' -D__KBUILD_MODNAME=kmod_libiscsi -c -o drivers/scsi/libiscsi.o drivers/scsi/libiscsi.c  
+savedcmd_drivers/scsi/libiscsi.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/scsi/.libiscsi.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"libiscsi"' -DKBUILD_MODNAME='"libiscsi"' -D__KBUILD_MODNAME=kmod_libiscsi -c -o drivers/scsi/libiscsi.o drivers/scsi/libiscsi.c  
 
 source_drivers/scsi/libiscsi.o := drivers/scsi/libiscsi.c
 
@@ -126,6 +126,7 @@ deps_drivers/scsi/libiscsi.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -135,7 +136,6 @@ deps_drivers/scsi/libiscsi.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -572,6 +572,7 @@ deps_drivers/scsi/libiscsi.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -751,6 +752,8 @@ deps_drivers/scsi/libiscsi.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -779,8 +782,6 @@ deps_drivers/scsi/libiscsi.o := \
     $(wildcard include/config/BSD_PROCESS_ACCT) \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/STACK_GROWSUP) \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/signal.h \
     $(wildcard include/config/DYNAMIC_SIGFRAME) \
     $(wildcard include/config/PROC_FS) \
@@ -823,6 +824,7 @@ deps_drivers/scsi/libiscsi.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -999,7 +1001,6 @@ deps_drivers/scsi/libiscsi.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1177,7 +1178,6 @@ deps_drivers/scsi/libiscsi.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1371,7 +1371,6 @@ deps_drivers/scsi/libiscsi.o := \
     $(wildcard include/config/NF_FLOW_TABLE) \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/MPLS) \
     $(wildcard include/config/CAN) \
@@ -1701,6 +1700,9 @@ deps_drivers/scsi/libiscsi.o := \
   include/scsi/scsi_common.h \
   include/uapi/linux/pr.h \
   include/scsi/scsi_proto.h \
+  include/scsi/scsi_sense.h \
+    $(wildcard include/config/FAILURE) \
+    $(wildcard include/config/OF_INCAPABLE_LOGICAL_UNITS_FAILED) \
   include/scsi/scsi_status.h \
   include/scsi/scsi_eh.h \
   include/scsi/scsi_tcq.h \
@@ -1721,55 +1723,55 @@ deps_drivers/scsi/libiscsi.o := \
 drivers/scsi/libiscsi.o: $(deps_drivers/scsi/libiscsi.o)
 
 $(deps_drivers/scsi/libiscsi.o):
-#SYMVER iscsi_conn_queue_xmit 0x1e507061
-#SYMVER iscsi_conn_queue_recv 0x04b8228c
-#SYMVER iscsi_update_cmdsn 0x638c4c66
-#SYMVER iscsi_prep_data_out_pdu 0xe2173a12
-#SYMVER iscsi_get_task 0x7a8c5503
-#SYMVER __iscsi_put_task 0x5a441ca3
-#SYMVER iscsi_put_task 0x779de3c5
-#SYMVER iscsi_complete_scsi_task 0xc496a22f
-#SYMVER iscsi_conn_send_pdu 0x2cff6f4c
-#SYMVER iscsi_itt_to_task 0xf052ceec
-#SYMVER __iscsi_complete_pdu 0x558ea53e
-#SYMVER iscsi_complete_pdu 0x112bea44
-#SYMVER iscsi_verify_itt 0x54fa6708
-#SYMVER iscsi_itt_to_ctask 0x85327958
-#SYMVER iscsi_session_failure 0xefabede9
-#SYMVER iscsi_conn_failure 0xd6fdd859
-#SYMVER iscsi_requeue_task 0xb57227a2
-#SYMVER iscsi_queuecommand 0xaa78195c
-#SYMVER iscsi_target_alloc 0x20d39a8c
-#SYMVER iscsi_suspend_queue 0xb1069d61
-#SYMVER iscsi_suspend_tx 0xf57563b7
-#SYMVER iscsi_suspend_rx 0x8f18b609
-#SYMVER iscsi_eh_cmd_timed_out 0x030c4e17
-#SYMVER iscsi_conn_unbind 0xcbb80eb3
-#SYMVER iscsi_eh_abort 0x16db5e5c
-#SYMVER iscsi_eh_device_reset 0x6bc15dc8
-#SYMVER iscsi_session_recovery_timedout 0xa1bafa20
-#SYMVER iscsi_eh_session_reset 0x7abda83e
-#SYMVER iscsi_eh_recover_target 0xef2d9961
+#SYMVER iscsi_conn_queue_xmit 0x2d32e562
+#SYMVER iscsi_conn_queue_recv 0xd0a67073
+#SYMVER iscsi_update_cmdsn 0x7e248189
+#SYMVER iscsi_prep_data_out_pdu 0x4ab789dd
+#SYMVER iscsi_get_task 0xbff92b1e
+#SYMVER __iscsi_put_task 0x8e55f24c
+#SYMVER iscsi_put_task 0xbfbc01a2
+#SYMVER iscsi_complete_scsi_task 0xc808eebe
+#SYMVER iscsi_conn_send_pdu 0x127a3824
+#SYMVER iscsi_itt_to_task 0x4d4e821c
+#SYMVER __iscsi_complete_pdu 0x7d689a94
+#SYMVER iscsi_complete_pdu 0xa7fb0c99
+#SYMVER iscsi_verify_itt 0xa87ac0a7
+#SYMVER iscsi_itt_to_ctask 0x38329708
+#SYMVER iscsi_session_failure 0xbf5391a4
+#SYMVER iscsi_conn_failure 0xf19b7db0
+#SYMVER iscsi_requeue_task 0x4348b5c1
+#SYMVER iscsi_queuecommand 0x9b343bc0
+#SYMVER iscsi_target_alloc 0xcbbaa3f2
+#SYMVER iscsi_suspend_queue 0x04287489
+#SYMVER iscsi_suspend_tx 0xaffd0e10
+#SYMVER iscsi_suspend_rx 0xcf697ac3
+#SYMVER iscsi_eh_cmd_timed_out 0xf14fec9d
+#SYMVER iscsi_conn_unbind 0x742bb7c1
+#SYMVER iscsi_eh_abort 0x5942472f
+#SYMVER iscsi_eh_device_reset 0x3ac5f475
+#SYMVER iscsi_session_recovery_timedout 0xc7a50e31
+#SYMVER iscsi_eh_session_reset 0x08cd4549
+#SYMVER iscsi_eh_recover_target 0x567d3948
 #SYMVER iscsi_pool_init 0x3bef2f73
 #SYMVER iscsi_pool_free 0x8d303b1b
-#SYMVER iscsi_host_get_max_scsi_cmds 0xf73406ae
-#SYMVER iscsi_host_add 0xf2a0f834
-#SYMVER iscsi_host_alloc 0x70690fbf
-#SYMVER iscsi_host_remove 0x13bbbfc2
-#SYMVER iscsi_host_free 0x7958c96b
-#SYMVER iscsi_session_setup 0x544840c6
-#SYMVER iscsi_session_remove 0x33b53fc0
-#SYMVER iscsi_session_free 0x3b9b758b
-#SYMVER iscsi_session_teardown 0xc665cced
-#SYMVER iscsi_conn_setup 0xc9ac0e7a
-#SYMVER iscsi_conn_teardown 0x05ba07e4
-#SYMVER iscsi_conn_start 0x6825bae9
-#SYMVER iscsi_conn_stop 0x1ad51d26
-#SYMVER iscsi_conn_bind 0x667ff422
+#SYMVER iscsi_host_get_max_scsi_cmds 0x12bc964b
+#SYMVER iscsi_host_add 0x7066c4de
+#SYMVER iscsi_host_alloc 0xee0d1e7a
+#SYMVER iscsi_host_remove 0xe01f8ee5
+#SYMVER iscsi_host_free 0xfb726456
+#SYMVER iscsi_session_setup 0xf235b200
+#SYMVER iscsi_session_remove 0x22506754
+#SYMVER iscsi_session_free 0x57ffd53e
+#SYMVER iscsi_session_teardown 0x8def7424
+#SYMVER iscsi_conn_setup 0x44a0be1c
+#SYMVER iscsi_conn_teardown 0xf838c1ee
+#SYMVER iscsi_conn_start 0x9e1a4b12
+#SYMVER iscsi_conn_stop 0x6eb91c8e
+#SYMVER iscsi_conn_bind 0x88ba5f55
 #SYMVER iscsi_switch_str_param 0x12b2ad06
-#SYMVER iscsi_set_param 0x73cb587d
-#SYMVER iscsi_session_get_param 0xf28caa1e
+#SYMVER iscsi_set_param 0x21c7b70a
+#SYMVER iscsi_session_get_param 0xb659ea25
 #SYMVER iscsi_conn_get_addr_param 0xeab9cbd5
-#SYMVER iscsi_conn_get_param 0x75eb0ba6
-#SYMVER iscsi_host_get_param 0xf639832f
-#SYMVER iscsi_host_set_param 0x620993a3
+#SYMVER iscsi_conn_get_param 0x6e0cbd38
+#SYMVER iscsi_host_get_param 0xba2b1769
+#SYMVER iscsi_host_set_param 0xa414612b

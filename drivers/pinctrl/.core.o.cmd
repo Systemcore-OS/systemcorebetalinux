@@ -1,4 +1,4 @@
-savedcmd_drivers/pinctrl/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pinctrl/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/pinctrl/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/pinctrl/core.o drivers/pinctrl/core.c  
+savedcmd_drivers/pinctrl/core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/pinctrl/.core.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/pinctrl/core"' -DKBUILD_BASENAME='"core"' -DKBUILD_MODNAME='"core"' -D__KBUILD_MODNAME=kmod_core -c -o drivers/pinctrl/core.o drivers/pinctrl/core.c  
 
 source_drivers/pinctrl/core.o := drivers/pinctrl/core.c
 
@@ -187,6 +187,7 @@ deps_drivers/pinctrl/core.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -196,7 +197,6 @@ deps_drivers/pinctrl/core.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -660,6 +660,7 @@ deps_drivers/pinctrl/core.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -880,6 +881,7 @@ deps_drivers/pinctrl/core.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1128,41 +1130,41 @@ deps_drivers/pinctrl/core.o := \
 drivers/pinctrl/core.o: $(deps_drivers/pinctrl/core.o)
 
 $(deps_drivers/pinctrl/core.o):
-#SYMVER pinctrl_dev_get_name 0x5cca78aa
-#SYMVER pinctrl_dev_get_devname 0xf89f51bd
-#SYMVER pinctrl_dev_get_drvdata 0x26e8aeb5
-#SYMVER pin_get_name 0x43f1bf54
-#SYMVER pinctrl_add_gpio_range 0xcce64527
-#SYMVER pinctrl_add_gpio_ranges 0x7e4598e7
-#SYMVER pinctrl_find_and_add_gpio_range 0x9700d945
-#SYMVER pinctrl_get_group_pins 0x042ce024
-#SYMVER pinctrl_find_gpio_range_from_pin_nolock 0xcdccbee1
-#SYMVER pinctrl_find_gpio_range_from_pin 0x4a08b39f
-#SYMVER pinctrl_remove_gpio_range 0xf46a0489
-#SYMVER pinctrl_gpio_can_use_line 0x8f209083
-#SYMVER pinctrl_gpio_request 0x70a52b41
-#SYMVER pinctrl_gpio_free 0x4f630c07
-#SYMVER pinctrl_gpio_direction_input 0x9a4cf231
-#SYMVER pinctrl_gpio_direction_output 0xe35e8195
-#SYMVER pinctrl_gpio_set_config 0x29458a8d
-#SYMVER pinctrl_get 0xb757ef52
-#SYMVER pinctrl_put 0xa65667e4
-#SYMVER pinctrl_lookup_state 0x9ca180a9
-#SYMVER pinctrl_select_state 0x0d402945
-#SYMVER devm_pinctrl_get 0xba14fcf0
-#SYMVER devm_pinctrl_put 0xc408b197
+#SYMVER pinctrl_dev_get_name 0x7c92fffc
+#SYMVER pinctrl_dev_get_devname 0x4e868f9b
+#SYMVER pinctrl_dev_get_drvdata 0x55779f14
+#SYMVER pin_get_name 0x33880a95
+#SYMVER pinctrl_add_gpio_range 0x35fb05bd
+#SYMVER pinctrl_add_gpio_ranges 0x6bbac8ae
+#SYMVER pinctrl_find_and_add_gpio_range 0x50daa3a8
+#SYMVER pinctrl_get_group_pins 0x7b04348e
+#SYMVER pinctrl_find_gpio_range_from_pin_nolock 0x9ff084b8
+#SYMVER pinctrl_find_gpio_range_from_pin 0x30f3d115
+#SYMVER pinctrl_remove_gpio_range 0x13b13aa7
+#SYMVER pinctrl_gpio_can_use_line 0x70e57bbb
+#SYMVER pinctrl_gpio_request 0xd67f6557
+#SYMVER pinctrl_gpio_free 0xa70e6a43
+#SYMVER pinctrl_gpio_direction_input 0x0501c423
+#SYMVER pinctrl_gpio_direction_output 0x67e19088
+#SYMVER pinctrl_gpio_set_config 0xefffac8a
+#SYMVER pinctrl_get 0x7c8ffd34
+#SYMVER pinctrl_put 0x1065e31b
+#SYMVER pinctrl_lookup_state 0x8a0def97
+#SYMVER pinctrl_select_state 0x9e0895aa
+#SYMVER devm_pinctrl_get 0xfde28b04
+#SYMVER devm_pinctrl_put 0xf06cfd38
 #SYMVER pinctrl_register_mappings 0xec017101
 #SYMVER pinctrl_unregister_mappings 0xfb5d3207
-#SYMVER pinctrl_force_sleep 0xdee4a8dd
-#SYMVER pinctrl_force_default 0xb53636ad
-#SYMVER pinctrl_select_default_state 0x55f7a338
-#SYMVER pinctrl_pm_select_default_state 0x1f458412
-#SYMVER pinctrl_pm_select_sleep_state 0x83bfa7c2
-#SYMVER pinctrl_pm_select_idle_state 0x70a9f94c
-#SYMVER pinctrl_enable 0x92342e62
-#SYMVER pinctrl_register 0x28a45633
-#SYMVER pinctrl_register_and_init 0xc18d3864
-#SYMVER pinctrl_unregister 0x2a382b48
-#SYMVER devm_pinctrl_register 0xf364d516
-#SYMVER devm_pinctrl_register_and_init 0xa353868b
-#SYMVER devm_pinctrl_unregister 0xe0485b4c
+#SYMVER pinctrl_force_sleep 0x282d955e
+#SYMVER pinctrl_force_default 0xb17782eb
+#SYMVER pinctrl_select_default_state 0xc8e095a2
+#SYMVER pinctrl_pm_select_default_state 0x0c8ca648
+#SYMVER pinctrl_pm_select_sleep_state 0x14c165b9
+#SYMVER pinctrl_pm_select_idle_state 0x90ca0d7b
+#SYMVER pinctrl_enable 0x495fe357
+#SYMVER pinctrl_register 0x093e7019
+#SYMVER pinctrl_register_and_init 0xe1aacc5f
+#SYMVER pinctrl_unregister 0x26c1c448
+#SYMVER devm_pinctrl_register 0x81573a94
+#SYMVER devm_pinctrl_register_and_init 0xff83deb1
+#SYMVER devm_pinctrl_unregister 0x9f769d2d

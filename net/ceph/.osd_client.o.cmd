@@ -1,4 +1,4 @@
-savedcmd_net/ceph/osd_client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ceph/.osd_client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"osd_client"' -DKBUILD_MODNAME='"libceph"' -D__KBUILD_MODNAME=kmod_libceph -c -o net/ceph/osd_client.o net/ceph/osd_client.c  
+savedcmd_net/ceph/osd_client.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ceph/.osd_client.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"osd_client"' -DKBUILD_MODNAME='"libceph"' -D__KBUILD_MODNAME=kmod_libceph -c -o net/ceph/osd_client.o net/ceph/osd_client.c  
 
 source_net/ceph/osd_client.o := net/ceph/osd_client.c
 
@@ -229,6 +229,7 @@ deps_net/ceph/osd_client.o := \
   include/linux/static_key.h \
   include/linux/jump_label.h \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -333,7 +334,6 @@ deps_net/ceph/osd_client.o := \
     $(wildcard include/config/HOTPLUG_CPU) \
     $(wildcard include/config/DEBUG_PER_CPU_MAPS) \
     $(wildcard include/config/CPUMASK_OFFSTACK) \
-  include/linux/cleanup.h \
   include/linux/bitmap.h \
   include/linux/find.h \
   include/linux/bitmap-str.h \
@@ -589,6 +589,7 @@ deps_net/ceph/osd_client.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -779,6 +780,8 @@ deps_net/ceph/osd_client.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -827,8 +830,6 @@ deps_net/ceph/osd_client.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -902,6 +903,7 @@ deps_net/ceph/osd_client.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1130,7 +1132,6 @@ deps_net/ceph/osd_client.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1322,7 +1323,6 @@ deps_net/ceph/osd_client.o := \
     $(wildcard include/config/IPV6) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1422,7 +1422,6 @@ deps_net/ceph/osd_client.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_SCHED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
@@ -1477,44 +1476,44 @@ deps_net/ceph/osd_client.o := \
 net/ceph/osd_client.o: $(deps_net/ceph/osd_client.o)
 
 $(deps_net/ceph/osd_client.o):
-#SYMVER osd_req_op_extent_osd_data 0x3ace572a
-#SYMVER osd_req_op_raw_data_in_pages 0x2ce46fde
-#SYMVER osd_req_op_extent_osd_data_pages 0xdb4c83b7
-#SYMVER osd_req_op_extent_osd_data_pagelist 0xf0c7ba28
-#SYMVER osd_req_op_extent_osd_data_bio 0xdb121705
-#SYMVER osd_req_op_extent_osd_data_bvecs 0x2e697e60
-#SYMVER osd_req_op_extent_osd_data_bvec_pos 0xd46d806f
-#SYMVER osd_req_op_extent_osd_iter 0x399a64c2
-#SYMVER osd_req_op_cls_request_data_pagelist 0x63b2bcfb
-#SYMVER osd_req_op_cls_request_data_pages 0x83b1f40c
-#SYMVER osd_req_op_cls_request_data_bvecs 0xd793d7af
-#SYMVER osd_req_op_cls_response_data_pages 0x501ea043
-#SYMVER ceph_osdc_get_request 0xe37949f8
-#SYMVER ceph_osdc_put_request 0x2db52d37
-#SYMVER ceph_osdc_alloc_request 0x771f8c48
-#SYMVER ceph_osdc_alloc_messages 0xcf4f2220
-#SYMVER osd_req_op_init 0x516f6585
-#SYMVER osd_req_op_extent_init 0x549963b2
-#SYMVER osd_req_op_extent_update 0x56f770a3
-#SYMVER osd_req_op_extent_dup_last 0x15a2578c
-#SYMVER osd_req_op_cls_init 0xbab82c63
-#SYMVER osd_req_op_xattr_init 0x994b670b
-#SYMVER osd_req_op_alloc_hint_init 0xb9af22b8
-#SYMVER ceph_osdc_new_request 0x05603b8a
-#SYMVER __ceph_alloc_sparse_ext_map 0x054c69a3
-#SYMVER ceph_osdc_abort_requests 0x63143c09
-#SYMVER ceph_osdc_clear_abort_err 0x99844f06
-#SYMVER ceph_osdc_update_epoch_barrier 0xa479a9e0
-#SYMVER ceph_osdc_start_request 0x05b2b978
-#SYMVER ceph_osdc_cancel_request 0xb1dfd71e
-#SYMVER ceph_osdc_wait_request 0x1f10f26d
-#SYMVER ceph_osdc_sync 0x4a293a53
-#SYMVER ceph_osdc_watch 0x6ea8d7c6
-#SYMVER ceph_osdc_unwatch 0x3123f20e
-#SYMVER ceph_osdc_notify_ack 0x4f9ee26d
-#SYMVER ceph_osdc_notify 0xb9fcbc0c
-#SYMVER ceph_osdc_list_watchers 0x7b3f540e
-#SYMVER ceph_osdc_flush_notifies 0x396f8f87
-#SYMVER ceph_osdc_maybe_request_map 0x1623382a
-#SYMVER ceph_osdc_call 0x2cdcab3b
-#SYMVER osd_req_op_copy_from_init 0x55449625
+#SYMVER osd_req_op_extent_osd_data 0x0448b02e
+#SYMVER osd_req_op_raw_data_in_pages 0x6f173741
+#SYMVER osd_req_op_extent_osd_data_pages 0xd2845be0
+#SYMVER osd_req_op_extent_osd_data_pagelist 0x8e1bee27
+#SYMVER osd_req_op_extent_osd_data_bio 0x9e64e2f0
+#SYMVER osd_req_op_extent_osd_data_bvecs 0xeb7a5cb4
+#SYMVER osd_req_op_extent_osd_data_bvec_pos 0x3dea31f3
+#SYMVER osd_req_op_extent_osd_iter 0x8a8c68c6
+#SYMVER osd_req_op_cls_request_data_pagelist 0x8e607871
+#SYMVER osd_req_op_cls_request_data_pages 0xc404c9ce
+#SYMVER osd_req_op_cls_request_data_bvecs 0x63878b9e
+#SYMVER osd_req_op_cls_response_data_pages 0x0c3ace05
+#SYMVER ceph_osdc_get_request 0x78440897
+#SYMVER ceph_osdc_put_request 0x5ee27d39
+#SYMVER ceph_osdc_alloc_request 0xd98252a4
+#SYMVER ceph_osdc_alloc_messages 0x3b17599a
+#SYMVER osd_req_op_init 0x9273c43f
+#SYMVER osd_req_op_extent_init 0x0cab4b47
+#SYMVER osd_req_op_extent_update 0x53ac1cd6
+#SYMVER osd_req_op_extent_dup_last 0x18147f1f
+#SYMVER osd_req_op_cls_init 0xe23958ea
+#SYMVER osd_req_op_xattr_init 0xc218b814
+#SYMVER osd_req_op_alloc_hint_init 0x58f108bf
+#SYMVER ceph_osdc_new_request 0xaa95cf19
+#SYMVER __ceph_alloc_sparse_ext_map 0xbcf92b71
+#SYMVER ceph_osdc_abort_requests 0x51880e29
+#SYMVER ceph_osdc_clear_abort_err 0x26d882bf
+#SYMVER ceph_osdc_update_epoch_barrier 0xe380e59b
+#SYMVER ceph_osdc_start_request 0x3cf21e6d
+#SYMVER ceph_osdc_cancel_request 0x9f494861
+#SYMVER ceph_osdc_wait_request 0x5d9bd12a
+#SYMVER ceph_osdc_sync 0x1b7956c6
+#SYMVER ceph_osdc_watch 0x371a4e78
+#SYMVER ceph_osdc_unwatch 0xf52f5de5
+#SYMVER ceph_osdc_notify_ack 0xafca479b
+#SYMVER ceph_osdc_notify 0x9bc1f5f9
+#SYMVER ceph_osdc_list_watchers 0xcca2aac8
+#SYMVER ceph_osdc_flush_notifies 0x3da0f1b8
+#SYMVER ceph_osdc_maybe_request_map 0xbb9cefb0
+#SYMVER ceph_osdc_call 0x35cb2491
+#SYMVER osd_req_op_copy_from_init 0x3034c612

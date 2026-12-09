@@ -1,4 +1,4 @@
-savedcmd_sound/soc/soc-ops.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-ops.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456  -DMODULE  -DKBUILD_BASENAME='"soc_ops"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-ops.o sound/soc/soc-ops.c  
+savedcmd_sound/soc/soc-ops.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,sound/soc/.soc-ops.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464  -DMODULE  -DKBUILD_BASENAME='"soc_ops"' -DKBUILD_MODNAME='"snd_soc_core"' -D__KBUILD_MODNAME=kmod_snd_soc_core -c -o sound/soc/soc-ops.o sound/soc/soc-ops.c  
 
 source_sound/soc/soc-ops.o := sound/soc/soc-ops.c
 
@@ -270,6 +270,7 @@ deps_sound/soc/soc-ops.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -277,7 +278,6 @@ deps_sound/soc/soc-ops.o := \
     $(wildcard include/config/EARLY_PRINTK) \
     $(wildcard include/config/PRINTK) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
-  include/linux/stdarg.h \
   include/linux/kern_levels.h \
   include/linux/ratelimit_types.h \
   include/linux/spinlock_types_raw.h \
@@ -586,6 +586,7 @@ deps_sound/soc/soc-ops.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -776,6 +777,8 @@ deps_sound/soc/soc-ops.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_sound/soc/soc-ops.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -900,6 +901,7 @@ deps_sound/soc/soc-ops.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1113,7 +1115,6 @@ deps_sound/soc/soc-ops.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1244,26 +1245,26 @@ deps_sound/soc/soc-ops.o := \
 sound/soc/soc-ops.o: $(deps_sound/soc/soc-ops.o)
 
 $(deps_sound/soc/soc-ops.o):
-#SYMVER snd_soc_info_enum_double 0x69c954bb
-#SYMVER snd_soc_get_enum_double 0x085d22eb
-#SYMVER snd_soc_put_enum_double 0x36b11277
-#SYMVER snd_soc_info_volsw 0x975d9538
-#SYMVER snd_soc_info_volsw_sx 0xf6f47d09
-#SYMVER snd_soc_get_volsw 0x19cfc7fb
-#SYMVER snd_soc_put_volsw 0xdb60483f
-#SYMVER snd_soc_get_volsw_sx 0x302a1deb
-#SYMVER snd_soc_put_volsw_sx 0x5cfe1948
-#SYMVER snd_soc_info_volsw_range 0xe010ed14
-#SYMVER snd_soc_put_volsw_range 0x705175b7
-#SYMVER snd_soc_get_volsw_range 0x4ebd452b
-#SYMVER snd_soc_limit_volume 0xc3908e61
-#SYMVER snd_soc_bytes_info 0x1b5cb415
-#SYMVER snd_soc_bytes_get 0x7fa68f40
-#SYMVER snd_soc_bytes_put 0xca87b4e6
-#SYMVER snd_soc_bytes_info_ext 0xfe6c128b
-#SYMVER snd_soc_bytes_tlv_callback 0x96056655
-#SYMVER snd_soc_info_xr_sx 0x031aea95
-#SYMVER snd_soc_get_xr_sx 0xb13c5fd1
-#SYMVER snd_soc_put_xr_sx 0x7393d015
-#SYMVER snd_soc_get_strobe 0xb07292fc
-#SYMVER snd_soc_put_strobe 0x2cb93bda
+#SYMVER snd_soc_info_enum_double 0xda3fefda
+#SYMVER snd_soc_get_enum_double 0x0d631ee4
+#SYMVER snd_soc_put_enum_double 0x369a928a
+#SYMVER snd_soc_info_volsw 0x3f07d782
+#SYMVER snd_soc_info_volsw_sx 0xb9990db7
+#SYMVER snd_soc_get_volsw 0x5bac209a
+#SYMVER snd_soc_put_volsw 0x0e1e5ccc
+#SYMVER snd_soc_get_volsw_sx 0x09a573d8
+#SYMVER snd_soc_put_volsw_sx 0xc771c5d5
+#SYMVER snd_soc_info_volsw_range 0x8dea9e36
+#SYMVER snd_soc_put_volsw_range 0x9f71e9a8
+#SYMVER snd_soc_get_volsw_range 0xa48865c6
+#SYMVER snd_soc_limit_volume 0xbbb94bd4
+#SYMVER snd_soc_bytes_info 0xcba1aa73
+#SYMVER snd_soc_bytes_get 0x889d370d
+#SYMVER snd_soc_bytes_put 0x321e4d2b
+#SYMVER snd_soc_bytes_info_ext 0xfdc48af9
+#SYMVER snd_soc_bytes_tlv_callback 0xfa91a47f
+#SYMVER snd_soc_info_xr_sx 0x723e041e
+#SYMVER snd_soc_get_xr_sx 0xa258c626
+#SYMVER snd_soc_put_xr_sx 0xf7eaba70
+#SYMVER snd_soc_get_strobe 0x965ab032
+#SYMVER snd_soc_put_strobe 0x1407f68f

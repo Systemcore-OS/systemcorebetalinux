@@ -171,7 +171,7 @@ mcp251xfd_handle_rxif_one(struct mcp251xfd_priv *priv,
 	 * last valid frame received. Abort with -EBADMSG if an old
 	 * CAN frame is detected.
 	 */
-	timestamp = timecounter_cyc2time(&priv->tc, hw_rx_obj->ts);
+	timestamp = mcp251xfd_timestamp_cyc2ns(priv, hw_rx_obj->ts);
 	if (timestamp <= ring->last_valid) {
 		stats->rx_fifo_errors++;
 
@@ -189,7 +189,8 @@ mcp251xfd_handle_rxif_one(struct mcp251xfd_priv *priv,
 		return 0;
 	}
 
-	mcp251xfd_skb_set_timestamp(skb, timestamp);
+	mcp251xfd_skb_set_timestamp(skb,
+				    mcp251xfd_timestamp_raw2mono(priv, timestamp));
 	mcp251xfd_hw_rx_obj_to_skb(priv, hw_rx_obj, skb);
 	err = can_rx_offload_queue_timestamp(&priv->offload, skb, hw_rx_obj->ts);
 	if (err)

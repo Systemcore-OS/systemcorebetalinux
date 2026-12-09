@@ -1,4 +1,4 @@
-savedcmd_drivers/clk/clk.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/clk/.clk.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"drivers/clk/clk"' -DKBUILD_BASENAME='"clk"' -DKBUILD_MODNAME='"clk"' -D__KBUILD_MODNAME=kmod_clk -c -o drivers/clk/clk.o drivers/clk/clk.c  
+savedcmd_drivers/clk/clk.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,drivers/clk/.clk.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"drivers/clk/clk"' -DKBUILD_BASENAME='"clk"' -DKBUILD_MODNAME='"clk"' -D__KBUILD_MODNAME=kmod_clk -c -o drivers/clk/clk.o drivers/clk/clk.c  
 
 source_drivers/clk/clk.o := drivers/clk/clk.c
 
@@ -490,6 +490,8 @@ deps_drivers/clk/clk.o := \
   include/linux/context_tracking_irq.h \
     $(wildcard include/config/CONTEXT_TRACKING_IDLE) \
   include/linux/rcutree.h \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/workqueue.h \
     $(wildcard include/config/DEBUG_OBJECTS_WORK) \
     $(wildcard include/config/FREEZER) \
@@ -633,6 +635,7 @@ deps_drivers/clk/clk.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -866,8 +869,6 @@ deps_drivers/clk/clk.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -930,6 +931,7 @@ deps_drivers/clk/clk.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1130,7 +1132,6 @@ deps_drivers/clk/clk.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1291,6 +1292,7 @@ deps_drivers/clk/clk.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1419,42 +1421,42 @@ drivers/clk/clk.o: $(deps_drivers/clk/clk.o)
 
 $(deps_drivers/clk/clk.o):
 #SYMVER __clk_get_name 0xc569d8ce
-#SYMVER clk_hw_get_name 0x478f23ef
-#SYMVER __clk_get_hw 0x3692a319
-#SYMVER clk_hw_get_num_parents 0xfcb22fb0
-#SYMVER clk_hw_get_parent 0xa52ed0ae
-#SYMVER clk_hw_get_parent_by_index 0x4862b564
-#SYMVER clk_hw_get_rate 0x5620000e
-#SYMVER clk_hw_get_flags 0xed55a262
-#SYMVER clk_hw_is_prepared 0x7a869454
-#SYMVER clk_hw_rate_is_protected 0x7a6ad5fb
-#SYMVER clk_hw_is_enabled 0x2754aeeb
+#SYMVER clk_hw_get_name 0x249dc521
+#SYMVER __clk_get_hw 0xda69286f
+#SYMVER clk_hw_get_num_parents 0x134f870c
+#SYMVER clk_hw_get_parent 0xe810c993
+#SYMVER clk_hw_get_parent_by_index 0xdfa3bbfb
+#SYMVER clk_hw_get_rate 0x7dc2b792
+#SYMVER clk_hw_get_flags 0x23c647b9
+#SYMVER clk_hw_is_prepared 0x4a86782b
+#SYMVER clk_hw_rate_is_protected 0xb9323d75
+#SYMVER clk_hw_is_enabled 0x6a44a3be
 #SYMVER __clk_is_enabled 0xc6a4a872
-#SYMVER clk_mux_determine_rate_flags 0x7ed089e6
-#SYMVER clk_hw_get_rate_range 0xf9853610
-#SYMVER clk_hw_set_rate_range 0x4588f8c5
-#SYMVER __clk_mux_determine_rate 0x20bcbfbe
-#SYMVER __clk_mux_determine_rate_closest 0x19b954f2
-#SYMVER clk_hw_determine_rate_no_reparent 0xe3dde3f9
+#SYMVER clk_mux_determine_rate_flags 0x391de92c
+#SYMVER clk_hw_get_rate_range 0x9563d65f
+#SYMVER clk_hw_set_rate_range 0x7fd58ff7
+#SYMVER __clk_mux_determine_rate 0x80b69fee
+#SYMVER __clk_mux_determine_rate_closest 0xb6d90aff
+#SYMVER clk_hw_determine_rate_no_reparent 0x89ef667d
 #SYMVER clk_rate_exclusive_put 0xacb4d88c
 #SYMVER clk_rate_exclusive_get 0x6257dda7
-#SYMVER devm_clk_rate_exclusive_get 0x6fbf9a4e
+#SYMVER devm_clk_rate_exclusive_get 0x02c0bd2e
 #SYMVER clk_unprepare 0xb077e70a
 #SYMVER clk_prepare 0x7c9a7371
 #SYMVER clk_disable 0xb6e6d99d
-#SYMVER clk_gate_restore_context 0x1db2b267
+#SYMVER clk_gate_restore_context 0x5a4b0e43
 #SYMVER clk_save_context 0xa531471e
 #SYMVER clk_restore_context 0x6259d291
 #SYMVER clk_enable 0x815588a6
 #SYMVER clk_is_enabled_when_prepared 0x5eae5408
-#SYMVER clk_hw_init_rate_request 0x3354d327
-#SYMVER clk_hw_forward_rate_request 0xc1dc020e
-#SYMVER __clk_determine_rate 0xaabff52c
-#SYMVER clk_hw_round_rate 0xeda5b227
+#SYMVER clk_hw_init_rate_request 0xc3dfa3dc
+#SYMVER clk_hw_forward_rate_request 0xdf2a2041
+#SYMVER __clk_determine_rate 0xfaba2c0f
+#SYMVER clk_hw_round_rate 0xd5ca9259
 #SYMVER clk_round_rate 0x43f81957
 #SYMVER clk_get_accuracy 0x21a563da
 #SYMVER clk_get_rate 0x556e4390
-#SYMVER clk_hw_get_parent_index 0x478ed7d8
+#SYMVER clk_hw_get_parent_index 0x314a8220
 #SYMVER clk_set_rate 0x76d9b876
 #SYMVER clk_set_rate_exclusive 0xc5604800
 #SYMVER clk_set_rate_range 0x38e5bc5a
@@ -1462,36 +1464,36 @@ $(deps_drivers/clk/clk.o):
 #SYMVER clk_set_max_rate 0xe0b1c103
 #SYMVER clk_get_parent 0x63150e06
 #SYMVER clk_has_parent 0xc9ceea06
-#SYMVER clk_hw_set_parent 0xe81b051c
+#SYMVER clk_hw_set_parent 0x41283c5f
 #SYMVER clk_set_parent 0x2396c7f0
 #SYMVER clk_set_phase 0xb7329c06
 #SYMVER clk_get_phase 0x1c5ff742
 #SYMVER clk_set_duty_cycle 0x665e92a0
 #SYMVER clk_get_scaled_duty_cycle 0x4100a662
 #SYMVER clk_is_match 0x8b149c36
-#SYMVER clk_hw_get_clk 0x826a9ee9
-#SYMVER clk_register 0xf1d3a15c
-#SYMVER clk_hw_register 0xc1515579
-#SYMVER of_clk_hw_register 0xcde26684
+#SYMVER __clk_hw_get_clk 0xe12ce12f
+#SYMVER clk_register 0xd7be09fd
+#SYMVER clk_hw_register 0x12767c1f
+#SYMVER of_clk_hw_register 0x0dc073d9
 #SYMVER clk_unregister 0x7757b51a
-#SYMVER clk_hw_unregister 0xa495372c
-#SYMVER devm_clk_register 0xfde3d92e
-#SYMVER devm_clk_hw_register 0x063763af
-#SYMVER devm_clk_hw_get_clk 0x5e836ac2
+#SYMVER clk_hw_unregister 0x0498856a
+#SYMVER devm_clk_register 0x78467ff9
+#SYMVER devm_clk_hw_register 0x21ea0627
+#SYMVER devm_clk_hw_get_clk 0x71c37c16
 #SYMVER clk_notifier_register 0x60091316
 #SYMVER clk_notifier_unregister 0x719e17ff
-#SYMVER devm_clk_notifier_register 0x092716bd
-#SYMVER of_clk_src_simple_get 0x55aa9ebc
-#SYMVER of_clk_hw_simple_get 0x92baaa8c
-#SYMVER of_clk_src_onecell_get 0xe9793255
-#SYMVER of_clk_hw_onecell_get 0x083c4e43
-#SYMVER of_clk_add_provider 0x3c19c324
-#SYMVER of_clk_add_hw_provider 0xda1c8b46
-#SYMVER devm_of_clk_add_hw_provider 0x89e86912
-#SYMVER of_clk_del_provider 0xc0ac21cf
-#SYMVER of_clk_get_from_provider 0xbdbf4a03
-#SYMVER of_clk_get 0xc785d064
-#SYMVER of_clk_get_by_name 0xb8537111
-#SYMVER of_clk_get_parent_count 0xdc5c8791
-#SYMVER of_clk_get_parent_name 0x6ed885c9
-#SYMVER of_clk_parent_fill 0xe3cb2b0d
+#SYMVER devm_clk_notifier_register 0xce7e01c2
+#SYMVER of_clk_src_simple_get 0x7c4138f0
+#SYMVER of_clk_hw_simple_get 0x16d64f35
+#SYMVER of_clk_src_onecell_get 0x4222b7a3
+#SYMVER of_clk_hw_onecell_get 0xba05298e
+#SYMVER of_clk_add_provider 0xc548e924
+#SYMVER of_clk_add_hw_provider 0xb933e77b
+#SYMVER devm_of_clk_add_hw_provider 0x2d176f34
+#SYMVER of_clk_del_provider 0xff89ac07
+#SYMVER of_clk_get_from_provider 0x050328d4
+#SYMVER of_clk_get 0x5fd1c1e0
+#SYMVER of_clk_get_by_name 0xfab1658f
+#SYMVER of_clk_get_parent_count 0x7aa77468
+#SYMVER of_clk_get_parent_name 0x08deac47
+#SYMVER of_clk_parent_fill 0x39b5cfe1

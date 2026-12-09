@@ -257,15 +257,16 @@ resources.o: net/atm/resources.c include/linux/compiler-version.h \
  include/linux/kobject.h include/linux/sysfs.h include/linux/kernfs.h \
  include/linux/idr.h include/linux/kobject_ns.h include/linux/secretmem.h \
  include/linux/vmstat.h include/linux/vm_event_item.h \
- include/linux/sockptr.h include/uapi/linux/net.h include/linux/socket.h \
+ include/linux/sockptr.h include/linux/uio.h include/uapi/linux/uio.h \
+ include/uapi/linux/net.h include/linux/socket.h \
  arch/arm64/include/generated/uapi/asm/socket.h \
  include/uapi/asm-generic/socket.h \
  arch/arm64/include/generated/uapi/asm/sockios.h \
  include/uapi/asm-generic/sockios.h include/uapi/linux/sockios.h \
- include/linux/uio.h include/uapi/linux/uio.h include/uapi/linux/socket.h \
- include/linux/skbuff.h include/linux/bvec.h include/linux/highmem.h \
- include/linux/cacheflush.h arch/arm64/include/asm/cacheflush.h \
- include/linux/kgdb.h include/linux/kprobes.h include/linux/ftrace.h \
+ include/uapi/linux/socket.h include/linux/skbuff.h include/linux/bvec.h \
+ include/linux/highmem.h include/linux/cacheflush.h \
+ arch/arm64/include/asm/cacheflush.h include/linux/kgdb.h \
+ include/linux/kprobes.h include/linux/ftrace.h \
  include/linux/trace_recursion.h include/linux/interrupt.h \
  include/linux/irqreturn.h include/linux/hardirq.h \
  include/linux/context_tracking_state.h include/linux/ftrace_irq.h \

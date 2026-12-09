@@ -1,4 +1,4 @@
-savedcmd_net/ipv4/af_inet.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ipv4/.af_inet.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/ipv4/af_inet"' -DKBUILD_BASENAME='"af_inet"' -DKBUILD_MODNAME='"af_inet"' -D__KBUILD_MODNAME=kmod_af_inet -c -o net/ipv4/af_inet.o net/ipv4/af_inet.c  
+savedcmd_net/ipv4/af_inet.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/ipv4/.af_inet.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/ipv4/af_inet"' -DKBUILD_BASENAME='"af_inet"' -DKBUILD_MODNAME='"af_inet"' -D__KBUILD_MODNAME=kmod_af_inet -c -o net/ipv4/af_inet.o net/ipv4/af_inet.c  
 
 source_net/ipv4/af_inet.o := net/ipv4/af_inet.c
 
@@ -317,6 +317,7 @@ deps_net/ipv4/af_inet.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/TRANSPARENT_HUGEPAGE) \
@@ -613,7 +614,6 @@ deps_net/ipv4/af_inet.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -671,6 +671,7 @@ deps_net/ipv4/af_inet.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -761,6 +762,8 @@ deps_net/ipv4/af_inet.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -825,8 +828,6 @@ deps_net/ipv4/af_inet.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -893,6 +894,7 @@ deps_net/ipv4/af_inet.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1017,7 +1019,6 @@ deps_net/ipv4/af_inet.o := \
   include/linux/idr.h \
   include/linux/kobject_ns.h \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1096,7 +1097,6 @@ deps_net/ipv4/af_inet.o := \
   include/uapi/linux/netfilter_ipv4.h \
   include/linux/netfilter.h \
     $(wildcard include/config/HAVE_EFFICIENT_UNALIGNED_ACCESS) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NETFILTER_FAMILY_ARP) \
     $(wildcard include/config/NETFILTER_FAMILY_BRIDGE) \
     $(wildcard include/config/NF_NAT) \
@@ -1115,7 +1115,6 @@ deps_net/ipv4/af_inet.o := \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/IP_SCTP) \
     $(wildcard include/config/NET_SCHED) \
@@ -1731,28 +1730,28 @@ deps_net/ipv4/af_inet.o := \
 net/ipv4/af_inet.o: $(deps_net/ipv4/af_inet.o)
 
 $(deps_net/ipv4/af_inet.o):
-#SYMVER inet_sock_destruct 0x1c8fe8ab
-#SYMVER inet_listen 0xf81a52f3
-#SYMVER inet_release 0x675c72db
-#SYMVER inet_bind 0x70525be3
-#SYMVER inet_dgram_connect 0xdda5acb5
-#SYMVER __inet_stream_connect 0xecc11496
-#SYMVER inet_stream_connect 0xeef3b0bc
-#SYMVER inet_accept 0x1b647868
-#SYMVER inet_getname 0x9f2e7e1f
-#SYMVER inet_send_prepare 0xa9770035
-#SYMVER inet_sendmsg 0x434712dd
-#SYMVER inet_splice_eof 0xa434bbaf
-#SYMVER inet_recvmsg 0xad443b32
-#SYMVER inet_shutdown 0xad70074f
-#SYMVER inet_ioctl 0x060794c8
-#SYMVER inet_stream_ops 0x6fb512d4
-#SYMVER inet_dgram_ops 0x3c42e11a
-#SYMVER inet_register_protosw 0x0644bb2c
-#SYMVER inet_unregister_protosw 0xc6e90fed
-#SYMVER inet_sk_rebuild_header 0x24807da8
-#SYMVER inet_sk_set_state 0xc6791fc0
+#SYMVER inet_sock_destruct 0xfe9bd7ad
+#SYMVER inet_listen 0x777d8f15
+#SYMVER inet_release 0x3705b197
+#SYMVER inet_bind 0x014e775d
+#SYMVER inet_dgram_connect 0x1652727d
+#SYMVER __inet_stream_connect 0x90f439a0
+#SYMVER inet_stream_connect 0x02909d5f
+#SYMVER inet_accept 0x9d9b52c4
+#SYMVER inet_getname 0xb3089dea
+#SYMVER inet_send_prepare 0x845c0ea1
+#SYMVER inet_sendmsg 0xac7ec867
+#SYMVER inet_splice_eof 0xca8ef73a
+#SYMVER inet_recvmsg 0x926a2972
+#SYMVER inet_shutdown 0xea417cc2
+#SYMVER inet_ioctl 0xb9797066
+#SYMVER inet_stream_ops 0x189a6927
+#SYMVER inet_dgram_ops 0x1409841b
+#SYMVER inet_register_protosw 0xaec5d24b
+#SYMVER inet_unregister_protosw 0x8ae6182c
+#SYMVER inet_sk_rebuild_header 0x85faa603
+#SYMVER inet_sk_set_state 0x26726e71
 #SYMVER inet_current_timestamp 0xa2060911
-#SYMVER inet_recv_error 0x14997ce9
-#SYMVER inet_ctl_sock_create 0xcf95fa48
+#SYMVER inet_recv_error 0x7776a080
+#SYMVER inet_ctl_sock_create 0xa496c80d
 #SYMVER snmp_fold_field 0x9e472f5f

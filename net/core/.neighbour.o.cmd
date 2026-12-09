@@ -1,4 +1,4 @@
-savedcmd_net/core/neighbour.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.neighbour.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"net/core/neighbour"' -DKBUILD_BASENAME='"neighbour"' -DKBUILD_MODNAME='"neighbour"' -D__KBUILD_MODNAME=kmod_neighbour -c -o net/core/neighbour.o net/core/neighbour.c  
+savedcmd_net/core/neighbour.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,net/core/.neighbour.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"net/core/neighbour"' -DKBUILD_BASENAME='"neighbour"' -DKBUILD_MODNAME='"neighbour"' -D__KBUILD_MODNAME=kmod_neighbour -c -o net/core/neighbour.o net/core/neighbour.c  
 
 source_net/core/neighbour.o := net/core/neighbour.c
 
@@ -100,6 +100,7 @@ deps_net/core/neighbour.o := \
   include/linux/once_lite.h \
   include/linux/panic.h \
     $(wildcard include/config/PANIC_TIMEOUT) \
+  include/linux/stdarg.h \
   include/linux/printk.h \
     $(wildcard include/config/MESSAGE_LOGLEVEL_DEFAULT) \
     $(wildcard include/config/CONSOLE_LOGLEVEL_DEFAULT) \
@@ -108,7 +109,6 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/PRINTK_INDEX) \
     $(wildcard include/config/DYNAMIC_DEBUG) \
     $(wildcard include/config/DYNAMIC_DEBUG_CORE) \
-  include/linux/stdarg.h \
   include/linux/init.h \
     $(wildcard include/config/MEMORY_HOTPLUG) \
     $(wildcard include/config/HAVE_ARCH_PREL32_RELOCATIONS) \
@@ -229,6 +229,7 @@ deps_net/core/neighbour.o := \
   include/linux/jump_label.h \
     $(wildcard include/config/JUMP_LABEL) \
     $(wildcard include/config/HAVE_ARCH_JUMP_LABEL_RELATIVE) \
+  include/linux/cleanup.h \
   arch/arm64/include/asm/jump_label.h \
   arch/arm64/include/asm/insn.h \
   arch/arm64/include/asm/cputype.h \
@@ -285,7 +286,6 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/PREEMPT_NONE) \
     $(wildcard include/config/PREEMPT_VOLUNTARY) \
     $(wildcard include/config/PREEMPT) \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/preempt.h \
   include/linux/thread_info.h \
     $(wildcard include/config/THREAD_INFO_IN_TASK) \
@@ -517,6 +517,7 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/SCHED_MM_CID) \
     $(wildcard include/config/HAVE_ARCH_COMPAT_MMAP_BASES) \
     $(wildcard include/config/MEMBARRIER) \
+    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/AIO) \
     $(wildcard include/config/MMU_NOTIFIER) \
     $(wildcard include/config/SPLIT_PMD_PTLOCKS) \
@@ -644,7 +645,6 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/TASK_XACCT) \
     $(wildcard include/config/CPUSETS) \
     $(wildcard include/config/X86_CPU_RESCTRL) \
-    $(wildcard include/config/FUTEX) \
     $(wildcard include/config/PERF_EVENTS) \
     $(wildcard include/config/RSEQ) \
     $(wildcard include/config/FAULT_INJECTION) \
@@ -698,6 +698,7 @@ deps_net/core/neighbour.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -749,6 +750,8 @@ deps_net/core/neighbour.o := \
   include/linux/srcu.h \
     $(wildcard include/config/TINY_SRCU) \
     $(wildcard include/config/NEED_SRCU_NMI_SAFE) \
+  include/linux/rculist.h \
+    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rcu_segcblist.h \
   include/linux/srcutree.h \
   include/linux/rcu_node_tree.h \
@@ -864,8 +867,6 @@ deps_net/core/neighbour.o := \
   include/linux/kdev_t.h \
   include/uapi/linux/kdev_t.h \
   include/linux/dcache.h \
-  include/linux/rculist.h \
-    $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/rculist_bl.h \
   include/linux/list_bl.h \
   include/linux/bit_spinlock.h \
@@ -934,6 +935,7 @@ deps_net/core/neighbour.o := \
   include/linux/sched/user.h \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/posix-timers.h \
@@ -1060,7 +1062,6 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/UNIX) \
     $(wildcard include/config/IEEE802154_6LOWPAN) \
     $(wildcard include/config/IP_SCTP) \
-    $(wildcard include/config/NETFILTER) \
     $(wildcard include/config/NF_TABLES) \
     $(wildcard include/config/WEXT_CORE) \
     $(wildcard include/config/XFRM) \
@@ -1162,7 +1163,6 @@ deps_net/core/neighbour.o := \
     $(wildcard include/config/NETFILTER_XT_TARGET_TRACE) \
     $(wildcard include/config/NET_SWITCHDEV) \
     $(wildcard include/config/NET_REDIRECT) \
-    $(wildcard include/config/NETFILTER_SKIP_EGRESS) \
     $(wildcard include/config/SKB_DECRYPTED) \
     $(wildcard include/config/NET_RX_BUSY_POLL) \
     $(wildcard include/config/NETWORK_SECMARK) \
@@ -1315,7 +1315,6 @@ deps_net/core/neighbour.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1628,35 +1627,35 @@ net/core/neighbour.o: $(deps_net/core/neighbour.o)
 
 $(deps_net/core/neighbour.o):
 #SYMVER neigh_rand_reach_time 0x4188d439
-#SYMVER neigh_changeaddr 0x30c2ab44
-#SYMVER neigh_carrier_down 0x78b88157
-#SYMVER neigh_ifdown 0x4ea449d1
-#SYMVER neigh_lookup 0xc75c062a
-#SYMVER __neigh_create 0xe2954ab2
-#SYMVER __pneigh_lookup 0x7532bddd
-#SYMVER pneigh_lookup 0xf29981b0
-#SYMVER neigh_destroy 0x707c1ef9
-#SYMVER __neigh_event_send 0x7a422a77
-#SYMVER neigh_update 0x4c742136
-#SYMVER __neigh_set_probe_once 0x41137a69
-#SYMVER neigh_event_ns 0x494aa1e7
-#SYMVER neigh_resolve_output 0xf5300b4f
-#SYMVER neigh_connected_output 0xa955f7f4
-#SYMVER neigh_direct_output 0x9c25fa72
-#SYMVER pneigh_enqueue 0x01a3f11e
-#SYMVER neigh_parms_alloc 0xa0cf87d4
-#SYMVER neigh_parms_release 0x9769f200
-#SYMVER neigh_table_init 0x18e28b72
-#SYMVER neigh_table_clear 0x571db6bd
-#SYMVER neigh_for_each 0x9680a292
-#SYMVER __neigh_for_each_release 0xd05f2724
-#SYMVER neigh_xmit 0x75877fe9
-#SYMVER neigh_seq_start 0x5a62e83c
-#SYMVER neigh_seq_next 0x2ea6e70a
-#SYMVER neigh_seq_stop 0xe552bb5d
-#SYMVER neigh_app_ns 0xee9c04db
-#SYMVER neigh_proc_dointvec 0x2f41f3bc
-#SYMVER neigh_proc_dointvec_jiffies 0xad12d939
-#SYMVER neigh_proc_dointvec_ms_jiffies 0xaaeef18e
-#SYMVER neigh_sysctl_register 0xf9c73e99
-#SYMVER neigh_sysctl_unregister 0xf8c55fe2
+#SYMVER neigh_changeaddr 0x23c0e55a
+#SYMVER neigh_carrier_down 0xc21e739d
+#SYMVER neigh_ifdown 0x0c03ad71
+#SYMVER neigh_lookup 0x8b19ec5e
+#SYMVER __neigh_create 0x3363710b
+#SYMVER __pneigh_lookup 0x93151a27
+#SYMVER pneigh_lookup 0x54d9c9be
+#SYMVER neigh_destroy 0xa36d6bb7
+#SYMVER __neigh_event_send 0x4e755e06
+#SYMVER neigh_update 0x7e2c5611
+#SYMVER __neigh_set_probe_once 0xcd8258a9
+#SYMVER neigh_event_ns 0xb895cf5e
+#SYMVER neigh_resolve_output 0x0731fedd
+#SYMVER neigh_connected_output 0x1505b4d5
+#SYMVER neigh_direct_output 0x409552b2
+#SYMVER pneigh_enqueue 0x38377f96
+#SYMVER neigh_parms_alloc 0x6c958f90
+#SYMVER neigh_parms_release 0xcaabba9c
+#SYMVER neigh_table_init 0xa5cd6e94
+#SYMVER neigh_table_clear 0x441e6989
+#SYMVER neigh_for_each 0x9372361d
+#SYMVER __neigh_for_each_release 0xf648d5e1
+#SYMVER neigh_xmit 0xfe62f733
+#SYMVER neigh_seq_start 0xa6d43cb6
+#SYMVER neigh_seq_next 0x6042494f
+#SYMVER neigh_seq_stop 0x427956c8
+#SYMVER neigh_app_ns 0x8d74862d
+#SYMVER neigh_proc_dointvec 0x1f0cb2e7
+#SYMVER neigh_proc_dointvec_jiffies 0x688e8872
+#SYMVER neigh_proc_dointvec_ms_jiffies 0x1bf979a9
+#SYMVER neigh_sysctl_register 0x387934ce
+#SYMVER neigh_sysctl_unregister 0x50a21b0c

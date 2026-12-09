@@ -36,8 +36,8 @@ dma-fence-unwrap.o: drivers/dma-buf/dma-fence-unwrap.c \
  include/uapi/linux/limits.h include/vdso/limits.h include/linux/bug.h \
  arch/arm64/include/asm/bug.h arch/arm64/include/asm/asm-bug.h \
  include/asm-generic/bug.h include/linux/instrumentation.h \
- include/linux/once_lite.h include/linux/panic.h include/linux/printk.h \
- include/linux/stdarg.h include/linux/init.h include/linux/kern_levels.h \
+ include/linux/once_lite.h include/linux/panic.h include/linux/stdarg.h \
+ include/linux/printk.h include/linux/init.h include/linux/kern_levels.h \
  include/linux/ratelimit_types.h include/linux/bits.h \
  include/uapi/linux/bits.h include/linux/overflow.h \
  include/uapi/linux/param.h arch/arm64/include/uapi/asm/param.h \
@@ -179,12 +179,13 @@ dma-fence-unwrap.o: drivers/dma-buf/dma-fence-unwrap.c \
  include/asm-generic/timex.h include/vdso/time32.h include/vdso/time.h \
  include/vdso/jiffies.h include/generated/timeconst.h \
  include/vdso/ktime.h include/linux/dma-fence-array.h \
- include/linux/irq_work.h include/linux/rcuwait.h \
- include/linux/sched/signal.h include/linux/rculist.h \
- include/linux/signal.h include/linux/sched/jobctl.h \
- include/linux/sched/task.h include/linux/uaccess.h \
- include/linux/fault-inject-usercopy.h include/linux/nospec.h \
- arch/arm64/include/asm/uaccess.h arch/arm64/include/asm/kernel-pgtable.h \
+ include/linux/irq_work.h include/linux/irq_work_types.h \
+ include/linux/rcuwait.h include/linux/sched/signal.h \
+ include/linux/rculist.h include/linux/signal.h \
+ include/linux/sched/jobctl.h include/linux/sched/task.h \
+ include/linux/uaccess.h include/linux/fault-inject-usercopy.h \
+ include/linux/nospec.h arch/arm64/include/asm/uaccess.h \
+ arch/arm64/include/asm/kernel-pgtable.h \
  arch/arm64/include/asm/asm-extable.h arch/arm64/include/asm/mmu.h \
  arch/arm64/include/asm/mte.h include/linux/page-flags.h \
  include/linux/mm_types.h include/linux/auxvec.h \

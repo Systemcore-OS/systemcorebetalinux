@@ -1,4 +1,4 @@
-savedcmd_fs/buffer.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.buffer.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1456    -DKBUILD_MODFILE='"fs/buffer"' -DKBUILD_BASENAME='"buffer"' -DKBUILD_MODNAME='"buffer"' -D__KBUILD_MODNAME=kmod_buffer -c -o fs/buffer.o fs/buffer.c  
+savedcmd_fs/buffer.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc -Wp,-MMD,fs/.buffer.o.d -nostdinc -I./arch/arm64/include -I./arch/arm64/include/generated  -I./include -I./arch/arm64/include/uapi -I./arch/arm64/include/generated/uapi -I./include/uapi -I./include/generated/uapi -include ./include/linux/compiler-version.h -include ./include/linux/kconfig.h -include ./include/linux/compiler_types.h -D__KERNEL__ -mlittle-endian -DKASAN_SHADOW_SCALE_SHIFT= -fmacro-prefix-map=./= -std=gnu11 -fshort-wchar -funsigned-char -fno-common -fno-PIE -fno-strict-aliasing -mgeneral-regs-only -DCONFIG_CC_HAS_K_CONSTRAINT=1 -Wno-psabi -mabi=lp64 -fno-asynchronous-unwind-tables -fno-unwind-tables -mbranch-protection=pac-ret -Wa,-march=armv8.5-a -DARM64_ASM_ARCH='"armv8.5-a"' -DKASAN_SHADOW_SCALE_SHIFT= -fno-delete-null-pointer-checks -O2 -fno-allow-store-data-races -fstack-protector-strong -fno-omit-frame-pointer -fno-optimize-sibling-calls -ftrivial-auto-var-init=zero -fno-stack-clash-protection -fmin-function-alignment=4 -fstrict-flex-arrays=3 -fno-strict-overflow -fno-stack-check -fconserve-stack -fno-builtin-wcslen -fno-builtin-wcslen -Wall -Wextra -Wundef -Werror=implicit-function-declaration -Werror=implicit-int -Werror=return-type -Werror=strict-prototypes -Wno-format-security -Wno-trigraphs -Wno-frame-address -Wno-address-of-packed-member -Wmissing-declarations -Wmissing-prototypes -Wframe-larger-than=2048 -Wno-main -Wno-dangling-pointer -Wvla -Wno-pointer-sign -Wcast-function-type -Wno-array-bounds -Wno-stringop-overflow -Wno-alloc-size-larger-than -Wimplicit-fallthrough=5 -Werror=date-time -Werror=incompatible-pointer-types -Werror=designated-init -Wenum-conversion -Wunused -Wno-unused-but-set-variable -Wno-unused-const-variable -Wno-packed-not-aligned -Wno-format-overflow -Wno-format-truncation -Wno-stringop-truncation -Wno-override-init -Wno-missing-field-initializers -Wno-type-limits -Wno-shift-negative-value -Wno-maybe-uninitialized -Wno-sign-compare -Wno-unused-parameter -Wno-attribute-alias -mstack-protector-guard=sysreg -mstack-protector-guard-reg=sp_el0 -mstack-protector-guard-offset=1464    -DKBUILD_MODFILE='"fs/buffer"' -DKBUILD_BASENAME='"buffer"' -DKBUILD_MODNAME='"buffer"' -D__KBUILD_MODNAME=kmod_buffer -c -o fs/buffer.o fs/buffer.c  
 
 source_fs/buffer.o := fs/buffer.c
 
@@ -232,6 +232,7 @@ deps_fs/buffer.o := \
     $(wildcard include/config/TASKSTATS) \
     $(wildcard include/config/AUDIT) \
     $(wildcard include/config/STACK_GROWSUP) \
+  include/linux/cleanup.h \
   include/linux/rculist.h \
     $(wildcard include/config/PROVE_RCU_LIST) \
   include/linux/list.h \
@@ -266,7 +267,6 @@ deps_fs/buffer.o := \
     $(wildcard include/config/DEBUG_IRQFLAGS) \
     $(wildcard include/config/TRACE_IRQFLAGS_SUPPORT) \
   include/linux/irqflags_types.h \
-  include/linux/cleanup.h \
   arch/arm64/include/asm/irqflags.h \
     $(wildcard include/config/ARM64_DEBUG_PRIORITY_MASKING) \
   arch/arm64/include/asm/ptrace.h \
@@ -575,6 +575,7 @@ deps_fs/buffer.o := \
   include/linux/netdevice_xmit.h \
     $(wildcard include/config/NET_ACT_MIRRED) \
     $(wildcard include/config/NET_EGRESS) \
+    $(wildcard include/config/NETFILTER) \
   include/linux/task_io_accounting.h \
     $(wildcard include/config/TASK_IO_ACCOUNTING) \
   include/linux/posix-timers_types.h \
@@ -756,6 +757,7 @@ deps_fs/buffer.o := \
     $(wildcard include/config/EPOLL) \
     $(wildcard include/config/VFIO_PCI_ZDEV_KVM) \
     $(wildcard include/config/IOMMUFD) \
+    $(wildcard include/config/SECRETMEM) \
     $(wildcard include/config/WATCH_QUEUE) \
   include/linux/ratelimit.h \
   include/linux/pid.h \
@@ -1128,7 +1130,6 @@ deps_fs/buffer.o := \
   include/linux/huge_mm.h \
     $(wildcard include/config/PGTABLE_HAS_HUGE_LEAVES) \
   include/linux/secretmem.h \
-    $(wildcard include/config/SECRETMEM) \
   include/linux/vmstat.h \
     $(wildcard include/config/VM_EVENT_COUNTERS) \
     $(wildcard include/config/DEBUG_TLBFLUSH) \
@@ -1274,6 +1275,7 @@ deps_fs/buffer.o := \
   arch/arm64/include/asm/syscall_wrapper.h \
   include/linux/irq_work.h \
     $(wildcard include/config/IRQ_WORK) \
+  include/linux/irq_work_types.h \
   arch/arm64/include/asm/irq_work.h \
   include/linux/jump_label_ratelimit.h \
   include/linux/perf_regs.h \
@@ -1491,56 +1493,56 @@ deps_fs/buffer.o := \
 fs/buffer.o: $(deps_fs/buffer.o)
 
 $(deps_fs/buffer.o):
-#SYMVER touch_buffer 0x60459286
-#SYMVER __lock_buffer 0x783b0b2d
-#SYMVER unlock_buffer 0xfd40788a
-#SYMVER __wait_on_buffer 0x904217ce
-#SYMVER end_buffer_read_sync 0x7640e0d4
-#SYMVER end_buffer_write_sync 0xc22042d8
-#SYMVER mark_buffer_async_write 0x6131e671
-#SYMVER sync_mapping_buffers 0x52c0bdd0
-#SYMVER generic_buffers_fsync_noflush 0xc61d347c
-#SYMVER generic_buffers_fsync 0xc1b3663d
-#SYMVER mark_buffer_dirty_inode 0xb4c1e7ff
-#SYMVER block_dirty_folio 0x38897a45
-#SYMVER invalidate_inode_buffers 0x348382c3
-#SYMVER folio_alloc_buffers 0x86266351
-#SYMVER alloc_page_buffers 0xab20d13a
-#SYMVER mark_buffer_dirty 0x787a7f7b
-#SYMVER mark_buffer_write_io_error 0xf4d43799
-#SYMVER __brelse 0x29fa754c
-#SYMVER __bforget 0xeaa20b3a
-#SYMVER __find_get_block 0x9d6303f8
-#SYMVER __find_get_block_nonatomic 0xf82d0c37
-#SYMVER bdev_getblk 0xffc64428
-#SYMVER __breadahead 0xfc03529a
-#SYMVER __bread_gfp 0x0625edc8
+#SYMVER touch_buffer 0xf6ae0b37
+#SYMVER __lock_buffer 0x66b024ca
+#SYMVER unlock_buffer 0x97ad41cd
+#SYMVER __wait_on_buffer 0x58f9e469
+#SYMVER end_buffer_read_sync 0xd89f5f09
+#SYMVER end_buffer_write_sync 0x1cb5d622
+#SYMVER mark_buffer_async_write 0x6101adbc
+#SYMVER sync_mapping_buffers 0xfadb12e5
+#SYMVER generic_buffers_fsync_noflush 0x98c72dd9
+#SYMVER generic_buffers_fsync 0x24c56624
+#SYMVER mark_buffer_dirty_inode 0xc4862cd0
+#SYMVER block_dirty_folio 0x72a74dfe
+#SYMVER invalidate_inode_buffers 0xae4ff5f7
+#SYMVER folio_alloc_buffers 0x1d9f6c79
+#SYMVER alloc_page_buffers 0x79d86470
+#SYMVER mark_buffer_dirty 0x770e1fae
+#SYMVER mark_buffer_write_io_error 0x93ac52de
+#SYMVER __brelse 0x04f6171d
+#SYMVER __bforget 0x8c6634ad
+#SYMVER __find_get_block 0x50812b7a
+#SYMVER __find_get_block_nonatomic 0x4fcb29e7
+#SYMVER bdev_getblk 0x0e2ea6f5
+#SYMVER __breadahead 0xbcb372ff
+#SYMVER __bread_gfp 0xf7cd0f15
 #SYMVER invalidate_bh_lrus 0xf5a691cd
-#SYMVER folio_set_bh 0x0122ce77
-#SYMVER block_invalidate_folio 0xd46f611d
-#SYMVER create_empty_buffers 0x85168381
-#SYMVER clean_bdev_aliases 0x0ab64178
-#SYMVER __block_write_full_folio 0x70becaed
-#SYMVER folio_zero_new_buffers 0x2188c653
-#SYMVER __block_write_begin 0x95f30441
-#SYMVER block_write_begin 0xbd9eec0d
-#SYMVER block_write_end 0xebdbbd1c
-#SYMVER generic_write_end 0xcafc4705
-#SYMVER block_is_partially_uptodate 0x6000cd99
-#SYMVER block_read_full_folio 0x8aebd9c6
-#SYMVER generic_cont_expand_simple 0xb77d392e
-#SYMVER cont_write_begin 0x35d6d2ab
-#SYMVER block_commit_write 0x1e162e74
-#SYMVER block_page_mkwrite 0x1864a447
-#SYMVER block_truncate_page 0x64a599af
-#SYMVER generic_block_bmap 0x05dae890
-#SYMVER submit_bh 0xcd911f46
-#SYMVER write_dirty_buffer 0x28239da5
-#SYMVER __sync_dirty_buffer 0x587c4d9d
-#SYMVER sync_dirty_buffer 0xd5c2f53b
-#SYMVER try_to_free_buffers 0x24407b5b
-#SYMVER alloc_buffer_head 0x846bf4c6
-#SYMVER free_buffer_head 0x740592eb
-#SYMVER bh_uptodate_or_lock 0x1d053917
-#SYMVER __bh_read 0x6187be76
-#SYMVER __bh_read_batch 0x561d7ac9
+#SYMVER folio_set_bh 0x494838ce
+#SYMVER block_invalidate_folio 0x716616ca
+#SYMVER create_empty_buffers 0xa7535d65
+#SYMVER clean_bdev_aliases 0xf934a265
+#SYMVER __block_write_full_folio 0x61f975f1
+#SYMVER folio_zero_new_buffers 0xac36d982
+#SYMVER __block_write_begin 0x58524026
+#SYMVER block_write_begin 0xeb63626c
+#SYMVER block_write_end 0x3dd8121a
+#SYMVER generic_write_end 0x7f0b7af8
+#SYMVER block_is_partially_uptodate 0xbbfbaefd
+#SYMVER block_read_full_folio 0xf16b9eb3
+#SYMVER generic_cont_expand_simple 0xfa33cebd
+#SYMVER cont_write_begin 0xe13d4a4e
+#SYMVER block_commit_write 0x08c0e444
+#SYMVER block_page_mkwrite 0x05ef540a
+#SYMVER block_truncate_page 0x30682ddd
+#SYMVER generic_block_bmap 0x15732fe5
+#SYMVER submit_bh 0x26f9dd33
+#SYMVER write_dirty_buffer 0xb73212f8
+#SYMVER __sync_dirty_buffer 0x609bcb5e
+#SYMVER sync_dirty_buffer 0x27261aed
+#SYMVER try_to_free_buffers 0x4be477ac
+#SYMVER alloc_buffer_head 0xa16467b3
+#SYMVER free_buffer_head 0x85a3ba83
+#SYMVER bh_uptodate_or_lock 0x5b933930
+#SYMVER __bh_read 0x9d446382
+#SYMVER __bh_read_batch 0x38d520be
