@@ -1,1 +1,1 @@
-savedcmd_drivers/hid/i2c-hid/i2c-hid.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/hid/i2c-hid/i2c-hid.o @drivers/hid/i2c-hid/i2c-hid.mod 
+savedcmd_drivers/hid/i2c-hid/i2c-hid.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/hid/i2c-hid/i2c-hid.o @drivers/hid/i2c-hid/i2c-hid.mod 

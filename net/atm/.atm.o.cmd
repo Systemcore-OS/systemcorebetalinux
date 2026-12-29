@@ -1,1 +1,1 @@
-savedcmd_net/atm/atm.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o net/atm/atm.o @net/atm/atm.mod 
+savedcmd_net/atm/atm.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o net/atm/atm.o @net/atm/atm.mod 

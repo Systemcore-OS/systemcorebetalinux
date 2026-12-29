@@ -1,1 +1,1 @@
-savedcmd_drivers/usb/storage/ums-sddr09.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/usb/storage/ums-sddr09.o @drivers/usb/storage/ums-sddr09.mod 
+savedcmd_drivers/usb/storage/ums-sddr09.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/usb/storage/ums-sddr09.o @drivers/usb/storage/ums-sddr09.mod 

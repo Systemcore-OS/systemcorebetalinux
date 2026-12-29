@@ -1,1 +1,1 @@
-savedcmd_drivers/power/reset/built-in.a := rm -f drivers/power/reset/built-in.a;  printf "drivers/power/reset/%s " gpio-poweroff.o | xargs /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST drivers/power/reset/built-in.a
+savedcmd_drivers/power/reset/built-in.a := rm -f drivers/power/reset/built-in.a;  printf "drivers/power/reset/%s " gpio-poweroff.o | xargs /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST drivers/power/reset/built-in.a

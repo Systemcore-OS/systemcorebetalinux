@@ -1,1 +1,1 @@
-savedcmd_drivers/net/usb/asix.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/net/usb/asix.o @drivers/net/usb/asix.mod 
+savedcmd_drivers/net/usb/asix.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/net/usb/asix.o @drivers/net/usb/asix.mod 

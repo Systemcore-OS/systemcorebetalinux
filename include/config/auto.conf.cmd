@@ -1628,11 +1628,11 @@ ifneq "$(KERNELVERSION)" "6.12.121"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(CC)" "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-gcc"
+ifneq "$(CC)" "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-gcc"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(LD)" "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld"
+ifneq "$(LD)" "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld"
 $(autoconfig): FORCE
 endif
 
@@ -1648,11 +1648,11 @@ ifneq "$(CC_VERSION_TEXT)" "aarch64-buildroot-linux-gnu-gcc.br_real (Buildroot 2
 $(autoconfig): FORCE
 endif
 
-ifneq "$(NM)" "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-nm"
+ifneq "$(NM)" "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-nm"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(OBJCOPY)" "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-objcopy"
+ifneq "$(OBJCOPY)" "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-objcopy"
 $(autoconfig): FORCE
 endif
 
@@ -1672,7 +1672,7 @@ ifneq "$(SRCARCH)" "arm64"
 $(autoconfig): FORCE
 endif
 
-ifneq "$(AR)" "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ar"
+ifneq "$(AR)" "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ar"
 $(autoconfig): FORCE
 endif
 

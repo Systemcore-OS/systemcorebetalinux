@@ -1,1 +1,1 @@
-savedcmd_fs/overlayfs/overlay.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o fs/overlayfs/overlay.o @fs/overlayfs/overlay.mod 
+savedcmd_fs/overlayfs/overlay.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o fs/overlayfs/overlay.o @fs/overlayfs/overlay.mod 

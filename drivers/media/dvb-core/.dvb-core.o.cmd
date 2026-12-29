@@ -1,1 +1,1 @@
-savedcmd_drivers/media/dvb-core/dvb-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/media/dvb-core/dvb-core.o @drivers/media/dvb-core/dvb-core.mod 
+savedcmd_drivers/media/dvb-core/dvb-core.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/media/dvb-core/dvb-core.o @drivers/media/dvb-core/dvb-core.mod 

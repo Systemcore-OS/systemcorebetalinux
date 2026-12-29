@@ -1,1 +1,1 @@
-savedcmd_drivers/net/wireless/intel/built-in.a := rm -f drivers/net/wireless/intel/built-in.a;  /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST drivers/net/wireless/intel/built-in.a
+savedcmd_drivers/net/wireless/intel/built-in.a := rm -f drivers/net/wireless/intel/built-in.a;  /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST drivers/net/wireless/intel/built-in.a

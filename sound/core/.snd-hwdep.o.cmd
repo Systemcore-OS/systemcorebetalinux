@@ -1,1 +1,1 @@
-savedcmd_sound/core/snd-hwdep.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/core/snd-hwdep.o @sound/core/snd-hwdep.mod 
+savedcmd_sound/core/snd-hwdep.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/core/snd-hwdep.o @sound/core/snd-hwdep.mod 

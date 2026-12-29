@@ -1,1 +1,1 @@
-savedcmd_arch/arm64/crypto/sm4-ce-cipher.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o arch/arm64/crypto/sm4-ce-cipher.o @arch/arm64/crypto/sm4-ce-cipher.mod 
+savedcmd_arch/arm64/crypto/sm4-ce-cipher.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o arch/arm64/crypto/sm4-ce-cipher.o @arch/arm64/crypto/sm4-ce-cipher.mod 

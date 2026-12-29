@@ -1,1 +1,1 @@
-savedcmd_fs/notify/fanotify/built-in.a := rm -f fs/notify/fanotify/built-in.a;  printf "fs/notify/fanotify/%s " fanotify.o fanotify_user.o | xargs /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST fs/notify/fanotify/built-in.a
+savedcmd_fs/notify/fanotify/built-in.a := rm -f fs/notify/fanotify/built-in.a;  printf "fs/notify/fanotify/%s " fanotify.o fanotify_user.o | xargs /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ar cDPrST fs/notify/fanotify/built-in.a

@@ -1,1 +1,1 @@
-savedcmd_drivers/hid/hid-uclogic.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/hid/hid-uclogic.o @drivers/hid/hid-uclogic.mod 
+savedcmd_drivers/hid/hid-uclogic.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/hid/hid-uclogic.o @drivers/hid/hid-uclogic.mod 

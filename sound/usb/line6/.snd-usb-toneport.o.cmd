@@ -1,1 +1,1 @@
-savedcmd_sound/usb/line6/snd-usb-toneport.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/usb/line6/snd-usb-toneport.o @sound/usb/line6/snd-usb-toneport.mod 
+savedcmd_sound/usb/line6/snd-usb-toneport.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/usb/line6/snd-usb-toneport.o @sound/usb/line6/snd-usb-toneport.mod 

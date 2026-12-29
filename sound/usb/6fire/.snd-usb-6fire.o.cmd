@@ -1,1 +1,1 @@
-savedcmd_sound/usb/6fire/snd-usb-6fire.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/usb/6fire/snd-usb-6fire.o @sound/usb/6fire/snd-usb-6fire.mod 
+savedcmd_sound/usb/6fire/snd-usb-6fire.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o sound/usb/6fire/snd-usb-6fire.o @sound/usb/6fire/snd-usb-6fire.mod 

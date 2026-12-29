@@ -1,4 +1,4 @@
-savedcmd_vmlinux := scripts/link-vmlinux.sh "/home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld" "-EL  -maarch64elf -z noexecstack --no-warn-rwx-segments" "--no-undefined -X --pic-veneer -shared -Bsymbolic -z notext  --no-apply-dynamic-relocs --fix-cortex-a53-843419 --build-id=sha1 -z pack-relative-relocs --orphan-handling=warn";  true
+savedcmd_vmlinux := scripts/link-vmlinux.sh "/home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld" "-EL  -maarch64elf -z noexecstack --no-warn-rwx-segments" "--no-undefined -X --pic-veneer -shared -Bsymbolic -z notext  --no-apply-dynamic-relocs --fix-cortex-a53-843419 --build-id=sha1 -z pack-relative-relocs --orphan-handling=warn";  true
 
 source_vmlinux := scripts/link-vmlinux.sh
 

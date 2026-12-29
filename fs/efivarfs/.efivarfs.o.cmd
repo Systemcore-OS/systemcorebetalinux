@@ -1,1 +1,1 @@
-savedcmd_fs/efivarfs/efivarfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o fs/efivarfs/efivarfs.o @fs/efivarfs/efivarfs.mod 
+savedcmd_fs/efivarfs/efivarfs.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o fs/efivarfs/efivarfs.o @fs/efivarfs/efivarfs.mod 

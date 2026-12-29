@@ -17,3 +17,4 @@
 /home/runner/work/buildroot/buildroot/limelightbrextern/board/systemcore/globalpatchessystemcore/linux/0038-tick-sched-fix-bogus-condition-in-report_idle_softirq.patch
 /home/runner/work/buildroot/buildroot/limelightbrextern/board/systemcore/globalpatchessystemcore/linux/0040-sctp-track-runs-of-contiguous-fragments-in-reassembly.patch
 /home/runner/work/buildroot/buildroot/limelightbrextern/board/systemcore/globalpatchessystemcore/linux/0041-net-macb-close-race-between-napi-polls-and-ndo_stop.patch
+/home/runner/work/buildroot/buildroot/limelightbrextern/board/systemcore/globalpatchessystemcore/linux/0042-usbnet-name-two-host-links-usbh-not-usb.patch

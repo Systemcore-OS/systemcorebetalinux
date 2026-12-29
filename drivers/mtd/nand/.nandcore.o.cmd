@@ -1,1 +1,1 @@
-savedcmd_drivers/mtd/nand/nandcore.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/mtd/nand/nandcore.o @drivers/mtd/nand/nandcore.mod 
+savedcmd_drivers/mtd/nand/nandcore.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/mtd/nand/nandcore.o @drivers/mtd/nand/nandcore.mod 

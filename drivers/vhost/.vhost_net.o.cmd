@@ -1,1 +1,1 @@
-savedcmd_drivers/vhost/vhost_net.o := /home/runner/work/buildroot/buildroot/buildroot/output/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/vhost/vhost_net.o @drivers/vhost/vhost_net.mod 
+savedcmd_drivers/vhost/vhost_net.o := /home/runner/work/buildroot/buildroot/buildroot/output/per-package/linux/host/bin/aarch64-buildroot-linux-gnu-ld -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments   -r -o drivers/vhost/vhost_net.o @drivers/vhost/vhost_net.mod 
